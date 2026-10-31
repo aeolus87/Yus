@@ -1,0 +1,146 @@
+{
+  "scope": "Primary paper snapshots; PDFs local only, not committed. Source benchmarks are external and not Yus results.",
+  "sources": [
+    {
+      "id": "margin",
+      "title": "Selective Classification Under Distribution Shifts",
+      "url": "https://openreview.net/pdf/b40dee0214a4ff04cbcdfb95e9e8c675cea7941f.pdf",
+      "snapshot_error": "HTTP Error 403: Forbidden",
+      "fallback_snapshot": {
+        "url": "https://arxiv.org/pdf/2405.05160v1",
+        "sha256": "a0015a907a704205fb7d259cc5954c649a20406adb24c3a70b4f2dd474aaefe5",
+        "bytes": 3558796,
+        "local_snapshot": "benchmarks/runs/deep-research-v2-sources/margin-arxiv-v1.pdf",
+        "note": "Earlier arXiv version; published paper was additionally read via web tool. Do not assume all published numerical results occur in this earlier snapshot."
+      }
+    },
+    {
+      "id": "sirc",
+      "title": "Augmenting Softmax Information for Selective Classification with Out-of-Distribution Data",
+      "url": "https://arxiv.org/pdf/2207.07506v3",
+      "sha256": "115c1e30111f6612f4db1146e2f678e52c90f932e6a69bbf65ae00a1f37ffe6d",
+      "bytes": 5990389,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/sirc.pdf"
+    },
+    {
+      "id": "pnorm",
+      "title": "How to Fix a Broken Confidence Estimator",
+      "url": "https://arxiv.org/pdf/2305.15508v4",
+      "sha256": "02e46a51ceacd80e3c7bfb628d2a350645549e2f439ba9fc152deea4970b0731",
+      "bytes": 1629255,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/pnorm.pdf"
+    },
+    {
+      "id": "vim",
+      "title": "ViM: Out-of-Distribution With Virtual-Logit Matching",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/papers/Wang_ViM_Out-of-Distribution_With_Virtual-Logit_Matching_CVPR_2022_paper.pdf",
+      "sha256": "56acf9aeb09dca4dbadc5039cbcf021644a59b0ef72f3bb4ff5d730f31b5635d",
+      "bytes": 1117143,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/vim.pdf"
+    },
+    {
+      "id": "trusted",
+      "title": "Beyond Mahalanobis Distance for Textual OOD Detection",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2022/file/70fa5df8e3300dc30bf19bee44a56155-Paper-Conference.pdf",
+      "sha256": "cb3203df941a3ea0b29ed98c333ae7a08fb554d4f3f364324756c441dd302ef9",
+      "bytes": 1273015,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/trusted.pdf"
+    },
+    {
+      "id": "knncl",
+      "title": "KNN-Contrastive Learning for Out-of-Domain Intent Classification",
+      "url": "https://aclanthology.org/2022.acl-long.352.pdf",
+      "sha256": "ae93c6b57e7f20a67559b8819e2ec0f0347e5230bd903676d6849b604e398fc7",
+      "bytes": 2294150,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/knncl.pdf"
+    },
+    {
+      "id": "reconstruction",
+      "title": "A new approach for fine-tuning sentence transformers for intent classification and out-of-scope detection tasks",
+      "url": "https://aclanthology.org/2024.emnlp-industry.68.pdf",
+      "sha256": "c94e99b74c6d5659e780595523639bad091d538fb202ba345baf8aebf26ea8b4",
+      "bytes": 603122,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/reconstruction.pdf"
+    },
+    {
+      "id": "supcon",
+      "title": "Supervised Contrastive Learning",
+      "url": "https://arxiv.org/pdf/2004.11362v5",
+      "sha256": "b6f1f9ed63e6fcc3d387fa069425848d4791e35db1ea5b404441e0fdcab885a6",
+      "bytes": 2197586,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/supcon.pdf"
+    },
+    {
+      "id": "projection",
+      "title": "Investigating the Benefits of Projection Head for Representation Learning",
+      "url": "https://arxiv.org/pdf/2403.11391v1",
+      "sha256": "09605fd501bcf534664ad5cf021e234b1e4143d4bad019702d333bfb7c13c048",
+      "bytes": 2309644,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/projection.pdf"
+    },
+    {
+      "id": "dcl",
+      "title": "Decoupled Contrastive Learning",
+      "url": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136860653.pdf",
+      "snapshot_error": "The read operation timed out",
+      "fallback_snapshot": {
+        "url": "https://arxiv.org/pdf/2110.06848v1",
+        "sha256": "6247db0aed3a4bdb72cf0f5fa8e4ae79c3da8febee9d3b3feafd18856357c626",
+        "bytes": 628736,
+        "local_snapshot": "benchmarks/runs/deep-research-v2-sources/dcl-arxiv-v1.pdf",
+        "note": "Earlier arXiv version; published paper was additionally read via web tool. Do not assume all published numerical results occur in this earlier snapshot."
+      }
+    },
+    {
+      "id": "orthographic",
+      "title": "Semantics or spelling? Probing contextual word embeddings with orthographic noise",
+      "url": "https://aclanthology.org/2024.findings-acl.266.pdf",
+      "sha256": "e004fda20ed97296f38bdf794cf894487e89079003b38791007865e6733fc97b",
+      "bytes": 809696,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/orthographic.pdf"
+    },
+    {
+      "id": "rolaser",
+      "title": "Making Sentence Embeddings Robust to User-Generated Content",
+      "url": "https://arxiv.org/pdf/2403.17220v1",
+      "sha256": "39c85a0117ca1603a716a487d334619fb5b5d6e5e3a6d4bc6dfdbc5a41f0c9ef",
+      "bytes": 951011,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/rolaser.pdf"
+    },
+    {
+      "id": "cicc",
+      "title": "Conformal Intent Classification and Clarification for Fast and Accurate Intent Recognition",
+      "url": "https://aclanthology.org/2024.findings-naacl.156.pdf",
+      "sha256": "084e201b6c15eaa95ed826e7bd0f59ea457bf49f31ba858c7148cbd167d811d5",
+      "bytes": 6504352,
+      "content_type": "application/pdf",
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/cicc.pdf"
+    },
+    {
+      "id": "asg",
+      "title": "Breaking Token Into Concepts: Exploring Extreme Compression in Token Representation Via Compositional Shared Semantics",
+      "url": "https://aclanthology.org/2025.findings-emnlp.1319.pdf",
+      "sha256": "9f987a9a1c4b74384079ca9209af208a10c246b763639dd01000f04f53e16187",
+      "bytes": 521133,
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/asg.pdf"
+    },
+    {
+      "id": "dpq",
+      "title": "Differentiable Product Quantization for End-to-End Embedding Compression",
+      "url": "https://arxiv.org/pdf/1908.09756v3",
+      "sha256": "1635dd343b6b5701f1d960f5d4420fdc5561dfafdef7d9d60227d30ae566e97b",
+      "bytes": 1640943,
+      "local_snapshot": "benchmarks/runs/deep-research-v2-sources/dpq.pdf"
+    }
+  ]
+}

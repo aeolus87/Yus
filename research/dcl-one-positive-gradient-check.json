@@ -1,0 +1,14 @@
+{
+  "status": "Algebra/gradient check only, not a trained Yus improvement",
+  "seed": 20261105,
+  "batch": 32,
+  "positives_per_anchor": 1,
+  "negatives_per_anchor": 30,
+  "temperature": 0.1,
+  "dtype": "float64",
+  "single_anchor_gradient_identity_max_abs_error": 4.163336342344337e-17,
+  "detached_reweighting_batch_gradient_identity_max_abs_error": 1.734723475976807e-16,
+  "independently_computed_masked_nce_loss_identity_max_abs_error": 9.159339953157541e-16,
+  "passes_1e_10": true,
+  "note": "Removing stop-gradient from denominator changes the objective. DCL may be negative; fixed .1 hybrid weight is not matched effective gradient strength."
+}

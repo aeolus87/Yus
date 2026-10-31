@@ -63,3 +63,5 @@ The inventory distinguishes permissively declared open weights, noncommercial/cu
 The agenda audits reading layout, compact-reader initialization, selective computation, training-data quality, candidate reuse, uncertainty and compression. It records the research-stage proposals; initial pretrained-baseline experiments are now being recorded separately under `benchmarks/results`. The arithmetic examples are not model benchmarks or evidence of a trained-model improvement.
 
 The initial research was assembled on 31 October 2026. Research snapshots contain no upstream model weights or copied upstream implementation. The separately saved trained banking head is original fitted output and requires the pinned pretrained encoder. No claim is made that Yus outperforms Laya or Jev.
+
+The [deeper evidence review](research/YUS_DEEP_RESEARCH_V2.md) connects fifteen primary papers to post-outcome rejection diagnostics. It proposes cheap confidence controls, a disposable training projector and vocabulary codebooks that preserve transformer depth. Diagnostic swaps and byte estimates are hypothesis evidence, not a newly validated model improvement.

@@ -1,0 +1,633 @@
+{
+  "status": "Post-outcome exploratory diagnosis; no model/threshold/prediction changes or confirmation claim.",
+  "source_summary_sha256": "ab4b9679a8d2e4070538decfcf42ed4c0bcabf895928c30c161e59885e7c1815",
+  "script_sha256": "c4122e0e9eb477b4043b1bb33d5b757c7a1f500b12019ca79bb13a27ead5bec3",
+  "case_count": 1076,
+  "paired_seeds": [
+    87,
+    137,
+    2026
+  ],
+  "correct_accepted_effect": {
+    "mean_difference": -0.0024783147459728205,
+    "seed_differences": [
+      -0.0009293680297397522,
+      -0.0009293680297397522,
+      -0.005576208178438624
+    ],
+    "paired_group_bootstrap_95": [
+      -0.011771995043370507,
+      0.006513320941759561
+    ],
+    "bootstrap_samples": 2000,
+    "canonical_groups": 1076,
+    "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+  },
+  "acceptance_effect": {
+    "mean_difference": -0.009603469640644291,
+    "seed_differences": [
+      -0.0037174721189591198,
+      -0.009293680297397855,
+      -0.01579925650557623
+    ],
+    "paired_group_bootstrap_95": [
+      -0.01859510532837671,
+      -0.0006195786864931849
+    ],
+    "bootstrap_samples": 2000,
+    "canonical_groups": 1076,
+    "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+  },
+  "transitions_repeated_across_seeds": {
+    "fixed": 78,
+    "broken": 51,
+    "fixed_and_hybrid_accepted": 48,
+    "broken_and_supcon_accepted": 35,
+    "both_correct_lose_acceptance": 41,
+    "both_correct_gain_acceptance": 20
+  },
+  "score_quality": {
+    "supcon": [
+      {
+        "seed": 87,
+        "familiarity_correctness_auroc": 0.871054454473083,
+        "margin_correctness_auroc": 0.9041799778749625,
+        "msp_correctness_auroc": 0.9034666004983303,
+        "familiarity_aurc": 0.01830288965736174,
+        "risk_at_1016_accepted": 0.07283464566929133,
+        "median_familiarity": 0.975538969039917,
+        "threshold": 0.8065498471260071
+      },
+      {
+        "seed": 137,
+        "familiarity_correctness_auroc": 0.8766971406341179,
+        "margin_correctness_auroc": 0.9215911301303249,
+        "msp_correctness_auroc": 0.9200544641120406,
+        "familiarity_aurc": 0.019048090760198467,
+        "risk_at_1016_accepted": 0.07381889763779527,
+        "median_familiarity": 0.9748425483703613,
+        "threshold": 0.8124872446060181
+      },
+      {
+        "seed": 2026,
+        "familiarity_correctness_auroc": 0.8691770342633973,
+        "margin_correctness_auroc": 0.8965253452510368,
+        "msp_correctness_auroc": 0.8989712928292468,
+        "familiarity_aurc": 0.019176518045227457,
+        "risk_at_1016_accepted": 0.07775590551181102,
+        "median_familiarity": 0.9756420850753784,
+        "threshold": 0.8095171451568604
+      }
+    ],
+    "hybrid": [
+      {
+        "seed": 87,
+        "familiarity_correctness_auroc": 0.846869467246097,
+        "margin_correctness_auroc": 0.9073770052041419,
+        "msp_correctness_auroc": 0.9110467299747841,
+        "familiarity_aurc": 0.02039094976440575,
+        "risk_at_1016_accepted": 0.06988188976377953,
+        "median_familiarity": 0.9220113754272461,
+        "threshold": 0.6641280651092529
+      },
+      {
+        "seed": 137,
+        "familiarity_correctness_auroc": 0.8481508339376359,
+        "margin_correctness_auroc": 0.9169186143805433,
+        "msp_correctness_auroc": 0.9174206504155743,
+        "familiarity_aurc": 0.019106099891457486,
+        "risk_at_1016_accepted": 0.06692913385826772,
+        "median_familiarity": 0.9205392599105835,
+        "threshold": 0.6722515225410461
+      },
+      {
+        "seed": 2026,
+        "familiarity_correctness_auroc": 0.8417255275815747,
+        "margin_correctness_auroc": 0.9232894223685921,
+        "msp_correctness_auroc": 0.9223469255102483,
+        "familiarity_aurc": 0.020682065220784834,
+        "risk_at_1016_accepted": 0.07086614173228346,
+        "median_familiarity": 0.9140821695327759,
+        "threshold": 0.6758532524108887
+      }
+    ]
+  },
+  "class_slices_repeated": {
+    "alarm_query": {
+      "repeated_n": 57,
+      "correct_delta": 1,
+      "accept_delta": 0,
+      "useful_delta": 1
+    },
+    "alarm_remove": {
+      "repeated_n": 33,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "alarm_set": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 1,
+      "useful_delta": 1
+    },
+    "audio_volume_down": {
+      "repeated_n": 24,
+      "correct_delta": 1,
+      "accept_delta": 0,
+      "useful_delta": 1
+    },
+    "audio_volume_mute": {
+      "repeated_n": 45,
+      "correct_delta": 4,
+      "accept_delta": 3,
+      "useful_delta": 2
+    },
+    "audio_volume_up": {
+      "repeated_n": 39,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "calendar_query": {
+      "repeated_n": 57,
+      "correct_delta": -1,
+      "accept_delta": 1,
+      "useful_delta": -1
+    },
+    "calendar_remove": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "calendar_set": {
+      "repeated_n": 57,
+      "correct_delta": 4,
+      "accept_delta": 0,
+      "useful_delta": 3
+    },
+    "cooking_recipe": {
+      "repeated_n": 57,
+      "correct_delta": 1,
+      "accept_delta": 0,
+      "useful_delta": -2
+    },
+    "datetime_convert": {
+      "repeated_n": 24,
+      "correct_delta": 1,
+      "accept_delta": 2,
+      "useful_delta": 3
+    },
+    "datetime_query": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 1,
+      "useful_delta": 0
+    },
+    "email_addcontact": {
+      "repeated_n": 24,
+      "correct_delta": 2,
+      "accept_delta": 0,
+      "useful_delta": 2
+    },
+    "email_query": {
+      "repeated_n": 57,
+      "correct_delta": 4,
+      "accept_delta": 0,
+      "useful_delta": 4
+    },
+    "email_querycontact": {
+      "repeated_n": 57,
+      "correct_delta": -1,
+      "accept_delta": 0,
+      "useful_delta": -2
+    },
+    "email_sendemail": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "general_affirm": {
+      "repeated_n": 57,
+      "correct_delta": -1,
+      "accept_delta": 0,
+      "useful_delta": -1
+    },
+    "general_commandstop": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "general_confirm": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "general_dontcare": {
+      "repeated_n": 57,
+      "correct_delta": -1,
+      "accept_delta": 0,
+      "useful_delta": -1
+    },
+    "general_explain": {
+      "repeated_n": 57,
+      "correct_delta": 1,
+      "accept_delta": 0,
+      "useful_delta": 1
+    },
+    "general_joke": {
+      "repeated_n": 36,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "general_negate": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "general_praise": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "general_quirky": {
+      "repeated_n": 57,
+      "correct_delta": -4,
+      "accept_delta": -12,
+      "useful_delta": -7
+    },
+    "general_repeat": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "iot_cleaning": {
+      "repeated_n": 48,
+      "correct_delta": -2,
+      "accept_delta": 2,
+      "useful_delta": 0
+    },
+    "iot_coffee": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "iot_hue_lightchange": {
+      "repeated_n": 57,
+      "correct_delta": 4,
+      "accept_delta": 4,
+      "useful_delta": 2
+    },
+    "iot_hue_lightdim": {
+      "repeated_n": 36,
+      "correct_delta": 1,
+      "accept_delta": 1,
+      "useful_delta": 1
+    },
+    "iot_hue_lightoff": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "iot_hue_lighton": {
+      "repeated_n": 9,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "iot_hue_lightup": {
+      "repeated_n": 42,
+      "correct_delta": 1,
+      "accept_delta": 1,
+      "useful_delta": 1
+    },
+    "iot_wemo_off": {
+      "repeated_n": 27,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "iot_wemo_on": {
+      "repeated_n": 21,
+      "correct_delta": -1,
+      "accept_delta": 1,
+      "useful_delta": 1
+    },
+    "lists_createoradd": {
+      "repeated_n": 57,
+      "correct_delta": 3,
+      "accept_delta": -1,
+      "useful_delta": 4
+    },
+    "lists_query": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": -1,
+      "useful_delta": 0
+    },
+    "lists_remove": {
+      "repeated_n": 57,
+      "correct_delta": 2,
+      "accept_delta": -2,
+      "useful_delta": -2
+    },
+    "music_likeness": {
+      "repeated_n": 54,
+      "correct_delta": 4,
+      "accept_delta": 3,
+      "useful_delta": 6
+    },
+    "music_query": {
+      "repeated_n": 57,
+      "correct_delta": 2,
+      "accept_delta": -5,
+      "useful_delta": -1
+    },
+    "music_settings": {
+      "repeated_n": 21,
+      "correct_delta": 0,
+      "accept_delta": 3,
+      "useful_delta": 3
+    },
+    "news_query": {
+      "repeated_n": 57,
+      "correct_delta": 5,
+      "accept_delta": -4,
+      "useful_delta": 0
+    },
+    "play_audiobook": {
+      "repeated_n": 57,
+      "correct_delta": -2,
+      "accept_delta": -1,
+      "useful_delta": -3
+    },
+    "play_game": {
+      "repeated_n": 57,
+      "correct_delta": 1,
+      "accept_delta": -5,
+      "useful_delta": -4
+    },
+    "play_music": {
+      "repeated_n": 57,
+      "correct_delta": -11,
+      "accept_delta": -1,
+      "useful_delta": -10
+    },
+    "play_podcasts": {
+      "repeated_n": 57,
+      "correct_delta": -1,
+      "accept_delta": -2,
+      "useful_delta": -1
+    },
+    "play_radio": {
+      "repeated_n": 57,
+      "correct_delta": 3,
+      "accept_delta": -2,
+      "useful_delta": 1
+    },
+    "qa_currency": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 1,
+      "useful_delta": 0
+    },
+    "qa_definition": {
+      "repeated_n": 57,
+      "correct_delta": 2,
+      "accept_delta": 0,
+      "useful_delta": 2
+    },
+    "qa_factoid": {
+      "repeated_n": 57,
+      "correct_delta": -1,
+      "accept_delta": -12,
+      "useful_delta": -11
+    },
+    "qa_maths": {
+      "repeated_n": 42,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "qa_stock": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 1,
+      "useful_delta": 1
+    },
+    "recommendation_events": {
+      "repeated_n": 57,
+      "correct_delta": 1,
+      "accept_delta": -1,
+      "useful_delta": 0
+    },
+    "recommendation_locations": {
+      "repeated_n": 57,
+      "correct_delta": 1,
+      "accept_delta": -1,
+      "useful_delta": 1
+    },
+    "recommendation_movies": {
+      "repeated_n": 30,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "social_post": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": -2,
+      "useful_delta": -2
+    },
+    "social_query": {
+      "repeated_n": 54,
+      "correct_delta": 3,
+      "accept_delta": 0,
+      "useful_delta": 3
+    },
+    "takeaway_order": {
+      "repeated_n": 57,
+      "correct_delta": 1,
+      "accept_delta": 0,
+      "useful_delta": 1
+    },
+    "takeaway_query": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "transport_query": {
+      "repeated_n": 57,
+      "correct_delta": -2,
+      "accept_delta": -2,
+      "useful_delta": -1
+    },
+    "transport_taxi": {
+      "repeated_n": 54,
+      "correct_delta": 0,
+      "accept_delta": 0,
+      "useful_delta": 0
+    },
+    "transport_ticket": {
+      "repeated_n": 57,
+      "correct_delta": -1,
+      "accept_delta": 0,
+      "useful_delta": -1
+    },
+    "transport_traffic": {
+      "repeated_n": 57,
+      "correct_delta": 0,
+      "accept_delta": -3,
+      "useful_delta": -3
+    },
+    "weather_query": {
+      "repeated_n": 57,
+      "correct_delta": 3,
+      "accept_delta": 1,
+      "useful_delta": 0
+    }
+  },
+  "offline_classifier_detector_swap_useful_fraction": {
+    "supcon/supcon": 0.8751548946716233,
+    "supcon/hybrid": 0.8686493184634448,
+    "hybrid/supcon": 0.8816604708798017,
+    "hybrid/hybrid": 0.8726765799256505
+  },
+  "swapped_hybrid_vs_original_hybrid": {
+    "mean_difference": 0.008983890954151197,
+    "seed_differences": [
+      0.0027881040892193676,
+      0.010223048327137496,
+      0.013940520446096616
+    ],
+    "paired_group_bootstrap_95": [
+      0.0021607806691449805,
+      0.0161090458488228
+    ],
+    "bootstrap_samples": 2000,
+    "canonical_groups": 1076,
+    "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+  },
+  "swapped_hybrid_vs_original_supcon": {
+    "mean_difference": 0.006505576208178376,
+    "seed_differences": [
+      0.0018587360594796154,
+      0.009293680297397744,
+      0.008364312267657992
+    ],
+    "paired_group_bootstrap_95": [
+      -0.0003097893432465924,
+      0.013630731102850062
+    ],
+    "bootstrap_samples": 2000,
+    "canonical_groups": 1076,
+    "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+  },
+  "dcl_final_feature_attenuation_proxy": {
+    "supcon": [
+      {
+        "seed": 87,
+        "q_percentiles_1_5_50_95_99": [
+          0.0016835433244705201,
+          0.002476459741592407,
+          0.015649259090423584,
+          0.4985172092914562,
+          0.9192834740877144
+        ],
+        "mean_q": 0.08596092583611607,
+        "note": "Final checkpoint cached fitting-feature evaluation-mode proxy,100paired balanced32-row batches; not training/dropout gradients or early optimization dynamics."
+      },
+      {
+        "seed": 137,
+        "q_percentiles_1_5_50_95_99": [
+          0.0017246925830841065,
+          0.0024189651012420654,
+          0.015098899602890015,
+          0.5114549905061719,
+          0.9435593724250786
+        ],
+        "mean_q": 0.08443271275609732,
+        "note": "Final checkpoint cached fitting-feature evaluation-mode proxy,100paired balanced32-row batches; not training/dropout gradients or early optimization dynamics."
+      },
+      {
+        "seed": 2026,
+        "q_percentiles_1_5_50_95_99": [
+          0.001659008264541626,
+          0.0024306714534759522,
+          0.016046106815338135,
+          0.4896341294050207,
+          0.9545738410949706
+        ],
+        "mean_q": 0.08534375723451376,
+        "note": "Final checkpoint cached fitting-feature evaluation-mode proxy,100paired balanced32-row batches; not training/dropout gradients or early optimization dynamics."
+      }
+    ],
+    "hybrid": [
+      {
+        "seed": 87,
+        "q_percentiles_1_5_50_95_99": [
+          0.002936130166053772,
+          0.006004595756530762,
+          0.08074560761451721,
+          0.8257741659879684,
+          0.9635587078332898
+        ],
+        "mean_q": 0.2027509649656713,
+        "note": "Final checkpoint cached fitting-feature evaluation-mode proxy,100paired balanced32-row batches; not training/dropout gradients or early optimization dynamics."
+      },
+      {
+        "seed": 137,
+        "q_percentiles_1_5_50_95_99": [
+          0.0031133824586868286,
+          0.005922392010688782,
+          0.07754665613174438,
+          0.8162069529294965,
+          0.9702401041984556
+        ],
+        "mean_q": 0.19640270123258233,
+        "note": "Final checkpoint cached fitting-feature evaluation-mode proxy,100paired balanced32-row batches; not training/dropout gradients or early optimization dynamics."
+      },
+      {
+        "seed": 2026,
+        "q_percentiles_1_5_50_95_99": [
+          0.0031327980756759646,
+          0.006702685356140137,
+          0.08729767799377441,
+          0.8396395713090893,
+          0.9665317946672435
+        ],
+        "mean_q": 0.21031979179009797,
+        "note": "Final checkpoint cached fitting-feature evaluation-mode proxy,100paired balanced32-row batches; not training/dropout gradients or early optimization dynamics."
+      }
+    ]
+  },
+  "calibration_group_resampling_sensitivity": {
+    "resamples": 1000,
+    "seed": 20261103,
+    "groups": 516,
+    "effect_025_50_975": [
+      -0.013630731102849961,
+      -0.0009293680297398077,
+      0.011462205700123906
+    ],
+    "note": "Conditional on fixed trained models and inspected test cases, paired canonical-group calibration resamples only; not a confidence interval for a new method or new population."
+  },
+  "limits": [
+    "Two-reader swaps require two encoders; no unchanged serving cost/OOS claim.",
+    "Correctness AUROC and supported-input risk do not measure OOS detection.",
+    "Original gate remains failed; useful-answer interval containing zero means harm is not statistically established.",
+    "Score scale differences alone are not explanatory because each encoder was separately calibrated.",
+    "Class slices and matched coverage1016 are exploratory, not selection or class significance."
+  ]
+}
