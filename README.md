@@ -32,4 +32,12 @@ The expanded review covers 247 configurations in a pinned Decision Index 0.4.1 s
 
 The inventory distinguishes permissively declared open weights, noncommercial/custom licenses, training-free techniques and availability gaps. It is a dated discovery snapshot, not a guarantee that every existing competitor is included or that every training recipe is reproducible.
 
+## Deeper research and proposed experiments
+
+- [Research agenda](research/yus-research-agenda.html) — eight evidence notes and twelve falsifiable experiments, with controls, success criteria, stopping rules and prior art.
+- [Structured agenda and source manifest](research/yus-research-agenda.json).
+- [Synthetic arithmetic examples](research/yus-numerical-checks.json) and [reproduction script](research/yus-numerical-checks.py).
+
+The agenda audits reading layout, compact-reader initialization, selective computation, training-data quality, candidate reuse, uncertainty and compression. All Yus model experiments remain proposed. The arithmetic examples are not model benchmarks or evidence of a trained-model improvement.
+
 The initial research was assembled on 31 October 2026. It contains no model weights or copied upstream implementation. No claim is made that Yus outperforms Laya or Jev.

@@ -1,0 +1,484 @@
+{
+  "as_of": "2026-10-31",
+  "scope": "Research and experiment design only. Five full technical reports/papers plus primary serving code and foundational literature. No model inference, training, paid calls or weight downloads.",
+  "status": "All model hypotheses untested in Yus. Numerical examples are synthetic arithmetic only.",
+  "ranking_correction": "Earlier rankings are one dated benchmark, not universal quality. This agenda does not create a new ranking or claim benchmark gains.",
+  "sources": {
+    "crivo": "https://arxiv.org/html/2610.30970v1",
+    "jeva": "https://arxiv.org/html/2610.18773v1",
+    "inner": "https://arxiv.org/html/2610.17205v1",
+    "lev": "https://arxiv.org/html/2610.20951v1",
+    "baseten": "https://labs.baseten.co/articles/mammoth-1-and-elephant-1-frontier-decision-models",
+    "knowline-code": "https://huggingface.co/PelaAI/KnowLine-31B-Gen1/blob/8f052a8130e599b53e5324c34f0f5ff90696e1c6/knowline_layout.py",
+    "knowline-serving": "https://huggingface.co/PelaAI/KnowLine-31B-Gen1/blob/8f052a8130e599b53e5324c34f0f5ff90696e1c6/INFERENCE.md",
+    "repetition": "https://arxiv.org/abs/2512.14982",
+    "sets": "https://proceedings.mlr.press/v97/lee19d.html",
+    "distillation": "https://aclanthology.org/2021.findings-acl.188/",
+    "early-exit": "https://aclanthology.org/2020.acl-main.204/",
+    "conformal": "https://arxiv.org/abs/2208.02814",
+    "nested-embeddings": "https://arxiv.org/abs/2205.13147",
+    "weight-mixing": "https://proceedings.mlr.press/v162/wortsman22a.html",
+    "laya-code": "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/laya/common.py",
+    "onnx": "https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html",
+    "long-context": "https://aclanthology.org/2024.tacl-1.9/"
+  },
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "A leading model spends more input work than its name reveals",
+      "finding": "Pinned KnowLine rendering code repeats short text requests; its inference notes say all reported evaluations enabled this. The documented suite used about 1.54\u00d7 the prompt tokens of reading once. It remains one prefill per question, not two generated replies.",
+      "limit": "No controlled on/off result for this exact checkpoint is supplied by the inspected card. Repetition is existing prior art, not our invention, and extra tokens do not translate directly into a fixed latency multiplier.",
+      "sources": [
+        "knowline-code",
+        "knowline-serving",
+        "repetition"
+      ],
+      "grade": "Source-verified mechanism; author-reported token accounting"
+    },
+    {
+      "id": "E2",
+      "title": "The reader and its starting model interact",
+      "finding": "Crivo\u2019s three-seed 32M study reports a per-option gain over a joint-reader repetition control on public-suite skill, but not a clear unseen-task gain. The advantage disappears with raw-encoder initialization. Cost matching is approximate; training steps, tokens and padding costs differ.",
+      "limit": "Small study, three seeds, one scale. Its internal development panels also misranked recipes against external/private tests. A simpler rule engine performed surprisingly well on parts of the board. This supports stronger controls, not a universal architecture winner.",
+      "sources": [
+        "crivo"
+      ],
+      "grade": "Published controlled study; not rerun"
+    },
+    {
+      "id": "E3",
+      "title": "A reading-mask change has a measured but limited ablation",
+      "finding": "Baseten reports causal versus block-bidirectional attention at fixed data: 44.8 versus 48.6 on an earlier 9B public-sample experiment. Its later data mixtures improve after substantial label/format auditing.",
+      "limit": "The mask comparison is a single run, not a multi-seed proof. Data-mixture iterations change several things and reuse public evaluation feedback. Later gains cannot be assigned solely to architecture, dataset size or auditing.",
+      "sources": [
+        "baseten"
+      ],
+      "grade": "Author ablation and sequential development results"
+    },
+    {
+      "id": "E4",
+      "title": "Changing a head is not enough evidence of learning",
+      "finding": "The Inner Jev paper reports a three-seed trained 31B Capability result of 84.4 versus 79.6 without training. A head-only ablation scores 78.9. Backbone adapter training drives the benefit in that setting; longer training and larger adapter ranks do not give clear consistent gains.",
+      "limit": "This is a large-model result on the paper\u2019s evaluation contract, not evidence that an equally good 150M model is available. It also exposes benchmark-specific postprocessing, which must not be confused with better semantic decisions.",
+      "sources": [
+        "inner"
+      ],
+      "grade": "Published ablations; not rerun"
+    },
+    {
+      "id": "E5",
+      "title": "Candidate reuse and a missing-answer signal already have prior art",
+      "finding": "Jeva separates option representations from the current request, updates a request representation against option memory, and models coverage separately from competition among choices. Its experiments test order robustness and warm candidate reuse.",
+      "limit": "A small cached decision module does not remove the encoder. Warm-cache timing excludes priming and must be distinguished from cold traffic. These mechanisms are existing work; a Yus combination would require its own controlled comparison.",
+      "sources": [
+        "jeva",
+        "sets"
+      ],
+      "grade": "Documented architecture and author experiments"
+    },
+    {
+      "id": "E6",
+      "title": "More depth without generated text is possible, but naive loops can fail",
+      "finding": "LEV uses backbones already pretrained for looping, with readouts at each depth. It reports adaptive compute savings and a negative experiment where adding gated loops to an ordinary Qwen backbone barely changed accuracy.",
+      "limit": "Its stopper predicts agreement with the deepest answer, not correctness. Published latency advantages do not imply fewer FLOPs or a guarantee of safe early stopping. The studied models are larger than a provisional tiny Yus target.",
+      "sources": [
+        "lev"
+      ],
+      "grade": "Published positive and negative experiments"
+    },
+    {
+      "id": "E7",
+      "title": "Some useful building blocks are older than this model category",
+      "finding": "Set Transformer supplies permutation-aware set modeling; MiniLMv2 studies distilling attention relations; model soups study averaging compatible fine-tuned weights; nested embeddings allow variable representation widths.",
+      "limit": "Each demonstrates a mechanism under its own experiments. None establishes a Yus result, a safe combination, a particular latency improvement, or novelty of the combined idea.",
+      "sources": [
+        "sets",
+        "distillation",
+        "weight-mixing",
+        "nested-embeddings"
+      ],
+      "grade": "Established primary research"
+    },
+    {
+      "id": "E8",
+      "title": "Reliability claims need a separate statistical contract",
+      "finding": "Conformal risk control provides formal tools under stated assumptions. Confidence fitting and model agreement alone are not guarantees about new domains. Long-context studies also motivate moving evidence positions during testing.",
+      "limit": "Distribution shift, correlated records and adaptive threshold selection can invalidate naive bounds. A context-length limit is not evidence that all positions are understood.",
+      "sources": [
+        "conformal",
+        "long-context"
+      ],
+      "grade": "Primary methodological research"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "priority": 1,
+      "track": "Quality",
+      "title": "Give the same model a second look",
+      "plain_english": "Before making a new brain, check whether the existing reader simply needs a better look at the question.",
+      "proposal": "Compare the exact same available checkpoint with its native layout, reordered question/state layout, full repetition and selective question-only repetition. Preserve answer identities and the complete evidence.",
+      "controls": "Use the native serving baseline, equal-length filler control, token counts and end-to-end latency. Do not refit on final test outcomes. Test short and long inputs separately.",
+      "success": "A repeatable held-out gain after charging for all input work, or a clear speed-quality tradeoff useful to a declared workload.",
+      "stop_rule": "Stop if gains vanish outside one prompt format, require dropping evidence, or lose at the same compute budget.",
+      "novelty_status": "Rereading is prior art. The selective policy and its value for Yus are untested; no novelty claim.",
+      "sources": [
+        "knowline-code",
+        "knowline-serving",
+        "repetition"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H2",
+      "priority": 2,
+      "track": "Efficiency",
+      "title": "Spend a second comparison only where it helps",
+      "plain_english": "Let the cheap reader answer easy questions; give difficult questions extra work.",
+      "proposal": "Fit a small routing policy to estimate benefit from a second read or a stronger option comparison. Inputs can include the first pass margin, state length and candidate count; compare these with a learned benefit predictor.",
+      "controls": "Compare random routing at the same escalation rate, a confidence threshold, always-cheap and always-strong paths. Record both-model memory, startup and every fallback. An oracle using true labels is only an upper bound.",
+      "success": "A better measured quality-cost frontier on unseen workflow families, not merely higher accuracy from spending more.",
+      "stop_rule": "Stop if gate errors erase the savings, the larger model dominates total memory, or p95 latency becomes unacceptable.",
+      "novelty_status": "Cascades are prior art. Routing between different reader types is a Yus hypothesis, not verified novelty.",
+      "sources": [
+        "early-exit",
+        "lev"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H3",
+      "priority": 3,
+      "track": "Quality",
+      "title": "Match the small reader to the right starting model",
+      "plain_english": "A child already taught to compare two things may be a better starting point than one taught only to read.",
+      "proposal": "Run a 2\u00d72 study: pair-trained versus raw encoder initialization, crossed with joint versus per-option reading. Begin with an available permissively licensed compact backbone; choose scale after resource inspection.",
+      "controls": "Keep datasets and splits identical. Compare both matched update and approximately matched token/compute budgets, three seeds, and candidate-count slices. Include total per-option inference cost.",
+      "success": "An improvement that persists on held-out tasks and is worthwhile for the workload\u2019s candidate count and state length.",
+      "stop_rule": "Do not scale up if the effect exists only in a development panel or is explained by extra training work.",
+      "novelty_status": "This is a replication-and-extension study, not a newly invented architecture.",
+      "sources": [
+        "crivo"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H4",
+      "priority": 4,
+      "track": "Quality",
+      "title": "Teach changes in meaning, not repeated answer patterns",
+      "plain_english": "Give it pairs where one small important change flips the answer, and pairs where harmless rewording should not.",
+      "proposal": "Build program-verifiable training families: policy exceptions, missing facts, conflicting facts, moved evidence and renamed labels. Generate paired semantic-change and meaning-preserving cases.",
+      "controls": "Hold out whole rule generators, renderers and workflows. Separate labels produced by execution from teacher opinions. Audit ambiguous or inconsistent examples before mixing them in.",
+      "success": "Better paired consistency and accuracy on independently authored held-out families, not just generated siblings.",
+      "stop_rule": "Stop if the student follows templates, learns answer-position shortcuts or loses natural-language transfer.",
+      "novelty_status": "Counterfactual and synthetic training are established ideas. A specific Yus dataset and measured result would be the contribution.",
+      "sources": [
+        "baseten",
+        "laya-code"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H5",
+      "priority": 5,
+      "track": "Quality",
+      "title": "Teach a one-look student from a stronger reading procedure",
+      "plain_english": "Let a careful teacher read twice, then see whether a smaller student can learn to answer after one look.",
+      "proposal": "Compare training targets from native single-read, reread and option-order-averaged teachers. Where gold labels exist, audit disagreements rather than treating the teacher as truth. Start with answer distributions before adding representation matching.",
+      "controls": "Use the same student, examples, compute and calibration split. Compare hard gold labels, soft targets and a small mixed objective. Reserve unfamiliar task families.",
+      "success": "A student gain without teacher calls during deployment, demonstrated across seeds on held-out tasks.",
+      "stop_rule": "Stop if teacher agreement rises but gold correctness, rejection or new-domain performance declines.",
+      "novelty_status": "Distillation and stronger-teacher inference are prior art. This exact recipe is untested; combination alone does not establish novelty.",
+      "sources": [
+        "distillation",
+        "repetition"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H6",
+      "priority": 6,
+      "track": "Uncertainty",
+      "title": "Separate \u201cnone fits\u201d from \u201cI cannot decide\u201d",
+      "plain_english": "Not seeing a good answer and being torn between two good answers are different problems.",
+      "proposal": "Study a candidate-coverage output alongside conditional choice scores. Include answer removal, genuinely ambiguous choices, option-count changes and exact duplicate payloads. Exact duplicates must be handled by a declared policy.",
+      "controls": "Compare an explicit abstain label and calibrated max-probability threshold. Keep in-scope/out-of-scope prevalence realistic. Do not assume paraphrases are equivalent or silently merge different criteria.",
+      "success": "Lower error among accepted decisions at matched acceptance rate, across new tasks and candidate counts.",
+      "stop_rule": "Stop if the coverage estimate mainly recognizes abstain wording, candidate count or source template.",
+      "novelty_status": "Separate coverage is already central to Jeva. The compact implementation and robustness evaluation are hypotheses.",
+      "sources": [
+        "jeva",
+        "conformal"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H7",
+      "priority": 7,
+      "track": "Efficiency",
+      "title": "Remember choices without forgetting the current question",
+      "plain_english": "A robot should not reread the same tool descriptions for every new request.",
+      "proposal": "Compare a joint reader with independently cached candidate representations plus a small request-conditioned set module. Test one-vector versus multi-vector option memories, then optional variable-width cached views.",
+      "controls": "Use identical candidates and gold labels; measure cold, first-repeat, partially reused and steady warm requests. Include cache bytes, invalidation and setup time. Candidate vectors must remain request-independent.",
+      "success": "A quality-preserving speed or memory benefit under measured real reuse, with transparent cold-start costs.",
+      "stop_rule": "Stop if savings depend on unrealistic reuse or independent encoding loses distinctions that need joint reading.",
+      "novelty_status": "Jeva, CLM-style reuse and nested embeddings are prior art. The chosen compact combination has no demonstrated advantage yet.",
+      "sources": [
+        "jeva",
+        "sets",
+        "nested-embeddings"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H8",
+      "priority": 8,
+      "track": "Efficiency",
+      "title": "Shrink the part that actually takes space",
+      "plain_english": "Find the biggest cupboard before throwing away the robot\u2019s thinking parts.",
+      "proposal": "For a multilingual checkpoint, compare embedding-aware quantization and optional low-rank embedding factors against MatMul-only compression. Keep sensitive scoring operations at higher precision if supported.",
+      "controls": "Inspect real exported graph operators and dtypes; measure full file size, tokenizer/runtime package, peak memory and calibrated labelled quality. Use the same checkpoint and language slices.",
+      "success": "A smaller measured deployment with a declared quality-loss bound, or a demonstrably improved size-quality frontier.",
+      "stop_rule": "Stop if minority-language tokenization or accuracy collapses, or if the target runtime cannot execute the intended kernels efficiently.",
+      "novelty_status": "Compression techniques are existing work. Bottleneck-specific evaluation is the opportunity, not a new quantization claim.",
+      "sources": [
+        "onnx"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H9",
+      "priority": 9,
+      "track": "Quality",
+      "title": "Preserve general knowledge during specialization",
+      "plain_english": "Teach the new job without making the model forget everything it knew before.",
+      "proposal": "Compare base-weight interpolation, compatible checkpoint averaging, slower lower-layer learning and limited adapter updates. Change one of these at a time before combining them.",
+      "controls": "Include the original base, ordinary fine-tuning, same training budget and frozen unseen-domain tests. Select mixing weights on development data only. Weight averaging requires compatible parameter coordinates.",
+      "success": "A better held-out generalization tradeoff without adding deployment models or inference passes.",
+      "stop_rule": "Stop if gains come from tuning repeatedly against the final test or disappear across seeds.",
+      "novelty_status": "Weight mixing and layerwise learning rates are prior art; not guaranteed to work for arbitrary models.",
+      "sources": [
+        "weight-mixing"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H10",
+      "priority": 10,
+      "track": "Efficiency",
+      "title": "Use deeper thinking only with a suitable backbone",
+      "plain_english": "Some brains can safely repeat their thinking steps; others just repeat a mistake.",
+      "proposal": "If compatible loop-pretrained weights and resources are available, compare fixed depths with learned stopping. Otherwise test ordinary early exits first; do not assume replaying arbitrary layers produces reasoning.",
+      "controls": "Compare same-weight depths and randomized stopping at matched average cost. Separate prediction of deeper-answer agreement from prediction of correctness.",
+      "success": "A held-out latency-quality improvement with calibrated exit behavior and measured worst-case memory.",
+      "stop_rule": "Stop if the gate rarely uses depth, repeats errors, or savings are outweighed by serial latency.",
+      "novelty_status": "Looped decision models and early exits are already published. This is a conditional research branch, not the first build.",
+      "sources": [
+        "lev",
+        "early-exit"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H11",
+      "priority": 11,
+      "track": "Efficiency",
+      "title": "Avoid computing final answers nobody reads",
+      "plain_english": "If the final layer only needs five answers, investigate whether it must calculate every unused output.",
+      "proposal": "Audit a selected-query implementation of only the final decision-head layer: retain all required keys/values, but compute consumed option-marker and pooled query rows only.",
+      "controls": "First establish algebraic conditions and numerical parity in evaluation mode. Preserve masking, residuals, normalization and activation order. Profile the whole model after parity.",
+      "success": "Equivalent output within a justified tolerance and a real end-to-end runtime or activation-memory gain.",
+      "stop_rule": "Stop if kernel overhead removes the gain or any omitted state influences a consumed output. This does not reduce weight count.",
+      "novelty_status": "Earlier source-derived hypothesis; no model parity or speed measurement exists. No novelty claim.",
+      "sources": [
+        "laya-code"
+      ],
+      "status": "Proposed; no model experiment run"
+    },
+    {
+      "id": "H12",
+      "priority": 12,
+      "track": "Reliability",
+      "title": "Keep exact rules exact",
+      "plain_english": "Let code compare dates and totals; let the model judge meaning.",
+      "proposal": "Compare a fully neural workflow with a declared deterministic layer over validated structured fields, leaving semantic extraction and interpretation to the model.",
+      "controls": "Use a fixed routing contract; include extraction errors, ambiguous formats and conflicting values. Do not add benchmark-name-specific parsers or silently change unsupported questions.",
+      "success": "Better end-to-end labelled outcomes with the same documented application contract.",
+      "stop_rule": "Stop if exact logic is fed unreliable extracted data or the advantage exists only for a benchmark\u2019s formatting.",
+      "novelty_status": "A practical system baseline, not proof that the neural model beats another neural model.",
+      "sources": [
+        "crivo"
+      ],
+      "status": "Proposed; no model experiment run"
+    }
+  ],
+  "research_gates": [
+    {
+      "stage": "0 \u00b7 Freeze what \u201cbetter\u201d means",
+      "action": "Maintain two tracks: model-only quality at a fixed serving budget, and complete-system quality including extra passes, caches and fallbacks. Treat a compact <=200M goal as provisional, not a user-approved hardware commitment.",
+      "gate": "Name the dataset, task contract, size/memory/latency budget, model revision and target metric before training."
+    },
+    {
+      "stage": "1 \u00b7 Establish reproduction",
+      "action": "Select a small number of accessible compact baselines and one strong reference. Validate request adapters, option mapping, truncation, failures and native preprocessing. Keep Jev as a closed reference only if later API access is available.",
+      "gate": "No paid calls or weight downloads were made in this research. A test harness must count missing/error outputs under an explicit policy."
+    },
+    {
+      "stage": "2 \u00b7 Try the cheapest interventions",
+      "action": "Test H1 and the routing controls in H2 before a new architecture. Fix the dataset partitions first; include identical task cases across variants.",
+      "gate": "No claim from a best seed, cherry-picked template or free extra compute."
+    },
+    {
+      "stage": "3 \u00b7 Run a controlled compact study",
+      "action": "Study H3 and H4 before adding many mechanisms. Use three paired seeds as an initial screen, held-out workflow families and source/generator-separated splits.",
+      "gate": "Report uncertainty with task/record clustering. Expand evidence if effects are small; three seeds do not establish universal superiority."
+    },
+    {
+      "stage": "4 \u00b7 Combine only surviving changes",
+      "action": "Try teacher-to-student transfer, coverage, reuse and compression separately, then combine only changes that passed.",
+      "gate": "An ablation must show which component contributes; recalibrate each final variant separately."
+    },
+    {
+      "stage": "5 \u00b7 One sealed final comparison",
+      "action": "Lock checkpoint, policy and thresholds before evaluating a fresh test once. Publish successes, regressions, unsupported cases and total deployment costs.",
+      "gate": "Say exactly which model/version, workload and resource budget Yus beats. Avoid an unrestricted \u201cbest decision model\u201d claim."
+    }
+  ],
+  "failure_modes": [
+    "A development set stops being independent when training recipes are repeatedly designed around its failures.",
+    "A powerful teacher can be confidently wrong, leak benchmark examples or erase uncertainty in soft targets.",
+    "Candidate retrieval imposes a correctness ceiling when it removes the right answer; report recall before reranking.",
+    "Option-order consistency can be guaranteed by an architecture while all orders still share the wrong answer.",
+    "More candidate descriptions and more text may exceed the budget, silently changing the actual task.",
+    "A low calibration error can coexist with a weak predictor; report accepted-decision error and coverage together.",
+    "Repeated prompts, reverse-order averaging, warm caches and fallback models are computation, not free quality.",
+    "A custom or noncommercial model license may rule out a redistribution path even when the code is permissive."
+  ],
+  "numerical_checks": {
+    "scope": "Synthetic arithmetic examples. No weights, inference, trained gate or measured accuracy.",
+    "temperature": {
+      "logits": [
+        2.0,
+        1.0,
+        -1.0
+      ],
+      "distributions": {
+        "0.5": [
+          0.8788782427321509,
+          0.11894323591065209,
+          0.002178521357197023
+        ],
+        "1.0": [
+          0.7053845126982412,
+          0.25949646034241913,
+          0.03511902695933973
+        ],
+        "2.0": [
+          0.5465493872661796,
+          0.3314989604240915,
+          0.12195165230972885
+        ]
+      },
+      "meaning": "A positive scalar temperature changes confidence while preserving the largest logit."
+    },
+    "duplicate_option": {
+      "two_options": [
+        0.8807970779778823,
+        0.11920292202211755
+      ],
+      "duplicate_the_first_option": [
+        0.4683105308334812,
+        0.4683105308334812,
+        0.06337893833303762
+      ],
+      "meaning": "Even unchanged compatibility scores have different normalized probabilities after a duplicate is added. This is not a measurement of any named model, nor proof that semantic duplicates should always be merged."
+    },
+    "separate_coverage": {
+      "confident_competition_but_answer_missing": {
+        "conditional_choice": [
+          0.9,
+          0.1
+        ],
+        "coverage": 0.3,
+        "joint_with_null": [
+          0.7,
+          0.27,
+          0.03
+        ]
+      },
+      "ambiguous_but_answer_present": {
+        "conditional_choice": [
+          0.5,
+          0.5
+        ],
+        "coverage": 0.98,
+        "joint_with_null": [
+          0.02,
+          0.49,
+          0.49
+        ]
+      },
+      "meaning": "Answer availability and competition among supplied answers are mathematically different quantities. Numbers are invented to illustrate the distinction, not calibrated predictions."
+    },
+    "zero_errors_one_sided_95pct_upper_bound": {
+      "20": 0.13910834066826516,
+      "100": 0.029513049607039932,
+      "299": 0.009969146792899286,
+      "300": 0.00993608194445772,
+      "1000": 0.0029912495450953314
+    },
+    "risk_bound_assumptions": "Fixed policy, independent representative accepted decisions, Bernoulli errors, and zero observed errors. Does not hold automatically for correlated examples, selected thresholds, or distribution shift."
+  },
+  "download_manifest": [
+    {
+      "name": "crivo-paper",
+      "url": "https://arxiv.org/html/2610.30970v1",
+      "bytes": 452771,
+      "sha256": "67a55f496144d0b7ef458dbc77b7ca0c1dac4a890e1a71f498269a1923fbe454"
+    },
+    {
+      "name": "jeva-paper",
+      "url": "https://arxiv.org/html/2610.18773v1",
+      "bytes": 378260,
+      "sha256": "bf545d68984147977d5c9d94a8226ec44eab236ccca78e8f2ed0ec60602b8db4"
+    },
+    {
+      "name": "baseten-report",
+      "url": "https://labs.baseten.co/articles/mammoth-1-and-elephant-1-frontier-decision-models",
+      "bytes": 414454,
+      "sha256": "c6c0044dea6702702acfdcbec5717988e3b9ac6efb78bceea639e2987982bde9"
+    },
+    {
+      "name": "inner-jev",
+      "url": "https://arxiv.org/html/2610.17205v1",
+      "bytes": 608399,
+      "sha256": "0cf0a5f478607370f714fcda0955494f2484a52f36cb37f39dcb93b3ca2776b0"
+    },
+    {
+      "name": "knowline_server.py",
+      "url": "https://huggingface.co/PelaAI/KnowLine-31B-Gen1/raw/8f052a8130e599b53e5324c34f0f5ff90696e1c6/knowline_server.py",
+      "sha256": "13ca50c4001fac0aa3899a35ff01e60f311132c571b17a8c3dc7aa6001ad2f3f",
+      "bytes": 62148
+    },
+    {
+      "name": "knowline_layout.py",
+      "url": "https://huggingface.co/PelaAI/KnowLine-31B-Gen1/raw/8f052a8130e599b53e5324c34f0f5ff90696e1c6/knowline_layout.py",
+      "sha256": "2e839fa24f1ad9c980898b2a9aa62e2154ba3f57618bd5f2fedb5756f61f062f",
+      "bytes": 12776
+    },
+    {
+      "name": "INFERENCE.md",
+      "url": "https://huggingface.co/PelaAI/KnowLine-31B-Gen1/raw/8f052a8130e599b53e5324c34f0f5ff90696e1c6/INFERENCE.md",
+      "sha256": "746250e07bbd3df48d42f0bf6c0a9226ca047f312c6cdc8a2c7124971d228219",
+      "bytes": 12549
+    },
+    {
+      "name": "lev-paper",
+      "url": "https://arxiv.org/html/2610.20951v1",
+      "sha256": "c4d13f47e37ceab4744a21d2e512bc17ee0ad266c66592056ff52cbe3edcbc76",
+      "bytes": 846373
+    }
+  ]
+}
