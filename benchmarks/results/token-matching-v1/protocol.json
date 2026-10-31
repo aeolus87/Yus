@@ -1,0 +1,61 @@
+{
+  "seeds": [
+    87,
+    137,
+    2026
+  ],
+  "arms": [
+    "pooled",
+    "tokens"
+  ],
+  "steps": 400,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "clip_norm": 1.0,
+  "temperature": 0.1,
+  "classes_per_batch": 16,
+  "examples_per_class": 2,
+  "scoring_token_cap": 64,
+  "encoder_token_cap": 256,
+  "head_C_grid": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "gate_quantiles": [
+    0.01,
+    0.05
+  ],
+  "initialization": "same pinned pretrained six-layer reader; final fixed step only",
+  "similarity": "pooled cosine vs mean query-token MaxSim; content only, same mask",
+  "serving": [
+    "pooled_head",
+    "token_medoid"
+  ],
+  "references": "one fitting-example medoid per class",
+  "order": {
+    "87": [
+      "pooled",
+      "tokens"
+    ],
+    "137": [
+      "tokens",
+      "pooled"
+    ],
+    "2026": [
+      "pooled",
+      "tokens"
+    ]
+  },
+  "targets": {
+    "mean_dev_gain": 0.005,
+    "max_per_seed_dev_loss": 0.005,
+    "min_official_mean_gain": 0.0,
+    "max_primary_latency_ratio": 1.1,
+    "correct_accepted_supported_short_must_not_decrease": true,
+    "accepted_unsupported_must_not_increase": true
+  },
+  "status": "inspected diagnostics, no fresh final data or full FastFit reproduction",
+  "brief_sha256": "5a27941c0b4a25335f3b209daf6ea12e4fd200e0fd019377b6d45b4d0127206c"
+}

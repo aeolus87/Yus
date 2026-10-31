@@ -24,6 +24,8 @@ The [nearest-example gate experiment](benchmarks/FAMILIARITY_V1.md) measures rej
 
 The [compression experiments](benchmarks/COMPRESSION_V1.md) test six shallow-reader recipes across three seeds each. They reduce local latency and, with factorized embeddings, parameter count to 7.68M, but all lose accuracy versus the existing six-layer reader. No smaller checkpoint is promoted as an upgrade.
 
+The [token-matching ablation](benchmarks/TOKEN_MATCHING_V1.md) freezes the issue and success targets before six matched training runs. Token-level training fails the targets: 91.61% mean repeated-official accuracy versus 92.37% for whole-message training, at essentially equal pooled-serving latency. It is a bounded FastFit-inspired experiment, not a full FastFit reproduction.
+
 ## Current research
 
 - Investigate multilingual embedding compression, a major share of Laya multilingual’s parameters.

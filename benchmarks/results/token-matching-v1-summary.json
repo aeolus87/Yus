@@ -1,0 +1,305 @@
+{
+  "protocol": {
+    "seeds": [
+      87,
+      137,
+      2026
+    ],
+    "arms": [
+      "pooled",
+      "tokens"
+    ],
+    "steps": 400,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0,
+    "temperature": 0.1,
+    "classes_per_batch": 16,
+    "examples_per_class": 2,
+    "scoring_token_cap": 64,
+    "encoder_token_cap": 256,
+    "head_C_grid": [
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "gate_quantiles": [
+      0.01,
+      0.05
+    ],
+    "initialization": "same pinned pretrained six-layer reader; final fixed step only",
+    "similarity": "pooled cosine vs mean query-token MaxSim; content only, same mask",
+    "serving": [
+      "pooled_head",
+      "token_medoid"
+    ],
+    "references": "one fitting-example medoid per class",
+    "order": {
+      "87": [
+        "pooled",
+        "tokens"
+      ],
+      "137": [
+        "tokens",
+        "pooled"
+      ],
+      "2026": [
+        "pooled",
+        "tokens"
+      ]
+    },
+    "targets": {
+      "mean_dev_gain": 0.005,
+      "max_per_seed_dev_loss": 0.005,
+      "min_official_mean_gain": 0.0,
+      "max_primary_latency_ratio": 1.1,
+      "correct_accepted_supported_short_must_not_decrease": true,
+      "accepted_unsupported_must_not_increase": true
+    },
+    "status": "inspected diagnostics, no fresh final data or full FastFit reproduction"
+  },
+  "aggregates": {
+    "pooled/pooled_head": {
+      "dev_accuracy_mean": 0.9267399267399268,
+      "official_accuracy_mean": 0.9237268518518519,
+      "official_accuracy_range": [
+        0.9215277777777777,
+        0.9260416666666667
+      ],
+      "mean_of_seed_median_ms": 5.873069322357575,
+      "seed_median_ms": [
+        5.579124990617856,
+        6.192957982420921,
+        5.847124994033948
+      ],
+      "mean_of_seed_repeat_median_p95_ms": 6.605355528881775,
+      "mean_correct_accepted_supported_short": 146.66666666666666,
+      "mean_unsupported_accepted": 1,
+      "mean_clean_correct": 68.66666666666667,
+      "mean_typo_correct": 65.33333333333333,
+      "mean_contrastive_correct": 21
+    },
+    "pooled/token_medoid": {
+      "dev_accuracy_mean": 0.8471528471528471,
+      "official_accuracy_mean": 0.8548611111111111,
+      "official_accuracy_range": [
+        0.8510416666666667,
+        0.8572916666666667
+      ],
+      "mean_of_seed_median_ms": 6.425694339365388,
+      "seed_median_ms": [
+        5.942750023677945,
+        6.776124995667487,
+        6.558207998750731
+      ],
+      "mean_of_seed_repeat_median_p95_ms": 8.045966463396327,
+      "mean_correct_accepted_supported_short": 149,
+      "mean_unsupported_accepted": 1,
+      "mean_clean_correct": 69.66666666666667,
+      "mean_typo_correct": 67,
+      "mean_contrastive_correct": 21
+    },
+    "tokens/pooled_head": {
+      "dev_accuracy_mean": 0.916083916083916,
+      "official_accuracy_mean": 0.9160879629629629,
+      "official_accuracy_range": [
+        0.9149305555555556,
+        0.9173611111111111
+      ],
+      "mean_of_seed_median_ms": 5.872236002081384,
+      "seed_median_ms": [
+        5.689333018381149,
+        6.008416996337473,
+        5.918957991525531
+      ],
+      "mean_of_seed_repeat_median_p95_ms": 6.5364083275198945,
+      "mean_correct_accepted_supported_short": 146,
+      "mean_unsupported_accepted": 1.6666666666666667,
+      "mean_clean_correct": 70.33333333333333,
+      "mean_typo_correct": 65,
+      "mean_contrastive_correct": 21.666666666666668
+    },
+    "tokens/token_medoid": {
+      "dev_accuracy_mean": 0.8498168498168498,
+      "official_accuracy_mean": 0.8436342592592593,
+      "official_accuracy_range": [
+        0.8413194444444444,
+        0.8461805555555556
+      ],
+      "mean_of_seed_median_ms": 6.671027998284747,
+      "seed_median_ms": [
+        6.162417004816234,
+        6.742666999343783,
+        7.107999990694225
+      ],
+      "mean_of_seed_repeat_median_p95_ms": 7.8176388594632344,
+      "mean_correct_accepted_supported_short": 140.66666666666666,
+      "mean_unsupported_accepted": 1.6666666666666667,
+      "mean_clean_correct": 68.33333333333333,
+      "mean_typo_correct": 62.333333333333336,
+      "mean_contrastive_correct": 20
+    }
+  },
+  "primary_targets": {
+    "dev_mean_gain": false,
+    "no_seed_dev_loss_over_limit": false,
+    "no_official_mean_regression": false,
+    "no_useful_answer_loss": false,
+    "no_extra_unsupported_acceptance": false,
+    "latency_within_limit": true,
+    "same_architecture_and_reference_bytes": true
+  },
+  "all_primary_targets_pass": false,
+  "paired_primary_dev_gains": [
+    -0.01098901098901099,
+    -0.008991008991008992,
+    -0.011988011988011988
+  ],
+  "model_parameters": 22713216,
+  "head_parameters": 29645,
+  "reference_bank_bytes": 13816320,
+  "prototype_tensor_bytes": 7574336,
+  "run_identity": {
+    "protocol": {
+      "seeds": [
+        87,
+        137,
+        2026
+      ],
+      "arms": [
+        "pooled",
+        "tokens"
+      ],
+      "steps": 400,
+      "learning_rate": 2e-05,
+      "weight_decay": 0.01,
+      "clip_norm": 1.0,
+      "temperature": 0.1,
+      "classes_per_batch": 16,
+      "examples_per_class": 2,
+      "scoring_token_cap": 64,
+      "encoder_token_cap": 256,
+      "head_C_grid": [
+        0.1,
+        1,
+        10,
+        100
+      ],
+      "gate_quantiles": [
+        0.01,
+        0.05
+      ],
+      "initialization": "same pinned pretrained six-layer reader; final fixed step only",
+      "similarity": "pooled cosine vs mean query-token MaxSim; content only, same mask",
+      "serving": [
+        "pooled_head",
+        "token_medoid"
+      ],
+      "references": "one fitting-example medoid per class",
+      "order": {
+        "87": [
+          "pooled",
+          "tokens"
+        ],
+        "137": [
+          "tokens",
+          "pooled"
+        ],
+        "2026": [
+          "pooled",
+          "tokens"
+        ]
+      },
+      "targets": {
+        "mean_dev_gain": 0.005,
+        "max_per_seed_dev_loss": 0.005,
+        "min_official_mean_gain": 0.0,
+        "max_primary_latency_ratio": 1.1,
+        "correct_accepted_supported_short_must_not_decrease": true,
+        "accepted_unsupported_must_not_increase": true
+      },
+      "status": "inspected diagnostics, no fresh final data or full FastFit reproduction"
+    },
+    "runs": [
+      {
+        "arm": "pooled",
+        "seed": 87,
+        "head_sha256": "88d311a9f329b1153cf9bab591a0d5e7571cbaf821dddcefc55d4f6d7cbf478c"
+      },
+      {
+        "arm": "tokens",
+        "seed": 87,
+        "head_sha256": "34e1c61b25b985778dc5bdd6b7654b67749d857677a72c01ae585a2664b23ec8"
+      },
+      {
+        "arm": "tokens",
+        "seed": 137,
+        "head_sha256": "ed3ca3750d4cfed5d9b4297b52ebe3ad5d811508d544521e63a6b26e1974aa43"
+      },
+      {
+        "arm": "pooled",
+        "seed": 137,
+        "head_sha256": "4ae0006d541a0191fc96fd588b62b404ada199253c58d474bb19f0660be424f5"
+      },
+      {
+        "arm": "pooled",
+        "seed": 2026,
+        "head_sha256": "7e5039deff6e5546b6eb618cae76fd9ec5313d16cec6408fa9b33748e61867e7"
+      },
+      {
+        "arm": "tokens",
+        "seed": 2026,
+        "head_sha256": "aa32413b926e3033372a87c3a908acfffb9a45adc6bbe32951669c5f6240cd86"
+      }
+    ],
+    "base_model_sha256": "38f69b9006b030efe8bd05f98ddddb50328595252ea9bda216e4f0e3982f3996",
+    "fit_rows_sha256": "428f4f3d425d1cbce7be8977365b95af3a252c8d75b1f911aa168845b6e949c4",
+    "dev_rows_sha256": "ee55d88f8ea627f77d843711cc5afef79c6a99d3027e66738a265cc19c68f665",
+    "challenge_sha256": "8b04f63089d3f6fd12d3590ef6ef051003601f70c6bc95fe761acbc8adaf6ce5",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "device": "mps",
+    "packages": {
+      "torch": "2.15.0",
+      "numpy": "2.5.4",
+      "sentence-transformers": "5.7.0",
+      "transformers": "5.22.1",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "brief_sha256": "5a27941c0b4a25335f3b209daf6ea12e4fd200e0fd019377b6d45b4d0127206c",
+  "input_budget_audit": {
+    "fit": {
+      "n": 8995,
+      "encoder_budget_exceeded": 0,
+      "content_scoring_budget_exceeded_before_reader_truncation": 20,
+      "max_original_input_tokens": 110
+    },
+    "dev": {
+      "n": 1001,
+      "encoder_budget_exceeded": 0,
+      "content_scoring_budget_exceeded_before_reader_truncation": 3,
+      "max_original_input_tokens": 105
+    },
+    "official": {
+      "n": 2880,
+      "encoder_budget_exceeded": 0,
+      "content_scoring_budget_exceeded_before_reader_truncation": 4,
+      "max_original_input_tokens": 93
+    },
+    "challenge": {
+      "n": 227,
+      "encoder_budget_exceeded": 9,
+      "content_scoring_budget_exceeded_before_reader_truncation": 9,
+      "max_original_input_tokens": 692
+    }
+  },
+  "audit": "All case IDs, correctness and gates recomputed; encoder/head/prototype hashes verified; six checkpoints replayed through both scorers on challenge and development.",
+  "limitations": [
+    "Inspected evaluation data and provisional challenge labels; no fresh final generalization claim.",
+    "Three seeds reuse identical cases; seed ranges are not confidence intervals.",
+    "Timing is mean of per-seed median-of-repeat medians; same 77 clean requests; no startup or peak-memory study.",
+    "Shared pooled-vector rejection detector; token matching is not independently validated unknown detection.",
+    "Custom mean-MaxSim ablation, not full FastFit; one medoid per class may limit retrieval accuracy."
+  ]
+}
