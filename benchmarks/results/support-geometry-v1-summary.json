@@ -1,0 +1,245 @@
+{
+  "freeze_sha256": "cfbfb74d9e141fad9613ab13b325a6413868d923e1f626e2407cd2eb15a38a65",
+  "fit_seal_sha256": "35c8f7ac4a976d6f587bda75554ed53d69bd5c70d06ac1a12a5c2bed5356288b",
+  "results": [
+    {
+      "job_id": "projected_hybrid-87",
+      "sha256": "a09247b996607409871064d0ac542e9de3b1efb2154da3fe3ac363ddec059575"
+    },
+    {
+      "job_id": "projected_hybrid-137",
+      "sha256": "78ccc6fe9b34a17a601d8a893735296b146de743bb3cd1dcab8d302ce492e383"
+    },
+    {
+      "job_id": "projected_hybrid-2026",
+      "sha256": "2eeebf4303ef29917b0a179a755358d4b91082feaee29a7d01cf64b9ed998dbe"
+    }
+  ],
+  "metrics": {
+    "cosine": {
+      "accuracy": 0.9982456140350877,
+      "useful": 0.9575605680868838,
+      "coverage": 0.9576441102756892,
+      "accepted_wrong": 8.35421888053467e-05,
+      "ood": 0.05938967136150235
+    },
+    "distance": {
+      "accuracy": 0.9982456140350877,
+      "useful": 0.9536340852130326,
+      "coverage": 0.953717627401838,
+      "accepted_wrong": 8.35421888053467e-05,
+      "ood": 0.2035211267605634
+    }
+  },
+  "effects": {
+    "accuracy": {
+      "mean_difference": 0.0,
+      "seed_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "paired_group_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 3681,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "useful": {
+      "mean_difference": -0.0039264828738512225,
+      "seed_differences": [
+        -0.005513784461152915,
+        -0.0005012531328321135,
+        -0.005764411027568861
+      ],
+      "paired_group_bootstrap_95": [
+        -0.00875706146460397,
+        0.0010789930181879543
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 3681,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "coverage": {
+      "mean_difference": -0.0039264828738512225,
+      "seed_differences": [
+        -0.005513784461152915,
+        -0.0007518796992481702,
+        -0.005513784461152915
+      ],
+      "paired_group_bootstrap_95": [
+        -0.008812388810741995,
+        0.0010901006044722117
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 3681,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "accepted_wrong": {
+      "mean_difference": 0.0,
+      "seed_differences": [
+        0.0,
+        -0.0002506265664160401,
+        0.0002506265664160401
+      ],
+      "paired_group_bootstrap_95": [
+        -0.0002507585507526596,
+        0.00025000156289072266
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 3681,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "ood": {
+      "mean_difference": 0.14413145539906103,
+      "seed_differences": [
+        0.14154929577464787,
+        0.16619718309859155,
+        0.12464788732394368
+      ],
+      "paired_group_bootstrap_95": [
+        0.12116758448868815,
+        0.16780511546828714
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 1195,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    }
+  },
+  "per_unknown_intent": {
+    "cancel_order": {
+      "n": 159,
+      "cosine": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        0.8616352201257862,
+        0.8113207547169812,
+        0.7924528301886793
+      ]
+    },
+    "change_shipping_address": {
+      "n": 203,
+      "cosine": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "edit_account": {
+      "n": 213,
+      "cosine": [
+        0.056338028169014086,
+        0.06103286384976526,
+        0.046948356807511735
+      ],
+      "distance": [
+        0.107981220657277,
+        0.15492957746478872,
+        0.06103286384976526
+      ]
+    },
+    "newsletter_subscription": {
+      "n": 194,
+      "cosine": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "registration_problems": {
+      "n": 193,
+      "cosine": [
+        0.015544041450777202,
+        0.0051813471502590676,
+        0.0051813471502590676
+      ],
+      "distance": [
+        0.02072538860103627,
+        0.02072538860103627,
+        0.02072538860103627
+      ]
+    },
+    "set_up_shipping_address": {
+      "n": 225,
+      "cosine": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "track_refund": {
+      "n": 233,
+      "cosine": [
+        0.3905579399141631,
+        0.12017167381974249,
+        0.4034334763948498
+      ],
+      "distance": [
+        0.6137339055793991,
+        0.48068669527896996,
+        0.5965665236051502
+      ]
+    }
+  },
+  "intent_cluster_effect_95": [
+    0.009176565630056864,
+    0.34974358974358977
+  ],
+  "calibration_effect_percentiles": {
+    "useful": [
+      -0.014037176274018421,
+      -0.0036758563074352213,
+      0.005513784461152698
+    ],
+    "ood": [
+      0.10585093896713615,
+      0.14237089201877934,
+      0.1640845070422535
+    ]
+  },
+  "calibration_sensitivity_scope": "Threshold resampling only, geometry/models/final cases fixed; not fresh confidence interval",
+  "near_duplicate_exclusion": {
+    "excluded": 304,
+    "remaining": 3686,
+    "useful_effect": {
+      "mean_difference": -0.003707722915536227,
+      "seed_differences": [
+        -0.005425935973955465,
+        0.0,
+        -0.005697232772653327
+      ],
+      "paired_group_bootstrap_95": [
+        -0.008856782421916095,
+        0.001334569042061816
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 3436,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    }
+  },
+  "diagnostic_promising": false,
+  "no_promotion": true,
+  "scope": "Retrospective synthetic Bitext, all existing final cohorts already inspected; not confirmation",
+  "cpu_seconds": 4.69984,
+  "fit_cpu_seconds": 1.7350459999999999
+}

@@ -1,0 +1,32 @@
+{
+  "scope": "Separate-context read-only researcher/verifier on shared host and filesystem; not separate machines or independent retraining",
+  "preflight_verifier": {
+    "status": "passed after two prefreeze fixes",
+    "fixes": ["Require exact ordered three-job geometry/calibration seal coverage", "Subtract prior recorded stage CPU from the one-hour total allowance"],
+    "additional_check": "Frozen package versions checked",
+    "software_tests_before_freeze": 50,
+    "freeze_commit": "6f9916e"
+  },
+  "geometry_calibration_verifier": {
+    "status": "pass before candidate final scoring",
+    "coverage": "All three fitting means, class ordering, pooled residuals, LedoitWolf covariance/precision/shrinkage; exact geometry replay",
+    "independent_calibration_method": "Cholesky whitening",
+    "max_score_difference_bound": 1.6e-11,
+    "also_checked": ["Raw-feature prediction selects query class", "Original cosine replay and thresholds", "Lower .05 quantiles and acceptance counts", "Source hashes and exact three-job coverage"],
+    "calibration_commit": "fae6eab"
+  },
+  "final_verifier": {
+    "status": "audit passes, candidate fails",
+    "coverage": ["All three source-bound final records", "Unchanged raw logits and choices", "Exact original cosine decisions", "Independent Cholesky candidate scores", "Metrics", "Paired case bootstrap", "Per-unknown-intent and intent-cluster analysis", "Calibration threshold sensitivity", "Preflagged near-duplicate exclusion", "All 18 geometry timing records and arithmetic"],
+    "numerical_mismatch_found": false,
+    "interpretation": "Every seed worsens useful point estimate and unknown acceptance; useful interval includes zero, OOD increase interval excludes zero. Close this candidate without promotion or rescue search."
+  },
+  "independent_researcher": {
+    "status": "agrees candidate is a clear diagnostic failure",
+    "interpretation": "This specific normalized predicted-class shared-shrinkage recipe failed. It does not disprove all anisotropic/class-conditioned boundaries or identify which bundled change caused failure.",
+    "next_evidence": "Development-only intent holdouts followed by separately reserved final intent groups; do not tune around cancel_order or remove it."
+  },
+  "root_visual_check": "Result PNG inspected; labels and truncated supported-fraction axis disclosed; no clipping",
+  "no_promotion": true,
+  "no_additional_candidate": true
+}
