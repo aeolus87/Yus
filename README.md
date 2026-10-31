@@ -26,6 +26,8 @@ The [compression experiments](benchmarks/COMPRESSION_V1.md) test six shallow-rea
 
 The [token-matching ablation](benchmarks/TOKEN_MATCHING_V1.md) freezes the issue and success targets before six matched training runs. Token-level training fails the targets: 91.61% mean repeated-official accuracy versus 92.37% for whole-message training, at essentially equal pooled-serving latency. It is a bounded FastFit-inspired experiment, not a full FastFit reproduction.
 
+The [two-task training-adequacy panel](benchmarks/ADEQUACY_V1.md) uses new source-bound partitions, separate selection/calibration, 33,600 updates and independent research/verification roles. The preselected CE challenger fails its upgrade gates: BANKING improvement is inconclusive and CLINC unsupported acceptance worsens. A preregistered secondary hybrid recipe improves both task accuracies and rejection, but remains exploratory with hybrid latency unmeasured. No default model is promoted.
+
 ## Current research
 
 - Investigate multilingual embedding compression, a major share of Laya multilingual’s parameters.

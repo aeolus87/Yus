@@ -1,0 +1,644 @@
+{
+  "challenger": "ce",
+  "selected_metrics": {
+    "banking77/supcon": {
+      "seed_accuracy": [
+        0.9109364767518009,
+        0.9115913555992141,
+        0.9122462344466273
+      ],
+      "mean_accuracy": 0.9115913555992141,
+      "mean_supported_acceptance": 0.9469548133595285,
+      "mean_correct_supported_accepted": 0.8832132722113075,
+      "mean_ood_false_acceptance": null,
+      "mean_native_accuracy": null
+    },
+    "banking77/ce": {
+      "seed_accuracy": [
+        0.9181401440733464,
+        0.9155206286836935,
+        0.9063523248199084
+      ],
+      "mean_accuracy": 0.9133376991923161,
+      "mean_supported_acceptance": 0.9454267627155643,
+      "mean_correct_supported_accepted": 0.8810303427199302,
+      "mean_ood_false_acceptance": null,
+      "mean_native_accuracy": 0.9067889107181838
+    },
+    "banking77/hybrid": {
+      "seed_accuracy": [
+        0.9240340537000655,
+        0.9214145383104125,
+        0.91683038637852
+      ],
+      "mean_accuracy": 0.9207596594629993,
+      "mean_supported_acceptance": 0.9484828640034927,
+      "mean_correct_supported_accepted": 0.8910718183802663,
+      "mean_ood_false_acceptance": null,
+      "mean_native_accuracy": 0.9137742850905916
+    },
+    "clinc150/supcon": {
+      "seed_accuracy": [
+        0.9564444444444444,
+        0.9533333333333334,
+        0.9513333333333334
+      ],
+      "mean_accuracy": 0.9537037037037037,
+      "mean_supported_acceptance": 0.9476296296296296,
+      "mean_correct_supported_accepted": 0.9144444444444444,
+      "mean_ood_false_acceptance": 0.08533333333333333,
+      "mean_native_accuracy": null
+    },
+    "clinc150/ce": {
+      "seed_accuracy": [
+        0.9582222222222222,
+        0.9606666666666667,
+        0.9566666666666667
+      ],
+      "mean_accuracy": 0.9585185185185185,
+      "mean_supported_acceptance": 0.9526666666666667,
+      "mean_correct_supported_accepted": 0.9197777777777778,
+      "mean_ood_false_acceptance": 0.184,
+      "mean_native_accuracy": 0.949925925925926
+    },
+    "clinc150/hybrid": {
+      "seed_accuracy": [
+        0.9644444444444444,
+        0.9653333333333334,
+        0.9671111111111111
+      ],
+      "mean_accuracy": 0.9656296296296296,
+      "mean_supported_acceptance": 0.9442222222222222,
+      "mean_correct_supported_accepted": 0.9257037037037037,
+      "mean_ood_false_acceptance": 0.06766666666666667,
+      "mean_native_accuracy": 0.958962962962963
+    }
+  },
+  "primary_effects": {
+    "banking77": {
+      "mean_difference": 0.0017463435931019955,
+      "seed_differences": [
+        0.007203667321545537,
+        0.003929273084479434,
+        -0.005893909626718985
+      ],
+      "paired_group_bootstrap_95": [
+        -0.006767081423270029,
+        0.010483518882340071
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 1527,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "clinc150": {
+      "mean_difference": 0.004814814814814827,
+      "seed_differences": [
+        0.001777777777777767,
+        0.007333333333333303,
+        0.005333333333333301
+      ],
+      "paired_group_bootstrap_95": [
+        0.001183333333333333,
+        0.00874074074074074
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 4500,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    }
+  },
+  "adequacy_endpoints_exploratory": {
+    "banking77/supcon": {
+      "mean_difference": 0.00043658589827544336,
+      "seed_differences": [
+        -0.0019646365422396617,
+        0.006548788474132317,
+        -0.0032743942370661028
+      ],
+      "paired_group_bootstrap_95": [
+        -0.008076839118096485,
+        0.008731717965509714
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 1527,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "banking77/ce": {
+      "mean_difference": 0.002401222440515216,
+      "seed_differences": [
+        0.009168303863785199,
+        0.0013097576948264411,
+        -0.0032743942370661028
+      ],
+      "paired_group_bootstrap_95": [
+        -0.003061558611656844,
+        0.008076839118096486
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 1527,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "banking77/hybrid": {
+      "mean_difference": 0.0076402532198209805,
+      "seed_differences": [
+        0.007203667321545537,
+        0.0032743942370661028,
+        0.012442698100851302
+      ],
+      "paired_group_bootstrap_95": [
+        0.0004365858982754853,
+        0.01462562759222877
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 1527,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "clinc150/supcon": {
+      "mean_difference": 0.0021481481481481213,
+      "seed_differences": [
+        -0.0011111111111110628,
+        0.003777777777777769,
+        0.003777777777777769
+      ],
+      "paired_group_bootstrap_95": [
+        -0.0015574074074074073,
+        0.005851851851851852
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 4500,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "clinc150/ce": {
+      "mean_difference": 0.008740740740740827,
+      "seed_differences": [
+        0.011777777777777887,
+        0.008666666666666711,
+        0.005777777777777882
+      ],
+      "paired_group_bootstrap_95": [
+        0.006,
+        0.011481481481481481
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 4500,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "clinc150/hybrid": {
+      "mean_difference": 0.007481481481481422,
+      "seed_differences": [
+        0.008444444444444477,
+        0.00622222222222224,
+        0.007777777777777772
+      ],
+      "paired_group_bootstrap_95": [
+        0.004740740740740741,
+        0.010296296296296295
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 4500,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    }
+  },
+  "criteria": {
+    "bank_gain_ge_075pp": false,
+    "bank_interval_above_zero": false,
+    "bank_all_seed_differences_positive": false,
+    "clinc_no_regression_over_05pp": true,
+    "no_correct_accepted_supported_loss": false,
+    "clinc_ood_false_acceptance_within_2pp": false,
+    "latency_within_5pct_both_tasks": true,
+    "same_encoder_and_head_shape": true
+  },
+  "all_upgrade_criteria_pass": false,
+  "performance": {
+    "banking77": {
+      "mean_session_median_ms": {
+        "supcon": 5.037233724983202,
+        "ce": 5.15506939296352
+      },
+      "challenger_ratio": 1.0233929323938031
+    },
+    "clinc150": {
+      "mean_session_median_ms": {
+        "supcon": 6.338661999001892,
+        "ce": 6.313495388086368
+      },
+      "challenger_ratio": 0.9960296651060607
+    }
+  },
+  "near_duplicate_sensitivity": {
+    "banking77": {
+      "excluded_flagged_ids": [
+        "banking77-original-train-06347"
+      ],
+      "remaining_n": 1526,
+      "paired_effect": {
+        "mean_difference": 0.001747487986020091,
+        "seed_differences": [
+          0.007208387942332806,
+          0.003931847968545177,
+          -0.005897771952817821
+        ],
+        "paired_group_bootstrap_95": [
+          -0.006771515945827871,
+          0.010266491917868064
+        ],
+        "bootstrap_samples": 2000,
+        "canonical_groups": 1526,
+        "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+      },
+      "status": "Pre-outcome text-integrity sensitivity only; does not replace frozen primary criteria."
+    },
+    "clinc150": {
+      "excluded_flagged_ids": [
+        "clinc150-test-00814",
+        "clinc150-test-02806",
+        "clinc150-test-03127",
+        "clinc150-test-03176",
+        "clinc150-test-03569",
+        "clinc150-test-03990",
+        "clinc150-test-03993"
+      ],
+      "remaining_n": 4493,
+      "paired_effect": {
+        "mean_difference": 0.004599747755768213,
+        "seed_differences": [
+          0.0015579790785665848,
+          0.00712219007344761,
+          0.005119074115290445
+        ],
+        "paired_group_bootstrap_95": [
+          0.0008160842792492021,
+          0.008457600712219007
+        ],
+        "bootstrap_samples": 2000,
+        "canonical_groups": 4493,
+        "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+      },
+      "status": "Pre-outcome text-integrity sensitivity only; does not replace frozen primary criteria."
+    }
+  },
+  "frozen_baseline_metrics": {
+    "banking77": {
+      "n": 1527,
+      "known_n": 1527,
+      "accepted": 1436,
+      "correct": 1376,
+      "correct_accepted": 1312,
+      "known_correct": 1376,
+      "known_accepted": 1436,
+      "unknown_accepted": 0,
+      "native_correct": null,
+      "native_correct_accepted": null
+    },
+    "clinc150": {
+      "n": 5500,
+      "known_n": 4500,
+      "accepted": 4658,
+      "correct": 4178,
+      "correct_accepted": 3973,
+      "known_correct": 4178,
+      "known_accepted": 4262,
+      "unknown_accepted": 396,
+      "native_correct": null,
+      "native_correct_accepted": null
+    }
+  },
+  "lexical_metrics": {
+    "banking77": {
+      "n": 1527,
+      "correct": 1364,
+      "model": {
+        "classes": [
+          "Refund_not_showing_up",
+          "activate_my_card",
+          "age_limit",
+          "apple_pay_or_google_pay",
+          "atm_support",
+          "automatic_top_up",
+          "balance_not_updated_after_bank_transfer",
+          "balance_not_updated_after_cheque_or_cash_deposit",
+          "beneficiary_not_allowed",
+          "cancel_transfer",
+          "card_about_to_expire",
+          "card_acceptance",
+          "card_arrival",
+          "card_delivery_estimate",
+          "card_linking",
+          "card_not_working",
+          "card_payment_fee_charged",
+          "card_payment_not_recognised",
+          "card_payment_wrong_exchange_rate",
+          "card_swallowed",
+          "cash_withdrawal_charge",
+          "cash_withdrawal_not_recognised",
+          "change_pin",
+          "compromised_card",
+          "contactless_not_working",
+          "country_support",
+          "declined_card_payment",
+          "declined_cash_withdrawal",
+          "declined_transfer",
+          "direct_debit_payment_not_recognised",
+          "disposable_card_limits",
+          "edit_personal_details",
+          "exchange_charge",
+          "exchange_rate",
+          "exchange_via_app",
+          "extra_charge_on_statement",
+          "failed_transfer",
+          "fiat_currency_support",
+          "get_disposable_virtual_card",
+          "get_physical_card",
+          "getting_spare_card",
+          "getting_virtual_card",
+          "lost_or_stolen_card",
+          "lost_or_stolen_phone",
+          "order_physical_card",
+          "passcode_forgotten",
+          "pending_card_payment",
+          "pending_cash_withdrawal",
+          "pending_top_up",
+          "pending_transfer",
+          "pin_blocked",
+          "receiving_money",
+          "request_refund",
+          "reverted_card_payment?",
+          "supported_cards_and_currencies",
+          "terminate_account",
+          "top_up_by_bank_transfer_charge",
+          "top_up_by_card_charge",
+          "top_up_by_cash_or_cheque",
+          "top_up_failed",
+          "top_up_limits",
+          "top_up_reverted",
+          "topping_up_by_card",
+          "transaction_charged_twice",
+          "transfer_fee_charged",
+          "transfer_into_account",
+          "transfer_not_received_by_recipient",
+          "transfer_timing",
+          "unable_to_verify_identity",
+          "verify_my_identity",
+          "verify_source_of_funds",
+          "verify_top_up",
+          "virtual_card_not_working",
+          "visa_or_mastercard",
+          "why_verify_identity",
+          "wrong_amount_of_cash_received",
+          "wrong_exchange_rate_for_cash_withdrawal"
+        ],
+        "C": 1,
+        "trials": [
+          {
+            "C": 0.1,
+            "selection_accuracy": 0.8644639244774106,
+            "iterations": 14,
+            "warnings": [],
+            "converged": true
+          },
+          {
+            "C": 1,
+            "selection_accuracy": 0.8880647336480108,
+            "iterations": 51,
+            "warnings": [],
+            "converged": true
+          },
+          {
+            "C": 10,
+            "selection_accuracy": 0.8819959541469993,
+            "iterations": 396,
+            "warnings": [],
+            "converged": true
+          }
+        ],
+        "vectorizers": {
+          "word": {
+            "vocabulary_sha256": "1636cf7968bdf84d85d1b547ff9f33022301af5291a1517c44aada7119949ff3",
+            "idf_sha256": "c2edaee7ba7dc1670f4077254e4367bedf5ae8d897f967f5703dc96b10adff5b"
+          },
+          "char": {
+            "vocabulary_sha256": "9a0cee723fcff763fbe10840048da5e317913199b904cdd4dd4235c8b8042cf4",
+            "idf_sha256": "db38474a83371d13bc233c22639359724327060ff30f7d922728d4a67a38392c"
+          }
+        },
+        "feature_count": 34021,
+        "selection_accuracy": 0.8880647336480108,
+        "fit_rows_sha256": "f76b4d71be8271d6b2c1aad4e194b6eba3b07949e352412d8be037f5188b367d",
+        "selection_rows_sha256": "35b1a0f5df9bea931df1391dd7b70cb109f3566e4229bd31b89f57b4b133d6cf",
+        "support_sha256": "9d3b27717d9259a7c50f3d3e9354b64dd817ecf181dfe5e3b709fae8cb79c6a1",
+        "weights_sha256": "e476b9a55d6f1ae69d0a1152818333fed801554226ae20463a7730677e2ce0af"
+      }
+    },
+    "clinc150": {
+      "n": 4500,
+      "correct": 4170,
+      "model": {
+        "classes": [
+          "accept_reservations",
+          "account_blocked",
+          "alarm",
+          "application_status",
+          "apr",
+          "are_you_a_bot",
+          "balance",
+          "bill_balance",
+          "bill_due",
+          "book_flight",
+          "book_hotel",
+          "calculator",
+          "calendar",
+          "calendar_update",
+          "calories",
+          "cancel",
+          "cancel_reservation",
+          "car_rental",
+          "card_declined",
+          "carry_on",
+          "change_accent",
+          "change_ai_name",
+          "change_language",
+          "change_speed",
+          "change_user_name",
+          "change_volume",
+          "confirm_reservation",
+          "cook_time",
+          "credit_limit",
+          "credit_limit_change",
+          "credit_score",
+          "current_location",
+          "damaged_card",
+          "date",
+          "definition",
+          "direct_deposit",
+          "directions",
+          "distance",
+          "do_you_have_pets",
+          "exchange_rate",
+          "expiration_date",
+          "find_phone",
+          "flight_status",
+          "flip_coin",
+          "food_last",
+          "freeze_account",
+          "fun_fact",
+          "gas",
+          "gas_type",
+          "goodbye",
+          "greeting",
+          "how_busy",
+          "how_old_are_you",
+          "improve_credit_score",
+          "income",
+          "ingredient_substitution",
+          "ingredients_list",
+          "insurance",
+          "insurance_change",
+          "interest_rate",
+          "international_fees",
+          "international_visa",
+          "jump_start",
+          "last_maintenance",
+          "lost_luggage",
+          "make_call",
+          "maybe",
+          "meal_suggestion",
+          "meaning_of_life",
+          "measurement_conversion",
+          "meeting_schedule",
+          "min_payment",
+          "mpg",
+          "new_card",
+          "next_holiday",
+          "next_song",
+          "no",
+          "nutrition_info",
+          "oil_change_how",
+          "oil_change_when",
+          "order",
+          "order_checks",
+          "order_status",
+          "pay_bill",
+          "payday",
+          "pin_change",
+          "play_music",
+          "plug_type",
+          "pto_balance",
+          "pto_request",
+          "pto_request_status",
+          "pto_used",
+          "recipe",
+          "redeem_rewards",
+          "reminder",
+          "reminder_update",
+          "repeat",
+          "replacement_card_duration",
+          "report_fraud",
+          "report_lost_card",
+          "reset_settings",
+          "restaurant_reservation",
+          "restaurant_reviews",
+          "restaurant_suggestion",
+          "rewards_balance",
+          "roll_dice",
+          "rollover_401k",
+          "routing",
+          "schedule_maintenance",
+          "schedule_meeting",
+          "share_location",
+          "shopping_list",
+          "shopping_list_update",
+          "smart_home",
+          "spelling",
+          "spending_history",
+          "sync_device",
+          "taxes",
+          "tell_joke",
+          "text",
+          "thank_you",
+          "time",
+          "timer",
+          "timezone",
+          "tire_change",
+          "tire_pressure",
+          "todo_list",
+          "todo_list_update",
+          "traffic",
+          "transactions",
+          "transfer",
+          "translate",
+          "travel_alert",
+          "travel_notification",
+          "travel_suggestion",
+          "uber",
+          "update_playlist",
+          "user_name",
+          "vaccines",
+          "w2",
+          "weather",
+          "what_are_your_hobbies",
+          "what_can_i_ask_you",
+          "what_is_your_name",
+          "what_song",
+          "where_are_you_from",
+          "whisper_mode",
+          "who_do_you_work_for",
+          "who_made_you",
+          "yes"
+        ],
+        "C": 1,
+        "trials": [
+          {
+            "C": 0.1,
+            "selection_accuracy": 0.9131034482758621,
+            "iterations": 14,
+            "warnings": [],
+            "converged": true
+          },
+          {
+            "C": 1,
+            "selection_accuracy": 0.9317241379310345,
+            "iterations": 59,
+            "warnings": [],
+            "converged": true
+          },
+          {
+            "C": 10,
+            "selection_accuracy": 0.9317241379310345,
+            "iterations": 550,
+            "warnings": [],
+            "converged": true
+          }
+        ],
+        "vectorizers": {
+          "word": {
+            "vocabulary_sha256": "5b8eab8d79f36b79458677a2a9036b7beef24f6811615b980cb3a4f1f0ae200b",
+            "idf_sha256": "4ad45db781a7fcf4200014fa7ca126ad48adcfff7c849abd13cefd9c035d37c2"
+          },
+          "char": {
+            "vocabulary_sha256": "173c0feb980b4660833c3725ec3e0b4172b0fcbf8aec63dc05454395ea4acf3d",
+            "idf_sha256": "fd2927896fb45c20578a63136d96c1d2bf6df9dcb5329dde5499cd39bc788597"
+          }
+        },
+        "feature_count": 55947,
+        "selection_accuracy": 0.9317241379310345,
+        "fit_rows_sha256": "0b81b3e2b90a0262c2942ca48e3e2d40aed9d9779185b61a3997d7c0fc2137fe",
+        "selection_rows_sha256": "3d83e3c0c926c0e9223d4a131491c83be801938588b3da59a64e0148d390776f",
+        "support_sha256": "9d3b27717d9259a7c50f3d3e9354b64dd817ecf181dfe5e3b709fae8cb79c6a1",
+        "weights_sha256": "a69904bfe7c19749fcae2b423a2ddee5339808a60816b70a2f099491cf4d6e5f"
+      }
+    }
+  },
+  "jobs_verified": 47,
+  "numeric_arrays_local": true,
+  "choices_sha256": "0ddac3dd7f50227f66ed05e0236bee4d3f2a16f06e29562492e80d0464adb815",
+  "evaluation_jobs_sha256": "e505a631b7693f6d8f04297b2a310f4aaa5d3ed4575646e5200ce16ddf36ea5e",
+  "calibration_sealed_sha256": "0a83427420e5e627e72d31644d9dcb59d235bd3cd026660eb5a4b6cbd2304315",
+  "audit": "Source-bound IDs/gold/text/groups, hashes, all-class logits, calibration cosines/quantiles, gates and primary effects checked; runner replayed all cohorts from saved encoders.",
+  "limitations": [
+    "BANKING lockbox is procedurally held out for new fits after historical task exposure; public pretraining exposure unknown.",
+    "Two task-specific heads, not a general supplied-choice model.",
+    "Bootstrap conditional on three seeds; native heads and endpoint effects exploratory; bounded search not convergence proof.",
+    "Calibration retains 95% of calibration inputs; transferred rejection has no population guarantee.",
+    "Local latency and memory measurements are not deployment guarantees."
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "roles": {
+    "researcher": "/root/independent_research",
+    "verifier": "/root/independent_verifier",
+    "implementation": "/root"
+  },
+  "isolation": "Separate fresh contexts, read-only researcher/verifier, shared host/filesystem; no direct exchange of conclusions.",
+  "verification_stages": [
+    {
+      "stage": "pretraining",
+      "issues_fixed_before_run": [
+        "encoder-only smoke gradients",
+        "committed data/base/code/brief enforcement",
+        "probe convergence warnings/eligibility"
+      ],
+      "status": "passed"
+    },
+    {
+      "stage": "development_records",
+      "scope": "12 screens and18 main trajectories; source-bound predictions, checkpoint/head hashes, update budgets, C/LR/common-step/challenger rules",
+      "status": "passed"
+    },
+    {
+      "stage": "calibration",
+      "scope": "all47 jobs, source bindings, numeric cosine scores and lower .05 quantiles",
+      "status": "passed"
+    },
+    {
+      "stage": "final_artifacts",
+      "scope": "all47 jobs, source labels/IDs/text/groups, all-class argmax/native predictions, gates and reported counts",
+      "status": "passed"
+    },
+    {
+      "stage": "independent_inference",
+      "scope": "own tokenizer/direct backbone/manual attention mean and logits, selected seed87 SupCon/CE on both tasks",
+      "requests": 40,
+      "max_abs_logit_difference": 0.0,
+      "status": "passed",
+      "limitation": "bounded sample, not independent retraining or full independent model replay"
+    },
+    {
+      "stage": "statistics_and_timing",
+      "scope": "independent primary grouped paired bootstrap, summary criteria,36 timing sessions,12 fresh-process memory records",
+      "status": "passed"
+    }
+  ],
+  "primary_upgrade": "failed",
+  "summary_sha256": "eee84f9e27b8d41771a8af96e850f7fb7221753524cd6eb2bd78e981b955def3",
+  "verified_primary_effects": {
+    "banking77": {
+      "mean_difference": 0.0017463435931019955,
+      "seed_differences": [
+        0.007203667321545537,
+        0.003929273084479434,
+        -0.005893909626718985
+      ],
+      "paired_group_bootstrap_95": [
+        -0.006767081423270029,
+        0.010483518882340071
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 1527,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    },
+    "clinc150": {
+      "mean_difference": 0.004814814814814827,
+      "seed_differences": [
+        0.001777777777777767,
+        0.007333333333333303,
+        0.005333333333333301
+      ],
+      "paired_group_bootstrap_95": [
+        0.001183333333333333,
+        0.00874074074074074
+      ],
+      "bootstrap_samples": 2000,
+      "canonical_groups": 4500,
+      "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+    }
+  },
+  "verified_criteria": {
+    "bank_gain_ge_075pp": false,
+    "bank_interval_above_zero": false,
+    "bank_all_seed_differences_positive": false,
+    "clinc_no_regression_over_05pp": true,
+    "no_correct_accepted_supported_loss": false,
+    "clinc_ood_false_acceptance_within_2pp": false,
+    "latency_within_5pct_both_tasks": true,
+    "same_encoder_and_head_shape": true
+  },
+  "secondary_hybrid": {
+    "verified": true,
+    "all_seed_accuracy_directions_positive_both_tasks": true,
+    "status": "exploratory, not promoted",
+    "limitations": [
+      "not the preselected primary challenger",
+      "hybrid latency unmeasured",
+      "no multiplicity-adjusted confirmation"
+    ]
+  },
+  "remaining_limits": [
+    "historically exposed banking task and unknown public pretraining exposure",
+    "two fixed-label English tasks, not general supplied-choice decisions",
+    "intervals conditional on three trained seeds",
+    "local inference/memory observations, no deployment guarantee"
+  ]
+}
