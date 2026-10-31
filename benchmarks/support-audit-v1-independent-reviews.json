@@ -1,0 +1,36 @@
+{
+  "scope": "Fresh-context blinded AI reviewers A/B plus separate-context numeric verifier and researcher; same host/filesystem, not separate machines or human annotators",
+  "prefreeze_review": {
+    "status": "passed after guards completed",
+    "checks": ["Parent source-seal chain", "Full phase1 schema and both files before either read", "Reveal packet/mapping/source checks", "Cumulative stage CPU", "Whole-tie frontier", "Exact aggregation and shared two-case rule adjudication"],
+    "freeze_commit": "494dccb", "sample_commit": "e4de7d1", "phase1_lock_commit": "38f5dc3"
+  },
+  "numeric_verifier": {
+    "status": "pass, no mismatch",
+    "verified": ["Unchanged logits/classes", "Exact original cosine replay", "Neighbor tie-breaking", "Same/other distances and ratio", "All measurement fields", "Support and correctness AUROCs", "Whole-tie frontier and oracle", "Calibrated grid", "Reference reuse", "Exact 140-case sample and opaque packet fields/order"],
+    "macro_auroc": {"cosine": 0.570912470062901, "predicted_class_distance": 0.6008910878145943, "ratio": 0.7285433122085719},
+    "conclusion": "Current cosine tradeoff is poor; relative support has development ranking signal, not a validated ratio gate"
+  },
+  "blinded_review": {
+    "reviewers": ["a", "b"], "phase1_cases_each": 140, "phase2_cases_each": 140,
+    "allowed_phase1_inputs": ["Frozen authored capability contract", "Opaque shuffled utterance packet"],
+    "phase1_locked_before_reveal": true,
+    "phase2_inputs": ["Original permitted packet/contract", "Own immutable phase1 judgments", "Revealed annotations/model/neighbor evidence"],
+    "unknown_both_unsupported": 82, "unknown_both_supported": 1, "unknown_category_disagreements": 3,
+    "unknown_flagged_union": 17, "engineering_escalation_threshold": 10,
+    "human_validation": false,
+    "limitation": "Procedural separate-context blinding; file guards do not establish security isolation or complete prior-exposure absence"
+  },
+  "final_verifier": {
+    "status": "audit passes, review-escalation rule triggers",
+    "verified": ["All phase1/phase2 schemas, hashes and coverage", "Sample/reveal source and neighbor bindings", "Locked phase1 preservation", "Review aggregation and unknown union", "Empty contradiction lists and justified empty adjudication", "Unchanged model/pooling", "Reserved-feature absence", "Root-stage CPU sum"],
+    "root_cpu_seconds": 4.843528,
+    "decision": "Close with review escalation. No gate promotion, training, deletion of difficult cases or final data access."
+  },
+  "independent_researcher": {
+    "interpretation": "Ratio is a justified later hypothesis, not an operating-point win; some unknown intents remain weak and one worsens. AUROC cannot establish high-retention rejection. Review uncertainty must be addressed or explicitly carried forward before confirmation.",
+    "reference_reuse_limit": "Top10 unknown-reference concentration has no matched supported comparison, so it does not establish pathological hubness."
+  },
+  "tests": 54, "no_encoder_forward": true, "no_training": true, "no_gate_change": true,
+  "no_final_access": true, "no_promotion": true
+}

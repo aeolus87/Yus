@@ -1,0 +1,498 @@
+{
+  "freeze_sha256": "1796e37bd2eb79ae94fae9bb744c9a1eb9b4eb31cb0540111ed65af316b1ba61",
+  "numeric_sha256": "1ff8fa0a93fd8c348b775782f7e8d86381f617f34253577dc3665fe06ff6c28a",
+  "measurements_sha256": "9cef1e1338184b632dad9f72674d16d323fca967607a20111c06b699c273e828",
+  "cosine_replay_max_error": 0.0,
+  "auc": {
+    "cosine": {
+      "support_micro": 0.5925878582745211,
+      "support_macro_intent": 0.570912470062901,
+      "by_unknown_intent": {
+        "IN:ADD_TIME_TIMER": 0.37321119592875324,
+        "IN:DELETE_TIMER": 0.49657094389918816,
+        "IN:GET_AVAILABILITY": 0.5031094147582698,
+        "IN:GET_CALL": 0.6080879680116321,
+        "IN:GET_CONTACT": 0.7870076335877862,
+        "IN:GET_EVENT": 0.7466005089058524,
+        "IN:GET_INFO_RECIPES": 0.9091908396946564,
+        "IN:SET_AVAILABLE": 0.33422600425478666,
+        "IN:SILENCE_ALARM": 0.31981739260589737,
+        "IN:UPDATE_CALL": 0.6313027989821882
+      },
+      "by_unknown_group_macro": {
+        "0": 0.6313933721071125,
+        "1": 0.640473282442748,
+        "2": 0.4207104549574387
+      },
+      "known_correct_vs_wrong": 0.6878934802571166,
+      "correct_known_vs_unknown": 0.6070085503404543
+    },
+    "negative_predicted_class_distance": {
+      "support_micro": 0.622116400211244,
+      "support_macro_intent": 0.6008910878145943,
+      "by_unknown_intent": {
+        "IN:ADD_TIME_TIMER": 0.37624427480916034,
+        "IN:DELETE_TIMER": 0.5206349206349207,
+        "IN:GET_AVAILABILITY": 0.559496183206107,
+        "IN:GET_CALL": 0.6620865139949109,
+        "IN:GET_CONTACT": 0.8219287531806616,
+        "IN:GET_EVENT": 0.8010025445292621,
+        "IN:GET_INFO_RECIPES": 0.9123511450381679,
+        "IN:SET_AVAILABLE": 0.35153714595586705,
+        "IN:SILENCE_ALARM": 0.35097290824726834,
+        "IN:UPDATE_CALL": 0.6526564885496183
+      },
+      "by_unknown_group_macro": {
+        "0": 0.6525582212528778,
+        "1": 0.6780271416454623,
+        "2": 0.4548655227326821
+      },
+      "known_correct_vs_wrong": 0.7066813590449953,
+      "correct_known_vs_unknown": 0.6378209626279951
+    },
+    "unfiltered_ratio": {
+      "support_micro": 0.7350175836574008,
+      "support_macro_intent": 0.7285433122085719,
+      "by_unknown_intent": {
+        "IN:ADD_TIME_TIMER": 0.5406564885496183,
+        "IN:DELETE_TIMER": 0.6832343794175856,
+        "IN:GET_AVAILABILITY": 0.8231552162849873,
+        "IN:GET_CALL": 0.8348645946928389,
+        "IN:GET_CONTACT": 0.8442442748091603,
+        "IN:GET_EVENT": 0.8625394402035623,
+        "IN:GET_INFO_RECIPES": 0.687323155216285,
+        "IN:SET_AVAILABLE": 0.5096233262420222,
+        "IN:SILENCE_ALARM": 0.7299805418350546,
+        "IN:UPDATE_CALL": 0.7698117048346056
+      },
+      "by_unknown_group_macro": {
+        "0": 0.6934383658467628,
+        "1": 0.812403731976251,
+        "2": 0.6914894875899719
+      },
+      "known_correct_vs_wrong": 0.7908172635445363,
+      "correct_known_vs_unknown": 0.7568704844326628
+    }
+  },
+  "strata": {
+    "correct_supported": {
+      "n": 1815,
+      "neighbor_classifier_agreement": 0.8506887052341597,
+      "quantiles_min_q25_median_q75_max": {
+        "cosine": [
+          0.5076150298118591,
+          0.8029364943504333,
+          0.8784712553024292,
+          0.9380589127540588,
+          0.994249701499939
+        ],
+        "negative_predicted_class_distance": [
+          -1.0552107095718384,
+          -0.6402402520179749,
+          -0.501706063747406,
+          -0.3546399623155594,
+          -0.10724083334207535
+        ],
+        "unfiltered_ratio": [
+          0.5989253520965576,
+          1.0573922991752625,
+          1.2858312129974365,
+          1.6331435441970825,
+          5.488862991333008
+        ],
+        "distance_same": [
+          0.10724083334207535,
+          0.3546399623155594,
+          0.501706063747406,
+          0.6402402520179749,
+          1.0552107095718384
+        ],
+        "distance_other": [
+          0.23040719330310822,
+          0.5117782652378082,
+          0.6403899192810059,
+          0.7927777469158173,
+          1.1226915121078491
+        ]
+      }
+    },
+    "wrong_supported": {
+      "n": 150,
+      "neighbor_classifier_agreement": 0.5066666666666667,
+      "quantiles_min_q25_median_q75_max": {
+        "cosine": [
+          0.4509163498878479,
+          0.7256493419408798,
+          0.8146355152130127,
+          0.8710241913795471,
+          0.9668062329292297
+        ],
+        "negative_predicted_class_distance": [
+          -1.1059958934783936,
+          -0.7843136936426163,
+          -0.6362805366516113,
+          -0.5149751156568527,
+          -0.30695322155952454
+        ],
+        "unfiltered_ratio": [
+          0.6226189136505127,
+          0.9454559683799744,
+          1.0022132992744446,
+          1.1091903150081635,
+          1.9432345628738403
+        ],
+        "distance_same": [
+          0.30695322155952454,
+          0.5149751156568527,
+          0.6362805366516113,
+          0.7843136936426163,
+          1.1059958934783936
+        ],
+        "distance_other": [
+          0.2576577961444855,
+          0.549499899148941,
+          0.668887585401535,
+          0.7683915197849274,
+          1.0479347705841064
+        ]
+      }
+    },
+    "unknown": {
+      "n": 848,
+      "neighbor_classifier_agreement": 0.5660377358490566,
+      "quantiles_min_q25_median_q75_max": {
+        "cosine": [
+          0.4442245662212372,
+          0.7554702013731003,
+          0.8399764895439148,
+          0.910642147064209,
+          0.990575909614563
+        ],
+        "negative_predicted_class_distance": [
+          -1.231990098953247,
+          -0.7435816675424576,
+          -0.6091790199279785,
+          -0.43767642229795456,
+          -0.1372886747121811
+        ],
+        "unfiltered_ratio": [
+          0.3259427547454834,
+          0.9246184080839157,
+          1.0292857885360718,
+          1.1480028927326202,
+          2.9448485374450684
+        ],
+        "distance_same": [
+          0.1372886747121811,
+          0.43767642229795456,
+          0.6091790199279785,
+          0.7435816675424576,
+          1.231990098953247
+        ],
+        "distance_other": [
+          0.2068682312965393,
+          0.4776413142681122,
+          0.607841432094574,
+          0.7358478903770447,
+          1.1095227003097534
+        ]
+      }
+    }
+  },
+  "original_point": {
+    "threshold": 0.6891077160835266,
+    "id_retention": 0.9465648854961832,
+    "useful": 0.8824427480916031,
+    "accepted_wrong": 0.06412213740458016,
+    "conditional_id_error": 0.06774193548387097,
+    "ood_micro": 0.8820754716981132,
+    "ood_macro": 0.9,
+    "ood_by_intent": {
+      "IN:ADD_TIME_TIMER": 1.0,
+      "IN:DELETE_TIMER": 1.0,
+      "IN:GET_AVAILABILITY": 1.0,
+      "IN:GET_CALL": 1.0,
+      "IN:GET_CONTACT": 0.79,
+      "IN:GET_EVENT": 0.79,
+      "IN:GET_INFO_RECIPES": 0.44,
+      "IN:SET_AVAILABLE": 1.0,
+      "IN:SILENCE_ALARM": 1.0,
+      "IN:UPDATE_CALL": 0.98
+    },
+    "ood_by_group_macro": {
+      "0": 0.8075,
+      "1": 0.9233333333333333,
+      "2": 1.0
+    }
+  },
+  "calibrated_grid": [
+    {
+      "requested_calibration_retention": 0.5,
+      "actual_calibration_retention": 0.5005154639175258,
+      "threshold": 0.8719409108161926,
+      "id_retention": 0.500763358778626,
+      "useful": 0.4814249363867684,
+      "accepted_wrong": 0.019338422391857506,
+      "conditional_id_error": 0.03861788617886179,
+      "ood_micro": 0.4091981132075472,
+      "ood_macro": 0.44143033169551976,
+      "ood_by_intent": {
+        "IN:ADD_TIME_TIMER": 0.76,
+        "IN:DELETE_TIMER": 0.5555555555555556,
+        "IN:GET_AVAILABILITY": 0.55,
+        "IN:GET_CALL": 0.32142857142857145,
+        "IN:GET_CONTACT": 0.09,
+        "IN:GET_EVENT": 0.16,
+        "IN:GET_INFO_RECIPES": 0.0,
+        "IN:SET_AVAILABLE": 0.819672131147541,
+        "IN:SILENCE_ALARM": 0.8676470588235294,
+        "IN:UPDATE_CALL": 0.29
+      },
+      "ood_by_group_macro": {
+        "0": 0.36888888888888893,
+        "1": 0.31,
+        "2": 0.6695825871332141
+      }
+    },
+    {
+      "requested_calibration_retention": 0.7,
+      "actual_calibration_retention": 0.7005154639175257,
+      "threshold": 0.8074706196784973,
+      "id_retention": 0.7206106870229008,
+      "useful": 0.6804071246819339,
+      "accepted_wrong": 0.04020356234096692,
+      "conditional_id_error": 0.0557909604519774,
+      "ood_micro": 0.5955188679245284,
+      "ood_macro": 0.6319993800799009,
+      "ood_by_intent": {
+        "IN:ADD_TIME_TIMER": 0.79,
+        "IN:DELETE_TIMER": 0.8571428571428571,
+        "IN:GET_AVAILABILITY": 0.75,
+        "IN:GET_CALL": 0.6964285714285714,
+        "IN:GET_CONTACT": 0.29,
+        "IN:GET_EVENT": 0.39,
+        "IN:GET_INFO_RECIPES": 0.09,
+        "IN:SET_AVAILABLE": 0.8852459016393442,
+        "IN:SILENCE_ALARM": 0.9411764705882353,
+        "IN:UPDATE_CALL": 0.63
+      },
+      "ood_by_group_macro": {
+        "0": 0.5317857142857143,
+        "1": 0.5566666666666666,
+        "2": 0.8409503145520502
+      }
+    },
+    {
+      "requested_calibration_retention": 0.8,
+      "actual_calibration_retention": 0.8005154639175258,
+      "threshold": 0.7722761034965515,
+      "id_retention": 0.8132315521628499,
+      "useful": 0.7648854961832061,
+      "accepted_wrong": 0.04834605597964377,
+      "conditional_id_error": 0.05944931163954944,
+      "ood_micro": 0.7087264150943396,
+      "ood_macro": 0.7421972570448945,
+      "ood_by_intent": {
+        "IN:ADD_TIME_TIMER": 0.88,
+        "IN:DELETE_TIMER": 0.9206349206349206,
+        "IN:GET_AVAILABILITY": 0.86,
+        "IN:GET_CALL": 0.8571428571428571,
+        "IN:GET_CONTACT": 0.45,
+        "IN:GET_EVENT": 0.55,
+        "IN:GET_INFO_RECIPES": 0.18,
+        "IN:SET_AVAILABLE": 0.9836065573770492,
+        "IN:SILENCE_ALARM": 0.9705882352941176,
+        "IN:UPDATE_CALL": 0.77
+      },
+      "ood_by_group_macro": {
+        "0": 0.6326587301587302,
+        "1": 0.6933333333333334,
+        "2": 0.937112549938008
+      }
+    },
+    {
+      "requested_calibration_retention": 0.9,
+      "actual_calibration_retention": 0.9005154639175258,
+      "threshold": 0.7275598049163818,
+      "id_retention": 0.8982188295165394,
+      "useful": 0.8417302798982188,
+      "accepted_wrong": 0.05648854961832061,
+      "conditional_id_error": 0.06288951841359773,
+      "ood_micro": 0.8160377358490566,
+      "ood_macro": 0.8419579831932772,
+      "ood_by_intent": {
+        "IN:ADD_TIME_TIMER": 0.98,
+        "IN:DELETE_TIMER": 1.0,
+        "IN:GET_AVAILABILITY": 0.97,
+        "IN:GET_CALL": 0.9642857142857143,
+        "IN:GET_CONTACT": 0.62,
+        "IN:GET_EVENT": 0.66,
+        "IN:GET_INFO_RECIPES": 0.33,
+        "IN:SET_AVAILABLE": 1.0,
+        "IN:SILENCE_ALARM": 0.9852941176470589,
+        "IN:UPDATE_CALL": 0.91
+      },
+      "ood_by_group_macro": {
+        "0": 0.7425,
+        "1": 0.8333333333333334,
+        "2": 0.9831932773109244
+      }
+    },
+    {
+      "requested_calibration_retention": 0.95,
+      "actual_calibration_retention": 0.9505154639175257,
+      "threshold": 0.6891077160835266,
+      "id_retention": 0.9465648854961832,
+      "useful": 0.8824427480916031,
+      "accepted_wrong": 0.06412213740458016,
+      "conditional_id_error": 0.06774193548387097,
+      "ood_micro": 0.8820754716981132,
+      "ood_macro": 0.9,
+      "ood_by_intent": {
+        "IN:ADD_TIME_TIMER": 1.0,
+        "IN:DELETE_TIMER": 1.0,
+        "IN:GET_AVAILABILITY": 1.0,
+        "IN:GET_CALL": 1.0,
+        "IN:GET_CONTACT": 0.79,
+        "IN:GET_EVENT": 0.79,
+        "IN:GET_INFO_RECIPES": 0.44,
+        "IN:SET_AVAILABLE": 1.0,
+        "IN:SILENCE_ALARM": 1.0,
+        "IN:UPDATE_CALL": 0.98
+      },
+      "ood_by_group_macro": {
+        "0": 0.8075,
+        "1": 0.9233333333333333,
+        "2": 1.0
+      }
+    },
+    {
+      "requested_calibration_retention": 0.99,
+      "actual_calibration_retention": 0.9902061855670103,
+      "threshold": 0.6047235727310181,
+      "id_retention": 0.9903307888040712,
+      "useful": 0.9170483460559796,
+      "accepted_wrong": 0.0732824427480916,
+      "conditional_id_error": 0.07399794450154162,
+      "ood_micro": 0.9705188679245284,
+      "ood_macro": 0.975,
+      "ood_by_intent": {
+        "IN:ADD_TIME_TIMER": 1.0,
+        "IN:DELETE_TIMER": 1.0,
+        "IN:GET_AVAILABILITY": 1.0,
+        "IN:GET_CALL": 1.0,
+        "IN:GET_CONTACT": 0.95,
+        "IN:GET_EVENT": 0.99,
+        "IN:GET_INFO_RECIPES": 0.81,
+        "IN:SET_AVAILABLE": 1.0,
+        "IN:SILENCE_ALARM": 1.0,
+        "IN:UPDATE_CALL": 1.0
+      },
+      "ood_by_group_macro": {
+        "0": 0.95,
+        "1": 0.9833333333333334,
+        "2": 1.0
+      }
+    }
+  ],
+  "oracle": {
+    "useful_floor": 0.877442748091603,
+    "macro_ood_ceiling": 0.1,
+    "feasible": false,
+    "minimum_macro_ood_at_useful_floor": 0.890999999999999,
+    "maximum_useful_at_macro_ood_ceiling": 0.19033078880407225,
+    "oracle_threshold": 0.694668710231781,
+    "whole_tied_groups": true,
+    "scope": "Retrospective development feasibility only; no cutoff deployed"
+  },
+  "reference_counts": {
+    "IN:CREATE_ALARM": 100,
+    "IN:CREATE_CALL": 100,
+    "IN:CREATE_REMINDER": 100,
+    "IN:CREATE_TIMER": 100,
+    "IN:GET_AGE": 37,
+    "IN:GET_EMPLOYER": 69,
+    "IN:GET_LOCATION": 100,
+    "IN:GET_RECIPES": 100,
+    "IN:GET_REMINDER": 100,
+    "IN:GET_STORIES_NEWS": 100,
+    "IN:GET_TIMER": 100,
+    "IN:GET_TRACK_INFO_MUSIC": 47,
+    "IN:GET_WEATHER": 100,
+    "IN:QUESTION_NEWS": 90,
+    "IN:SEND_MESSAGE": 100,
+    "IN:SET_UNAVAILABLE": 52,
+    "IN:SNOOZE_ALARM": 53,
+    "IN:UPDATE_REMINDER_DATE_TIME": 91
+  },
+  "unknown_neighbor_reuse": {
+    "distinct_reference_n": 285,
+    "top10_fraction": 0.24056603773584906,
+    "top10": [
+      {
+        "reference_id": "mtop-en-train-12767",
+        "class": "IN:GET_TRACK_INFO_MUSIC",
+        "requests": 37
+      },
+      {
+        "reference_id": "mtop-en-eval-01782",
+        "class": "IN:SNOOZE_ALARM",
+        "requests": 29
+      },
+      {
+        "reference_id": "mtop-en-train-08628",
+        "class": "IN:CREATE_CALL",
+        "requests": 23
+      },
+      {
+        "reference_id": "mtop-en-train-06417",
+        "class": "IN:GET_STORIES_NEWS",
+        "requests": 19
+      },
+      {
+        "reference_id": "mtop-en-train-08089",
+        "class": "IN:SET_UNAVAILABLE",
+        "requests": 19
+      },
+      {
+        "reference_id": "mtop-en-train-14749",
+        "class": "IN:CREATE_TIMER",
+        "requests": 18
+      },
+      {
+        "reference_id": "mtop-en-train-06941",
+        "class": "IN:CREATE_TIMER",
+        "requests": 16
+      },
+      {
+        "reference_id": "mtop-en-train-14048",
+        "class": "IN:CREATE_CALL",
+        "requests": 15
+      },
+      {
+        "reference_id": "mtop-en-train-15071",
+        "class": "IN:CREATE_TIMER",
+        "requests": 14
+      },
+      {
+        "reference_id": "mtop-en-train-00251",
+        "class": "IN:GET_LOCATION",
+        "requests": 14
+      }
+    ]
+  },
+  "zero_same_distances": 0,
+  "ratio_evidence_screen": {
+    "macro_auc_gain": 0.1576308421456709,
+    "group_gains": {
+      "0": 0.06204499373965022,
+      "1": 0.171930449533503,
+      "2": 0.27077903263253317
+    },
+    "passes": true,
+    "not_a_detector_result": true
+  },
+  "cpu_seconds": 0.9146730000000001,
+  "no_promotion": true,
+  "no_final_access": true
+}

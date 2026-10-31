@@ -1,0 +1,1385 @@
+{
+  "freeze_sha256": "1796e37bd2eb79ae94fae9bb744c9a1eb9b4eb31cb0540111ed65af316b1ba61",
+  "phase1_seal_sha256": "ea1d3b6aaa1a9641b99afd2e9e6f95ce291cb656b7044c2ed2e08ec3dfd0c68d",
+  "phase2_sha256": {
+    "a": "ab6b13e780b4625bf24a74a785f96ccf3ebb3965135ec9ed03de38be4b611f7b",
+    "b": "1ce730d340127030b8cf50833da27363cb5cdbbd3cb14433d8aecc3d6e5beef1"
+  },
+  "revealed_sha256": "10ca30e830615f2b3f70a5e81a43dc692a51cbe599ece680681bc33f5455a68e",
+  "adjudication_sha256": "b6940c68f87eb81eb6ac8e02804a60af25cd8166314d244a512a3f32597a23f0",
+  "strata": {
+    "unknown": {
+      "n": 100,
+      "reviewer_category_counts": {
+        "a": {
+          "ambiguous": 9,
+          "unsupported": 84,
+          "context_missing": 6,
+          "supported": 1
+        },
+        "b": {
+          "unsupported": 83,
+          "context_missing": 7,
+          "ambiguous": 9,
+          "supported": 1
+        }
+      },
+      "disagreement_n": 3,
+      "flagged_n": 17,
+      "flagged_ids": [
+        "8b559ee2f402ce6b751b",
+        "d7d4530afa9a23f52755",
+        "56d5d448e1e50d2f7bb8",
+        "e2d6ede8bc4314fe9078",
+        "288f352da1f8a5263d06",
+        "ecb014c9dc12e3bd6020",
+        "880ba84be8fc243bc2d4",
+        "57da3aa460b3e5aa499f",
+        "1e27d52bfaf8d53acf62",
+        "97d00fe069c42f73bf17",
+        "a65d5f73a3e7e4480f11",
+        "13bbfb794135356c7638",
+        "e5a5e54bad9a8eaa3dad",
+        "a24177ae50df906f7776",
+        "958b1e359d4daf891d90",
+        "4d8a76a8a7e4b6089a70",
+        "f0680fb2fff41ef61cbb"
+      ],
+      "both_supported_n": 1,
+      "both_unsupported_n": 82
+    },
+    "known_error": {
+      "n": 20,
+      "reviewer_category_counts": {
+        "a": {
+          "supported": 16,
+          "ambiguous": 4
+        },
+        "b": {
+          "supported": 16,
+          "ambiguous": 4
+        }
+      },
+      "disagreement_n": 0,
+      "flagged_n": 4,
+      "flagged_ids": [
+        "864ce39941561f6ccd4e",
+        "ea14dec301844f6b0752",
+        "23ad9587e2a976144f32",
+        "354a950f1a02f910ada6"
+      ],
+      "both_supported_n": 16,
+      "both_unsupported_n": 0
+    },
+    "known_correct": {
+      "n": 20,
+      "reviewer_category_counts": {
+        "a": {
+          "supported": 18,
+          "ambiguous": 2
+        },
+        "b": {
+          "supported": 18,
+          "ambiguous": 2
+        }
+      },
+      "disagreement_n": 0,
+      "flagged_n": 2,
+      "flagged_ids": [
+        "bced2ba91ce067abe0b4",
+        "9b8e4485622e622ee30d"
+      ],
+      "both_supported_n": 18,
+      "both_unsupported_n": 0
+    }
+  },
+  "confirmed_contract_contradictions": [],
+  "flags": {
+    "review_escalation": true,
+    "systematic_contract_contradiction": false,
+    "oracle_feasible": false,
+    "ratio_evidence_screen": true
+  },
+  "opaque_judgments": [
+    {
+      "opaque_id": "8b559ee2f402ce6b751b",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "ambiguous",
+      "b_category": "unsupported",
+      "a_confidence": 0.76,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "5e0f7fef983c79353173",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "1a8746d60a5dbf33bd74",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "ea0f6699e37eacefc4ab",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "d7d4530afa9a23f52755",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "context_missing",
+      "b_category": "context_missing",
+      "a_confidence": 0.88,
+      "b_confidence": 0.87
+    },
+    {
+      "opaque_id": "56d5d448e1e50d2f7bb8",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "9cd5e3fda087a26f8226",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "5232d6bb0dcf83de00ea",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "7e1083369f622955521c",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "a40b8b76b333be0cde6f",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "5910a800423a92a6ead9",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "c85e3f1eaa9b302d8212",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "9095ae4d9e1060a82f9f",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "bd9909d6e48ab7d8746e",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "e2d6ede8bc4314fe9078",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "dd285abfe2ff92a6cb27",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "82ba522cd2741b93feb9",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "9f628cd7edc29ba40304",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "ae6d0feb76c2c3da3a16",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "f01a29564aba12d4fa90",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "f3c97d20c79064fe0705",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "6d2bad3745dbd53a4e31",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "aab0282170c3eb96c71f",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "288f352da1f8a5263d06",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "a9b5a6ab6c3fc1795425",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "23456b854e0cf8f4983e",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "d0019e2676ae6f76ceb1",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "618d4463ea40d3f9cc5a",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "882f733d98eb7c4e6f14",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "ecb014c9dc12e3bd6020",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "context_missing",
+      "b_category": "context_missing",
+      "a_confidence": 0.88,
+      "b_confidence": 0.87
+    },
+    {
+      "opaque_id": "98366748d42dc15f506c",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "f26e75fca6c28ac7d284",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "21602c8d5c4f4970510f",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "9f22414fa82272ea2599",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "880ba84be8fc243bc2d4",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "77d220254615ba0e604d",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "5d4fa2efa47a480ea47e",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "57da3aa460b3e5aa499f",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "context_missing",
+      "b_category": "context_missing",
+      "a_confidence": 0.88,
+      "b_confidence": 0.87
+    },
+    {
+      "opaque_id": "1e27d52bfaf8d53acf62",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "context_missing",
+      "b_category": "context_missing",
+      "a_confidence": 0.88,
+      "b_confidence": 0.87
+    },
+    {
+      "opaque_id": "60901d380c77323e0522",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "32eac4a9c3caecf46370",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "bbe831aeaed9ea75f2fd",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "97d00fe069c42f73bf17",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "fc0689f270fad4731a20",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "a65d5f73a3e7e4480f11",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "96dc8eba06b1c0c43e48",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "1f9eb0bdb36bf0869620",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "a3c73db724225f625d1a",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "74e5b1369ee6efed379f",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "4fee5d64e8745800e353",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "0b726144d1cb7c2162c4",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "d8ba532e0764e11447ea",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "8ae98acbe539698e89cc",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "13bbfb794135356c7638",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "1f3ba916cf9ef95be5b6",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "4d0c2971d1cff8c85ca0",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "0fb52efcda72731fd249",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "0df09f7a7ccc6369f326",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "73a64b5888b5a9e569dd",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "43e9e1b3a9addab31066",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "4f0012e819f410a749bb",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "0223bf8b24807870f245",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "e5a5e54bad9a8eaa3dad",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "context_missing",
+      "b_category": "context_missing",
+      "a_confidence": 0.88,
+      "b_confidence": 0.87
+    },
+    {
+      "opaque_id": "d657220227919d56ea74",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "677f61b0c1bd30075bde",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "8cefaf6a1223fdb621a5",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "dfe53dc505956d8d37d6",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "03a6bb4788b66e94be47",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "19efdc616b734b03f773",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "c57ae2f5f856fb2eb7a9",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "53c46e81e40705d067cc",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "2cd27c04afdcdf1fb477",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "52aebb4227ce8feaf03f",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_INFO_RECIPES",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "a24177ae50df906f7776",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "context_missing",
+      "a_confidence": 0.96,
+      "b_confidence": 0.87
+    },
+    {
+      "opaque_id": "f350d67d0f0333d3c39b",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "958b1e359d4daf891d90",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "unsupported",
+      "b_category": "ambiguous",
+      "a_confidence": 0.96,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "2e0dde23f8f2683dfdd8",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "8a2b2ae5d715efc81b6f",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "5089772a6371e398d430",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "8d4e38ae85bb07305d42",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "8501797b131c4bd3ebc4",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "4d8a76a8a7e4b6089a70",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "context_missing",
+      "b_category": "context_missing",
+      "a_confidence": 0.88,
+      "b_confidence": 0.87
+    },
+    {
+      "opaque_id": "b86bd929224be7375cc8",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "15404cde43ac7baa9665",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "a483f3cb8da19b841d02",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "f0680fb2fff41ef61cbb",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "22bc7e71aabe152c5253",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "90dc0857c7d32acb0225",
+      "stratum": "unknown",
+      "annotation_root": "IN:SET_AVAILABLE",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "92c186b01fc020155a9e",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "7aea4fc9df70dc467046",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "97d27490e879d8d9187f",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "3686c52a79d63b68956d",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_EVENT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "7e4825993ce47324867e",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_AVAILABILITY",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "8fc4db14b7ad4ea2edf2",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "1f25147652f38b41ecd0",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "29dadbb73ce73ce41cc9",
+      "stratum": "unknown",
+      "annotation_root": "IN:ADD_TIME_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "083a67ecae9caeaab75d",
+      "stratum": "unknown",
+      "annotation_root": "IN:GET_CONTACT",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "dbb5bb8335f65db59aa3",
+      "stratum": "unknown",
+      "annotation_root": "IN:SILENCE_ALARM",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "5b417fb2320d34152ae9",
+      "stratum": "unknown",
+      "annotation_root": "IN:DELETE_TIMER",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "59c938db95d30d448359",
+      "stratum": "unknown",
+      "annotation_root": "IN:UPDATE_CALL",
+      "a_category": "unsupported",
+      "b_category": "unsupported",
+      "a_confidence": 0.96,
+      "b_confidence": 0.96
+    },
+    {
+      "opaque_id": "372feac341ef42d37d06",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_TIMER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "5c9b3d7ecc7d2fcd5a0c",
+      "stratum": "known_error",
+      "annotation_root": "IN:GET_WEATHER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "fdbc48be1798c54b4b01",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "ab117cadcfbfd820e675",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "98aeef633f3cb3d173a3",
+      "stratum": "known_error",
+      "annotation_root": "IN:GET_WEATHER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "ca37c5f1d463f78d5a60",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "7933298f7bcf2dbcf1f9",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_ALARM",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "864ce39941561f6ccd4e",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_ALARM",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "ea14dec301844f6b0752",
+      "stratum": "known_error",
+      "annotation_root": "IN:GET_LOCATION",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "fd1f90224bb747e92ec2",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "4ce4d7f3a34be3f626b5",
+      "stratum": "known_error",
+      "annotation_root": "IN:SEND_MESSAGE",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "d3a9fd01dc3d13f19253",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "995b56d62073e44db58c",
+      "stratum": "known_error",
+      "annotation_root": "IN:GET_WEATHER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "23ad9587e2a976144f32",
+      "stratum": "known_error",
+      "annotation_root": "IN:GET_TIMER",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "890053f5fcdb74eaa0d4",
+      "stratum": "known_error",
+      "annotation_root": "IN:GET_TIMER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "354a950f1a02f910ada6",
+      "stratum": "known_error",
+      "annotation_root": "IN:GET_STORIES_NEWS",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "6664e98ef483331747d8",
+      "stratum": "known_error",
+      "annotation_root": "IN:GET_WEATHER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "2879f60f07198cab2828",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "5b328faf1be1bae243ed",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "d888583193ff6925c206",
+      "stratum": "known_error",
+      "annotation_root": "IN:CREATE_CALL",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "cab3b4d5e166c2caff10",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_WEATHER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "79faddaaf263cfc2ec3b",
+      "stratum": "known_correct",
+      "annotation_root": "IN:CREATE_ALARM",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "39d7cf31dc5227a57872",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_WEATHER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "2e470ac3ab9eaa254213",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_WEATHER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "813c46559843518632ae",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_WEATHER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "bf39e6320df95925679e",
+      "stratum": "known_correct",
+      "annotation_root": "IN:CREATE_CALL",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "11f80c7d7d97417cc3ec",
+      "stratum": "known_correct",
+      "annotation_root": "IN:CREATE_ALARM",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "8d25c0e7f39524853fb9",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_STORIES_NEWS",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "9374c9961122bf458964",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_STORIES_NEWS",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "7eb75f62d09602bffff1",
+      "stratum": "known_correct",
+      "annotation_root": "IN:CREATE_ALARM",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "c381a30f45fb474bdeeb",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_WEATHER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "55b2f8a6e04c86deb189",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_RECIPES",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "b0cbd2cf113846509bc6",
+      "stratum": "known_correct",
+      "annotation_root": "IN:CREATE_TIMER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "b94bbdff9231c0c072b1",
+      "stratum": "known_correct",
+      "annotation_root": "IN:CREATE_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "60a5f4c9cae0355274ff",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_AGE",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "bced2ba91ce067abe0b4",
+      "stratum": "known_correct",
+      "annotation_root": "IN:CREATE_ALARM",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "e4b89c5040fa55d2de10",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "92f7c31f08043e782a5e",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_AGE",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    },
+    {
+      "opaque_id": "9b8e4485622e622ee30d",
+      "stratum": "known_correct",
+      "annotation_root": "IN:QUESTION_NEWS",
+      "a_category": "ambiguous",
+      "b_category": "ambiguous",
+      "a_confidence": 0.76,
+      "b_confidence": 0.74
+    },
+    {
+      "opaque_id": "c57839bf1677bbeb3e60",
+      "stratum": "known_correct",
+      "annotation_root": "IN:GET_REMINDER",
+      "a_category": "supported",
+      "b_category": "supported",
+      "a_confidence": 0.95,
+      "b_confidence": 0.95
+    }
+  ],
+  "phase2_flag_counts": {
+    "a": {
+      "model_action_mismatch": 114,
+      "neighbor_action_mismatch": 119,
+      "topic_only_match": 103,
+      "context_missing": 6,
+      "annotation_contract_disagreement": 5
+    },
+    "b": {
+      "model_action_mismatch": 103,
+      "neighbor_action_mismatch": 115,
+      "topic_only_match": 92,
+      "context_missing": 7,
+      "annotation_contract_disagreement": 11
+    }
+  },
+  "scope": "Two AI reviews, provisional; balanced unknown sample and error-enriched known strata, not human ground truth or population ambiguity estimates",
+  "cpu_seconds": 0.845269,
+  "no_relabeling": true,
+  "no_promotion": true
+}
