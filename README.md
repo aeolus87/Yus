@@ -22,6 +22,8 @@ The [frozen reliability challenge](benchmarks/RELIABILITY_V1.md) exposes lower t
 
 The [nearest-example gate experiment](benchmarks/FAMILIARITY_V1.md) measures rejection alongside lost correct answers. A subsequent [contrastive reader pilot](benchmarks/CONTRASTIVE_V1.md) improves typo/contrast accuracy and that rejection tradeoff, with one fewer correct clean answer. These are inspected diagnostic results from one seed. Experimental checkpoints do not replace the default classifier.
 
+The [compression experiments](benchmarks/COMPRESSION_V1.md) test six shallow-reader recipes across three seeds each. They reduce local latency and, with factorized embeddings, parameter count to 7.68M, but all lose accuracy versus the existing six-layer reader. No smaller checkpoint is promoted as an upgrade.
+
 ## Current research
 
 - Investigate multilingual embedding compression, a major share of Laya multilingual’s parameters.

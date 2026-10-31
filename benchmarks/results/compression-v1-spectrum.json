@@ -1,0 +1,28 @@
+{
+  "checkpoint": "contrastive-v1b/encoder/model.safetensors",
+  "tensor": "embeddings.word_embeddings.weight",
+  "shape": [
+    30522,
+    384
+  ],
+  "total_matrix_rank_bound": 384,
+  "audit": "Singular-value energy of trained teacher word table; not predictive accuracy or a student reconstruction result.",
+  "ranks": {
+    "64": {
+      "retained_squared_frobenius_fraction": 0.45150616102920105,
+      "relative_frobenius_reconstruction_error": 0.7406036989988634
+    },
+    "128": {
+      "retained_squared_frobenius_fraction": 0.6612778399015786,
+      "relative_frobenius_reconstruction_error": 0.5819984193263942
+    },
+    "192": {
+      "retained_squared_frobenius_fraction": 0.7932849737248641,
+      "relative_frobenius_reconstruction_error": 0.4546592419330503
+    },
+    "256": {
+      "retained_squared_frobenius_fraction": 0.8909678277712781,
+      "relative_frobenius_reconstruction_error": 0.33020020022513896
+    }
+  }
+}
