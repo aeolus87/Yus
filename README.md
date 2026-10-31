@@ -6,7 +6,7 @@ Yus explores whether models that choose among supplied answers can use less stor
 
 ## Status
 
-Initial implementation: a command-line runner for pretrained compact baselines, deterministic benchmark preparation, multi-machine evaluation shards and strict result merging. No new Yus model has been trained, and no comparison with Jev or Laya has been run. Published competitor measurements in the research notes remain external results.
+Initial implementation: pretrained compact baselines, deterministic benchmark preparation, multi-machine evaluation shards and strict result merging. A first task-specific model trains a small BANKING77 classifier head over a frozen 22.7M-parameter encoder. It scored 2,641/2,880 (91.70%) on test requests excluded from the initial exploration, with a warmed median of 4.58 ms on an Apple M4. This is a fixed-label intent classifier, not a general typed-decision model. No comparison with Jev or Laya has been run. Published competitor measurements in the research notes remain external results.
 
 ```sh
 uv sync --extra models
@@ -15,6 +15,8 @@ uv run yus --help
 ```
 
 See the [benchmark protocol and multi-machine instructions](benchmarks/README.md) for installation, pinned models, attribution, reproducible commands and measurement limits. Workers run separate benchmark cases; distributed model training is not implemented.
+
+See the [trained baseline report](benchmarks/TRAINED_BASELINE.md) for data separation, the learned head, exact results and limitations.
 
 ## Current research
 
