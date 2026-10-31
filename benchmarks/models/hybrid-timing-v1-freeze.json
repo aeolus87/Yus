@@ -1,0 +1,21 @@
+{
+  "implementation_sha256": "0ff0e7c3ad6363ae520f6fe7f67bac0573fd621e835cf926e77da23ddbc7bd93",
+  "evaluation_jobs_sha256": "e505a631b7693f6d8f04297b2a310f4aaa5d3ed4575646e5200ce16ddf36ea5e",
+  "calibration_seal_sha256": "0a83427420e5e627e72d31644d9dcb59d235bd3cd026660eb5a4b6cbd2304315",
+  "maximum_hybrid_to_supcon_ratio": 1.05,
+  "ratio_definition": "mean of 9 session medians per task for hybrid divided by same for SupCon",
+  "tasks": [
+    "banking77",
+    "clinc150"
+  ],
+  "seeds": [
+    87,
+    137,
+    2026
+  ],
+  "sessions": 3,
+  "requests_per_session": 128,
+  "warmups": 10,
+  "device": "mps",
+  "scope": "Local serving cost only. Prior accuracy gains remain exploratory. Original CE panel unchanged."
+}
