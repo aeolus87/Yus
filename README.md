@@ -18,6 +18,8 @@ See the [benchmark protocol and multi-machine instructions](benchmarks/README.md
 
 See the [trained baseline report](benchmarks/TRAINED_BASELINE.md) for data separation, the learned head, exact results and limitations.
 
+The [frozen reliability challenge](benchmarks/RELIABILITY_V1.md) exposes lower typo/contrast accuracy, no unsupported-input rejection and failures on overlength inputs. It includes an actual local Laya English comparison. Challenge labels are AI-authored and pending independent human review. The original 91.70% score must not be presented as general-purpose reliability.
+
 ## Current research
 
 - Investigate multilingual embedding compression, a major share of Laya multilingual’s parameters.

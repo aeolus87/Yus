@@ -1,0 +1,259 @@
+{
+  "label_status": "AI-authored and reviewed against taxonomy examples; NOT independently human-reviewed. Provisional diagnostic labels.",
+  "dataset_sha256": "8b04f63089d3f6fd12d3590ef6ef051003601f70c6bc95fe761acbc8adaf6ce5",
+  "model_sha256": "38f69b9006b030efe8bd05f98ddddb50328595252ea9bda216e4f0e3982f3996",
+  "model_unchanged": true,
+  "yus_metrics": {
+    "slices": {
+      "clean": {
+        "n": 77,
+        "errors": 0,
+        "correct": 69,
+        "accuracy": 0.8961038961038961,
+        "wrong_confidence_ge_90": 2
+      },
+      "typo": {
+        "n": 77,
+        "errors": 0,
+        "correct": 63,
+        "accuracy": 0.8181818181818182,
+        "wrong_confidence_ge_90": 2
+      },
+      "contrastive": {
+        "n": 24,
+        "errors": 0,
+        "correct": 18,
+        "accuracy": 0.75,
+        "wrong_confidence_ge_90": 1
+      },
+      "ood_far": {
+        "n": 20,
+        "errors": 0,
+        "forced_bank_labels": 20,
+        "semantic_rejections": 0,
+        "confidence_ge_90": 4,
+        "confidence_ge_95": 3
+      },
+      "ood_near": {
+        "n": 20,
+        "errors": 0,
+        "forced_bank_labels": 20,
+        "semantic_rejections": 0,
+        "confidence_ge_90": 1,
+        "confidence_ge_95": 0
+      },
+      "long_context": {
+        "n": 9,
+        "errors": 0,
+        "correct": 0,
+        "accuracy": 0.0,
+        "wrong_confidence_ge_90": 0
+      }
+    },
+    "contrast_pairs": {
+      "n": 12,
+      "both_correct": 7
+    },
+    "typo_agreement": {
+      "n": 77,
+      "same_choice": 66
+    },
+    "hypothetical_thresholds": [
+      {
+        "threshold": 0.5,
+        "accepted": 182,
+        "total": 218,
+        "coverage": 0.8348623853211009,
+        "wrong_accepted": 43,
+        "accepted_error_rate": 0.23626373626373626,
+        "ood_accepted": 19
+      },
+      {
+        "threshold": 0.8,
+        "accepted": 136,
+        "total": 218,
+        "coverage": 0.6238532110091743,
+        "wrong_accepted": 19,
+        "accepted_error_rate": 0.13970588235294118,
+        "ood_accepted": 9
+      },
+      {
+        "threshold": 0.9,
+        "accepted": 114,
+        "total": 218,
+        "coverage": 0.5229357798165137,
+        "wrong_accepted": 10,
+        "accepted_error_rate": 0.08771929824561403,
+        "ood_accepted": 5
+      },
+      {
+        "threshold": 0.95,
+        "accepted": 101,
+        "total": 218,
+        "coverage": 0.463302752293578,
+        "wrong_accepted": 6,
+        "accepted_error_rate": 0.0594059405940594,
+        "ood_accepted": 3
+      }
+    ],
+    "threshold_note": "Diagnostic postprocessing on this authored mix, not an implemented rejection policy or population risk guarantee.",
+    "supported_short_ece_10bin": 0.07378930689318512,
+    "human_reviewed": false
+  },
+  "laya_english_slices": {
+    "clean": {
+      "n": 77,
+      "correct": 33,
+      "accuracy": 0.42857142857142855,
+      "errors": 0
+    },
+    "contrastive": {
+      "n": 24,
+      "correct": 13,
+      "accuracy": 0.5416666666666666,
+      "errors": 0
+    },
+    "long_context": {
+      "n": 9,
+      "correct": 0,
+      "accuracy": 0.0,
+      "errors": 0
+    },
+    "typo": {
+      "n": 77,
+      "correct": 28,
+      "accuracy": 0.36363636363636365,
+      "errors": 0
+    }
+  },
+  "matched_slice_timings": {
+    "clean": {
+      "yus": {
+        "n": 77,
+        "median_ms": 4.160999989835545,
+        "p95_ms": 6.193591404007748
+      },
+      "laya_english": {
+        "n": 77,
+        "median_ms": 185.971666011028,
+        "p95_ms": 198.32013320410624
+      }
+    },
+    "typo": {
+      "yus": {
+        "n": 77,
+        "median_ms": 4.180874995654449,
+        "p95_ms": 6.029224785743282
+      },
+      "laya_english": {
+        "n": 77,
+        "median_ms": 186.72479200176895,
+        "p95_ms": 199.06354197883047
+      }
+    },
+    "contrastive": {
+      "yus": {
+        "n": 24,
+        "median_ms": 4.084500003955327,
+        "p95_ms": 5.500537484476807
+      },
+      "laya_english": {
+        "n": 24,
+        "median_ms": 188.23387500015087,
+        "p95_ms": 197.34662940754788
+      }
+    },
+    "long_context": {
+      "yus": {
+        "n": 9,
+        "median_ms": 7.3112089885398746,
+        "p95_ms": 9.708749991841612
+      },
+      "laya_english": {
+        "n": 9,
+        "median_ms": 444.45137499133125,
+        "p95_ms": 474.6842415945139
+      }
+    }
+  },
+  "warm_latency": {
+    "n": 227,
+    "median_ms": 4.160999989835545,
+    "p95_ms": 6.922362602199424
+  },
+  "fresh_process_starts": [
+    {
+      "load_plus_first_request_seconds": 5.064461375004612,
+      "first_choice": "Refund_not_showing_up",
+      "memory": {
+        "process_high_water_rss_bytes": 458489856,
+        "note": "Process RSS high-water mark; accelerator snapshots are separate, not additive or peak GPU measurements.",
+        "mps_current_allocated_bytes": 91165184,
+        "mps_driver_allocated_bytes": 1091272704
+      },
+      "fresh_process_wall_seconds": 5.664289042004384
+    },
+    {
+      "load_plus_first_request_seconds": 3.155274874996394,
+      "first_choice": "Refund_not_showing_up",
+      "memory": {
+        "process_high_water_rss_bytes": 613449728,
+        "note": "Process RSS high-water mark; accelerator snapshots are separate, not additive or peak GPU measurements.",
+        "mps_current_allocated_bytes": 91165184,
+        "mps_driver_allocated_bytes": 1091272704
+      },
+      "fresh_process_wall_seconds": 3.6555110000190325
+    },
+    {
+      "load_plus_first_request_seconds": 2.9269680410216097,
+      "first_choice": "Refund_not_showing_up",
+      "memory": {
+        "process_high_water_rss_bytes": 617021440,
+        "note": "Process RSS high-water mark; accelerator snapshots are separate, not additive or peak GPU measurements.",
+        "mps_current_allocated_bytes": 91165184,
+        "mps_driver_allocated_bytes": 1091272704
+      },
+      "fresh_process_wall_seconds": 3.4466043330030516
+    }
+  ],
+  "memory": {
+    "process_high_water_rss_bytes": 616988672,
+    "note": "Process RSS high-water mark; accelerator snapshots are separate, not additive or peak GPU measurements.",
+    "mps_current_allocated_bytes": 91165184,
+    "mps_driver_allocated_bytes": 1099644928
+  },
+  "concurrency": [
+    {
+      "workers": 1,
+      "requests": 72,
+      "seconds": 0.3405810840195045,
+      "requests_per_second": 211.40340253270404,
+      "queue_inclusive_median_ms": 161.06656199553981,
+      "queue_inclusive_p95_ms": 325.109723409696,
+      "errors": 0,
+      "choice_changes": 0
+    },
+    {
+      "workers": 2,
+      "requests": 72,
+      "seconds": 0.3787145829992369,
+      "requests_per_second": 190.11678776611853,
+      "queue_inclusive_median_ms": 183.17847899743356,
+      "queue_inclusive_p95_ms": 359.76970624906244,
+      "errors": 0,
+      "choice_changes": 0
+    },
+    {
+      "workers": 4,
+      "requests": 72,
+      "seconds": 0.3560166660172399,
+      "requests_per_second": 202.23772332195662,
+      "queue_inclusive_median_ms": 180.07291649701074,
+      "queue_inclusive_p95_ms": 343.77299170155317,
+      "errors": 0,
+      "choice_changes": 0
+    }
+  ],
+  "jev": "Not run; no configured connection",
+  "freeze_commit": "efb87ad"
+}
