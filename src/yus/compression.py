@@ -34,6 +34,12 @@ PROTOCOL = {
     'timing':'same process, sequential models, one BLAS thread, batch-one, 3 repeats of 77 clean requests',
 }
 
+FEATURE_PROTOCOL = dict(PROTOCOL, arms=['contrastive','feature_distilled','factor64_feature_distilled'],
+    objective='supervised contrastive; feature-distilled adds mean(1-cosine(student,teacher)), weight 1',
+    training_head_learning_rate=None, distillation_temperature=None,
+    teacher='saved contrastive-v1b normalized fitting-row embeddings',
+    followup_reason='Separate shallow architecture from CE/KL short-budget recipe; original diagnostics already inspected')
+
 
 def factors(weight, rank):
     """CPU SVD initialization: E ~= code @ projection.T."""
@@ -69,7 +75,7 @@ def student(old,device,arm,initial=None):
     backbone=model[0].auto_model
     backbone.encoder.layer=torch.nn.ModuleList([backbone.encoder.layer[i] for i in PROTOCOL['student_layers']])
     backbone.config.num_hidden_layers=len(PROTOCOL['student_layers'])
-    if arm=='factor64_distilled':install_factor(model,64,initial)
+    if arm.startswith('factor64_'):install_factor(model,64,initial)
     return model
 
 
@@ -141,6 +147,7 @@ def evaluate(model,head,old,fit,dev,held,cases,device):
 
 
 def main():
+    global PROTOCOL
     import numpy as np
     import torch
     from safetensors.torch import save_file,load_file
@@ -150,7 +157,10 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output-dir',required=True)
     parser.add_argument('--device',default='mps',choices=['cpu','mps','cuda'])
-    a=parser.parse_args(); out=Path(a.output_dir); out.mkdir(parents=True,exist_ok=False)
+    parser.add_argument('--family',choices=['logits','features'],default='logits')
+    a=parser.parse_args()
+    if a.family=='features':PROTOCOL=FEATURE_PROTOCOL
+    out=Path(a.output_dir); out.mkdir(parents=True,exist_ok=False)
     write_new(out/'protocol.json',PROTOCOL)
     old=json.loads(Path('benchmarks/models/banking77-linear-v1.json').read_text())
     teacher_head=json.loads(Path('benchmarks/models/contrastive-v1-head.json').read_text())
@@ -175,6 +185,7 @@ def main():
     groups={c:[i for i,r in enumerate(fit) if r['category']==c] for c in old['classes']}
     target=torch.tensor([labels[r['category']] for r in fit],device=a.device)
     teacher_logits=torch.tensor(teacher_logits,device=a.device)
+    teacher_features=torch.tensor(tx,device=a.device)
     summary=[]
     for seed in PROTOCOL['seeds']:
         for arm in PROTOCOL['arms']:
@@ -183,10 +194,10 @@ def main():
             model=student(old,a.device,arm,initial)
             torch.manual_seed(seed)
             head_train=torch.nn.Linear(384,77).to(a.device)
-            optimizer=torch.optim.AdamW([
-                {'params':model.parameters(),'lr':PROTOCOL['learning_rate']},
-                {'params':head_train.parameters(),'lr':PROTOCOL['training_head_learning_rate']}],
-                weight_decay=PROTOCOL['weight_decay'])
+            parameter_groups=[{'params':model.parameters(),'lr':PROTOCOL['learning_rate']}]
+            if a.family=='logits':
+                parameter_groups.append({'params':head_train.parameters(),'lr':PROTOCOL['training_head_learning_rate']})
+            optimizer=torch.optim.AdamW(parameter_groups,weight_decay=PROTOCOL['weight_decay'])
             rng=random.Random(seed);torch.manual_seed(seed)
             losses=[];model.train();started=time.perf_counter()
             for step in range(PROTOCOL['steps']):
@@ -196,9 +207,15 @@ def main():
                 features={k:v.to(a.device) if isinstance(v,torch.Tensor) else v for k,v in features.items()}
                 optimizer.zero_grad(set_to_none=True)
                 embeddings=torch.nn.functional.normalize(model(features)['sentence_embedding'],dim=1)
-                logits=head_train(embeddings)
-                loss=torch.nn.functional.cross_entropy(logits,target[ix])
-                if arm!='gold':loss=loss+kd_loss(logits,teacher_logits[ix],PROTOCOL['distillation_temperature'])
+                if a.family=='features':
+                    from .contrastive import contrastive_loss
+                    loss=contrastive_loss(embeddings,target[ix])
+                    if arm!='contrastive':
+                        loss=loss+(1-(embeddings*teacher_features[ix]).sum(dim=1)).mean()
+                else:
+                    logits=head_train(embeddings)
+                    loss=torch.nn.functional.cross_entropy(logits,target[ix])
+                    if arm!='gold':loss=loss+kd_loss(logits,teacher_logits[ix],PROTOCOL['distillation_temperature'])
                 if not torch.isfinite(loss):raise RuntimeError('Nonfinite loss')
                 loss.backward();torch.nn.utils.clip_grad_norm_(list(model.parameters())+list(head_train.parameters()),1.)
                 optimizer.step();losses.append(float(loss.detach().cpu()))
@@ -217,7 +234,7 @@ def main():
             head={'classes':h.classes_.tolist(),'coefficients':h.coef_.tolist(),'intercept':h.intercept_.tolist(),
                   'temperature':1.,'query_instruction':old['query_instruction'],'arm':arm,'seed':seed,'C':c,
                   'base_model_sha256':digest(old),'layers':PROTOCOL['student_layers'],
-                  'rank':64 if arm=='factor64_distilled' else None}
+                  'rank':64 if arm.startswith('factor64_') else None}
             save_file({k:v.detach().cpu().contiguous() for k,v in model.state_dict().items()},str(run/'encoder.safetensors'))
             head['weights_sha256']=hashlib.sha256((run/'encoder.safetensors').read_bytes()).hexdigest()
             write_new(run/'head.json',head)
@@ -245,8 +262,8 @@ def main():
         'dev_rows_sha256':digest(dev),'platform':platform.platform(),'device':a.device,
         'packages':{k:importlib.metadata.version(k) for k in ['torch','numpy','transformers','sentence-transformers','scikit-learn']},
         'limitations':['Inspected public cohort and AI-authored challenge, not fresh final data.',
-            'Same step count, not equal compute; teacher label logits cached on fitting rows it previously saw.',
-            'Gold and KD use normalized-vector linear training heads; each deployment head is refitted.',
+            'Same step count, not equal compute; teacher targets cached on fitting rows it previously saw.',
+            'Logit family uses normalized-vector linear training heads; feature family uses contrastive loss. Deployment heads refitted.',
             'Fixed sequential run order may affect thermal/cache conditions; timings are local, not production guarantees.',
             'No peak memory or startup measurement in this experiment.']})
 
