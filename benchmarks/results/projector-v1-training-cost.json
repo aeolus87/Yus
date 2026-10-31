@@ -1,0 +1,33 @@
+{
+  "runs": 12,
+  "main_updates": 19200,
+  "smoke_updates": 80,
+  "optimizer_seconds": 1100.2827826710127,
+  "notes": "Optimizer interval includes encoder/projector/head gradients and clipping; excludes model loading, probe fitting, evaluation, timing and whole workflow overhead. Not human effort.",
+  "arms": {
+    "direct_hybrid": {
+      "mean_optimizer_seconds": 91.45949940242765,
+      "median_encoder_gradient": 0.05859225615859032,
+      "median_projector_gradient": 0.0,
+      "clipped_step_fraction": 0.105
+    },
+    "direct_supcon": {
+      "mean_optimizer_seconds": 90.17610607855993,
+      "median_encoder_gradient": 0.10864027217030525,
+      "median_projector_gradient": 0.0,
+      "clipped_step_fraction": 0.23145833333333332
+    },
+    "projected_hybrid": {
+      "mean_optimizer_seconds": 93.38898681416565,
+      "median_encoder_gradient": 0.044329700991511345,
+      "median_projector_gradient": 0.01861746422946453,
+      "clipped_step_fraction": 0.12375
+    },
+    "projected_supcon": {
+      "mean_optimizer_seconds": 91.73633526185101,
+      "median_encoder_gradient": 0.08419161662459373,
+      "median_projector_gradient": 0.03819025866687298,
+      "clipped_step_fraction": 0.22166666666666668
+    }
+  }
+}

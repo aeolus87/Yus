@@ -1,0 +1,14 @@
+{
+  "scope": "Four-arm synthetic20known7unknown ablation. Independent read-only contexts on shared host; no independent retraining.",
+  "researcher": {
+    "data": "Recommended fixed labelholdout, rejected MASSIVEcoverage after data-onlyfailure, source-vettedBitext author synthetic/CDLAcards. Warned templateindependenceunknown and unchanged tokenizercap.",
+    "interpretation": "Usefulgain+.635pp with classification nearceiling, OODincrease+1.432pp failsupper2pointgate. SupConusefulgain similar; no specialhybridinteraction. Perunknownconcentration andcalibration sensitivity preventbroadclaim. No secondaryrescue."
+  },
+  "verifier": {
+    "pre_training": "Fullfrozenpipeline reviewed; sourcecoverage11861/1992/2064min548/77/78 all20labels. Projectorgrad/unusedhead/directobjective tests passed.",
+    "pre_calibration": "All12records/19200updates, basefingerprints, exportnames/shapes, encoder/projector/headgradient histories, probeCselection/convergence/sourcepredictions andartifacthashes passed.",
+    "pre_final": "All12calibrationcosines/quantilethresholds/sourcebindings independentlyrecomputed;1961/2064accepted mostly,ties1963/1964twojobs. Finaldirabsentduringaudit.",
+    "final": "All12sourceboundfinalrecords/logits/cosines/gates/counts/pairedbootstrap/factorialinteraction/nearflags/calibrationresampling/intentclusters/timing18records6memory observations passed. Independentbackboneinference10casesperprimaryseed87arm exactlymatcheslogits.",
+    "conclusion": "FullgatefailsOODnoninferiority upperbound2.549>2points. Sharedhostbackgroundloadmeansidletimingconditionnotcertified; no speedup/promotion/compressionclaim."
+  }
+}

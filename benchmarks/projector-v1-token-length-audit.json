@@ -1,0 +1,41 @@
+{
+  "scope": "Token-length metadata only; fixed256cap unchanged, no model inference or outcomes used.",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "partitions": {
+    "fit": {
+      "n": 11861,
+      "rows_sha256": "beda124f4f047d73529063261d86f97d4108117a7ba57e03a25eccb551d5d21e",
+      "max_tokens": 43,
+      "median_tokens": 24.0,
+      "over_256": 0
+    },
+    "selection": {
+      "n": 1992,
+      "rows_sha256": "9468bd1eda7b4529501efce4ee7e8fffd0df47f8dca09328801d6be77d3b7db3",
+      "max_tokens": 41,
+      "median_tokens": 24.0,
+      "over_256": 0
+    },
+    "calibration": {
+      "n": 2064,
+      "rows_sha256": "bd8c3197627bb3bebc14207fb71eac304609af6488075650dd0bc79f6e539cd8",
+      "max_tokens": 41,
+      "median_tokens": 24.0,
+      "over_256": 0
+    },
+    "test_id": {
+      "n": 3990,
+      "rows_sha256": "fb1c931b76c7dd8b0614b4048c1fa90ade53622ab6fd35243a631530055e192f",
+      "max_tokens": 40,
+      "median_tokens": 24.0,
+      "over_256": 0
+    },
+    "test_ood": {
+      "n": 1420,
+      "rows_sha256": "5a35c8a2cb2ddc18f76b385a18afbee71481a851cc6c32d60ad95686564f50ba",
+      "max_tokens": 42,
+      "median_tokens": 23.0,
+      "over_256": 0
+    }
+  }
+}
