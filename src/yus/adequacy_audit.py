@@ -112,7 +112,8 @@ def main():
                 'metrics':r['metrics'],'predictions':r['predictions'],'replay':r['replay'],
                 'scores_sha256':r['scores_sha256'],'calibration':{k:v for k,v in r['calibration'].items() if k!='rows'}}
             archive[job['id']+'-probe.json']=job['probe']
-    effects={};curves={};selected_metrics={}
+    effects={};curves={};selected_metrics={};sensitivity={}
+    overlap=json.loads(Path('benchmarks/runs/adequacy-v1-lexical/near-duplicate-audit.json').read_text())
     for task in PROTOCOL['tasks']:
         for kind in PROTOCOL['objectives']:
             group=[r for r in results if r['job']['task']==task and r['job']['objective']==kind and 'selected' in r['job']['tags']]
@@ -132,6 +133,11 @@ def main():
         target=[r for r in results if r['job']['task']==task and r['job']['objective']==sealed['challenger'] and 'selected' in r['job']['tags']]
         rows,a=accuracy_vectors(task,base);_,b=accuracy_vectors(task,target)
         effects[task]=paired_effect(rows,a,b)
+        flagged={p['held_id'] for p in overlap['results'][task]['lockbox']['pairs']}
+        keep=np.array([row['id'] not in flagged for row in rows])
+        sensitivity[task]={'excluded_flagged_ids':sorted(flagged),'remaining_n':int(keep.sum()),
+                          'paired_effect':paired_effect([row for row,k in zip(rows,keep) if k],a[:,keep],b[:,keep]),
+                          'status':'Pre-outcome text-integrity sensitivity only; does not replace frozen primary criteria.'}
     expected_timing={(task,kind,seed,session) for task in PROTOCOL['tasks'] for kind in ['supcon',sealed['challenger']]
                      for seed in PROTOCOL['seeds'] for session in range(3)}
     observed={(v['task'],v['objective'],v['seed'],v['session']) for v in timing['measurements']}
@@ -193,6 +199,7 @@ def main():
             raise ValueError('Lexical accuracy differs')
     summary={'challenger':t,'selected_metrics':selected_metrics,'primary_effects':effects,'adequacy_endpoints_exploratory':curves,
         'criteria':criteria,'all_upgrade_criteria_pass':all(criteria.values()),'performance':performance,
+        'near_duplicate_sensitivity':sensitivity,
         'frozen_baseline_metrics':frozen_metrics,'lexical_metrics':{task:{'n':r['n'],'correct':r['correct'],'model':r['model']} for task,r in lexical.items()},
         'jobs_verified':len(results),'numeric_arrays_local':True,'choices_sha256':sealed['choices_sha256'],
         'evaluation_jobs_sha256':digest(sealed),'calibration_sealed_sha256':digest(calibration_seal),

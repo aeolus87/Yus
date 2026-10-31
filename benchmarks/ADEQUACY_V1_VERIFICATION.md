@@ -2,6 +2,8 @@
 
 The original training brief and implementation remain frozen at `61d126d`. This appendix defines finalization checks before any calibration or final outcomes are opened; it does not change objectives, sampling, data boundaries, learning-rate search or model-selection rules.
 
+The pre-outcome text-integrity audit flags one BANKING and seven CLINC in-scope lockbox requests at binary character-trigram cosine >= .98 to a fitting request, plus a few selection/calibration requests. This is a heuristic flag, not certified semantic duplication. Preserve the frozen partitions and primary targets. A separately reported sensitivity analysis excludes these predetermined lockbox IDs from the paired effect; it must not replace the primary result or choose a winner. The text-audit artifact is hash-bound before calibration/final evaluation. OOS lockbox flags are zero under this heuristic.
+
 The independent verifier reviewed development-only training and required separate encoder-gradient smoke checks and enforcement of the committed manifest. Root implemented these before training. The verifier independently confirmed readiness for development-only execution. The independent researcher reviewed only development trajectories and emphasized the noisy one-seed LR screen, distinct loss scales, active clipping, bounded exposure and separation of probe/native-head conclusions. Neither role can certify absence of public-pretraining exposure.
 
 ## Metadata repair

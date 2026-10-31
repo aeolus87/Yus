@@ -82,6 +82,7 @@ def jobs_seal():
     result={'choices_sha256':digest(choices),'challenger':choices['challenger'],'jobs':jobs,'lexical':lexical,
             'training_implementation_sha256':implementation_digest(),'selection_audit_sha256':digest(selection_audit),
             'verification_notes_sha256':hashlib.sha256(Path('benchmarks/ADEQUACY_V1_VERIFICATION.md').read_bytes()).hexdigest(),
+            'text_overlap_audit_sha256':hashlib.sha256(Path('benchmarks/runs/adequacy-v1-lexical/near-duplicate-audit.json').read_bytes()).hexdigest(),
             'evaluators_sha256':evaluation_code_hash(),'calibration_opened':False,'lockboxes_opened':False}
     write_new(ROOT/'evaluation-jobs-sealed.json',result)
     print(json.dumps({'jobs_sealed':len(jobs),'challenger':choices['challenger']}),flush=True)
@@ -99,6 +100,7 @@ def job_record():
     if r['choices_sha256']!=digest(json.loads((ROOT/'choices-sealed.json').read_text())):raise ValueError('Choices changed')
     if r['selection_audit_sha256']!=digest(json.loads((ROOT/'selection-audit.json').read_text())):raise ValueError('Selection audit changed')
     if r['verification_notes_sha256']!=hashlib.sha256(Path('benchmarks/ADEQUACY_V1_VERIFICATION.md').read_bytes()).hexdigest():raise ValueError('Verification notes changed')
+    if r['text_overlap_audit_sha256']!=hashlib.sha256(Path('benchmarks/runs/adequacy-v1-lexical/near-duplicate-audit.json').read_bytes()).hexdigest():raise ValueError('Text overlap audit changed')
     return r
 
 
