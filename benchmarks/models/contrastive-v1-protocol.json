@@ -1,0 +1,21 @@
+{
+  "seed": 87,
+  "steps": 200,
+  "classes_per_batch": 16,
+  "examples_per_class": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "temperature": 0.1,
+  "head_C_grid": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "gate_lower_quantiles": [
+    0.01,
+    0.05
+  ],
+  "encoder_selection": "final fixed step only; no challenge-based selection",
+  "query_format": "unchanged instruction plus newline plus text"
+}
