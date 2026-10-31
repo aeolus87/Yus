@@ -1,0 +1,868 @@
+{
+  "choices_sha256": "0ddac3dd7f50227f66ed05e0236bee4d3f2a16f06e29562492e80d0464adb815",
+  "challenger": "ce",
+  "lexical": {
+    "banking77": {
+      "model_sha256": "2465e62436e491a7a1cf27e7ce523f65288e9ee9e0b056b3ba66c91d4526fb38",
+      "weights_sha256": "e476b9a55d6f1ae69d0a1152818333fed801554226ae20463a7730677e2ce0af",
+      "replay_sha256": "7765fc12d02e9c5d53f646b88c5f8512443422e2dac2081825353577b4da1d84"
+    },
+    "clinc150": {
+      "model_sha256": "21d9e5ecc8dbf054b784ae7fe0533f3dd7067c55e293886869e3db7755d89322",
+      "weights_sha256": "a69904bfe7c19749fcae2b423a2ddee5339808a60816b70a2f099491cf4d6e5f",
+      "replay_sha256": "cf8c03832222e7389038dce83028e299c3863c9ab50179187cbb1cd158b98124"
+    }
+  },
+  "training_implementation_sha256": "febf6156a5276558538a17e1259e1c1c85302ba05c88c76135b0c7453e346dde",
+  "selection_audit_sha256": "a347522fbe55a51139796aa47f40c1627d3853612eae189fce43861bdf0a3f1e",
+  "verification_notes_sha256": "076abcf1eede5f0ddd0087a9d2c18b504cba21a77d432d862d246d9a33383169",
+  "text_overlap_audit_sha256": "14d4f026368cfff47b8d404cd34847c8e0d1f9036c3d71471f09f2b5048c3536",
+  "evaluators_sha256": "c246920b5667fda9352252a37104d84bcd2e4022d6eb8fa562f5e5b02491ec72",
+  "calibration_opened": false,
+  "lockboxes_opened": false,
+  "event": "choices sealed before calibration and final outcomes",
+  "created_utc": "2026-10-31T12:45:10.705638+00:00",
+  "evaluation_jobs_sha256": "e505a631b7693f6d8f04297b2a310f4aaa5d3ed4575646e5200ce16ddf36ea5e",
+  "choices": {
+    "tasks": {
+      "banking77": {
+        "supcon": {
+          "rate": 5e-05,
+          "screen": [
+            {
+              "rate": 2e-05,
+              "selection_accuracy": 0.9184086311530681
+            },
+            {
+              "rate": 5e-05,
+              "selection_accuracy": 0.9190829399865138
+            }
+          ],
+          "selected_step": 400,
+          "mean_selection_accuracy": 0.9177343223196224,
+          "curve": [
+            {
+              "step": 200,
+              "mean_selection_accuracy": 0.916385704652731
+            },
+            {
+              "step": 400,
+              "mean_selection_accuracy": 0.9177343223196224
+            },
+            {
+              "step": 800,
+              "mean_selection_accuracy": 0.9163857046527308
+            },
+            {
+              "step": 1600,
+              "mean_selection_accuracy": 0.9127893908743537
+            }
+          ]
+        },
+        "ce": {
+          "rate": 2e-05,
+          "screen": [
+            {
+              "rate": 2e-05,
+              "selection_accuracy": 0.9271746459878625
+            },
+            {
+              "rate": 5e-05,
+              "selection_accuracy": 0.9271746459878625
+            }
+          ],
+          "selected_step": 1600,
+          "mean_selection_accuracy": 0.9285232636547539,
+          "curve": [
+            {
+              "step": 200,
+              "mean_selection_accuracy": 0.922679253764891
+            },
+            {
+              "step": 400,
+              "mean_selection_accuracy": 0.9244774106540796
+            },
+            {
+              "step": 800,
+              "mean_selection_accuracy": 0.9278489548213081
+            },
+            {
+              "step": 1600,
+              "mean_selection_accuracy": 0.9285232636547539
+            }
+          ]
+        },
+        "hybrid": {
+          "rate": 2e-05,
+          "screen": [
+            {
+              "rate": 2e-05,
+              "selection_accuracy": 0.9278489548213081
+            },
+            {
+              "rate": 5e-05,
+              "selection_accuracy": 0.9231287929871881
+            }
+          ],
+          "selected_step": 800,
+          "mean_selection_accuracy": 0.9276241852101595,
+          "curve": [
+            {
+              "step": 200,
+              "mean_selection_accuracy": 0.9217801753202967
+            },
+            {
+              "step": 400,
+              "mean_selection_accuracy": 0.9260507979321195
+            },
+            {
+              "step": 800,
+              "mean_selection_accuracy": 0.9276241852101595
+            },
+            {
+              "step": 1600,
+              "mean_selection_accuracy": 0.9242526410429309
+            }
+          ]
+        }
+      },
+      "clinc150": {
+        "supcon": {
+          "rate": 2e-05,
+          "screen": [
+            {
+              "rate": 2e-05,
+              "selection_accuracy": 0.9648275862068966
+            },
+            {
+              "rate": 5e-05,
+              "selection_accuracy": 0.96
+            }
+          ],
+          "selected_step": 200,
+          "mean_selection_accuracy": 0.9620689655172413,
+          "curve": [
+            {
+              "step": 200,
+              "mean_selection_accuracy": 0.9620689655172413
+            },
+            {
+              "step": 400,
+              "mean_selection_accuracy": 0.9611494252873564
+            },
+            {
+              "step": 800,
+              "mean_selection_accuracy": 0.9606896551724139
+            },
+            {
+              "step": 1600,
+              "mean_selection_accuracy": 0.9620689655172413
+            }
+          ]
+        },
+        "ce": {
+          "rate": 5e-05,
+          "screen": [
+            {
+              "rate": 2e-05,
+              "selection_accuracy": 0.9613793103448276
+            },
+            {
+              "rate": 5e-05,
+              "selection_accuracy": 0.9668965517241379
+            }
+          ],
+          "selected_step": 800,
+          "mean_selection_accuracy": 0.9632183908045976,
+          "curve": [
+            {
+              "step": 200,
+              "mean_selection_accuracy": 0.9616091954022988
+            },
+            {
+              "step": 400,
+              "mean_selection_accuracy": 0.9629885057471265
+            },
+            {
+              "step": 800,
+              "mean_selection_accuracy": 0.9632183908045976
+            },
+            {
+              "step": 1600,
+              "mean_selection_accuracy": 0.9627586206896552
+            }
+          ]
+        },
+        "hybrid": {
+          "rate": 5e-05,
+          "screen": [
+            {
+              "rate": 2e-05,
+              "selection_accuracy": 0.9682758620689655
+            },
+            {
+              "rate": 5e-05,
+              "selection_accuracy": 0.9703448275862069
+            }
+          ],
+          "selected_step": 1600,
+          "mean_selection_accuracy": 0.9689655172413794,
+          "curve": [
+            {
+              "step": 200,
+              "mean_selection_accuracy": 0.9650574712643678
+            },
+            {
+              "step": 400,
+              "mean_selection_accuracy": 0.9662068965517241
+            },
+            {
+              "step": 800,
+              "mean_selection_accuracy": 0.9680459770114943
+            },
+            {
+              "step": 1600,
+              "mean_selection_accuracy": 0.9689655172413794
+            }
+          ]
+        }
+      }
+    },
+    "challenger": "ce",
+    "protocol_sha256": "693844dc346341ebccea7ffa69a4981e0cf929952e7b4d664a8d61c6aed263bd",
+    "base_model_sha256": "38f69b9006b030efe8bd05f98ddddb50328595252ea9bda216e4f0e3982f3996",
+    "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+    "device": "mps",
+    "packages": {
+      "torch": "2.15.0",
+      "numpy": "2.5.4",
+      "sentence-transformers": "5.7.0",
+      "transformers": "5.22.1",
+      "scikit-learn": "1.9.1"
+    },
+    "calibration_opened": false,
+    "lockboxes_opened": false
+  },
+  "jobs": [
+    {
+      "id": "banking77-frozen",
+      "task": "banking77",
+      "objective": "frozen",
+      "seed": null,
+      "step": 0,
+      "tags": [
+        "baseline"
+      ],
+      "weights_sha256": null,
+      "probe_sha256": "a5c75de195714ecafaf6b388c71f251d8d80e92e1d5476ce1a11848049468f09",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-supcon-87-200",
+      "task": "banking77",
+      "objective": "supcon",
+      "seed": 87,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "4b74232e27d2b51935be0cb5544518cde1a24f1e64163af23c4c9317a4716081",
+      "probe_sha256": "4258148ccadbebd07af0f87a8cc22856ab6f51d1ac1c52907e19521c585bfaaf",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-supcon-87-400",
+      "task": "banking77",
+      "objective": "supcon",
+      "seed": 87,
+      "step": 400,
+      "tags": [
+        "selected"
+      ],
+      "weights_sha256": "faebf1b2f95381ab607478718a4f5d5cdbdb12f818d5156450b1ce933447fec3",
+      "probe_sha256": "aef636538678e84873ef529761887dfff3b1369b4f3bd54f365209fcc1b685fb",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-supcon-87-1600",
+      "task": "banking77",
+      "objective": "supcon",
+      "seed": 87,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "ee249bc8d219285c8264dbfb424c818f80a1794d7015b30a7b6855ca021eaef0",
+      "probe_sha256": "473b104dbefe3b53784165246f4a09ea03ffabbcc8d24bd8b0ac02e41677684e",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-supcon-137-200",
+      "task": "banking77",
+      "objective": "supcon",
+      "seed": 137,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "a6ea231fc69d5ce7e5acf3ba619593f10d6a64caa53d89a48849df98b30e5f31",
+      "probe_sha256": "3c2dfa62cc45e424972c5890f0f0f0a1b8c40dfb575c50e1c40576133c445823",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-supcon-137-400",
+      "task": "banking77",
+      "objective": "supcon",
+      "seed": 137,
+      "step": 400,
+      "tags": [
+        "selected"
+      ],
+      "weights_sha256": "e0891ba9663c3ec113fa43387deaa069335d2e7e5cd2c3ae0a2611af5dd2ef26",
+      "probe_sha256": "f8e4eb093fea2e464affa83bb2f3d4116e8e2835315aee9dc4b869f3af609ead",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-supcon-137-1600",
+      "task": "banking77",
+      "objective": "supcon",
+      "seed": 137,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "86ff5fe7652362966bd88b1c76d7ebc146a5530a179d481f1ee598b0bd42fd15",
+      "probe_sha256": "56eb9fe5195eb6bf17352d528d02b3ead6ac471f2aeb442bae6c1e67fb4fc52f",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-supcon-2026-200",
+      "task": "banking77",
+      "objective": "supcon",
+      "seed": 2026,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "ef7271a2d7060caa19feb507cb865eee74a34b7fba514b6b6bd981ed89bbd66d",
+      "probe_sha256": "bcd6b21fd6bfd93ce51e5fd30c449e78cf6d9bd951c4f54e0ebde73d93fe4782",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-supcon-2026-400",
+      "task": "banking77",
+      "objective": "supcon",
+      "seed": 2026,
+      "step": 400,
+      "tags": [
+        "selected"
+      ],
+      "weights_sha256": "5d83cb9cb9af9a6f2fb2d5aff2d9e56790523a8c2a3248c726033315d9172a62",
+      "probe_sha256": "e4ea2e4ba8927d8c6d3d3cc8795c3a882a3e645f1adc4ab90e52e183cc9a721b",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-supcon-2026-1600",
+      "task": "banking77",
+      "objective": "supcon",
+      "seed": 2026,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "6840239587c78c00aee09202cc7bc89e7cfa9b6c87ee826f5c8bbf833577b2a0",
+      "probe_sha256": "ee1138dd2c6a0e7f7f6d1a4a5e9b700f76af4a589ea1b43706303410b6ab57bc",
+      "native_sha256": null
+    },
+    {
+      "id": "banking77-ce-87-200",
+      "task": "banking77",
+      "objective": "ce",
+      "seed": 87,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "dab517e9a393c53a189f223f8db3e5205b205c0bf2c80eaf187fb258e7546dc2",
+      "probe_sha256": "9f7dfdab0b5be8df65f5cf75bf7dae44ce345d88c444dab7a019008910270ef9",
+      "native_sha256": "5b010b1517ac2bfb39de8009d4f609b5dbccd5e6058244b0928d13affabcb104"
+    },
+    {
+      "id": "banking77-ce-87-1600",
+      "task": "banking77",
+      "objective": "ce",
+      "seed": 87,
+      "step": 1600,
+      "tags": [
+        "selected",
+        "endpoint"
+      ],
+      "weights_sha256": "78b325cc9e48ee498a9c7e53df16e351ea1e3764797fc12fd650eb2e2a5f1a0b",
+      "probe_sha256": "ac2951c4d7d5073f78597250d8195c7b90c45e19dceba0dbc28a2734b2633d5e",
+      "native_sha256": "c4632a41425f16641f857a3db14314df2810ebe0c66fa51d03a8a7b417f63016"
+    },
+    {
+      "id": "banking77-ce-137-200",
+      "task": "banking77",
+      "objective": "ce",
+      "seed": 137,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "0b1d7c28f57ad1aa0c78ccfe38822c96e6d47f2702871082fe23af40b3e247f2",
+      "probe_sha256": "266f69b3e2256251e0b1835ac3c936d7b6f6164632a791f6b53d62ce5b2c25cd",
+      "native_sha256": "31cc390776202d2e65b82ffe13403922a438f6f6ba3550baa98e6891311826a2"
+    },
+    {
+      "id": "banking77-ce-137-1600",
+      "task": "banking77",
+      "objective": "ce",
+      "seed": 137,
+      "step": 1600,
+      "tags": [
+        "selected",
+        "endpoint"
+      ],
+      "weights_sha256": "c3a64ab16d88f09ae77adc91e2ac10396b833919cac6ac828bf062a54d9cbcc7",
+      "probe_sha256": "bec8da9dcb715f5655a91650862f04d00eff3b680c536b458a81a87adb0c481a",
+      "native_sha256": "df3adbedf49602848aa54022db833ab55f8009eb144272d68b9ac8bf4074c196"
+    },
+    {
+      "id": "banking77-ce-2026-200",
+      "task": "banking77",
+      "objective": "ce",
+      "seed": 2026,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "0afcb188ebb990a83b0f23c93b60925167712fd2c3e360311311347d8401afdd",
+      "probe_sha256": "69a52fec28de9d287011dbc0a4663776f478d2e864d4aaa9f3744bd43000fa3e",
+      "native_sha256": "568c87fd048c4e1453fe30ebb03e3b28ffa5a5db381559f15ef7498aa269d28d"
+    },
+    {
+      "id": "banking77-ce-2026-1600",
+      "task": "banking77",
+      "objective": "ce",
+      "seed": 2026,
+      "step": 1600,
+      "tags": [
+        "selected",
+        "endpoint"
+      ],
+      "weights_sha256": "df0a3348a7b5d05f5d0bb9a0d77d57fd4c29b7b8cdaa96d9213a94e15e9dac9f",
+      "probe_sha256": "48127f138fb3eb72aad7896f073879267eaac0179af11d1c792e8db85d3da0c4",
+      "native_sha256": "08b476a9b68c7ab21ab5117c619a2a3df347ab1a2ce32f1a152728c0097c1676"
+    },
+    {
+      "id": "banking77-hybrid-87-200",
+      "task": "banking77",
+      "objective": "hybrid",
+      "seed": 87,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "0ada62c81f6a7eb6a4e082cd58a2cba6c31167d7115b3682c9557b4b0832a775",
+      "probe_sha256": "63e33ad04ed9978059fcffe5bf6356bccedd94311a78e198699f6fea6a8adeeb",
+      "native_sha256": "5042298411ba77ba8971c0d092acfa4c3ada53e894490d38e1b50680bc5eafbf"
+    },
+    {
+      "id": "banking77-hybrid-87-800",
+      "task": "banking77",
+      "objective": "hybrid",
+      "seed": 87,
+      "step": 800,
+      "tags": [
+        "selected"
+      ],
+      "weights_sha256": "269d7e22f503b8e36b793e1e34449843def29c9dc7bda374949a71504ea95669",
+      "probe_sha256": "ccdbd12a0dfea4a2aaee075b9788c3206bceb7d03bd6a037e0ea16e06b328759",
+      "native_sha256": "1c6f076fe74dd66eed100073d8d087a578ca2728a2013cc217f3c64b0c6f78e2"
+    },
+    {
+      "id": "banking77-hybrid-87-1600",
+      "task": "banking77",
+      "objective": "hybrid",
+      "seed": 87,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "96af074be468c4d01d073192ac26aec792f043877a06ef693630a2258aa08dd8",
+      "probe_sha256": "142c546d91b7f6eb9e81568bdcf0fa1fe7e6d2902082c0d3d627de9e4cf92d2a",
+      "native_sha256": "afbc44cfa8a8b23d1a6bbf2177151146a33d188d61d0ca82ec766270bae899e6"
+    },
+    {
+      "id": "banking77-hybrid-137-200",
+      "task": "banking77",
+      "objective": "hybrid",
+      "seed": 137,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "a48a9597985f9080a2404da4b9e1b4018562398f5449faf7fcc46f024739415d",
+      "probe_sha256": "1a0398278d81c3b95352cbe32cb814f17d64704c70658649f701bfbe766f301b",
+      "native_sha256": "2708d3f11dc0cf19e6479cf99f3f725415f69916e45627305ecb93c8871c97bf"
+    },
+    {
+      "id": "banking77-hybrid-137-800",
+      "task": "banking77",
+      "objective": "hybrid",
+      "seed": 137,
+      "step": 800,
+      "tags": [
+        "selected"
+      ],
+      "weights_sha256": "ae8fbc1328d0676c6010a904fffb4cfa26871e660eaf00c8c5ac455f9b89f1ab",
+      "probe_sha256": "e7afdec63fc04681ad06b09e960fca2e316a4c070733993881727eeb2cbb486d",
+      "native_sha256": "016641574052f48ab7935a1ed762d3c6afdaca86b4951ca92b5a5a905ba16c66"
+    },
+    {
+      "id": "banking77-hybrid-137-1600",
+      "task": "banking77",
+      "objective": "hybrid",
+      "seed": 137,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "94b4681dfb70f1ab9cd00e292b88fda7ed979e0c5f0d902061b7a214f93159f7",
+      "probe_sha256": "718299a673b9cd3461156d5e5382f26589f9871c024a20419b3f36e693a3bc4f",
+      "native_sha256": "19408a8451fb83791cf695a1a58da3456621a55a8107a53b759216d1285892d2"
+    },
+    {
+      "id": "banking77-hybrid-2026-200",
+      "task": "banking77",
+      "objective": "hybrid",
+      "seed": 2026,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "e2cb31586616224c2da08a05b163c1db5c0e8a3f36805fa05aa3a7de0f6c7be7",
+      "probe_sha256": "bd1d3678fd6e560834ae7ce5ea9d0f54b46d4fb277825150ca3289279d7b3bfe",
+      "native_sha256": "cdc003383ea6940d7a8f95d2c56a6e6fba569a5a05f4ce3b42a35bdb7d8ae126"
+    },
+    {
+      "id": "banking77-hybrid-2026-800",
+      "task": "banking77",
+      "objective": "hybrid",
+      "seed": 2026,
+      "step": 800,
+      "tags": [
+        "selected"
+      ],
+      "weights_sha256": "e62df453dce30397bca813e3dba9a8bd72340c7b750b449219a2fda4b6102a81",
+      "probe_sha256": "e8ce6b909ef885f8aa5bee54c9eaff177a41b1ec79819d1aa8f5d7c531708636",
+      "native_sha256": "1b813e34a316bafdb933a3424927579b94bbd27508de7057b1173a082ec09190"
+    },
+    {
+      "id": "banking77-hybrid-2026-1600",
+      "task": "banking77",
+      "objective": "hybrid",
+      "seed": 2026,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "8402ae1c875758c4b35d2bee68720ea22cb7227f2867cdcfc21c248d9fd851b4",
+      "probe_sha256": "9a9212b0e6f39b52732271a454eb46d6daf7a15873dbfbc6c2970c92293315b0",
+      "native_sha256": "86d249f93428d1bb9883876d9f92e366747b4f9bca640d05b8123380220bec81"
+    },
+    {
+      "id": "clinc150-frozen",
+      "task": "clinc150",
+      "objective": "frozen",
+      "seed": null,
+      "step": 0,
+      "tags": [
+        "baseline"
+      ],
+      "weights_sha256": null,
+      "probe_sha256": "d0564b275103a5e57f7615633c1ffb8f2f53d363c6b21002333195043cf2d2da",
+      "native_sha256": null
+    },
+    {
+      "id": "clinc150-supcon-87-200",
+      "task": "clinc150",
+      "objective": "supcon",
+      "seed": 87,
+      "step": 200,
+      "tags": [
+        "selected",
+        "endpoint"
+      ],
+      "weights_sha256": "4afad05b73cdb87711cf67bbf51d3dc01efccb631eb56a339e26d397f77b8b37",
+      "probe_sha256": "7c22828ec3b3be747c9e531af3abbd1aa659f60f3cdf7c582470b4dbc98adbf4",
+      "native_sha256": null
+    },
+    {
+      "id": "clinc150-supcon-87-1600",
+      "task": "clinc150",
+      "objective": "supcon",
+      "seed": 87,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "6a36644daaef36b314a9b705e879aeba83b459f4fc9d5f46f2ca1947ece39120",
+      "probe_sha256": "414c9271cf2c3e489952880d8626f199cc515586b4d7815c980b840ddcbf8d89",
+      "native_sha256": null
+    },
+    {
+      "id": "clinc150-supcon-137-200",
+      "task": "clinc150",
+      "objective": "supcon",
+      "seed": 137,
+      "step": 200,
+      "tags": [
+        "selected",
+        "endpoint"
+      ],
+      "weights_sha256": "e4574a3b2b92f554780c1c33999ddea06f01f587a255ee381a644ad684dc7099",
+      "probe_sha256": "8f85ffcec507e43a84826c339970e3e666533b441c80488821f670b06c69502a",
+      "native_sha256": null
+    },
+    {
+      "id": "clinc150-supcon-137-1600",
+      "task": "clinc150",
+      "objective": "supcon",
+      "seed": 137,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "a3bce04d8e0381b28e9952e1e822c3eec94cecefd930b7cd70de68418ba7660f",
+      "probe_sha256": "fe54225ce6411cbc936d75ed7ac2af3b9ee16716080ecfe322eea18d1e73a7e5",
+      "native_sha256": null
+    },
+    {
+      "id": "clinc150-supcon-2026-200",
+      "task": "clinc150",
+      "objective": "supcon",
+      "seed": 2026,
+      "step": 200,
+      "tags": [
+        "selected",
+        "endpoint"
+      ],
+      "weights_sha256": "a26113bb214c43ba226a07eb84e8150ded049d96f7cb810c60a04f2152e1c7c3",
+      "probe_sha256": "0a237f43666b3169c9cd02f5dc0f8f90a86c3c20133c76ef28caa59b2f930758",
+      "native_sha256": null
+    },
+    {
+      "id": "clinc150-supcon-2026-1600",
+      "task": "clinc150",
+      "objective": "supcon",
+      "seed": 2026,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "c710b30841c141a1e0b88c916f5e9d6f357a9f87b6ea9a6363b79b8260814e20",
+      "probe_sha256": "9e63866c2abf9558fde9a19b50fc373c9656b8d593deadb208f3be4b97096a21",
+      "native_sha256": null
+    },
+    {
+      "id": "clinc150-ce-87-200",
+      "task": "clinc150",
+      "objective": "ce",
+      "seed": 87,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "18bcfb9e863d005d7480681768645af5f45669858afaf5a4964a0ef993883b39",
+      "probe_sha256": "93decb76f210421fc2a4e8a8e42e305c4da7b78545dbe645f64f3c7a2f9da667",
+      "native_sha256": "9f5c95ab85a94a2e11ca5e3dbd3246db8f42753df13bbca743a42682b2944bf2"
+    },
+    {
+      "id": "clinc150-ce-87-800",
+      "task": "clinc150",
+      "objective": "ce",
+      "seed": 87,
+      "step": 800,
+      "tags": [
+        "selected"
+      ],
+      "weights_sha256": "dd6a4a612c93af469d67e05658c619b5fed9f8bf13643b552c77a3266a5d6961",
+      "probe_sha256": "40a539399c9bf461792ef332eb2fdd8d4898af5c25010cc2ad287ceb808b43a8",
+      "native_sha256": "c9b90805643a20bfe54b8c08178046dc849cd6bce1d18babe6e9c72822c79548"
+    },
+    {
+      "id": "clinc150-ce-87-1600",
+      "task": "clinc150",
+      "objective": "ce",
+      "seed": 87,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "bc4fad4714a851d7977a28441922615647bfc41d0874f5a2425969349c6ec5de",
+      "probe_sha256": "aeb36b01483f9cd1af89e61eafca3f67603b1987008619295b0a10dd08caca6b",
+      "native_sha256": "da53a88743846b3ecbcd4a522d0b7481860d03a13f0259ed1c79038501bef3a4"
+    },
+    {
+      "id": "clinc150-ce-137-200",
+      "task": "clinc150",
+      "objective": "ce",
+      "seed": 137,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "89b498caa408cf411d279da50cbd139b74bcb123ec5484f24ce8592ca7c7ab60",
+      "probe_sha256": "c708c060d6dcb1984e47f159db08cd552f84ae495e3fd5672c13656249890f2d",
+      "native_sha256": "d48dcd3d4a6682bbbe9dd1a05426444beacccc0f714f6fd5529da46d9a08e144"
+    },
+    {
+      "id": "clinc150-ce-137-800",
+      "task": "clinc150",
+      "objective": "ce",
+      "seed": 137,
+      "step": 800,
+      "tags": [
+        "selected"
+      ],
+      "weights_sha256": "ff0baadce1cdf92dbcb9ed869ce4b982a1546bb7f23bbc3b8d22565c962e6bbb",
+      "probe_sha256": "dc278f846179b92982e8fb4ad36019c1fadbcf2a4bce02bb7188f3b910ba99b6",
+      "native_sha256": "f6d8c2bc127120f338079c7be311a25ab22fac9e6b4117fc8fac0f87e5f0999b"
+    },
+    {
+      "id": "clinc150-ce-137-1600",
+      "task": "clinc150",
+      "objective": "ce",
+      "seed": 137,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "8bab79c2c06f3a15e54cd9d7e04a989b07a48555e74e2628fad3d6b4c5f84606",
+      "probe_sha256": "ce2e0ab22b015d606d21f96db20f70bbef69160d90e5924ebb5c3f6e2734bb4d",
+      "native_sha256": "85e1f048540076f10b14ffcb315e7ee9ff0ab6df768780f4975e9e1b2c0dad76"
+    },
+    {
+      "id": "clinc150-ce-2026-200",
+      "task": "clinc150",
+      "objective": "ce",
+      "seed": 2026,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "e68aca38f785152efa719cbee06e8075fb16520a19584ada7d64e7c670c3700e",
+      "probe_sha256": "639a25b6affecb239a8aba874980871f369882b8b9de7a7d97dc45e6aab2877b",
+      "native_sha256": "c9e0a9b0279ad6221d1d1b05c1a550d21578d2734686c7298038e26391c9050c"
+    },
+    {
+      "id": "clinc150-ce-2026-800",
+      "task": "clinc150",
+      "objective": "ce",
+      "seed": 2026,
+      "step": 800,
+      "tags": [
+        "selected"
+      ],
+      "weights_sha256": "cad1b5a398f68dd6820c75ad1e0aa6d154764976d32584df370e19ddc8cfd250",
+      "probe_sha256": "15ec68ddc2e738983054145e5cd163884d53dce0d90f44b48a5a9d7bf960a2af",
+      "native_sha256": "a92848c4208a38d443cdd1c8dfe7e7f3da0311a27c517fc60cdb2a481332412b"
+    },
+    {
+      "id": "clinc150-ce-2026-1600",
+      "task": "clinc150",
+      "objective": "ce",
+      "seed": 2026,
+      "step": 1600,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "02667946ab40e6c2a638e7423e06eb14b42899a8c1fd8b9482a6b8267547a5eb",
+      "probe_sha256": "df6a157ef7be9266c621a890925566bf966e2aef213233987acbe0ddc9f1000c",
+      "native_sha256": "257a04f7fe3fce4ff8c251b6a805d1181076e89153733baaabb0f852bc63c3f1"
+    },
+    {
+      "id": "clinc150-hybrid-87-200",
+      "task": "clinc150",
+      "objective": "hybrid",
+      "seed": 87,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "d92005b7a3178a43064fb77d9ed154dbcd8621e5d75daff8905dd066cd25acea",
+      "probe_sha256": "4e3116fa330792ab16f5dd9e537a6d45443d8ea2d30d62c3d7a963b73a1f2e5a",
+      "native_sha256": "2ff9d0e0a793159c18c23ab6763f2336d87e72dd6e471ec4dde0ab81ab05c552"
+    },
+    {
+      "id": "clinc150-hybrid-87-1600",
+      "task": "clinc150",
+      "objective": "hybrid",
+      "seed": 87,
+      "step": 1600,
+      "tags": [
+        "selected",
+        "endpoint"
+      ],
+      "weights_sha256": "5925bfe8f25c2c7146cb79754da6ddda4cc3da3e14484825a6cdd04e5fda7dfe",
+      "probe_sha256": "9e01bdc5891b89c5c6045ea3a1a41c17a7e0897a4c2e7f08e656ecdb9d0f0656",
+      "native_sha256": "82c56f350e920737349797869f48aec5f48ebfb6cc24f1da1a2fa84d6ec45478"
+    },
+    {
+      "id": "clinc150-hybrid-137-200",
+      "task": "clinc150",
+      "objective": "hybrid",
+      "seed": 137,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "63e0c6d6b8937e8a800013a55fd1f7877e92e5c9e9154e501de0eb87e02865b4",
+      "probe_sha256": "c7d144244beabcdd90adae4dbfa72c460a06ea420d63058fa5ddf579509af6b5",
+      "native_sha256": "474119c9f4dcab6d86ec2203420bc6a4c6d2846c5f70ba5b50a9c13f0b98e068"
+    },
+    {
+      "id": "clinc150-hybrid-137-1600",
+      "task": "clinc150",
+      "objective": "hybrid",
+      "seed": 137,
+      "step": 1600,
+      "tags": [
+        "selected",
+        "endpoint"
+      ],
+      "weights_sha256": "4f47baf898a94266b916d27e22bcbf2f472c2c55f7c62e38cd4ce75fadff525d",
+      "probe_sha256": "02ff5e65170ddac9a5c727f07444e3d78350836d5b97e17bfa52ef003e3a6c93",
+      "native_sha256": "0357e4d2c38895099cb11c1b2045b022f0927ecc5e2ad087b973cacff4470fe3"
+    },
+    {
+      "id": "clinc150-hybrid-2026-200",
+      "task": "clinc150",
+      "objective": "hybrid",
+      "seed": 2026,
+      "step": 200,
+      "tags": [
+        "endpoint"
+      ],
+      "weights_sha256": "163c1bc5f43bfe541e3c703434695bc67f611e8fd6ebcac947e02ed6aea5953b",
+      "probe_sha256": "78e1fc4d393260d938508ec5eb9b0beddad101cc56bb98d3fdd12c484ed20e39",
+      "native_sha256": "c2b0d3f5a7bf5219a71fd5ed7cf874a8d81d5a7af2a9d957557b3720cae54cd6"
+    },
+    {
+      "id": "clinc150-hybrid-2026-1600",
+      "task": "clinc150",
+      "objective": "hybrid",
+      "seed": 2026,
+      "step": 1600,
+      "tags": [
+        "selected",
+        "endpoint"
+      ],
+      "weights_sha256": "df3350194cb04cdbffef66655abecca9e7185e28083ee543088e8f9af5721274",
+      "probe_sha256": "dcc994c256f9d6ac9be1fba9c405afe8605db2fc08e941658251c0f429fae583",
+      "native_sha256": "2fbe2fa99b478e7d816d8deb9567df4f320206fa727774f0bde90c83a859fa3d"
+    }
+  ]
+}
