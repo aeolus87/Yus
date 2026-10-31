@@ -1,0 +1,52 @@
+{
+  "tasks": [
+    "banking77",
+    "clinc150"
+  ],
+  "objectives": [
+    "supcon",
+    "ce",
+    "hybrid"
+  ],
+  "seeds": [
+    87,
+    137,
+    2026
+  ],
+  "screen_seed": 7,
+  "screen_rates": [
+    2e-05,
+    5e-05
+  ],
+  "screen_steps": 400,
+  "checkpoints": [
+    200,
+    400,
+    800,
+    1600
+  ],
+  "head_C_grid": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "head_lr": 0.001,
+  "hybrid_weight": 0.1,
+  "temperature": 0.1,
+  "encoder_decay": 0.01,
+  "clip": 1.0,
+  "batch_classes": 16,
+  "per_class": 2,
+  "head_initialization": "fit-only raw logistic C=1",
+  "optimizer": "AdamW, fused on MPS/CUDA; standard CPU; same setting in every arm",
+  "checkpoint_selection": "one common step across seeds by mean selection-probe accuracy; earlier wins ties",
+  "screen_selection": "per task/objective selection-probe accuracy; smaller LR wins ties",
+  "calibration_quantile": 0.05,
+  "bootstrap_samples": 2000,
+  "bootstrap_seed": 20261101,
+  "brief": "benchmarks/ADEQUACY_V1_BRIEF.md",
+  "data_root": "benchmarks/runs/adequacy-v1-data",
+  "brief_sha256": "4ebc9aec587759f10ab61c248f4762bf5fad1df55301cc8e549b07b1bd81873a",
+  "data_manifest_sha256": "3863a3c64d2282ca2d10a1ae530353d64228ee3630ce9c975f36c8b59059e5a3"
+}
