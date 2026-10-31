@@ -1,0 +1,51 @@
+{
+  "spec": {
+    "arms": [
+      "direct_supcon",
+      "projected_supcon",
+      "direct_hybrid",
+      "projected_hybrid"
+    ],
+    "seeds": [
+      87,
+      137,
+      2026
+    ],
+    "steps": 1600,
+    "encoder_lr": 2e-05,
+    "projector_lr": 2e-05,
+    "head_lr": 0.001,
+    "projector_decay": 0.01,
+    "projector": [
+      384,
+      384,
+      128
+    ],
+    "projector_seed_offset": 1700001,
+    "hybrid_weight": 0.1,
+    "batch_classes": 16,
+    "per_class": 2,
+    "clip": 1.0,
+    "device": "mps",
+    "calibration_quantile": 0.05,
+    "primary": [
+      "direct_hybrid",
+      "projected_hybrid"
+    ],
+    "min_useful_gain": 0.005,
+    "accuracy_ni": 0.005,
+    "ood_ni": 0.02,
+    "latency_ratio_max": 1.05,
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 20261101,
+    "cal_resamples": 1000,
+    "cal_seed": 20261107,
+    "intent_cluster_resamples": 2000,
+    "intent_seed": 20261108,
+    "stop": "12fixedruns then audit; no objective/checkpoint/LR/score search, no promotion or compression",
+    "scope": "Synthetic Bitext20known/7unknown; related template families may cross splits, public pretraining unknown"
+  },
+  "implementation_sha256": "fb68b242d55c08371da8e7ff4d272242314cc5a39a836197ea9538f02c45a070",
+  "manifest_sha256": "80ea78fa89e334222a8084d218d01f4378b037758297d9ff73e9127a622db72b",
+  "brief_sha256": "3b365cdf44d915b2c486cacab0bbaf5b3ce8f5946011a715b770490d8becd757"
+}
