@@ -1,0 +1,41 @@
+{
+  "seeds": [
+    87,
+    137,
+    2026
+  ],
+  "steps": 200,
+  "batch_size": 32,
+  "classes_per_batch": 16,
+  "examples_per_class": 2,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "clip_norm": 1.0,
+  "student_layers": [
+    0,
+    2,
+    4
+  ],
+  "embedding_rank": 64,
+  "arms": [
+    "gold",
+    "distilled",
+    "factor64_distilled"
+  ],
+  "objective": "gold CE; distilled adds KL(teacher||student) times T^2, equal weight",
+  "distillation_temperature": 2.0,
+  "head_C_grid": [
+    0.1,
+    1,
+    10,
+    100
+  ],
+  "gate_lower_quantiles": [
+    0.01,
+    0.05
+  ],
+  "teacher": "saved contrastive-v1b reader and its selected head; fit-row logits only",
+  "checkpoint_selection": "final fixed step; no early stopping or test-based selection",
+  "evaluation": "existing inspected challenge and official cohort, diagnostic only",
+  "timing": "same process, sequential models, one BLAS thread, batch-one, 3 repeats of 77 clean requests"
+}
