@@ -1,0 +1,17 @@
+# Support geometry v1: bounded retrospective diagnostic
+
+Exactly one candidate versus one original baseline, on projected-hybrid seeds 87/137/2026 from projector v1. All Bitext final cohorts are already inspected; no confirmatory claim, default change or promotion. No new encoder, probe or projector training.
+
+Candidate: normalize raw 384-dimensional h in float64, stop on nonfinite values or norm <=1e-12. Means use fitting gold labels in existing probe class order. Fit sklearn LedoitWolf(assume_centered=True, store_precision=True, block_size=1000) on pooled within-class fitting residuals. Score minus quadratic distance to the unchanged raw-h classifier's predicted class mean. No gold-label choice at inference. Stop if covariance is not positive definite, condition exceeds1e12 or inverse identity error exceeds1e-6. No fallback or setting search.
+
+Baseline: preserve original float32 nearest-fit cosine scores and original thresholds/decisions exactly; independently replay cosine to1e-5. Independently reconstruct original logits to1e-4 and require identical choices. Bind all cached arrays, fitting/calibration/final rows, probes and original completion seals before fitting. Export geometry/calibration thresholds in a fit seal before candidate final scoring.
+
+Both cutoffs use the separate ID calibration score lower5% quantile (NumPy method lower), accepting >=cutoff. Geometry never uses calibration/final labels or features. No classwise thresholds, relative background correction, mixture count, residual fusion or candidate tuning.
+
+Primary descriptive outcomes: correct-and-accepted ID fraction, accepted wrong ID fraction, ID coverage and unknown false acceptance. Report all three seed differences and class-stratified canonical-group paired bootstrap2000 (seed20261101), conditional on fixed models/cutoffs. Per-unknown-intent results and intent-cluster bootstrap2000 seed20261113. Calibration canonical-group paired resampling1000 seed20261112: refit thresholds only, geometry and final scores fixed; sensitivity percentiles, not new confidence intervals. Preserve preexisting304-ID-near-match exclusion as secondary sensitivity only.
+
+Diagnostic looks promising only if useful fraction improves in every seed and unknown acceptance does not increase in any seed. This is an exploratory screening rule, not statistical confirmation. Close this candidate regardless of outcome; do not add a third detector to rescue a failure.
+
+One hour total CPU target, with process hard limits and recorded summed stage CPU. Three paired geometry-only timing sessions per seed,64 deterministic calibration requests,10 warmups, one CPU thread, randomized method order seed20261114. Include normalization, classifier argmax and score; exclude encoder/tokenizer, loading, thresholding and serialization. Shared-host microbenchmark cannot establish full-handler serving improvement. No model inference runs. Saved float64 geometry includes covariance for audit; separately count inference-required means+precision and raw fitting reference memory.
+
+Run software/numeric tests before freezing; independently audit fitting and calibration before final scoring, then independently recompute source-bound predictions, quadratic scores, metrics, effects and timing arithmetic. Researcher interprets separately. Roles share the host/filesystem; no independent retraining. Final report must retain failures and limit conclusions to this synthetic inspected task.

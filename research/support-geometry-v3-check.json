@@ -1,0 +1,34 @@
+{
+  "scope": "Algebra and storage arithmetic, not evidence of detector accuracy",
+  "probe": "benchmarks/runs/projector-v1/direct_hybrid-87/probe.json",
+  "shape": [
+    20,
+    384
+  ],
+  "svd_tolerance": 1.7140034365682218e-13,
+  "centered_classifier_rank": 19,
+  "relative_logit_nullspace_dimensions": 365,
+  "null_direction_relative_logit_max_error": 4.675513475096269e-16,
+  "predicted_row_orthogonality_counterexample_logit_change": [
+    0.0,
+    1.0
+  ],
+  "orthogonal_coordinates_can_have_correlation": 0.9999999999999999,
+  "sum_vs_or_of_rejection_flags_counterexample": {
+    "higher_means": "supported",
+    "components": [
+      -10,
+      12
+    ],
+    "sum": 2,
+    "component_reject_below": 0,
+    "or_of_rejections": true,
+    "sum_reject_below": 0,
+    "sum_rejects": false
+  },
+  "float32_geometry_bytes_20_classes_384_dims": {
+    "one_shared_dense_precision_plus_class_means": 620544,
+    "two_shared_dense_precisions_plus_class_and_global_means": 1211904,
+    "fit_reference_bank_11861_rows": 18218496
+  }
+}
