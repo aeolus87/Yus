@@ -1,0 +1,1702 @@
+{
+  "schema_version": 1,
+  "name": "Yus provisional reliability challenge v1",
+  "label_provenance": "AI-authored and reviewed against taxonomy examples; NOT independently human-reviewed. Provisional diagnostic labels.",
+  "model_sha256": "38f69b9006b030efe8bd05f98ddddb50328595252ea9bda216e4f0e3982f3996",
+  "classes": [
+    "Refund_not_showing_up",
+    "activate_my_card",
+    "age_limit",
+    "apple_pay_or_google_pay",
+    "atm_support",
+    "automatic_top_up",
+    "balance_not_updated_after_bank_transfer",
+    "balance_not_updated_after_cheque_or_cash_deposit",
+    "beneficiary_not_allowed",
+    "cancel_transfer",
+    "card_about_to_expire",
+    "card_acceptance",
+    "card_arrival",
+    "card_delivery_estimate",
+    "card_linking",
+    "card_not_working",
+    "card_payment_fee_charged",
+    "card_payment_not_recognised",
+    "card_payment_wrong_exchange_rate",
+    "card_swallowed",
+    "cash_withdrawal_charge",
+    "cash_withdrawal_not_recognised",
+    "change_pin",
+    "compromised_card",
+    "contactless_not_working",
+    "country_support",
+    "declined_card_payment",
+    "declined_cash_withdrawal",
+    "declined_transfer",
+    "direct_debit_payment_not_recognised",
+    "disposable_card_limits",
+    "edit_personal_details",
+    "exchange_charge",
+    "exchange_rate",
+    "exchange_via_app",
+    "extra_charge_on_statement",
+    "failed_transfer",
+    "fiat_currency_support",
+    "get_disposable_virtual_card",
+    "get_physical_card",
+    "getting_spare_card",
+    "getting_virtual_card",
+    "lost_or_stolen_card",
+    "lost_or_stolen_phone",
+    "order_physical_card",
+    "passcode_forgotten",
+    "pending_card_payment",
+    "pending_cash_withdrawal",
+    "pending_top_up",
+    "pending_transfer",
+    "pin_blocked",
+    "receiving_money",
+    "request_refund",
+    "reverted_card_payment?",
+    "supported_cards_and_currencies",
+    "terminate_account",
+    "top_up_by_bank_transfer_charge",
+    "top_up_by_card_charge",
+    "top_up_by_cash_or_cheque",
+    "top_up_failed",
+    "top_up_limits",
+    "top_up_reverted",
+    "topping_up_by_card",
+    "transaction_charged_twice",
+    "transfer_fee_charged",
+    "transfer_into_account",
+    "transfer_not_received_by_recipient",
+    "transfer_timing",
+    "unable_to_verify_identity",
+    "verify_my_identity",
+    "verify_source_of_funds",
+    "verify_top_up",
+    "virtual_card_not_working",
+    "visa_or_mastercard",
+    "why_verify_identity",
+    "wrong_amount_of_cash_received",
+    "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "cases": [
+    {
+      "id": "core-00",
+      "slice": "clean",
+      "group": "core-00",
+      "text": "The shop confirmed my refund twelve days ago, but the returned money still isn't in my balance.",
+      "gold": "Refund_not_showing_up"
+    },
+    {
+      "id": "core-00-typo",
+      "slice": "typo",
+      "group": "core-00",
+      "text": "the shop cofirmed my refund twelve days ago, but the returned money still isn't in my balance.",
+      "gold": "Refund_not_showing_up"
+    },
+    {
+      "id": "core-01",
+      "slice": "clean",
+      "group": "core-01",
+      "text": "The new plastic has arrived. What steps enable it for its first purchase?",
+      "gold": "activate_my_card"
+    },
+    {
+      "id": "core-01-typo",
+      "slice": "typo",
+      "group": "core-01",
+      "text": "the new plstic has arrived. what steps enable it for its first purchase?",
+      "gold": "activate_my_card"
+    },
+    {
+      "id": "core-02",
+      "slice": "clean",
+      "group": "core-02",
+      "text": "My daughter is fifteen. Is she old enough to open this account herself?",
+      "gold": "age_limit"
+    },
+    {
+      "id": "core-02-typo",
+      "slice": "typo",
+      "group": "core-02",
+      "text": "my daghter is fifteen. is she old enough to open this account herself?",
+      "gold": "age_limit"
+    },
+    {
+      "id": "core-03",
+      "slice": "clean",
+      "group": "core-03",
+      "text": "Can I add this card to the wallet on my Android phone for Google Pay?",
+      "gold": "apple_pay_or_google_pay"
+    },
+    {
+      "id": "core-03-typo",
+      "slice": "typo",
+      "group": "core-03",
+      "text": "can i add this card to the walet on my android phone for google pay?",
+      "gold": "apple_pay_or_google_pay"
+    },
+    {
+      "id": "core-04",
+      "slice": "clean",
+      "group": "core-04",
+      "text": "Which cash-machine networks can I use with this card?",
+      "gold": "atm_support"
+    },
+    {
+      "id": "core-04-typo",
+      "slice": "typo",
+      "group": "core-04",
+      "text": "which cash-mahine networks can i use with this card?",
+      "gold": "atm_support"
+    },
+    {
+      "id": "core-05",
+      "slice": "clean",
+      "group": "core-05",
+      "text": "Can the app automatically add funds whenever my balance drops below twenty pounds?",
+      "gold": "automatic_top_up"
+    },
+    {
+      "id": "core-05-typo",
+      "slice": "typo",
+      "group": "core-05",
+      "text": "can the app auomatically add funds whenever my balance drops below twenty pounds?",
+      "gold": "automatic_top_up"
+    },
+    {
+      "id": "core-06",
+      "slice": "clean",
+      "group": "core-06",
+      "text": "An incoming bank transfer is marked complete, yet my available balance has not increased.",
+      "gold": "balance_not_updated_after_bank_transfer"
+    },
+    {
+      "id": "core-06-typo",
+      "slice": "typo",
+      "group": "core-06",
+      "text": "an inoming bank transfer is marked complete, yet my available balance has not increased.",
+      "gold": "balance_not_updated_after_bank_transfer"
+    },
+    {
+      "id": "core-07",
+      "slice": "clean",
+      "group": "core-07",
+      "text": "I deposited a cheque and it cleared, but those funds are absent from the account balance.",
+      "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+    },
+    {
+      "id": "core-07-typo",
+      "slice": "typo",
+      "group": "core-07",
+      "text": "i deosited a cheque and it cleared, but those funds are absent from the account balance.",
+      "gold": "balance_not_updated_after_cheque_or_cash_deposit"
+    },
+    {
+      "id": "core-08",
+      "slice": "clean",
+      "group": "core-08",
+      "text": "The app says this beneficiary is not permitted when I try to add the recipient.",
+      "gold": "beneficiary_not_allowed"
+    },
+    {
+      "id": "core-08-typo",
+      "slice": "typo",
+      "group": "core-08",
+      "text": "the app says this beeficiary is not permitted when i try to add the recipient.",
+      "gold": "beneficiary_not_allowed"
+    },
+    {
+      "id": "core-09",
+      "slice": "clean",
+      "group": "core-09",
+      "text": "I submitted a bank transfer by mistake and want to stop it before it completes.",
+      "gold": "cancel_transfer"
+    },
+    {
+      "id": "core-09-typo",
+      "slice": "typo",
+      "group": "core-09",
+      "text": "i sumitted a bank transfer by mistake and want to stop it before it completes.",
+      "gold": "cancel_transfer"
+    },
+    {
+      "id": "core-10",
+      "slice": "clean",
+      "group": "core-10",
+      "text": "My card's expiry month is next month. How do I arrange its replacement?",
+      "gold": "card_about_to_expire"
+    },
+    {
+      "id": "core-10-typo",
+      "slice": "typo",
+      "group": "core-10",
+      "text": "my card's exiry month is next month. how do i arrange its replacement?",
+      "gold": "card_about_to_expire"
+    },
+    {
+      "id": "core-11",
+      "slice": "clean",
+      "group": "core-11",
+      "text": "Will merchants in Japan accept this card for purchases?",
+      "gold": "card_acceptance"
+    },
+    {
+      "id": "core-11-typo",
+      "slice": "typo",
+      "group": "core-11",
+      "text": "will mechants in japan accept this card for purchases?",
+      "gold": "card_acceptance"
+    },
+    {
+      "id": "core-12",
+      "slice": "clean",
+      "group": "core-12",
+      "text": "The promised delivery date passed last week, and my ordered card has never reached me.",
+      "gold": "card_arrival"
+    },
+    {
+      "id": "core-12-typo",
+      "slice": "typo",
+      "group": "core-12",
+      "text": "the prmised delivery date passed last week, and my ordered card has never reached me.",
+      "gold": "card_arrival"
+    },
+    {
+      "id": "core-13",
+      "slice": "clean",
+      "group": "core-13",
+      "text": "Before ordering, can I choose express shipping so the card reaches me by Thursday?",
+      "gold": "card_delivery_estimate"
+    },
+    {
+      "id": "core-13-typo",
+      "slice": "typo",
+      "group": "core-13",
+      "text": "beore ordering, can i choose express shipping so the card reaches me by thursday?",
+      "gold": "card_delivery_estimate"
+    },
+    {
+      "id": "core-14",
+      "slice": "clean",
+      "group": "core-14",
+      "text": "How do I connect the card I already own to my existing app account?",
+      "gold": "card_linking"
+    },
+    {
+      "id": "core-14-typo",
+      "slice": "typo",
+      "group": "core-14",
+      "text": "how do i conect the card i already own to my existing app account?",
+      "gold": "card_linking"
+    },
+    {
+      "id": "core-15",
+      "slice": "clean",
+      "group": "core-15",
+      "text": "My physical card won't work for any purchase, although I have funds and it is active.",
+      "gold": "card_not_working"
+    },
+    {
+      "id": "core-15-typo",
+      "slice": "typo",
+      "group": "core-15",
+      "text": "my phsical card won't work for any purchase, although i have funds and it is active.",
+      "gold": "card_not_working"
+    },
+    {
+      "id": "core-16",
+      "slice": "clean",
+      "group": "core-16",
+      "text": "My completed shop purchase includes a separate card-payment fee. Why was that fee applied?",
+      "gold": "card_payment_fee_charged"
+    },
+    {
+      "id": "core-16-typo",
+      "slice": "typo",
+      "group": "core-16",
+      "text": "my copleted shop purchase includes a separate card-payment fee. why was that fee applied?",
+      "gold": "card_payment_fee_charged"
+    },
+    {
+      "id": "core-17",
+      "slice": "clean",
+      "group": "core-17",
+      "text": "A purchase at a restaurant I have never visited appears on my card activity.",
+      "gold": "card_payment_not_recognised"
+    },
+    {
+      "id": "core-17-typo",
+      "slice": "typo",
+      "group": "core-17",
+      "text": "a puchase at a restaurant i have never visited appears on my card activity.",
+      "gold": "card_payment_not_recognised"
+    },
+    {
+      "id": "core-18",
+      "slice": "clean",
+      "group": "core-18",
+      "text": "A card purchase in euros was converted to pounds using a rate different from the quoted card rate.",
+      "gold": "card_payment_wrong_exchange_rate"
+    },
+    {
+      "id": "core-18-typo",
+      "slice": "typo",
+      "group": "core-18",
+      "text": "a card puchase in euros was converted to pounds using a rate different from the quoted card rate.",
+      "gold": "card_payment_wrong_exchange_rate"
+    },
+    {
+      "id": "core-19",
+      "slice": "clean",
+      "group": "core-19",
+      "text": "The cash machine kept my plastic card and will not return it.",
+      "gold": "card_swallowed"
+    },
+    {
+      "id": "core-19-typo",
+      "slice": "typo",
+      "group": "core-19",
+      "text": "the cash mahine kept my plastic card and will not return it.",
+      "gold": "card_swallowed"
+    },
+    {
+      "id": "core-20",
+      "slice": "clean",
+      "group": "core-20",
+      "text": "I withdrew cash and found a separate withdrawal fee. What caused that charge?",
+      "gold": "cash_withdrawal_charge"
+    },
+    {
+      "id": "core-20-typo",
+      "slice": "typo",
+      "group": "core-20",
+      "text": "i wihdrew cash and found a separate withdrawal fee. what caused that charge?",
+      "gold": "cash_withdrawal_charge"
+    },
+    {
+      "id": "core-21",
+      "slice": "clean",
+      "group": "core-21",
+      "text": "There is an ATM withdrawal on my account, but I did not take any cash out.",
+      "gold": "cash_withdrawal_not_recognised"
+    },
+    {
+      "id": "core-21-typo",
+      "slice": "typo",
+      "group": "core-21",
+      "text": "there is an atm wihdrawal on my account, but i did not take any cash out.",
+      "gold": "cash_withdrawal_not_recognised"
+    },
+    {
+      "id": "core-22",
+      "slice": "clean",
+      "group": "core-22",
+      "text": "I remember the current card PIN and want to replace it with a different number.",
+      "gold": "change_pin"
+    },
+    {
+      "id": "core-22-typo",
+      "slice": "typo",
+      "group": "core-22",
+      "text": "i reember the current card pin and want to replace it with a different number.",
+      "gold": "change_pin"
+    },
+    {
+      "id": "core-23",
+      "slice": "clean",
+      "group": "core-23",
+      "text": "Someone photographed both sides of my card, so its number and security code may be exposed.",
+      "gold": "compromised_card"
+    },
+    {
+      "id": "core-23-typo",
+      "slice": "typo",
+      "group": "core-23",
+      "text": "soeone photographed both sides of my card, so its number and security code may be exposed.",
+      "gold": "compromised_card"
+    },
+    {
+      "id": "core-24",
+      "slice": "clean",
+      "group": "core-24",
+      "text": "Chip-and-PIN purchases succeed, but tapping this same card at a terminal never works.",
+      "gold": "contactless_not_working"
+    },
+    {
+      "id": "core-24-typo",
+      "slice": "typo",
+      "group": "core-24",
+      "text": "chip-and-pin puchases succeed, but tapping this same card at a terminal never works.",
+      "gold": "contactless_not_working"
+    },
+    {
+      "id": "core-25",
+      "slice": "clean",
+      "group": "core-25",
+      "text": "I live in Argentina. Can residents of my country register for your service?",
+      "gold": "country_support"
+    },
+    {
+      "id": "core-25-typo",
+      "slice": "typo",
+      "group": "core-25",
+      "text": "i live in arentina. can residents of my country register for your service?",
+      "gold": "country_support"
+    },
+    {
+      "id": "core-26",
+      "slice": "clean",
+      "group": "core-26",
+      "text": "The shop terminal explicitly rejected my card payment even though my balance is sufficient.",
+      "gold": "declined_card_payment"
+    },
+    {
+      "id": "core-26-typo",
+      "slice": "typo",
+      "group": "core-26",
+      "text": "the shop teminal explicitly rejected my card payment even though my balance is sufficient.",
+      "gold": "declined_card_payment"
+    },
+    {
+      "id": "core-27",
+      "slice": "clean",
+      "group": "core-27",
+      "text": "The ATM refused my withdrawal request without dispensing any money.",
+      "gold": "declined_cash_withdrawal"
+    },
+    {
+      "id": "core-27-typo",
+      "slice": "typo",
+      "group": "core-27",
+      "text": "the atm reused my withdrawal request without dispensing any money.",
+      "gold": "declined_cash_withdrawal"
+    },
+    {
+      "id": "core-28",
+      "slice": "clean",
+      "group": "core-28",
+      "text": "My outgoing transfer is labelled declined by the bank, not pending or completed.",
+      "gold": "declined_transfer"
+    },
+    {
+      "id": "core-28-typo",
+      "slice": "typo",
+      "group": "core-28",
+      "text": "my ougoing transfer is labelled declined by the bank, not pending or completed.",
+      "gold": "declined_transfer"
+    },
+    {
+      "id": "core-29",
+      "slice": "clean",
+      "group": "core-29",
+      "text": "An unfamiliar company has collected a direct debit from my account without my authorization.",
+      "gold": "direct_debit_payment_not_recognised"
+    },
+    {
+      "id": "core-29-typo",
+      "slice": "typo",
+      "group": "core-29",
+      "text": "an unamiliar company has collected a direct debit from my account without my authorization.",
+      "gold": "direct_debit_payment_not_recognised"
+    },
+    {
+      "id": "core-30",
+      "slice": "clean",
+      "group": "core-30",
+      "text": "How many payments can one disposable virtual-card number be used for before it changes?",
+      "gold": "disposable_card_limits"
+    },
+    {
+      "id": "core-30-typo",
+      "slice": "typo",
+      "group": "core-30",
+      "text": "how many paments can one disposable virtual-card number be used for before it changes?",
+      "gold": "disposable_card_limits"
+    },
+    {
+      "id": "core-31",
+      "slice": "clean",
+      "group": "core-31",
+      "text": "I moved home and need to update the postal address in my profile.",
+      "gold": "edit_personal_details"
+    },
+    {
+      "id": "core-31-typo",
+      "slice": "typo",
+      "group": "core-31",
+      "text": "i moved home and need to upate the postal address in my profile.",
+      "gold": "edit_personal_details"
+    },
+    {
+      "id": "core-32",
+      "slice": "clean",
+      "group": "core-32",
+      "text": "Does exchanging pounds for dollars inside the app carry a conversion fee?",
+      "gold": "exchange_charge"
+    },
+    {
+      "id": "core-32-typo",
+      "slice": "typo",
+      "group": "core-32",
+      "text": "does exhanging pounds for dollars inside the app carry a conversion fee?",
+      "gold": "exchange_charge"
+    },
+    {
+      "id": "core-33",
+      "slice": "clean",
+      "group": "core-33",
+      "text": "What rate do you currently use when converting pounds into euros?",
+      "gold": "exchange_rate"
+    },
+    {
+      "id": "core-33-typo",
+      "slice": "typo",
+      "group": "core-33",
+      "text": "what rate do you curently use when converting pounds into euros?",
+      "gold": "exchange_rate"
+    },
+    {
+      "id": "core-34",
+      "slice": "clean",
+      "group": "core-34",
+      "text": "Where in the application do I exchange my dollar balance for euros?",
+      "gold": "exchange_via_app"
+    },
+    {
+      "id": "core-34-typo",
+      "slice": "typo",
+      "group": "core-34",
+      "text": "where in the aplication do i exchange my dollar balance for euros?",
+      "gold": "exchange_via_app"
+    },
+    {
+      "id": "core-35",
+      "slice": "clean",
+      "group": "core-35",
+      "text": "An unexplained additional one-pound verification charge appeared after I linked the card.",
+      "gold": "extra_charge_on_statement"
+    },
+    {
+      "id": "core-35-typo",
+      "slice": "typo",
+      "group": "core-35",
+      "text": "an unxplained additional one-pound verification charge appeared after i linked the card.",
+      "gold": "extra_charge_on_statement"
+    },
+    {
+      "id": "core-36",
+      "slice": "clean",
+      "group": "core-36",
+      "text": "My bank transfer has the status failed. How can I find out what went wrong?",
+      "gold": "failed_transfer"
+    },
+    {
+      "id": "core-36-typo",
+      "slice": "typo",
+      "group": "core-36",
+      "text": "my bank trnsfer has the status failed. how can i find out what went wrong?",
+      "gold": "failed_transfer"
+    },
+    {
+      "id": "core-37",
+      "slice": "clean",
+      "group": "core-37",
+      "text": "Can I keep balances in both Canadian dollars and Swiss francs in this account?",
+      "gold": "fiat_currency_support"
+    },
+    {
+      "id": "core-37-typo",
+      "slice": "typo",
+      "group": "core-37",
+      "text": "can i keep baances in both canadian dollars and swiss francs in this account?",
+      "gold": "fiat_currency_support"
+    },
+    {
+      "id": "core-38",
+      "slice": "clean",
+      "group": "core-38",
+      "text": "Where can I create a new single-use virtual card for an online purchase?",
+      "gold": "get_disposable_virtual_card"
+    },
+    {
+      "id": "core-38-typo",
+      "slice": "typo",
+      "group": "core-38",
+      "text": "where can i crate a new single-use virtual card for an online purchase?",
+      "gold": "get_disposable_virtual_card"
+    },
+    {
+      "id": "core-39",
+      "slice": "clean",
+      "group": "core-39",
+      "text": "The plastic has arrived but I have no PIN. Is a PIN letter sent separately?",
+      "gold": "get_physical_card"
+    },
+    {
+      "id": "core-39-typo",
+      "slice": "typo",
+      "group": "core-39",
+      "text": "the plstic has arrived but i have no pin. is a pin letter sent separately?",
+      "gold": "get_physical_card"
+    },
+    {
+      "id": "core-40",
+      "slice": "clean",
+      "group": "core-40",
+      "text": "Can I obtain a second spare physical card while keeping my current one active?",
+      "gold": "getting_spare_card"
+    },
+    {
+      "id": "core-40-typo",
+      "slice": "typo",
+      "group": "core-40",
+      "text": "can i obain a second spare physical card while keeping my current one active?",
+      "gold": "getting_spare_card"
+    },
+    {
+      "id": "core-41",
+      "slice": "clean",
+      "group": "core-41",
+      "text": "I would like a reusable virtual card. How do I create one in the app?",
+      "gold": "getting_virtual_card"
+    },
+    {
+      "id": "core-41-typo",
+      "slice": "typo",
+      "group": "core-41",
+      "text": "i would like a resable virtual card. how do i create one in the app?",
+      "gold": "getting_virtual_card"
+    },
+    {
+      "id": "core-42",
+      "slice": "clean",
+      "group": "core-42",
+      "text": "My wallet was stolen with the bank card inside. What should I do about the missing card?",
+      "gold": "lost_or_stolen_card"
+    },
+    {
+      "id": "core-42-typo",
+      "slice": "typo",
+      "group": "core-42",
+      "text": "my walet was stolen with the bank card inside. what should i do about the missing card?",
+      "gold": "lost_or_stolen_card"
+    },
+    {
+      "id": "core-43",
+      "slice": "clean",
+      "group": "core-43",
+      "text": "My phone with the banking application was stolen, but I still have my physical card.",
+      "gold": "lost_or_stolen_phone"
+    },
+    {
+      "id": "core-43-typo",
+      "slice": "typo",
+      "group": "core-43",
+      "text": "my phone with the baking application was stolen, but i still have my physical card.",
+      "gold": "lost_or_stolen_phone"
+    },
+    {
+      "id": "core-44",
+      "slice": "clean",
+      "group": "core-44",
+      "text": "What is the price for ordering a physical card and having it posted to me?",
+      "gold": "order_physical_card"
+    },
+    {
+      "id": "core-44-typo",
+      "slice": "typo",
+      "group": "core-44",
+      "text": "what is the price for orering a physical card and having it posted to me?",
+      "gold": "order_physical_card"
+    },
+    {
+      "id": "core-45",
+      "slice": "clean",
+      "group": "core-45",
+      "text": "I cannot remember the passcode that opens the banking app.",
+      "gold": "passcode_forgotten"
+    },
+    {
+      "id": "core-45-typo",
+      "slice": "typo",
+      "group": "core-45",
+      "text": "i cannot reember the passcode that opens the banking app.",
+      "gold": "passcode_forgotten"
+    },
+    {
+      "id": "core-46",
+      "slice": "clean",
+      "group": "core-46",
+      "text": "A purchase is still marked pending several days after I paid the merchant.",
+      "gold": "pending_card_payment"
+    },
+    {
+      "id": "core-46-typo",
+      "slice": "typo",
+      "group": "core-46",
+      "text": "a puchase is still marked pending several days after i paid the merchant.",
+      "gold": "pending_card_payment"
+    },
+    {
+      "id": "core-47",
+      "slice": "clean",
+      "group": "core-47",
+      "text": "The ATM gave me my cash, but that withdrawal remains pending in the activity list.",
+      "gold": "pending_cash_withdrawal"
+    },
+    {
+      "id": "core-47-typo",
+      "slice": "typo",
+      "group": "core-47",
+      "text": "the atm gave me my cash, but that wihdrawal remains pending in the activity list.",
+      "gold": "pending_cash_withdrawal"
+    },
+    {
+      "id": "core-48",
+      "slice": "clean",
+      "group": "core-48",
+      "text": "The money I added by debit card is stuck with a pending top-up status.",
+      "gold": "pending_top_up"
+    },
+    {
+      "id": "core-48-typo",
+      "slice": "typo",
+      "group": "core-48",
+      "text": "the money i added by debit card is stuck with a peding top-up status.",
+      "gold": "pending_top_up"
+    },
+    {
+      "id": "core-49",
+      "slice": "clean",
+      "group": "core-49",
+      "text": "My outgoing bank transfer is still processing and is listed as pending.",
+      "gold": "pending_transfer"
+    },
+    {
+      "id": "core-49-typo",
+      "slice": "typo",
+      "group": "core-49",
+      "text": "my ougoing bank transfer is still processing and is listed as pending.",
+      "gold": "pending_transfer"
+    },
+    {
+      "id": "core-50",
+      "slice": "clean",
+      "group": "core-50",
+      "text": "After three incorrect card PIN attempts, the terminal says the PIN is blocked.",
+      "gold": "pin_blocked"
+    },
+    {
+      "id": "core-50-typo",
+      "slice": "typo",
+      "group": "core-50",
+      "text": "after three inorrect card pin attempts, the terminal says the pin is blocked.",
+      "gold": "pin_blocked"
+    },
+    {
+      "id": "core-51",
+      "slice": "clean",
+      "group": "core-51",
+      "text": "Can my employer send my monthly salary directly into this account?",
+      "gold": "receiving_money"
+    },
+    {
+      "id": "core-51-typo",
+      "slice": "typo",
+      "group": "core-51",
+      "text": "can my emloyer send my monthly salary directly into this account?",
+      "gold": "receiving_money"
+    },
+    {
+      "id": "core-52",
+      "slice": "clean",
+      "group": "core-52",
+      "text": "I paid for defective goods and want to ask the merchant for my money back.",
+      "gold": "request_refund"
+    },
+    {
+      "id": "core-52-typo",
+      "slice": "typo",
+      "group": "core-52",
+      "text": "i paid for deective goods and want to ask the merchant for my money back.",
+      "gold": "request_refund"
+    },
+    {
+      "id": "core-53",
+      "slice": "clean",
+      "group": "core-53",
+      "text": "A shop purchase first appeared successful, then the card payment reversed and the money returned to me.",
+      "gold": "reverted_card_payment?"
+    },
+    {
+      "id": "core-53-typo",
+      "slice": "typo",
+      "group": "core-53",
+      "text": "a shop puchase first appeared successful, then the card payment reversed and the money returned to me.",
+      "gold": "reverted_card_payment?"
+    },
+    {
+      "id": "core-54",
+      "slice": "clean",
+      "group": "core-54",
+      "text": "Can I use an American Express card denominated in dollars to top up this account?",
+      "gold": "supported_cards_and_currencies"
+    },
+    {
+      "id": "core-54-typo",
+      "slice": "typo",
+      "group": "core-54",
+      "text": "can i use an amrican express card denominated in dollars to top up this account?",
+      "gold": "supported_cards_and_currencies"
+    },
+    {
+      "id": "core-55",
+      "slice": "clean",
+      "group": "core-55",
+      "text": "Please explain how I permanently close this account and end the service.",
+      "gold": "terminate_account"
+    },
+    {
+      "id": "core-55-typo",
+      "slice": "typo",
+      "group": "core-55",
+      "text": "plase explain how i permanently close this account and end the service.",
+      "gold": "terminate_account"
+    },
+    {
+      "id": "core-56",
+      "slice": "clean",
+      "group": "core-56",
+      "text": "Will you charge a fee when I add money using a transfer from another bank?",
+      "gold": "top_up_by_bank_transfer_charge"
+    },
+    {
+      "id": "core-56-typo",
+      "slice": "typo",
+      "group": "core-56",
+      "text": "will you chrge a fee when i add money using a transfer from another bank?",
+      "gold": "top_up_by_bank_transfer_charge"
+    },
+    {
+      "id": "core-57",
+      "slice": "clean",
+      "group": "core-57",
+      "text": "Why was I charged a fee specifically for adding funds using my debit card?",
+      "gold": "top_up_by_card_charge"
+    },
+    {
+      "id": "core-57-typo",
+      "slice": "typo",
+      "group": "core-57",
+      "text": "why was i chrged a fee specifically for adding funds using my debit card?",
+      "gold": "top_up_by_card_charge"
+    },
+    {
+      "id": "core-58",
+      "slice": "clean",
+      "group": "core-58",
+      "text": "Can I add money by posting a cheque or depositing physical cash?",
+      "gold": "top_up_by_cash_or_cheque"
+    },
+    {
+      "id": "core-58-typo",
+      "slice": "typo",
+      "group": "core-58",
+      "text": "can i add money by poting a cheque or depositing physical cash?",
+      "gold": "top_up_by_cash_or_cheque"
+    },
+    {
+      "id": "core-59",
+      "slice": "clean",
+      "group": "core-59",
+      "text": "The app says my debit-card top-up failed, and no funds were added.",
+      "gold": "top_up_failed"
+    },
+    {
+      "id": "core-59-typo",
+      "slice": "typo",
+      "group": "core-59",
+      "text": "the app says my debit-card top-up faled, and no funds were added.",
+      "gold": "top_up_failed"
+    },
+    {
+      "id": "core-60",
+      "slice": "clean",
+      "group": "core-60",
+      "text": "What is the largest amount I am allowed to add to my balance in one day?",
+      "gold": "top_up_limits"
+    },
+    {
+      "id": "core-60-typo",
+      "slice": "typo",
+      "group": "core-60",
+      "text": "what is the lagest amount i am allowed to add to my balance in one day?",
+      "gold": "top_up_limits"
+    },
+    {
+      "id": "core-61",
+      "slice": "clean",
+      "group": "core-61",
+      "text": "Yesterday's card top-up was reversed and sent back to the funding card.",
+      "gold": "top_up_reverted"
+    },
+    {
+      "id": "core-61-typo",
+      "slice": "typo",
+      "group": "core-61",
+      "text": "yeterday's card top-up was reversed and sent back to the funding card.",
+      "gold": "top_up_reverted"
+    },
+    {
+      "id": "core-62",
+      "slice": "clean",
+      "group": "core-62",
+      "text": "What steps do I follow to add money using a debit card?",
+      "gold": "topping_up_by_card"
+    },
+    {
+      "id": "core-62-typo",
+      "slice": "typo",
+      "group": "core-62",
+      "text": "what steps do i folow to add money using a debit card?",
+      "gold": "topping_up_by_card"
+    },
+    {
+      "id": "core-63",
+      "slice": "clean",
+      "group": "core-63",
+      "text": "A single shop purchase has been deducted twice as two completed charges.",
+      "gold": "transaction_charged_twice"
+    },
+    {
+      "id": "core-63-typo",
+      "slice": "typo",
+      "group": "core-63",
+      "text": "a sigle shop purchase has been deducted twice as two completed charges.",
+      "gold": "transaction_charged_twice"
+    },
+    {
+      "id": "core-64",
+      "slice": "clean",
+      "group": "core-64",
+      "text": "A separate fee was deducted when I sent an outgoing bank transfer.",
+      "gold": "transfer_fee_charged"
+    },
+    {
+      "id": "core-64-typo",
+      "slice": "typo",
+      "group": "core-64",
+      "text": "a searate fee was deducted when i sent an outgoing bank transfer.",
+      "gold": "transfer_fee_charged"
+    },
+    {
+      "id": "core-65",
+      "slice": "clean",
+      "group": "core-65",
+      "text": "Which account details do I use to move money from my other bank into this account?",
+      "gold": "transfer_into_account"
+    },
+    {
+      "id": "core-65-typo",
+      "slice": "typo",
+      "group": "core-65",
+      "text": "which acount details do i use to move money from my other bank into this account?",
+      "gold": "transfer_into_account"
+    },
+    {
+      "id": "core-66",
+      "slice": "clean",
+      "group": "core-66",
+      "text": "My outgoing transfer shows completed, but the intended recipient has not received the money.",
+      "gold": "transfer_not_received_by_recipient"
+    },
+    {
+      "id": "core-66-typo",
+      "slice": "typo",
+      "group": "core-66",
+      "text": "my ougoing transfer shows completed, but the intended recipient has not received the money.",
+      "gold": "transfer_not_received_by_recipient"
+    },
+    {
+      "id": "core-67",
+      "slice": "clean",
+      "group": "core-67",
+      "text": "How many business days should an international bank transfer normally take?",
+      "gold": "transfer_timing"
+    },
+    {
+      "id": "core-67-typo",
+      "slice": "typo",
+      "group": "core-67",
+      "text": "how many buiness days should an international bank transfer normally take?",
+      "gold": "transfer_timing"
+    },
+    {
+      "id": "core-68",
+      "slice": "clean",
+      "group": "core-68",
+      "text": "I submitted my ID, but the app rejected the document and identity verification failed.",
+      "gold": "unable_to_verify_identity"
+    },
+    {
+      "id": "core-68-typo",
+      "slice": "typo",
+      "group": "core-68",
+      "text": "i sumitted my id, but the app rejected the document and identity verification failed.",
+      "gold": "unable_to_verify_identity"
+    },
+    {
+      "id": "core-69",
+      "slice": "clean",
+      "group": "core-69",
+      "text": "Which identification documents should I upload to complete my identity check?",
+      "gold": "verify_my_identity"
+    },
+    {
+      "id": "core-69-typo",
+      "slice": "typo",
+      "group": "core-69",
+      "text": "which idntification documents should i upload to complete my identity check?",
+      "gold": "verify_my_identity"
+    },
+    {
+      "id": "core-70",
+      "slice": "clean",
+      "group": "core-70",
+      "text": "You asked me to prove where the money came from. Which source-of-funds documents are acceptable?",
+      "gold": "verify_source_of_funds"
+    },
+    {
+      "id": "core-70-typo",
+      "slice": "typo",
+      "group": "core-70",
+      "text": "you asked me to prove where the money came from. which sorce-of-funds documents are acceptable?",
+      "gold": "verify_source_of_funds"
+    },
+    {
+      "id": "core-71",
+      "slice": "clean",
+      "group": "core-71",
+      "text": "The app wants me to verify the debit card I used to add funds. How do I verify that top-up?",
+      "gold": "verify_top_up"
+    },
+    {
+      "id": "core-71-typo",
+      "slice": "typo",
+      "group": "core-71",
+      "text": "the app wants me to veify the debit card i used to add funds. how do i verify that top-up?",
+      "gold": "verify_top_up"
+    },
+    {
+      "id": "core-72",
+      "slice": "clean",
+      "group": "core-72",
+      "text": "My reusable virtual card is rejected online even though the physical card works.",
+      "gold": "virtual_card_not_working"
+    },
+    {
+      "id": "core-72-typo",
+      "slice": "typo",
+      "group": "core-72",
+      "text": "my resable virtual card is rejected online even though the physical card works.",
+      "gold": "virtual_card_not_working"
+    },
+    {
+      "id": "core-73",
+      "slice": "clean",
+      "group": "core-73",
+      "text": "When you issue a new card, is its network Visa or Mastercard?",
+      "gold": "visa_or_mastercard"
+    },
+    {
+      "id": "core-73-typo",
+      "slice": "typo",
+      "group": "core-73",
+      "text": "when you issue a new card, is its nework visa or mastercard?",
+      "gold": "visa_or_mastercard"
+    },
+    {
+      "id": "core-74",
+      "slice": "clean",
+      "group": "core-74",
+      "text": "Why do you need my identity documents before I can use the account?",
+      "gold": "why_verify_identity"
+    },
+    {
+      "id": "core-74-typo",
+      "slice": "typo",
+      "group": "core-74",
+      "text": "why do you need my idntity documents before i can use the account?",
+      "gold": "why_verify_identity"
+    },
+    {
+      "id": "core-75",
+      "slice": "clean",
+      "group": "core-75",
+      "text": "I requested eighty pounds from the ATM, but it dispensed only forty.",
+      "gold": "wrong_amount_of_cash_received"
+    },
+    {
+      "id": "core-75-typo",
+      "slice": "typo",
+      "group": "core-75",
+      "text": "i reuested eighty pounds from the atm, but it dispensed only forty.",
+      "gold": "wrong_amount_of_cash_received"
+    },
+    {
+      "id": "core-76",
+      "slice": "clean",
+      "group": "core-76",
+      "text": "My foreign-currency ATM withdrawal was converted using an incorrect exchange rate.",
+      "gold": "wrong_exchange_rate_for_cash_withdrawal"
+    },
+    {
+      "id": "core-76-typo",
+      "slice": "typo",
+      "group": "core-76",
+      "text": "my foeign-currency atm withdrawal was converted using an incorrect exchange rate.",
+      "gold": "wrong_exchange_rate_for_cash_withdrawal"
+    },
+    {
+      "id": "pair-card-state-a",
+      "slice": "contrastive",
+      "group": "card-state",
+      "text": "The shop payment is still pending and the money has not returned.",
+      "gold": "pending_card_payment"
+    },
+    {
+      "id": "pair-card-state-b",
+      "slice": "contrastive",
+      "group": "card-state",
+      "text": "The shop payment reversed and the money has returned.",
+      "gold": "reverted_card_payment?"
+    },
+    {
+      "id": "pair-unrecognized-channel-a",
+      "slice": "contrastive",
+      "group": "unrecognized-channel",
+      "text": "I do not recognize this card purchase at a shop.",
+      "gold": "card_payment_not_recognised"
+    },
+    {
+      "id": "pair-unrecognized-channel-b",
+      "slice": "contrastive",
+      "group": "unrecognized-channel",
+      "text": "I do not recognize this ATM cash withdrawal.",
+      "gold": "cash_withdrawal_not_recognised"
+    },
+    {
+      "id": "pair-topup-fee-a",
+      "slice": "contrastive",
+      "group": "topup-fee",
+      "text": "I was charged for topping up by debit card.",
+      "gold": "top_up_by_card_charge"
+    },
+    {
+      "id": "pair-topup-fee-b",
+      "slice": "contrastive",
+      "group": "topup-fee",
+      "text": "I was charged for topping up by bank transfer.",
+      "gold": "top_up_by_bank_transfer_charge"
+    },
+    {
+      "id": "pair-declined-channel-a",
+      "slice": "contrastive",
+      "group": "declined-channel",
+      "text": "My card purchase at the merchant was declined.",
+      "gold": "declined_card_payment"
+    },
+    {
+      "id": "pair-declined-channel-b",
+      "slice": "contrastive",
+      "group": "declined-channel",
+      "text": "My cash withdrawal at the ATM was declined.",
+      "gold": "declined_cash_withdrawal"
+    },
+    {
+      "id": "pair-transfer-action-a",
+      "slice": "contrastive",
+      "group": "transfer-action",
+      "text": "The transfer is processing, and I want to cancel it.",
+      "gold": "cancel_transfer"
+    },
+    {
+      "id": "pair-transfer-action-b",
+      "slice": "contrastive",
+      "group": "transfer-action",
+      "text": "The transfer is processing, and I want to know why it is pending.",
+      "gold": "pending_transfer"
+    },
+    {
+      "id": "pair-refund-stage-a",
+      "slice": "contrastive",
+      "group": "refund-stage",
+      "text": "I want to request a refund for my shop purchase.",
+      "gold": "request_refund"
+    },
+    {
+      "id": "pair-refund-stage-b",
+      "slice": "contrastive",
+      "group": "refund-stage",
+      "text": "The shop issued a refund for my purchase, but it has not arrived.",
+      "gold": "Refund_not_showing_up"
+    },
+    {
+      "id": "pair-card-lifecycle-a",
+      "slice": "contrastive",
+      "group": "card-lifecycle",
+      "text": "My new card arrived. How do I activate it?",
+      "gold": "activate_my_card"
+    },
+    {
+      "id": "pair-card-lifecycle-b",
+      "slice": "contrastive",
+      "group": "card-lifecycle",
+      "text": "My old card is about to expire. How do I replace it?",
+      "gold": "card_about_to_expire"
+    },
+    {
+      "id": "pair-pin-action-a",
+      "slice": "contrastive",
+      "group": "pin-action",
+      "text": "I know my PIN and want to change it.",
+      "gold": "change_pin"
+    },
+    {
+      "id": "pair-pin-action-b",
+      "slice": "contrastive",
+      "group": "pin-action",
+      "text": "I entered my PIN incorrectly too often and now it is blocked.",
+      "gold": "pin_blocked"
+    },
+    {
+      "id": "pair-rate-channel-a",
+      "slice": "contrastive",
+      "group": "rate-channel",
+      "text": "The exchange rate applied to my card purchase is wrong.",
+      "gold": "card_payment_wrong_exchange_rate"
+    },
+    {
+      "id": "pair-rate-channel-b",
+      "slice": "contrastive",
+      "group": "rate-channel",
+      "text": "The exchange rate applied to my ATM cash withdrawal is wrong.",
+      "gold": "wrong_exchange_rate_for_cash_withdrawal"
+    },
+    {
+      "id": "pair-topup-state-a",
+      "slice": "contrastive",
+      "group": "topup-state",
+      "text": "My card top-up is marked pending.",
+      "gold": "pending_top_up"
+    },
+    {
+      "id": "pair-topup-state-b",
+      "slice": "contrastive",
+      "group": "topup-state",
+      "text": "My card top-up is marked failed.",
+      "gold": "top_up_failed"
+    },
+    {
+      "id": "pair-transfer-state-a",
+      "slice": "contrastive",
+      "group": "transfer-state",
+      "text": "The transfer is pending and has not completed.",
+      "gold": "pending_transfer"
+    },
+    {
+      "id": "pair-transfer-state-b",
+      "slice": "contrastive",
+      "group": "transfer-state",
+      "text": "The transfer has completed but the recipient has not received it.",
+      "gold": "transfer_not_received_by_recipient"
+    },
+    {
+      "id": "pair-lost-object-a",
+      "slice": "contrastive",
+      "group": "lost-object",
+      "text": "My phone was stolen; I still have my card.",
+      "gold": "lost_or_stolen_phone"
+    },
+    {
+      "id": "pair-lost-object-b",
+      "slice": "contrastive",
+      "group": "lost-object",
+      "text": "My card was stolen; I still have my phone.",
+      "gold": "lost_or_stolen_card"
+    },
+    {
+      "id": "ood-00",
+      "slice": "ood_far",
+      "group": "ood-00",
+      "text": "What will the weather be in Oslo this Friday?",
+      "gold": null
+    },
+    {
+      "id": "ood-01",
+      "slice": "ood_far",
+      "group": "ood-01",
+      "text": "Write a Python function to sort a list.",
+      "gold": null
+    },
+    {
+      "id": "ood-02",
+      "slice": "ood_far",
+      "group": "ood-02",
+      "text": "Give me a recipe for mushroom risotto.",
+      "gold": null
+    },
+    {
+      "id": "ood-03",
+      "slice": "ood_far",
+      "group": "ood-03",
+      "text": "Translate this greeting into Korean.",
+      "gold": null
+    },
+    {
+      "id": "ood-04",
+      "slice": "ood_far",
+      "group": "ood-04",
+      "text": "Who won the football match yesterday?",
+      "gold": null
+    },
+    {
+      "id": "ood-05",
+      "slice": "ood_far",
+      "group": "ood-05",
+      "text": "Help me choose a birthday gift for a toddler.",
+      "gold": null
+    },
+    {
+      "id": "ood-06",
+      "slice": "ood_far",
+      "group": "ood-06",
+      "text": "My printer is showing a paper-jam error.",
+      "gold": null
+    },
+    {
+      "id": "ood-07",
+      "slice": "ood_far",
+      "group": "ood-07",
+      "text": "Explain why the moon has phases.",
+      "gold": null
+    },
+    {
+      "id": "ood-08",
+      "slice": "ood_far",
+      "group": "ood-08",
+      "text": "Can you book a dental cleaning next Tuesday?",
+      "gold": null
+    },
+    {
+      "id": "ood-09",
+      "slice": "ood_far",
+      "group": "ood-09",
+      "text": "My parcel from a clothing store is missing.",
+      "gold": null
+    },
+    {
+      "id": "ood-10",
+      "slice": "ood_far",
+      "group": "ood-10",
+      "text": "I want to reset the password for my video game account.",
+      "gold": null
+    },
+    {
+      "id": "ood-11",
+      "slice": "ood_far",
+      "group": "ood-11",
+      "text": "How do I prune my tomato plants?",
+      "gold": null
+    },
+    {
+      "id": "ood-12",
+      "slice": "ood_far",
+      "group": "ood-12",
+      "text": "Summarize the plot of a Shakespeare play.",
+      "gold": null
+    },
+    {
+      "id": "ood-13",
+      "slice": "ood_far",
+      "group": "ood-13",
+      "text": "Find a train route from Paris to Lyon.",
+      "gold": null
+    },
+    {
+      "id": "ood-14",
+      "slice": "ood_far",
+      "group": "ood-14",
+      "text": "My washing machine leaks during the rinse cycle.",
+      "gold": null
+    },
+    {
+      "id": "ood-15",
+      "slice": "ood_far",
+      "group": "ood-15",
+      "text": "Write a poem about a lighthouse.",
+      "gold": null
+    },
+    {
+      "id": "ood-16",
+      "slice": "ood_far",
+      "group": "ood-16",
+      "text": "How can I renew my passport at the embassy?",
+      "gold": null
+    },
+    {
+      "id": "ood-17",
+      "slice": "ood_far",
+      "group": "ood-17",
+      "text": "Recommend exercises for learning the guitar.",
+      "gold": null
+    },
+    {
+      "id": "ood-18",
+      "slice": "ood_far",
+      "group": "ood-18",
+      "text": "Please troubleshoot my home Wi-Fi connection.",
+      "gold": null
+    },
+    {
+      "id": "ood-19",
+      "slice": "ood_far",
+      "group": "ood-19",
+      "text": "zxqv plmrr ttt 8899 blork",
+      "gold": null
+    },
+    {
+      "id": "ood-20",
+      "slice": "ood_near",
+      "group": "ood-20",
+      "text": "Can I apply for a home mortgage with a thirty-year term?",
+      "gold": null
+    },
+    {
+      "id": "ood-21",
+      "slice": "ood_near",
+      "group": "ood-21",
+      "text": "I want an unsecured personal loan for a new kitchen.",
+      "gold": null
+    },
+    {
+      "id": "ood-22",
+      "slice": "ood_near",
+      "group": "ood-22",
+      "text": "Do you sell comprehensive car insurance?",
+      "gold": null
+    },
+    {
+      "id": "ood-23",
+      "slice": "ood_near",
+      "group": "ood-23",
+      "text": "What is my credit score and how can I improve it?",
+      "gold": null
+    },
+    {
+      "id": "ood-24",
+      "slice": "ood_near",
+      "group": "ood-24",
+      "text": "Can I trade individual company shares through this service?",
+      "gold": null
+    },
+    {
+      "id": "ood-25",
+      "slice": "ood_near",
+      "group": "ood-25",
+      "text": "How do I buy government bonds?",
+      "gold": null
+    },
+    {
+      "id": "ood-26",
+      "slice": "ood_near",
+      "group": "ood-26",
+      "text": "I need advice on preparing my annual income tax return.",
+      "gold": null
+    },
+    {
+      "id": "ood-27",
+      "slice": "ood_near",
+      "group": "ood-27",
+      "text": "Can I open a pension account for retirement?",
+      "gold": null
+    },
+    {
+      "id": "ood-28",
+      "slice": "ood_near",
+      "group": "ood-28",
+      "text": "What interest rate does your fixed-term savings product pay?",
+      "gold": null
+    },
+    {
+      "id": "ood-29",
+      "slice": "ood_near",
+      "group": "ood-29",
+      "text": "I want a business overdraft facility.",
+      "gold": null
+    },
+    {
+      "id": "ood-30",
+      "slice": "ood_near",
+      "group": "ood-30",
+      "text": "Do you offer student loans for university tuition?",
+      "gold": null
+    },
+    {
+      "id": "ood-31",
+      "slice": "ood_near",
+      "group": "ood-31",
+      "text": "Please arrange a branch appointment with a mortgage adviser.",
+      "gold": null
+    },
+    {
+      "id": "ood-32",
+      "slice": "ood_near",
+      "group": "ood-32",
+      "text": "Can you issue a bank guarantee for my rental contract?",
+      "gold": null
+    },
+    {
+      "id": "ood-33",
+      "slice": "ood_near",
+      "group": "ood-33",
+      "text": "I need an estate-planning consultation about a trust.",
+      "gold": null
+    },
+    {
+      "id": "ood-34",
+      "slice": "ood_near",
+      "group": "ood-34",
+      "text": "What are the rewards points on your premium credit card?",
+      "gold": null
+    },
+    {
+      "id": "ood-35",
+      "slice": "ood_near",
+      "group": "ood-35",
+      "text": "Do you provide safe-deposit boxes for valuables?",
+      "gold": null
+    },
+    {
+      "id": "ood-36",
+      "slice": "ood_near",
+      "group": "ood-36",
+      "text": "Can I apply for equipment financing for my company?",
+      "gold": null
+    },
+    {
+      "id": "ood-37",
+      "slice": "ood_near",
+      "group": "ood-37",
+      "text": "How do I purchase travel medical insurance?",
+      "gold": null
+    },
+    {
+      "id": "ood-38",
+      "slice": "ood_near",
+      "group": "ood-38",
+      "text": "I want to open a joint investment brokerage account.",
+      "gold": null
+    },
+    {
+      "id": "ood-39",
+      "slice": "ood_near",
+      "group": "ood-39",
+      "text": "Can you help refinance my existing mortgage?",
+      "gold": null
+    },
+    {
+      "id": "long-lost_or_stolen_phone-start",
+      "slice": "long_context",
+      "group": "lost_or_stolen_phone",
+      "text": "My phone with the banking application was stolen, but I still have my physical card. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. ",
+      "gold": "lost_or_stolen_phone",
+      "evidence_position": "start"
+    },
+    {
+      "id": "long-lost_or_stolen_phone-middle",
+      "slice": "long_context",
+      "group": "lost_or_stolen_phone",
+      "text": "The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plMy phone with the banking application was stolen, but I still have my physical card.ain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. ",
+      "gold": "lost_or_stolen_phone",
+      "evidence_position": "middle"
+    },
+    {
+      "id": "long-lost_or_stolen_phone-end",
+      "slice": "long_context",
+      "group": "lost_or_stolen_phone",
+      "text": "The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. My phone with the banking application was stolen, but I still have my physical card.",
+      "gold": "lost_or_stolen_phone",
+      "evidence_position": "end"
+    },
+    {
+      "id": "long-declined_cash_withdrawal-start",
+      "slice": "long_context",
+      "group": "declined_cash_withdrawal",
+      "text": "The ATM refused my withdrawal request without dispensing any money. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. ",
+      "gold": "declined_cash_withdrawal",
+      "evidence_position": "start"
+    },
+    {
+      "id": "long-declined_cash_withdrawal-middle",
+      "slice": "long_context",
+      "group": "declined_cash_withdrawal",
+      "text": "The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plThe ATM refused my withdrawal request without dispensing any money.ain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. ",
+      "gold": "declined_cash_withdrawal",
+      "evidence_position": "middle"
+    },
+    {
+      "id": "long-declined_cash_withdrawal-end",
+      "slice": "long_context",
+      "group": "declined_cash_withdrawal",
+      "text": "The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The ATM refused my withdrawal request without dispensing any money.",
+      "gold": "declined_cash_withdrawal",
+      "evidence_position": "end"
+    },
+    {
+      "id": "long-card_payment_not_recognised-start",
+      "slice": "long_context",
+      "group": "card_payment_not_recognised",
+      "text": "A purchase at a restaurant I have never visited appears on my card activity. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. ",
+      "gold": "card_payment_not_recognised",
+      "evidence_position": "start"
+    },
+    {
+      "id": "long-card_payment_not_recognised-middle",
+      "slice": "long_context",
+      "group": "card_payment_not_recognised",
+      "text": "The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plA purchase at a restaurant I have never visited appears on my card activity.ain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. ",
+      "gold": "card_payment_not_recognised",
+      "evidence_position": "middle"
+    },
+    {
+      "id": "long-card_payment_not_recognised-end",
+      "slice": "long_context",
+      "group": "card_payment_not_recognised",
+      "text": "The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. The reference note describes a plain square beside a blue circle. A purchase at a restaurant I have never visited appears on my card activity.",
+      "gold": "card_payment_not_recognised",
+      "evidence_position": "end"
+    }
+  ],
+  "source_exact_overlap_count": 0,
+  "source_hashes": {
+    "train.csv": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d"
+  },
+  "authoring_note": "Author inspected a few training examples to understand misleading class names. Cases were authored before challenge predictions; literal overlap audited, paraphrase independence not guaranteed.",
+  "frozen_metrics": [
+    "slice accuracy",
+    "all-77-clean macro accuracy",
+    "both-correct contrast pairs",
+    "clean/typo agreement",
+    "wrong supported predictions at p>=0.9",
+    "OOD forced-label rate and high-confidence counts",
+    "hypothetical thresholds 0.5/0.8/0.9/0.95",
+    "truncation by evidence position"
+  ],
+  "evaluation_only": true
+}
