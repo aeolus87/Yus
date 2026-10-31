@@ -72,7 +72,7 @@ def main():
         chosen=rng.sample(old['classes'],16)
         indices=[i for c in chosen for i in rng.sample(groups[c],2)]
         features=model.tokenize([old['query_instruction']+'\n'+fit[i]['text'] for i in indices])
-        features={k:v.to(a.device) for k,v in features.items()}
+        features={k:v.to(a.device) if isinstance(v,torch.Tensor) else v for k,v in features.items()}
         labels=torch.arange(16,device=a.device).repeat_interleave(2)
         optimizer.zero_grad(set_to_none=True)
         loss=contrastive_loss(model(features)['sentence_embedding'],labels)
@@ -146,6 +146,9 @@ def main():
             'fit_n':len(fit),'dev_n':len(dev),'reference_bytes':xf.nbytes,'device':a.device,
             'thresholds':thresholds,'slices':slices,'gates':gates,'predictions':predictions,
             'repeated_official_test':{'n':len(held),'correct':sum(r['category']==p for r,p in zip(held,final_choices)),
+                'predictions':[{'id':case_id,'gold':row['category'],'choice':choice}
+                    for case_id,row,choice in zip([f'banking77-test-{i:04d}' for i in range(len(rows['test.csv']))
+                        if f'banking77-test-{i:04d}' in ids],held,final_choices)],
                 'note':'Previously inspected cohort; regression measurement, not fresh final evidence.'},
             'timing':{'median_ms':percentile([p['handler_ms'] for p in predictions],.5),
                       'p95_ms':percentile([p['handler_ms'] for p in predictions],.95)},

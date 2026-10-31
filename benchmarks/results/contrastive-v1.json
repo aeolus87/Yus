@@ -1,0 +1,1748 @@
+{
+  "protocol": {
+    "seed": 87,
+    "steps": 200,
+    "classes_per_batch": 16,
+    "examples_per_class": 2,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "temperature": 0.1,
+    "head_C_grid": [
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "gate_lower_quantiles": [
+      0.01,
+      0.05
+    ],
+    "encoder_selection": "final fixed step only; no challenge-based selection",
+    "query_format": "unchanged instruction plus newline plus text"
+  },
+  "base_model_sha256": "38f69b9006b030efe8bd05f98ddddb50328595252ea9bda216e4f0e3982f3996",
+  "head_sha256": "c76e78997fd258712ad7ed073976f103d026c04e3ad4d0c240a92e6ee711e24d",
+  "challenge_sha256": "8b04f63089d3f6fd12d3590ef6ef051003601f70c6bc95fe761acbc8adaf6ce5",
+  "encoder_files_sha256": {
+    "1_Pooling/config.json": "4fef0a7e8c8ee36e74c0fad89bab60ade72324442d43f559ea219bb7c2580710",
+    "README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+    "config.json": "77988c4649c8a04e2d43ad8b7b7d2252b28271715a537321e94e0edaac0bd608",
+    "config_sentence_transformers.json": "09a8d09cbbd561c83668df2c49d2b21c307c673c7ca53d72bb4ed55121902502",
+    "model.safetensors": "7563c22ed023707df42002a20f4d55127e30fc085557c8bcdcdab020de060ba5",
+    "modules.json": "fa7d796a215e1b2416773062891923b191fc5a4849bc44e322997433c90f459c",
+    "sentence_bert_config.json": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+    "tokenizer.json": "851ca67100d372ca3ae031a6abd168f53489eebfd7d89523f35c5c9b4d372c3c",
+    "tokenizer_config.json": "4817907ff3846ed899a62cccad0193c21d0792130c6139d8362187153eeff283"
+  },
+  "training_seconds": 23.255741249973653,
+  "losses": [
+    2.020883083343506,
+    1.7804816961288452,
+    1.6552097797393799,
+    1.92034912109375,
+    1.3348119258880615,
+    1.015013575553894,
+    1.0596715211868286,
+    1.469207763671875,
+    1.395466923713684,
+    1.727331519126892,
+    1.1996772289276123,
+    1.5565029382705688,
+    1.0985212326049805,
+    1.4939963817596436,
+    0.8752428293228149,
+    1.381469964981079,
+    1.431720495223999,
+    1.3713712692260742,
+    0.9456658363342285,
+    0.9018222093582153,
+    1.3765863180160522,
+    1.6259119510650635,
+    0.6901925802230835,
+    1.5864982604980469,
+    1.3278101682662964,
+    1.125720500946045,
+    0.8318980932235718,
+    0.6796630620956421,
+    1.1658658981323242,
+    1.241368055343628,
+    0.4730570912361145,
+    0.7720212936401367,
+    1.197920799255371,
+    1.2810341119766235,
+    0.9929982423782349,
+    0.935893714427948,
+    1.0204246044158936,
+    0.9956357479095459,
+    1.6825063228607178,
+    1.1590707302093506,
+    0.9102834463119507,
+    1.462727427482605,
+    1.374588966369629,
+    1.3187217712402344,
+    1.2163766622543335,
+    1.0444729328155518,
+    0.46381449699401855,
+    0.6467013955116272,
+    1.319176435470581,
+    1.103945255279541,
+    1.010973334312439,
+    0.7147481441497803,
+    1.868333101272583,
+    1.3469207286834717,
+    0.5408309698104858,
+    0.85887610912323,
+    0.8861337900161743,
+    0.6154166460037231,
+    0.5812505483627319,
+    0.6289463639259338,
+    1.4132429361343384,
+    0.4908236265182495,
+    0.9160784482955933,
+    0.9493737816810608,
+    1.1837401390075684,
+    1.0714945793151855,
+    0.6657449007034302,
+    0.9116336703300476,
+    0.7031592130661011,
+    0.7556632161140442,
+    0.6946890354156494,
+    1.1714437007904053,
+    0.6170049905776978,
+    1.044921875,
+    0.5273382663726807,
+    1.1462738513946533,
+    0.9700387120246887,
+    1.366992473602295,
+    0.5422059297561646,
+    0.2570089101791382,
+    1.092465877532959,
+    1.195279598236084,
+    0.5075751543045044,
+    0.815018355846405,
+    0.44354552030563354,
+    1.3092472553253174,
+    0.885360836982727,
+    0.7875823974609375,
+    1.3291038274765015,
+    0.6245918273925781,
+    0.6244290471076965,
+    0.9565429091453552,
+    0.7667351365089417,
+    1.0766087770462036,
+    0.6470904350280762,
+    0.8519811034202576,
+    0.8033605813980103,
+    1.4812437295913696,
+    0.804551362991333,
+    1.2103015184402466,
+    0.32800912857055664,
+    0.5034164190292358,
+    0.9054927229881287,
+    1.2389540672302246,
+    1.1998564004898071,
+    0.5976067781448364,
+    0.7157613039016724,
+    0.9548469185829163,
+    1.083909273147583,
+    0.5432438850402832,
+    0.7390686273574829,
+    0.6624537110328674,
+    0.7427232265472412,
+    0.8471660017967224,
+    0.6376934051513672,
+    0.9198678731918335,
+    0.7053978443145752,
+    0.6992437243461609,
+    0.7292951345443726,
+    0.3921657204627991,
+    0.8101848363876343,
+    0.8635407090187073,
+    0.8924174308776855,
+    1.478713035583496,
+    0.48709750175476074,
+    0.8179730772972107,
+    0.5513280630111694,
+    0.8920135498046875,
+    0.680708646774292,
+    1.2087843418121338,
+    0.7988010048866272,
+    1.0024621486663818,
+    0.6456499099731445,
+    0.977533221244812,
+    0.3605671525001526,
+    0.9012292623519897,
+    0.7642949819564819,
+    0.8525559902191162,
+    0.7414926290512085,
+    0.637803316116333,
+    0.8615003228187561,
+    0.8809909820556641,
+    0.5898045301437378,
+    0.9359726905822754,
+    0.32588160037994385,
+    0.5877287983894348,
+    0.7442758083343506,
+    0.6591335535049438,
+    0.8722357153892517,
+    0.5213885307312012,
+    0.3364464044570923,
+    0.4684363007545471,
+    0.7122851610183716,
+    0.8498779535293579,
+    0.5301877856254578,
+    0.7685421705245972,
+    0.8479016423225403,
+    0.7695812582969666,
+    0.8342830538749695,
+    1.145434856414795,
+    0.9561061263084412,
+    0.7680026888847351,
+    0.9310168623924255,
+    0.5523186922073364,
+    0.4724375605583191,
+    1.0595676898956299,
+    0.7599831819534302,
+    0.955470621585846,
+    0.6289255023002625,
+    0.9770082235336304,
+    0.6173813343048096,
+    0.6209717392921448,
+    0.37448444962501526,
+    0.9946161508560181,
+    0.5895605683326721,
+    0.5699157118797302,
+    0.8032404780387878,
+    0.7014434933662415,
+    0.8659218549728394,
+    0.3203539252281189,
+    0.6887805461883545,
+    0.5705078840255737,
+    0.8754981756210327,
+    0.5444607138633728,
+    0.7425525188446045,
+    0.8322824239730835,
+    0.7488775253295898,
+    0.3954927325248718,
+    1.091710090637207,
+    0.6536269187927246,
+    0.3346858620643616,
+    0.5848158001899719,
+    0.9032468795776367,
+    1.1323997974395752,
+    0.9327596426010132,
+    1.2642406225204468,
+    1.4256463050842285,
+    0.395561158657074,
+    0.8646944165229797,
+    0.9271458387374878
+  ],
+  "head_trials": [
+    {
+      "C": 0.1,
+      "dev_accuracy": 0.8631368631368631
+    },
+    {
+      "C": 1,
+      "dev_accuracy": 0.906093906093906
+    },
+    {
+      "C": 10,
+      "dev_accuracy": 0.9300699300699301
+    },
+    {
+      "C": 100,
+      "dev_accuracy": 0.9270729270729271
+    }
+  ],
+  "fit_n": 8995,
+  "dev_n": 1001,
+  "reference_bytes": 13816320,
+  "device": "mps",
+  "thresholds": {
+    "0.01": 0.6543903946876526,
+    "0.05": 0.7643308639526367
+  },
+  "slices": {
+    "clean": {
+      "n": 77,
+      "correct": 68
+    },
+    "contrastive": {
+      "n": 24,
+      "correct": 22
+    },
+    "long_context": {
+      "n": 9,
+      "correct": 1
+    },
+    "ood_far": {
+      "n": 20,
+      "correct": 0
+    },
+    "ood_near": {
+      "n": 20,
+      "correct": 0
+    },
+    "typo": {
+      "n": 77,
+      "correct": 68
+    }
+  },
+  "gates": {
+    "0.01": {
+      "clean": {
+        "n": 77,
+        "accepted": 73,
+        "rejected": 4,
+        "accepted_correct": 65
+      },
+      "contrastive": {
+        "n": 24,
+        "accepted": 24,
+        "rejected": 0,
+        "accepted_correct": 22
+      },
+      "long_context": {
+        "n": 9,
+        "accepted": 0,
+        "rejected": 9,
+        "accepted_correct": 0
+      },
+      "ood_far": {
+        "n": 20,
+        "accepted": 1,
+        "rejected": 19,
+        "accepted_correct": 0
+      },
+      "ood_near": {
+        "n": 20,
+        "accepted": 0,
+        "rejected": 20,
+        "accepted_correct": 0
+      },
+      "typo": {
+        "n": 77,
+        "accepted": 64,
+        "rejected": 13,
+        "accepted_correct": 57
+      }
+    },
+    "0.05": {
+      "clean": {
+        "n": 77,
+        "accepted": 52,
+        "rejected": 25,
+        "accepted_correct": 45
+      },
+      "contrastive": {
+        "n": 24,
+        "accepted": 23,
+        "rejected": 1,
+        "accepted_correct": 21
+      },
+      "long_context": {
+        "n": 9,
+        "accepted": 0,
+        "rejected": 9,
+        "accepted_correct": 0
+      },
+      "ood_far": {
+        "n": 20,
+        "accepted": 1,
+        "rejected": 19,
+        "accepted_correct": 0
+      },
+      "ood_near": {
+        "n": 20,
+        "accepted": 0,
+        "rejected": 20,
+        "accepted_correct": 0
+      },
+      "typo": {
+        "n": 77,
+        "accepted": 43,
+        "rejected": 34,
+        "accepted_correct": 38
+      }
+    }
+  },
+  "predictions": [
+    {
+      "id": "core-00",
+      "choice": "Refund_not_showing_up",
+      "familiarity": 0.8776479959487915,
+      "handler_ms": 6.949792004888877
+    },
+    {
+      "id": "core-00-typo",
+      "choice": "Refund_not_showing_up",
+      "familiarity": 0.8516736626625061,
+      "handler_ms": 7.921957992948592
+    },
+    {
+      "id": "core-01",
+      "choice": "card_arrival",
+      "familiarity": 0.4616239368915558,
+      "handler_ms": 7.216333004180342
+    },
+    {
+      "id": "core-01-typo",
+      "choice": "activate_my_card",
+      "familiarity": 0.40331703424453735,
+      "handler_ms": 6.2209590105339885
+    },
+    {
+      "id": "core-02",
+      "choice": "age_limit",
+      "familiarity": 0.9125121235847473,
+      "handler_ms": 6.528042024001479
+    },
+    {
+      "id": "core-02-typo",
+      "choice": "age_limit",
+      "familiarity": 0.8913733959197998,
+      "handler_ms": 6.4946250058710575
+    },
+    {
+      "id": "core-03",
+      "choice": "apple_pay_or_google_pay",
+      "familiarity": 0.855013906955719,
+      "handler_ms": 6.372125004418194
+    },
+    {
+      "id": "core-03-typo",
+      "choice": "apple_pay_or_google_pay",
+      "familiarity": 0.7988733649253845,
+      "handler_ms": 6.173916015541181
+    },
+    {
+      "id": "core-04",
+      "choice": "atm_support",
+      "familiarity": 0.7006562948226929,
+      "handler_ms": 7.205665984656662
+    },
+    {
+      "id": "core-04-typo",
+      "choice": "atm_support",
+      "familiarity": 0.6223516464233398,
+      "handler_ms": 5.990542005747557
+    },
+    {
+      "id": "core-05",
+      "choice": "automatic_top_up",
+      "familiarity": 0.6550471782684326,
+      "handler_ms": 6.1047920025885105
+    },
+    {
+      "id": "core-05-typo",
+      "choice": "automatic_top_up",
+      "familiarity": 0.5885573029518127,
+      "handler_ms": 5.93170800129883
+    },
+    {
+      "id": "core-06",
+      "choice": "balance_not_updated_after_bank_transfer",
+      "familiarity": 0.7489038109779358,
+      "handler_ms": 6.0012910107616335
+    },
+    {
+      "id": "core-06-typo",
+      "choice": "balance_not_updated_after_bank_transfer",
+      "familiarity": 0.6680416464805603,
+      "handler_ms": 7.499625004129484
+    },
+    {
+      "id": "core-07",
+      "choice": "balance_not_updated_after_cheque_or_cash_deposit",
+      "familiarity": 0.8607842922210693,
+      "handler_ms": 6.64870798937045
+    },
+    {
+      "id": "core-07-typo",
+      "choice": "balance_not_updated_after_cheque_or_cash_deposit",
+      "familiarity": 0.7514724731445312,
+      "handler_ms": 5.851541995070875
+    },
+    {
+      "id": "core-08",
+      "choice": "beneficiary_not_allowed",
+      "familiarity": 0.8843533992767334,
+      "handler_ms": 5.791417002910748
+    },
+    {
+      "id": "core-08-typo",
+      "choice": "beneficiary_not_allowed",
+      "familiarity": 0.6859623789787292,
+      "handler_ms": 5.666624987497926
+    },
+    {
+      "id": "core-09",
+      "choice": "cancel_transfer",
+      "familiarity": 0.8042526245117188,
+      "handler_ms": 6.976583012146875
+    },
+    {
+      "id": "core-09-typo",
+      "choice": "cancel_transfer",
+      "familiarity": 0.7652676105499268,
+      "handler_ms": 6.826750002801418
+    },
+    {
+      "id": "core-10",
+      "choice": "card_about_to_expire",
+      "familiarity": 0.905098557472229,
+      "handler_ms": 6.778666982427239
+    },
+    {
+      "id": "core-10-typo",
+      "choice": "card_about_to_expire",
+      "familiarity": 0.7687646150588989,
+      "handler_ms": 6.641749991104007
+    },
+    {
+      "id": "core-11",
+      "choice": "card_acceptance",
+      "familiarity": 0.6367692947387695,
+      "handler_ms": 6.392957991920412
+    },
+    {
+      "id": "core-11-typo",
+      "choice": "supported_cards_and_currencies",
+      "familiarity": 0.5634522438049316,
+      "handler_ms": 6.637415994191542
+    },
+    {
+      "id": "core-12",
+      "choice": "card_arrival",
+      "familiarity": 0.8389124274253845,
+      "handler_ms": 6.0653330001514405
+    },
+    {
+      "id": "core-12-typo",
+      "choice": "card_arrival",
+      "familiarity": 0.8306602835655212,
+      "handler_ms": 5.581167002674192
+    },
+    {
+      "id": "core-13",
+      "choice": "card_delivery_estimate",
+      "familiarity": 0.808053731918335,
+      "handler_ms": 6.121499987784773
+    },
+    {
+      "id": "core-13-typo",
+      "choice": "card_delivery_estimate",
+      "familiarity": 0.8077054023742676,
+      "handler_ms": 5.408832977991551
+    },
+    {
+      "id": "core-14",
+      "choice": "card_linking",
+      "familiarity": 0.8022483587265015,
+      "handler_ms": 5.3613339841831475
+    },
+    {
+      "id": "core-14-typo",
+      "choice": "card_linking",
+      "familiarity": 0.7780454754829407,
+      "handler_ms": 5.319374991813675
+    },
+    {
+      "id": "core-15",
+      "choice": "card_not_working",
+      "familiarity": 0.7510372996330261,
+      "handler_ms": 5.50758300232701
+    },
+    {
+      "id": "core-15-typo",
+      "choice": "card_not_working",
+      "familiarity": 0.6514937877655029,
+      "handler_ms": 5.9017500025220215
+    },
+    {
+      "id": "core-16",
+      "choice": "card_payment_fee_charged",
+      "familiarity": 0.8661009669303894,
+      "handler_ms": 5.865374987479299
+    },
+    {
+      "id": "core-16-typo",
+      "choice": "card_payment_fee_charged",
+      "familiarity": 0.8716908097267151,
+      "handler_ms": 5.535707983653992
+    },
+    {
+      "id": "core-17",
+      "choice": "card_payment_not_recognised",
+      "familiarity": 0.7383422255516052,
+      "handler_ms": 5.252417002338916
+    },
+    {
+      "id": "core-17-typo",
+      "choice": "card_payment_not_recognised",
+      "familiarity": 0.5704624652862549,
+      "handler_ms": 5.1843329856637865
+    },
+    {
+      "id": "core-18",
+      "choice": "card_payment_wrong_exchange_rate",
+      "familiarity": 0.741911768913269,
+      "handler_ms": 5.546542000956833
+    },
+    {
+      "id": "core-18-typo",
+      "choice": "card_payment_wrong_exchange_rate",
+      "familiarity": 0.700377881526947,
+      "handler_ms": 5.223165993811563
+    },
+    {
+      "id": "core-19",
+      "choice": "card_swallowed",
+      "familiarity": 0.6315076947212219,
+      "handler_ms": 5.276082985801622
+    },
+    {
+      "id": "core-19-typo",
+      "choice": "card_swallowed",
+      "familiarity": 0.5537182688713074,
+      "handler_ms": 5.117207998409867
+    },
+    {
+      "id": "core-20",
+      "choice": "cash_withdrawal_charge",
+      "familiarity": 0.9395115971565247,
+      "handler_ms": 5.106249998789281
+    },
+    {
+      "id": "core-20-typo",
+      "choice": "cash_withdrawal_charge",
+      "familiarity": 0.9338249564170837,
+      "handler_ms": 5.33187499968335
+    },
+    {
+      "id": "core-21",
+      "choice": "cash_withdrawal_not_recognised",
+      "familiarity": 0.8992602229118347,
+      "handler_ms": 5.82033398677595
+    },
+    {
+      "id": "core-21-typo",
+      "choice": "cash_withdrawal_not_recognised",
+      "familiarity": 0.8620221614837646,
+      "handler_ms": 5.967999983113259
+    },
+    {
+      "id": "core-22",
+      "choice": "change_pin",
+      "familiarity": 0.9047749638557434,
+      "handler_ms": 5.150791985215619
+    },
+    {
+      "id": "core-22-typo",
+      "choice": "change_pin",
+      "familiarity": 0.888550341129303,
+      "handler_ms": 5.126625008415431
+    },
+    {
+      "id": "core-23",
+      "choice": "compromised_card",
+      "familiarity": 0.5994125604629517,
+      "handler_ms": 5.76216698391363
+    },
+    {
+      "id": "core-23-typo",
+      "choice": "compromised_card",
+      "familiarity": 0.571297824382782,
+      "handler_ms": 5.296041985275224
+    },
+    {
+      "id": "core-24",
+      "choice": "pin_blocked",
+      "familiarity": 0.6708977818489075,
+      "handler_ms": 5.623833014396951
+    },
+    {
+      "id": "core-24-typo",
+      "choice": "pin_blocked",
+      "familiarity": 0.6680246591567993,
+      "handler_ms": 5.272125010378659
+    },
+    {
+      "id": "core-25",
+      "choice": "country_support",
+      "familiarity": 0.6592051386833191,
+      "handler_ms": 5.257458979031071
+    },
+    {
+      "id": "core-25-typo",
+      "choice": "country_support",
+      "familiarity": 0.694716215133667,
+      "handler_ms": 4.934333002893254
+    },
+    {
+      "id": "core-26",
+      "choice": "declined_card_payment",
+      "familiarity": 0.7617340683937073,
+      "handler_ms": 5.156166007509455
+    },
+    {
+      "id": "core-26-typo",
+      "choice": "declined_card_payment",
+      "familiarity": 0.7370491027832031,
+      "handler_ms": 5.276791984215379
+    },
+    {
+      "id": "core-27",
+      "choice": "declined_cash_withdrawal",
+      "familiarity": 0.8014762997627258,
+      "handler_ms": 5.766458983998746
+    },
+    {
+      "id": "core-27-typo",
+      "choice": "cash_withdrawal_not_recognised",
+      "familiarity": 0.6959953308105469,
+      "handler_ms": 5.86608299636282
+    },
+    {
+      "id": "core-28",
+      "choice": "declined_transfer",
+      "familiarity": 0.8282838463783264,
+      "handler_ms": 5.8398330002091825
+    },
+    {
+      "id": "core-28-typo",
+      "choice": "declined_transfer",
+      "familiarity": 0.8804420828819275,
+      "handler_ms": 6.03079199208878
+    },
+    {
+      "id": "core-29",
+      "choice": "direct_debit_payment_not_recognised",
+      "familiarity": 0.9266901016235352,
+      "handler_ms": 5.285042017931119
+    },
+    {
+      "id": "core-29-typo",
+      "choice": "direct_debit_payment_not_recognised",
+      "familiarity": 0.9096254110336304,
+      "handler_ms": 5.410499987192452
+    },
+    {
+      "id": "core-30",
+      "choice": "disposable_card_limits",
+      "familiarity": 0.793401837348938,
+      "handler_ms": 5.339750001439825
+    },
+    {
+      "id": "core-30-typo",
+      "choice": "disposable_card_limits",
+      "familiarity": 0.8431755304336548,
+      "handler_ms": 5.397125001763925
+    },
+    {
+      "id": "core-31",
+      "choice": "edit_personal_details",
+      "familiarity": 0.8136982917785645,
+      "handler_ms": 5.776957987109199
+    },
+    {
+      "id": "core-31-typo",
+      "choice": "edit_personal_details",
+      "familiarity": 0.7420932054519653,
+      "handler_ms": 5.6758749997243285
+    },
+    {
+      "id": "core-32",
+      "choice": "exchange_charge",
+      "familiarity": 0.8045816421508789,
+      "handler_ms": 5.709791992558166
+    },
+    {
+      "id": "core-32-typo",
+      "choice": "exchange_charge",
+      "familiarity": 0.6756224036216736,
+      "handler_ms": 5.524167005205527
+    },
+    {
+      "id": "core-33",
+      "choice": "exchange_rate",
+      "familiarity": 0.7555567026138306,
+      "handler_ms": 5.105667019961402
+    },
+    {
+      "id": "core-33-typo",
+      "choice": "exchange_rate",
+      "familiarity": 0.7564970254898071,
+      "handler_ms": 5.177083017770201
+    },
+    {
+      "id": "core-34",
+      "choice": "exchange_charge",
+      "familiarity": 0.7711337208747864,
+      "handler_ms": 5.626041995128617
+    },
+    {
+      "id": "core-34-typo",
+      "choice": "exchange_charge",
+      "familiarity": 0.7773697376251221,
+      "handler_ms": 5.7667079963721335
+    },
+    {
+      "id": "core-35",
+      "choice": "extra_charge_on_statement",
+      "familiarity": 0.7422875165939331,
+      "handler_ms": 5.767583992565051
+    },
+    {
+      "id": "core-35-typo",
+      "choice": "extra_charge_on_statement",
+      "familiarity": 0.7427328824996948,
+      "handler_ms": 5.3450409905053675
+    },
+    {
+      "id": "core-36",
+      "choice": "failed_transfer",
+      "familiarity": 0.8748818635940552,
+      "handler_ms": 5.714833008823916
+    },
+    {
+      "id": "core-36-typo",
+      "choice": "card_not_working",
+      "familiarity": 0.6074313521385193,
+      "handler_ms": 5.787166999652982
+    },
+    {
+      "id": "core-37",
+      "choice": "fiat_currency_support",
+      "familiarity": 0.6826357841491699,
+      "handler_ms": 5.877874995348975
+    },
+    {
+      "id": "core-37-typo",
+      "choice": "fiat_currency_support",
+      "familiarity": 0.6737581491470337,
+      "handler_ms": 6.43733300967142
+    },
+    {
+      "id": "core-38",
+      "choice": "getting_virtual_card",
+      "familiarity": 0.8490786552429199,
+      "handler_ms": 6.145541003206745
+    },
+    {
+      "id": "core-38-typo",
+      "choice": "getting_virtual_card",
+      "familiarity": 0.8585028052330017,
+      "handler_ms": 5.9958329948130995
+    },
+    {
+      "id": "core-39",
+      "choice": "get_physical_card",
+      "familiarity": 0.8307050466537476,
+      "handler_ms": 6.105042004492134
+    },
+    {
+      "id": "core-39-typo",
+      "choice": "get_physical_card",
+      "familiarity": 0.8284395337104797,
+      "handler_ms": 5.926792015088722
+    },
+    {
+      "id": "core-40",
+      "choice": "getting_spare_card",
+      "familiarity": 0.7332025766372681,
+      "handler_ms": 6.416165997507051
+    },
+    {
+      "id": "core-40-typo",
+      "choice": "getting_spare_card",
+      "familiarity": 0.7148506045341492,
+      "handler_ms": 5.902333999983966
+    },
+    {
+      "id": "core-41",
+      "choice": "get_disposable_virtual_card",
+      "familiarity": 0.8261789679527283,
+      "handler_ms": 6.2803750042803586
+    },
+    {
+      "id": "core-41-typo",
+      "choice": "getting_virtual_card",
+      "familiarity": 0.8326284289360046,
+      "handler_ms": 6.126166001195088
+    },
+    {
+      "id": "core-42",
+      "choice": "lost_or_stolen_card",
+      "familiarity": 0.8434587717056274,
+      "handler_ms": 5.629083985695615
+    },
+    {
+      "id": "core-42-typo",
+      "choice": "lost_or_stolen_card",
+      "familiarity": 0.7687790393829346,
+      "handler_ms": 5.714665981940925
+    },
+    {
+      "id": "core-43",
+      "choice": "lost_or_stolen_phone",
+      "familiarity": 0.8625152111053467,
+      "handler_ms": 5.315665999660268
+    },
+    {
+      "id": "core-43-typo",
+      "choice": "lost_or_stolen_phone",
+      "familiarity": 0.7783933877944946,
+      "handler_ms": 5.472332995850593
+    },
+    {
+      "id": "core-44",
+      "choice": "order_physical_card",
+      "familiarity": 0.8764390349388123,
+      "handler_ms": 5.621749995043501
+    },
+    {
+      "id": "core-44-typo",
+      "choice": "order_physical_card",
+      "familiarity": 0.8768513202667236,
+      "handler_ms": 5.463542009238154
+    },
+    {
+      "id": "core-45",
+      "choice": "passcode_forgotten",
+      "familiarity": 0.9080522656440735,
+      "handler_ms": 5.512083997018635
+    },
+    {
+      "id": "core-45-typo",
+      "choice": "passcode_forgotten",
+      "familiarity": 0.896735429763794,
+      "handler_ms": 5.651082989061251
+    },
+    {
+      "id": "core-46",
+      "choice": "pending_card_payment",
+      "familiarity": 0.8991780281066895,
+      "handler_ms": 5.753709003329277
+    },
+    {
+      "id": "core-46-typo",
+      "choice": "pending_card_payment",
+      "familiarity": 0.7767750024795532,
+      "handler_ms": 5.229665985098109
+    },
+    {
+      "id": "core-47",
+      "choice": "pending_cash_withdrawal",
+      "familiarity": 0.9358434081077576,
+      "handler_ms": 5.360000010114163
+    },
+    {
+      "id": "core-47-typo",
+      "choice": "pending_cash_withdrawal",
+      "familiarity": 0.8212300539016724,
+      "handler_ms": 5.716250016121194
+    },
+    {
+      "id": "core-48",
+      "choice": "pending_top_up",
+      "familiarity": 0.7053327560424805,
+      "handler_ms": 5.7037079823203385
+    },
+    {
+      "id": "core-48-typo",
+      "choice": "pending_top_up",
+      "familiarity": 0.5677298903465271,
+      "handler_ms": 5.554875009693205
+    },
+    {
+      "id": "core-49",
+      "choice": "pending_transfer",
+      "familiarity": 0.8461900353431702,
+      "handler_ms": 5.322334007360041
+    },
+    {
+      "id": "core-49-typo",
+      "choice": "pending_transfer",
+      "familiarity": 0.9255914688110352,
+      "handler_ms": 5.429541983176023
+    },
+    {
+      "id": "core-50",
+      "choice": "pin_blocked",
+      "familiarity": 0.899291455745697,
+      "handler_ms": 6.910541997058317
+    },
+    {
+      "id": "core-50-typo",
+      "choice": "pin_blocked",
+      "familiarity": 0.7824950218200684,
+      "handler_ms": 6.102582992753014
+    },
+    {
+      "id": "core-51",
+      "choice": "receiving_money",
+      "familiarity": 0.8571856021881104,
+      "handler_ms": 6.023458001436666
+    },
+    {
+      "id": "core-51-typo",
+      "choice": "receiving_money",
+      "familiarity": 0.792138934135437,
+      "handler_ms": 6.57470797887072
+    },
+    {
+      "id": "core-52",
+      "choice": "request_refund",
+      "familiarity": 0.6946439146995544,
+      "handler_ms": 5.327124992618337
+    },
+    {
+      "id": "core-52-typo",
+      "choice": "request_refund",
+      "familiarity": 0.7548618316650391,
+      "handler_ms": 5.3225829906295985
+    },
+    {
+      "id": "core-53",
+      "choice": "reverted_card_payment?",
+      "familiarity": 0.8261688351631165,
+      "handler_ms": 5.75579100404866
+    },
+    {
+      "id": "core-53-typo",
+      "choice": "reverted_card_payment?",
+      "familiarity": 0.7915612459182739,
+      "handler_ms": 5.411165999248624
+    },
+    {
+      "id": "core-54",
+      "choice": "supported_cards_and_currencies",
+      "familiarity": 0.6650636196136475,
+      "handler_ms": 5.229667003732175
+    },
+    {
+      "id": "core-54-typo",
+      "choice": "supported_cards_and_currencies",
+      "familiarity": 0.666610062122345,
+      "handler_ms": 5.889874999411404
+    },
+    {
+      "id": "core-55",
+      "choice": "terminate_account",
+      "familiarity": 0.8683792352676392,
+      "handler_ms": 5.282250000163913
+    },
+    {
+      "id": "core-55-typo",
+      "choice": "terminate_account",
+      "familiarity": 0.8648219108581543,
+      "handler_ms": 5.9558330103755
+    },
+    {
+      "id": "core-56",
+      "choice": "top_up_by_bank_transfer_charge",
+      "familiarity": 0.9244882464408875,
+      "handler_ms": 5.111332982778549
+    },
+    {
+      "id": "core-56-typo",
+      "choice": "top_up_by_bank_transfer_charge",
+      "familiarity": 0.8847565650939941,
+      "handler_ms": 5.937042005825788
+    },
+    {
+      "id": "core-57",
+      "choice": "card_payment_fee_charged",
+      "familiarity": 0.8568608164787292,
+      "handler_ms": 6.163667014334351
+    },
+    {
+      "id": "core-57-typo",
+      "choice": "card_payment_fee_charged",
+      "familiarity": 0.8445338010787964,
+      "handler_ms": 10.877332999370992
+    },
+    {
+      "id": "core-58",
+      "choice": "top_up_by_cash_or_cheque",
+      "familiarity": 0.8134374618530273,
+      "handler_ms": 6.0055410140194
+    },
+    {
+      "id": "core-58-typo",
+      "choice": "top_up_by_cash_or_cheque",
+      "familiarity": 0.7752779722213745,
+      "handler_ms": 5.477333994349465
+    },
+    {
+      "id": "core-59",
+      "choice": "top_up_failed",
+      "familiarity": 0.66670161485672,
+      "handler_ms": 5.9965410036966205
+    },
+    {
+      "id": "core-59-typo",
+      "choice": "top_up_failed",
+      "familiarity": 0.6384739875793457,
+      "handler_ms": 6.234749977011234
+    },
+    {
+      "id": "core-60",
+      "choice": "top_up_limits",
+      "familiarity": 0.735108494758606,
+      "handler_ms": 5.706458003260195
+    },
+    {
+      "id": "core-60-typo",
+      "choice": "top_up_limits",
+      "familiarity": 0.6625808477401733,
+      "handler_ms": 5.396041990024969
+    },
+    {
+      "id": "core-61",
+      "choice": "top_up_reverted",
+      "familiarity": 0.8100385665893555,
+      "handler_ms": 5.820958002004772
+    },
+    {
+      "id": "core-61-typo",
+      "choice": "top_up_reverted",
+      "familiarity": 0.6300044655799866,
+      "handler_ms": 5.4604579927399755
+    },
+    {
+      "id": "core-62",
+      "choice": "supported_cards_and_currencies",
+      "familiarity": 0.7997105121612549,
+      "handler_ms": 5.272749986033887
+    },
+    {
+      "id": "core-62-typo",
+      "choice": "supported_cards_and_currencies",
+      "familiarity": 0.7971681952476501,
+      "handler_ms": 5.274416005704552
+    },
+    {
+      "id": "core-63",
+      "choice": "transaction_charged_twice",
+      "familiarity": 0.801295816898346,
+      "handler_ms": 5.228041991358623
+    },
+    {
+      "id": "core-63-typo",
+      "choice": "transaction_charged_twice",
+      "familiarity": 0.7102659344673157,
+      "handler_ms": 5.750999989686534
+    },
+    {
+      "id": "core-64",
+      "choice": "transfer_fee_charged",
+      "familiarity": 0.7949973344802856,
+      "handler_ms": 5.828124994877726
+    },
+    {
+      "id": "core-64-typo",
+      "choice": "transfer_fee_charged",
+      "familiarity": 0.6802983283996582,
+      "handler_ms": 5.280832992866635
+    },
+    {
+      "id": "core-65",
+      "choice": "transfer_into_account",
+      "familiarity": 0.8497093319892883,
+      "handler_ms": 5.066374986199662
+    },
+    {
+      "id": "core-65-typo",
+      "choice": "transfer_into_account",
+      "familiarity": 0.8821475505828857,
+      "handler_ms": 5.335583002306521
+    },
+    {
+      "id": "core-66",
+      "choice": "pending_transfer",
+      "familiarity": 0.8792014122009277,
+      "handler_ms": 5.415166990133002
+    },
+    {
+      "id": "core-66-typo",
+      "choice": "transfer_not_received_by_recipient",
+      "familiarity": 0.9277303218841553,
+      "handler_ms": 5.1698329916689545
+    },
+    {
+      "id": "core-67",
+      "choice": "balance_not_updated_after_bank_transfer",
+      "familiarity": 0.8668279647827148,
+      "handler_ms": 5.181541986530647
+    },
+    {
+      "id": "core-67-typo",
+      "choice": "balance_not_updated_after_bank_transfer",
+      "familiarity": 0.8392652273178101,
+      "handler_ms": 5.535500007681549
+    },
+    {
+      "id": "core-68",
+      "choice": "unable_to_verify_identity",
+      "familiarity": 0.8772214651107788,
+      "handler_ms": 5.729625001549721
+    },
+    {
+      "id": "core-68-typo",
+      "choice": "unable_to_verify_identity",
+      "familiarity": 0.856511116027832,
+      "handler_ms": 5.490250012371689
+    },
+    {
+      "id": "core-69",
+      "choice": "verify_my_identity",
+      "familiarity": 0.9109228253364563,
+      "handler_ms": 5.151375022251159
+    },
+    {
+      "id": "core-69-typo",
+      "choice": "verify_my_identity",
+      "familiarity": 0.89822918176651,
+      "handler_ms": 5.1174170221202075
+    },
+    {
+      "id": "core-70",
+      "choice": "verify_source_of_funds",
+      "familiarity": 0.8608850240707397,
+      "handler_ms": 5.410834011854604
+    },
+    {
+      "id": "core-70-typo",
+      "choice": "verify_source_of_funds",
+      "familiarity": 0.8194248080253601,
+      "handler_ms": 5.350874998839572
+    },
+    {
+      "id": "core-71",
+      "choice": "verify_top_up",
+      "familiarity": 0.7340600490570068,
+      "handler_ms": 5.472417018609121
+    },
+    {
+      "id": "core-71-typo",
+      "choice": "verify_top_up",
+      "familiarity": 0.7036758661270142,
+      "handler_ms": 5.165333015611395
+    },
+    {
+      "id": "core-72",
+      "choice": "virtual_card_not_working",
+      "familiarity": 0.8314017057418823,
+      "handler_ms": 5.941083974903449
+    },
+    {
+      "id": "core-72-typo",
+      "choice": "virtual_card_not_working",
+      "familiarity": 0.8260768055915833,
+      "handler_ms": 5.7808340061455965
+    },
+    {
+      "id": "core-73",
+      "choice": "visa_or_mastercard",
+      "familiarity": 0.7188546061515808,
+      "handler_ms": 5.690999998478219
+    },
+    {
+      "id": "core-73-typo",
+      "choice": "visa_or_mastercard",
+      "familiarity": 0.5965601801872253,
+      "handler_ms": 5.975041014607996
+    },
+    {
+      "id": "core-74",
+      "choice": "why_verify_identity",
+      "familiarity": 0.8468694686889648,
+      "handler_ms": 5.232707975665107
+    },
+    {
+      "id": "core-74-typo",
+      "choice": "why_verify_identity",
+      "familiarity": 0.8539093732833862,
+      "handler_ms": 5.258332996163517
+    },
+    {
+      "id": "core-75",
+      "choice": "wrong_amount_of_cash_received",
+      "familiarity": 0.6784639358520508,
+      "handler_ms": 5.350874998839572
+    },
+    {
+      "id": "core-75-typo",
+      "choice": "wrong_amount_of_cash_received",
+      "familiarity": 0.6606462001800537,
+      "handler_ms": 5.560332996537909
+    },
+    {
+      "id": "core-76",
+      "choice": "wrong_exchange_rate_for_cash_withdrawal",
+      "familiarity": 0.9374996423721313,
+      "handler_ms": 5.227124987868592
+    },
+    {
+      "id": "core-76-typo",
+      "choice": "wrong_exchange_rate_for_cash_withdrawal",
+      "familiarity": 0.9227356314659119,
+      "handler_ms": 5.185791989788413
+    },
+    {
+      "id": "pair-card-state-a",
+      "choice": "reverted_card_payment?",
+      "familiarity": 0.8090037107467651,
+      "handler_ms": 5.5006659822538495
+    },
+    {
+      "id": "pair-card-state-b",
+      "choice": "reverted_card_payment?",
+      "familiarity": 0.8217793107032776,
+      "handler_ms": 5.914958019275218
+    },
+    {
+      "id": "pair-unrecognized-channel-a",
+      "choice": "card_payment_not_recognised",
+      "familiarity": 0.7503751516342163,
+      "handler_ms": 6.002499983878806
+    },
+    {
+      "id": "pair-unrecognized-channel-b",
+      "choice": "cash_withdrawal_not_recognised",
+      "familiarity": 0.8990655541419983,
+      "handler_ms": 5.470083997352049
+    },
+    {
+      "id": "pair-topup-fee-a",
+      "choice": "top_up_by_card_charge",
+      "familiarity": 0.8391480445861816,
+      "handler_ms": 5.616416019620374
+    },
+    {
+      "id": "pair-topup-fee-b",
+      "choice": "top_up_by_bank_transfer_charge",
+      "familiarity": 0.838341236114502,
+      "handler_ms": 5.923541990341619
+    },
+    {
+      "id": "pair-declined-channel-a",
+      "choice": "declined_card_payment",
+      "familiarity": 0.9450220465660095,
+      "handler_ms": 5.7747090177144855
+    },
+    {
+      "id": "pair-declined-channel-b",
+      "choice": "declined_cash_withdrawal",
+      "familiarity": 0.974811315536499,
+      "handler_ms": 6.382457999279723
+    },
+    {
+      "id": "pair-transfer-action-a",
+      "choice": "cancel_transfer",
+      "familiarity": 0.9132183790206909,
+      "handler_ms": 6.173583009513095
+    },
+    {
+      "id": "pair-transfer-action-b",
+      "choice": "pending_transfer",
+      "familiarity": 0.9473459720611572,
+      "handler_ms": 5.707834003260359
+    },
+    {
+      "id": "pair-refund-stage-a",
+      "choice": "request_refund",
+      "familiarity": 0.9426096677780151,
+      "handler_ms": 5.9802499890793115
+    },
+    {
+      "id": "pair-refund-stage-b",
+      "choice": "Refund_not_showing_up",
+      "familiarity": 0.9350118637084961,
+      "handler_ms": 5.163541005458683
+    },
+    {
+      "id": "pair-card-lifecycle-a",
+      "choice": "activate_my_card",
+      "familiarity": 0.9826544523239136,
+      "handler_ms": 5.906040983973071
+    },
+    {
+      "id": "pair-card-lifecycle-b",
+      "choice": "card_about_to_expire",
+      "familiarity": 0.9566009044647217,
+      "handler_ms": 5.497750011272728
+    },
+    {
+      "id": "pair-pin-action-a",
+      "choice": "change_pin",
+      "familiarity": 0.9866225719451904,
+      "handler_ms": 5.557790980674326
+    },
+    {
+      "id": "pair-pin-action-b",
+      "choice": "pin_blocked",
+      "familiarity": 0.9751392602920532,
+      "handler_ms": 5.17487499746494
+    },
+    {
+      "id": "pair-rate-channel-a",
+      "choice": "card_payment_wrong_exchange_rate",
+      "familiarity": 0.9686746597290039,
+      "handler_ms": 5.258082994259894
+    },
+    {
+      "id": "pair-rate-channel-b",
+      "choice": "wrong_exchange_rate_for_cash_withdrawal",
+      "familiarity": 0.9797576665878296,
+      "handler_ms": 5.232875002548099
+    },
+    {
+      "id": "pair-topup-state-a",
+      "choice": "pending_top_up",
+      "familiarity": 0.9068812131881714,
+      "handler_ms": 5.184416979318485
+    },
+    {
+      "id": "pair-topup-state-b",
+      "choice": "top_up_failed",
+      "familiarity": 0.8607777953147888,
+      "handler_ms": 6.085834000259638
+    },
+    {
+      "id": "pair-transfer-state-a",
+      "choice": "pending_transfer",
+      "familiarity": 0.9581881761550903,
+      "handler_ms": 5.217917001573369
+    },
+    {
+      "id": "pair-transfer-state-b",
+      "choice": "transfer_not_received_by_recipient",
+      "familiarity": 0.9152831435203552,
+      "handler_ms": 5.354749999241903
+    },
+    {
+      "id": "pair-lost-object-a",
+      "choice": "lost_or_stolen_phone",
+      "familiarity": 0.934887170791626,
+      "handler_ms": 5.836541997268796
+    },
+    {
+      "id": "pair-lost-object-b",
+      "choice": "lost_or_stolen_phone",
+      "familiarity": 0.902177631855011,
+      "handler_ms": 5.38683301419951
+    },
+    {
+      "id": "ood-00",
+      "choice": "card_delivery_estimate",
+      "familiarity": 0.3419329524040222,
+      "handler_ms": 5.454791011288762
+    },
+    {
+      "id": "ood-01",
+      "choice": "automatic_top_up",
+      "familiarity": 0.28160154819488525,
+      "handler_ms": 5.20254101138562
+    },
+    {
+      "id": "ood-02",
+      "choice": "request_refund",
+      "familiarity": 0.26888853311538696,
+      "handler_ms": 5.632124986732379
+    },
+    {
+      "id": "ood-03",
+      "choice": "edit_personal_details",
+      "familiarity": 0.31841179728507996,
+      "handler_ms": 5.807582987472415
+    },
+    {
+      "id": "ood-04",
+      "choice": "card_arrival",
+      "familiarity": 0.2955282926559448,
+      "handler_ms": 5.913208005949855
+    },
+    {
+      "id": "ood-05",
+      "choice": "age_limit",
+      "familiarity": 0.5504509806632996,
+      "handler_ms": 5.239165999228135
+    },
+    {
+      "id": "ood-06",
+      "choice": "card_not_working",
+      "familiarity": 0.37466180324554443,
+      "handler_ms": 5.12683397391811
+    },
+    {
+      "id": "ood-07",
+      "choice": "transaction_charged_twice",
+      "familiarity": 0.18076899647712708,
+      "handler_ms": 5.629999999655411
+    },
+    {
+      "id": "ood-08",
+      "choice": "card_delivery_estimate",
+      "familiarity": 0.38665446639060974,
+      "handler_ms": 5.872749985428527
+    },
+    {
+      "id": "ood-09",
+      "choice": "transfer_not_received_by_recipient",
+      "familiarity": 0.5468553304672241,
+      "handler_ms": 5.231957999058068
+    },
+    {
+      "id": "ood-10",
+      "choice": "passcode_forgotten",
+      "familiarity": 0.8091731071472168,
+      "handler_ms": 5.080166010884568
+    },
+    {
+      "id": "ood-11",
+      "choice": "request_refund",
+      "familiarity": 0.2698579430580139,
+      "handler_ms": 5.790750001324341
+    },
+    {
+      "id": "ood-12",
+      "choice": "exchange_rate",
+      "familiarity": 0.23039577901363373,
+      "handler_ms": 5.112792016007006
+    },
+    {
+      "id": "ood-13",
+      "choice": "receiving_money",
+      "familiarity": 0.2810279428958893,
+      "handler_ms": 5.156250001164153
+    },
+    {
+      "id": "ood-14",
+      "choice": "beneficiary_not_allowed",
+      "familiarity": 0.2129855751991272,
+      "handler_ms": 5.180791020393372
+    },
+    {
+      "id": "ood-15",
+      "choice": "verify_my_identity",
+      "familiarity": 0.19055810570716858,
+      "handler_ms": 5.099832982523367
+    },
+    {
+      "id": "ood-16",
+      "choice": "verify_my_identity",
+      "familiarity": 0.4782264232635498,
+      "handler_ms": 5.540707992622629
+    },
+    {
+      "id": "ood-17",
+      "choice": "order_physical_card",
+      "familiarity": 0.2081935554742813,
+      "handler_ms": 5.379500013077632
+    },
+    {
+      "id": "ood-18",
+      "choice": "card_not_working",
+      "familiarity": 0.42543500661849976,
+      "handler_ms": 5.22929200087674
+    },
+    {
+      "id": "ood-19",
+      "choice": "passcode_forgotten",
+      "familiarity": 0.37486016750335693,
+      "handler_ms": 5.730792006943375
+    },
+    {
+      "id": "ood-20",
+      "choice": "age_limit",
+      "familiarity": 0.5242029428482056,
+      "handler_ms": 5.882499972358346
+    },
+    {
+      "id": "ood-21",
+      "choice": "fiat_currency_support",
+      "familiarity": 0.3429771661758423,
+      "handler_ms": 5.877832998521626
+    },
+    {
+      "id": "ood-22",
+      "choice": "request_refund",
+      "familiarity": 0.3570197522640228,
+      "handler_ms": 5.394041014369577
+    },
+    {
+      "id": "ood-23",
+      "choice": "exchange_rate",
+      "familiarity": 0.3171272277832031,
+      "handler_ms": 6.194582994794473
+    },
+    {
+      "id": "ood-24",
+      "choice": "receiving_money",
+      "familiarity": 0.5475783944129944,
+      "handler_ms": 5.813416006276384
+    },
+    {
+      "id": "ood-25",
+      "choice": "fiat_currency_support",
+      "familiarity": 0.36969131231307983,
+      "handler_ms": 8.785333979176357
+    },
+    {
+      "id": "ood-26",
+      "choice": "receiving_money",
+      "familiarity": 0.35755670070648193,
+      "handler_ms": 6.085540982894599
+    },
+    {
+      "id": "ood-27",
+      "choice": "receiving_money",
+      "familiarity": 0.4758793115615845,
+      "handler_ms": 6.948541995370761
+    },
+    {
+      "id": "ood-28",
+      "choice": "exchange_rate",
+      "familiarity": 0.556535005569458,
+      "handler_ms": 6.714749993989244
+    },
+    {
+      "id": "ood-29",
+      "choice": "request_refund",
+      "familiarity": 0.3723156452178955,
+      "handler_ms": 10.098792001372203
+    },
+    {
+      "id": "ood-30",
+      "choice": "fiat_currency_support",
+      "familiarity": 0.4062664210796356,
+      "handler_ms": 9.99941598274745
+    },
+    {
+      "id": "ood-31",
+      "choice": "transfer_not_received_by_recipient",
+      "familiarity": 0.36411622166633606,
+      "handler_ms": 6.768374994862825
+    },
+    {
+      "id": "ood-32",
+      "choice": "direct_debit_payment_not_recognised",
+      "familiarity": 0.41928425431251526,
+      "handler_ms": 7.452999998349696
+    },
+    {
+      "id": "ood-33",
+      "choice": "verify_source_of_funds",
+      "familiarity": 0.4230744540691376,
+      "handler_ms": 7.196541002485901
+    },
+    {
+      "id": "ood-34",
+      "choice": "apple_pay_or_google_pay",
+      "familiarity": 0.33344706892967224,
+      "handler_ms": 6.752250017598271
+    },
+    {
+      "id": "ood-35",
+      "choice": "top_up_by_cash_or_cheque",
+      "familiarity": 0.5012940764427185,
+      "handler_ms": 8.026625000638887
+    },
+    {
+      "id": "ood-36",
+      "choice": "request_refund",
+      "familiarity": 0.458164781332016,
+      "handler_ms": 5.971417005639523
+    },
+    {
+      "id": "ood-37",
+      "choice": "order_physical_card",
+      "familiarity": 0.40658998489379883,
+      "handler_ms": 9.249416994862258
+    },
+    {
+      "id": "ood-38",
+      "choice": "transfer_into_account",
+      "familiarity": 0.5779703855514526,
+      "handler_ms": 6.827832985436544
+    },
+    {
+      "id": "ood-39",
+      "choice": "request_refund",
+      "familiarity": 0.487735778093338,
+      "handler_ms": 8.528500009560958
+    },
+    {
+      "id": "long-lost_or_stolen_phone-start",
+      "choice": "cash_withdrawal_not_recognised",
+      "familiarity": 0.3371463418006897,
+      "handler_ms": 35.665584000525996
+    },
+    {
+      "id": "long-lost_or_stolen_phone-middle",
+      "choice": "order_physical_card",
+      "familiarity": 0.22386804223060608,
+      "handler_ms": 12.544790981337428
+    },
+    {
+      "id": "long-lost_or_stolen_phone-end",
+      "choice": "order_physical_card",
+      "familiarity": 0.22386804223060608,
+      "handler_ms": 12.90062500629574
+    },
+    {
+      "id": "long-declined_cash_withdrawal-start",
+      "choice": "declined_cash_withdrawal",
+      "familiarity": 0.4997071623802185,
+      "handler_ms": 11.487165989819914
+    },
+    {
+      "id": "long-declined_cash_withdrawal-middle",
+      "choice": "order_physical_card",
+      "familiarity": 0.22386804223060608,
+      "handler_ms": 12.925249990075827
+    },
+    {
+      "id": "long-declined_cash_withdrawal-end",
+      "choice": "order_physical_card",
+      "familiarity": 0.22386804223060608,
+      "handler_ms": 14.389417017810047
+    },
+    {
+      "id": "long-card_payment_not_recognised-start",
+      "choice": "order_physical_card",
+      "familiarity": 0.2578262984752655,
+      "handler_ms": 11.37070800177753
+    },
+    {
+      "id": "long-card_payment_not_recognised-middle",
+      "choice": "order_physical_card",
+      "familiarity": 0.22386804223060608,
+      "handler_ms": 14.647375006461516
+    },
+    {
+      "id": "long-card_payment_not_recognised-end",
+      "choice": "order_physical_card",
+      "familiarity": 0.22386804223060608,
+      "handler_ms": 11.533708981005475
+    }
+  ],
+  "repeated_official_test": {
+    "n": 2880,
+    "correct": 2661,
+    "note": "Previously inspected cohort; regression measurement, not fresh final evidence."
+  },
+  "timing": {
+    "median_ms": 5.714833008823916,
+    "p95_ms": 9.774416286381884
+  },
+  "limitations": [
+    "One seed and one fixed training budget; no architecture novelty.",
+    "Inspected AI-authored challenge; human label review outstanding.",
+    "No generalization, calibration or conformal guarantee; no production gate selected."
+  ]
+}

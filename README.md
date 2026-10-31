@@ -6,7 +6,7 @@ Yus explores whether models that choose among supplied answers can use less stor
 
 ## Status
 
-Initial implementation: pretrained compact baselines, deterministic benchmark preparation, multi-machine evaluation shards and strict result merging. A first task-specific model trains a small BANKING77 classifier head over a frozen 22.7M-parameter encoder. It scored 2,641/2,880 (91.70%) on test requests excluded from the initial exploration, with a warmed median of 4.58 ms on an Apple M4. This is a fixed-label intent classifier, not a general typed-decision model. No comparison with Jev or Laya has been run. Published competitor measurements in the research notes remain external results.
+Initial implementation: pretrained compact baselines, deterministic benchmark preparation, multi-machine evaluation shards and strict result merging. A first task-specific model trains a small BANKING77 classifier head over a frozen 22.7M-parameter encoder. It scored 2,641/2,880 (91.70%) on test requests excluded from the initial exploration, with a warmed median of 4.58 ms on an Apple M4. This is a fixed-label intent classifier, not a general typed-decision model. A local Laya English comparison is documented in the reliability report; Jev has not been run. Published competitor measurements in the research notes remain external results.
 
 ```sh
 uv sync --extra models
@@ -19,6 +19,8 @@ See the [benchmark protocol and multi-machine instructions](benchmarks/README.md
 See the [trained baseline report](benchmarks/TRAINED_BASELINE.md) for data separation, the learned head, exact results and limitations.
 
 The [frozen reliability challenge](benchmarks/RELIABILITY_V1.md) exposes lower typo/contrast accuracy, no unsupported-input rejection and failures on overlength inputs. It includes an actual local Laya English comparison. Challenge labels are AI-authored and pending independent human review. The original 91.70% score must not be presented as general-purpose reliability.
+
+The [nearest-example gate experiment](benchmarks/FAMILIARITY_V1.md) measures rejection alongside lost correct answers. A subsequent [contrastive reader pilot](benchmarks/CONTRASTIVE_V1.md) improves typo/contrast accuracy and that rejection tradeoff, with one fewer correct clean answer. These are inspected diagnostic results from one seed. Experimental checkpoints do not replace the default classifier.
 
 ## Current research
 
