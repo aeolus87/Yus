@@ -1,0 +1,479 @@
+{
+  "as_of": "2026-10-31",
+  "scope": "Research only: smaller decision models relative to Laya and Jev",
+  "method": "Static source/config inspection, published result audit, primary-source literature review, and parameter arithmetic. No weights downloaded, no inference or training performed.",
+  "grades": {
+    "A": "Source/config inspection, documented mechanism or explicit arithmetic; not necessarily an empirical improvement",
+    "B": "Published experiment or result artifact, not independently rerun",
+    "C": "Untested code-derived hypothesis; excluded from accepted findings"
+  },
+  "findings": [
+    {
+      "id": "01",
+      "grade": "A",
+      "title": "The multilingual embedding table is the first compression target",
+      "evidence": "Pinned checkpoint metadata lists 321,908,998 parameters. Its encoder config specifies 256,000 vocabulary entries and width 768. Multiplication gives 196,608,000 embedding parameters, or 61.08% of the total. English Laya has 421,293,830 parameters, but its 50,368 \u00d7 1,024 embeddings account for only 12.24%.",
+      "implication": "Investigate the multilingual table before assuming that deleting transformer layers gives the largest storage reduction. The best compression target differs between the English and multilingual models.",
+      "limitation": "This is parameter accounting, not measured peak RAM, inference latency, or a compressed-model result. Safetensors metadata and config shapes were inspected; weight tensors were not downloaded.",
+      "sources": [
+        "https://huggingface.co/convaiinnovations/laya-multilingual/blob/1720e3e3357cfe1e281542e223f8273b0890ca34/encoder/config.json",
+        "https://huggingface.co/convaiinnovations/laya-multilingual/tree/1720e3e3357cfe1e281542e223f8273b0890ca34",
+        "https://huggingface.co/convaiinnovations/laya/blob/7b928d828b7b0e022f929d9bd2e44165aa270148/encoder/config.json"
+      ],
+      "status": "Source verified; arithmetic recomputed"
+    },
+    {
+      "id": "02",
+      "grade": "A",
+      "title": "The current exporter misses that embedding target",
+      "evidence": "The pinned ONNX export script passes op_types_to_quantize=[\"MatMul\"] to quantize_dynamic. It does not select Gather. Under a deliberately optimistic calculation, retaining all multilingual embeddings as FP32 while reducing every other parameter to one byte still leaves approximately 912 MB of weights, versus 1,288 MB at FP32: only a 1.41\u00d7 reduction.",
+      "implication": "A MatMul-only quantization result can look disappointing because most multilingual parameters are elsewhere. Audit exported initializers, actual dtypes, and provider kernels before attributing the outcome to INT8 generally.",
+      "limitation": "The estimate is a lower bound for that simplified mixed-precision scenario, not an exported file size. Other non-MatMul weights and quantization metadata increase it. Comparison is against FP32, not the smaller downloadable FP16 checkpoint.",
+      "sources": [
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/scripts/export_onnx.py"
+      ],
+      "status": "Existing implementation limitation"
+    },
+    {
+      "id": "03",
+      "grade": "A",
+      "title": "An embedding quantization route already exists in the runtime ecosystem",
+      "evidence": "ONNX Runtime documents weight-only Gather quantization, including GatherBlockQuantized and its runtime requirements. Its quantization registry includes Gather handlers. This makes embedding-aware export a concrete avenue rather than requiring an entirely new inference engine.",
+      "implication": "First establish which exported embedding operations and target execution provider can use the available kernels. This may reduce stored bytes without reducing vocabulary coverage or changing the tokenizer.",
+      "limitation": "Runtime support is not evidence of preserved Laya decisions. Quantized embeddings can alter logits and calibration; kernel availability and speed vary by provider, shape, quantization format and runtime version.",
+      "sources": [
+        "https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html",
+        "https://github.com/microsoft/onnxruntime/blob/main/onnxruntime/python/tools/quantization/registry.py"
+      ],
+      "status": "Documented mechanism; Laya result untested"
+    },
+    {
+      "id": "04",
+      "grade": "B",
+      "title": "Naive INT8 has already shown substantial prediction drift",
+      "evidence": "The exporter comments report English eager/INT8 agreement of 31/96 with per-channel settings and 64/96 with per-tensor settings; multilingual agreement is reported as 40% and 83%, respectively. The per-tensor default is already an implemented workaround.",
+      "implication": "Do not present ONNX or INT8 as a newly discovered fix, or claim that successful export establishes decision quality. A better compression result must include labelled accuracy and calibration, alongside eager parity.",
+      "limitation": "These are maintainer-reported small parity probes, not our measurements or a broad labelled accuracy study. Disagreement with eager is not automatically a wrong answer. The script\u2019s explanation of per-channel behaviour must not be generalized to every ONNX graph or kernel.",
+      "sources": [
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/scripts/export_onnx.py",
+        "https://github.com/NandhaKishorM/laya/issues/790"
+      ],
+      "status": "Published diagnostic; not independently repeated"
+    },
+    {
+      "id": "05",
+      "grade": "A",
+      "title": "Embedding factorization has a large theoretical ceiling, with no free accuracy guarantee",
+      "evidence": "Replacing the multilingual embedding table by rank-128 factors would use 256,000 \u00d7 128 + 128 \u00d7 768 = 32,866,304 embedding parameters. Holding everything else fixed gives approximately 158.17M total parameters. ALBERT establishes factorized embedding parameterization as prior art.",
+      "implication": "This is a plausible research direction if embedding quantization is insufficient. It preserves vocabulary IDs structurally, unlike vocabulary deletion. It would make a materially smaller parameter count possible on paper.",
+      "limitation": "The arithmetic does not establish that pretrained embeddings admit a sufficiently accurate rank-128 approximation. Distillation or retraining may be required. This would be a changed model, not a lossless export trick. Factorization is not a novel invention.",
+      "sources": [
+        "https://arxiv.org/abs/1909.11942",
+        "https://huggingface.co/convaiinnovations/laya-multilingual/blob/1720e3e3357cfe1e281542e223f8273b0890ca34/encoder/config.json"
+      ],
+      "status": "Theoretical accounting; quality untested"
+    },
+    {
+      "id": "06",
+      "grade": "B",
+      "title": "A 151M decision model already exists",
+      "evidence": "Verdict\u2019s published ModernBERT/GLiClass-based checkpoint is approximately 151M parameters. Its model card reports 95% accuracy on 1,000 internal test examples with five candidates. Its hard-negative experiment reports 94.75% at five candidates and 84.75% at nine, on an 800-example slice.",
+      "implication": "A 100\u2013200M decision classifier alone is not a novel project proposition. Candidate difficulty and count belong in the baseline contract, because small easy-choice tests can conceal a weaker decision boundary.",
+      "limitation": "These are author-reported results, not our reruns. Five candidates are not the same task as full-label classification. The candidate-count experiment is one dataset and cannot predict Laya performance.",
+      "sources": [
+        "https://huggingface.co/heman10x/rlcd-modernbert-151m/blob/8af2496eb63c7fa66d7d234e1f62629380030eb4/README.md",
+        "https://github.com/Heman10x-NGU/Verdict-open-jev/blob/30f15564821626ca5c1ad5b2638c4eb7078787dd/reports/v2/exp_e4_hard_negatives.json"
+      ],
+      "status": "Existing prior art and released results"
+    },
+    {
+      "id": "07",
+      "grade": "B",
+      "title": "Internal accuracy is poor evidence of general-purpose transfer",
+      "evidence": "Verdict\u2019s E9 artifact reports 162/337 correct, or 48.07%, on public workflow evaluation subsets. Within that artifact, choice accuracy is 23/90, score accuracy 4/27, and boolean-style noul accuracy 135/220. Its internal headline is 95% on a different test.",
+      "implication": "The research challenge is preserving behaviour across task families and output types, not merely matching an internal intent-classification number. Split by workflow or task family, not only by examples.",
+      "limitation": "Different tests cannot measure a clean 47-point degradation attributable to one cause. The artifact includes Jev reference scores from public evaluations, not an independently controlled contemporaneous head-to-head. Adapter differences, dataset coverage and artifact provenance need checking before ranking models.",
+      "sources": [
+        "https://github.com/Heman10x-NGU/Verdict-open-jev/blob/30f15564821626ca5c1ad5b2638c4eb7078787dd/reports/v2/exp_e9_external_cases.json",
+        "https://github.com/Heman10x-NGU/Verdict-open-jev/blob/30f15564821626ca5c1ad5b2638c4eb7078787dd/reports/v2/evaluation_report_v2.json"
+      ],
+      "status": "Released external-test artifact; not independently repeated"
+    },
+    {
+      "id": "08",
+      "grade": "B",
+      "title": "An abstain label does not establish reliable abstention",
+      "evidence": "Verdict\u2019s 200-example abstention-generalization artifact reports recall of 75.5% in the baseline condition, 18% with nine hard options, 23.5% with a synonym for abstain, and 10% in the combined condition.",
+      "implication": "Evaluate wording, candidate count, unknown intents, and unseen tasks before relying on a reject option. A confidence cutoff and a learned abstain token solve different problems; neither should be accepted without risk-versus-coverage evidence.",
+      "limitation": "This challenge slice is small and specialized. Its precision number is not evidence of real-world precision under a natural mix of in-scope and out-of-scope traffic. No production failure rate can be inferred.",
+      "sources": [
+        "https://github.com/Heman10x-NGU/Verdict-open-jev/blob/30f15564821626ca5c1ad5b2638c4eb7078787dd/reports/v2/exp_e5_abstention_generalization.json",
+        "https://github.com/Heman10x-NGU/Verdict-open-jev/blob/30f15564821626ca5c1ad5b2638c4eb7078787dd/scripts/exp_abstention_generalization.py"
+      ],
+      "status": "Released stress test"
+    },
+    {
+      "id": "09",
+      "grade": "B",
+      "title": "The tempting loss-function shortcut did not survive three seeds",
+      "evidence": "Laya\u2019s Gate D compares RLCD and soft cross-entropy on 2,000 held-out decisions across three seeds. Mean accuracy is approximately 77.62% for RLCD and 77.63% for soft-CE. Paired changes switch sign; soft-CE seed variability is substantially larger.",
+      "implication": "Do not promote the best soft-CE seed as evidence of a superior default loss. This is useful negative evidence: a simpler objective may be viable, but a robust advantage was not demonstrated.",
+      "limitation": "Only three seeds and one small typed-decisions contract were tested. Brier coverage excludes score decisions, and calibration details constrain comparison. This does not prove either objective is universally better or equivalent.",
+      "sources": [
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/research/scripts/step4_benchmark/GATE_D_RESULTS.md"
+      ],
+      "status": "Multi-seed negative result"
+    },
+    {
+      "id": "10",
+      "grade": "A",
+      "title": "Option descriptions can be lost before model inference",
+      "evidence": "The pinned preprocessing code initially caps individual options and then divides a shared head token budget across candidates. Under shortage, the per-option cap depends on (head_max_len \u2212 16) / K, with a minimum. The published checkpoints use limited head budgets.",
+      "implication": "Check the actual surviving tokenized question and criteria. Two options that differ only in a truncated suffix can become indistinguishable. Fixing the input contract may beat changing model size on that workload.",
+      "limitation": "Truncation guards and option-collapse detection already exist. Increasing the budget changes computation and may change behaviour; it is not guaranteed to improve every question. This is not proof that all published errors are preprocessing errors.",
+      "sources": [
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/laya/common.py",
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/docs/guardrail-limitations.md"
+      ],
+      "status": "Source verified; safeguards already exist"
+    },
+    {
+      "id": "11",
+      "grade": "B",
+      "title": "Tournament inference already recovers many large-choice errors",
+      "evidence": "Laya\u2019s published full-test tournament results increase BANKING77 accuracy from 43.0% to 61.0%, CLINC150 from 62.5% to 87.6%, and MASSIVE from 51.5% to 56.9%. A separate timing slice shows additional latency. The repository also reports a weak built-in embedding-shortlist baseline.",
+      "implication": "Large candidate sets are a demonstrated system bottleneck. Tournament inference is an existing baseline to beat. A retrieval shortlist must report whether the correct answer survived selection; reranking cannot recover a removed answer.",
+      "limitation": "This is a multi-pass system improvement, not evidence of a better or smaller base model. The poor shortlist is one embedding method, not proof that trained retrieval cannot work. Accuracy and timing slices are different sample sizes.",
+      "sources": [
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/research/benchmarks/tournament/README.md",
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/research/benchmarks/tournament/results.json"
+      ],
+      "status": "Existing workaround with released benchmark"
+    },
+    {
+      "id": "12",
+      "grade": "B",
+      "title": "Long context availability does not establish long-context reliability",
+      "evidence": "A released multilingual position diagnostic uses 20 handcrafted examples at each position. With roughly 4,000 padding tokens and an 8,192-token limit, accuracy ranges from 55% to 95% across positions. At roughly 7,000 padding tokens it ranges from 40% to 85%.",
+      "implication": "Test whether relevant evidence is retained and used, including multi-fact cases. Evidence selection can be a useful system intervention, but selection recall must be measured. Simply raising max_len is not a sufficient reliability claim.",
+      "limitation": "Twenty synthetic cases per setting are a diagnostic, not a representative benchmark. We did not run them. Existing long-input and windowing APIs mean the basic windowing idea is already prior art within Laya.",
+      "sources": [
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/research/results/position_sensitivity_multilingual.json",
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/research/results/long_context_multilingual.json"
+      ],
+      "status": "Published small diagnostic"
+    },
+    {
+      "id": "13",
+      "grade": "A",
+      "title": "Cached tokenization is not cached context understanding",
+      "evidence": "Laya\u2019s forward path encodes a sequence containing state, question and options together. Reusing state token IDs does not reuse the question-conditioned encoder computation. Its existing token-reuse experiment reports a modest end-to-end improvement despite a large reduction in tokenizer calls.",
+      "implication": "Distinguish a tokenizer optimization from a model architecture that encodes state once for many questions. Full bidirectional conditioning prevents simply reusing deep contextual state embeddings unchanged.",
+      "limitation": "The statement concerns the audited joint-encoding path, not every backend or possible future release. A different architecture may support state caching, but equivalence to the current model is not established.",
+      "sources": [
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/laya/common.py",
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/research/results/question_token_reuse_cuda.json"
+      ],
+      "status": "Source verified; tokenization workaround exists"
+    },
+    {
+      "id": "14",
+      "grade": "B",
+      "title": "An explicit cached-state decision architecture is already public",
+      "evidence": "Assay describes a roughly 149M encoder with cached question/schema representations and a lightweight reader over encoded state. It reports unseen-task accuracy of 60.6%, while its same-backbone cross-encoder reports 61.9%. It also reports that adding 1.2M teacher-labelled examples worsened results under the tested training recipes.",
+      "implication": "Use this as a baseline for repeated questions over shared state. Architectural reuse can improve amortized cost. The negative synthetic-data result is a reason to audit teacher quality and distribution rather than assume more labels solve transfer.",
+      "limitation": "Maintainer-reported, single-seed results on its own protocol, not comparable directly with Laya or Jev numbers. Cached-schema setup and state encoding costs must be included. Code licensing does not automatically settle all dataset or model redistribution rights.",
+      "sources": [
+        "https://github.com/bgokden/assay/blob/bbf66d2ab8e2e73137cc34b94224065e8d35e336/README.md",
+        "https://huggingface.co/Berk/assay-compiled-base/tree/07c876fe6f6b772133d2f79b7a8407ae392c89cd"
+      ],
+      "status": "Existing architecture; external measurements"
+    },
+    {
+      "id": "15",
+      "grade": "B",
+      "title": "Better calibration can leave every chosen answer unchanged",
+      "evidence": "Laya\u2019s released 51-language temperature-clamp comparison reports the same English-checkpoint macro accuracy, 22.69%, while ECE falls from 0.7331 to 0.5709. A positive scalar temperature preserves argmax mathematically; it changes confidence, not the winning label.",
+      "implication": "Treat accuracy, confidence quality, and abstention policy as separate outcomes. Compression must be followed by calibration validation on untouched data, including shifts in language, candidate count and task type.",
+      "limitation": "The reported ECE is specific to that sweep and binning. A reduction is not proof of useful confidence under every distribution. Temperature scaling cannot correct incorrect rankings, and training with proper scoring rules does not guarantee calibration after shift.",
+      "sources": [
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/research/results/cpu_51_language_sweep_clamped.json",
+        "https://proceedings.mlr.press/v70/guo17a.html",
+        "https://research.google/blog/can-you-trust-your-models-uncertainty/"
+      ],
+      "status": "Released calibration diagnostic and established theory"
+    },
+    {
+      "id": "16",
+      "grade": "B",
+      "title": "The independent benchmark is useful, but not a universal leaderboard",
+      "evidence": "System-one-bench publishes case-building code, result artifacts and a scorer. The Laya runner distinguishes a routed generalist, larger input budgets, and a typed specialist trained on that benchmark\u2019s train split. The scorer reconstructs and normalizes answer distributions and includes failure handling.",
+      "implication": "This is a valuable source of cross-workflow tests and reproducibility practices. Keep specialist and generalist rows separate, and compare identical question contracts before making performance claims.",
+      "limitation": "Public datasets may overlap training corpora; zero-shot status requires disclosure. Local hardware time is not equivalent to remote API latency. Releases and run dates differ. Its source comment about failures counting as wrong deserves boundary-case verification: uniform fallback distributions are later argmaxed in some paths.",
+      "sources": [
+        "https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/run_laya.py",
+        "https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/score.py",
+        "https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/results.json"
+      ],
+      "status": "Independent-source benchmark; methodological caveats"
+    },
+    {
+      "id": "17",
+      "grade": "A",
+      "title": "Some weak spots should be removed from the neural task",
+      "evidence": "TypeSafe\u2019s versioned Jev 1.13 limitations recommend code for arithmetic, counting and date comparisons, precise criteria, filtering irrelevant state, and testing option reordering. The page is explicitly scoped to 1.13 and reviewed 2 October 2026.",
+      "implication": "A small semantic model plus deterministic comparison can improve a product workflow without needing to learn exact arithmetic. For example, classify the meaning of a refund request, but compare transaction age and amount in code.",
+      "limitation": "This is vendor guidance, not a measured improvement for Laya or the latest Jev. Extraction can still fail. A stronger composed workflow must not be marketed as evidence that its neural component broadly outperforms another model.",
+      "sources": [
+        "https://docs.typesafe.ai/model-jaggedness/jev-1.13"
+      ],
+      "status": "Versioned vendor limitation and workaround"
+    },
+    {
+      "id": "18",
+      "grade": "A",
+      "title": "Several familiar compression tricks change a different resource",
+      "evidence": "ALBERT\u2019s cross-layer sharing reduces independent weights but still executes layers. DeeBERT uses early exits to reduce average computation. Vocabulary trimming targets retained languages. ONNX custom builds reduce runtime deployment size. These mechanisms do not all reduce parameter count, latency, memory and error together.",
+      "implication": "Specify which resource must shrink: download bytes, resident memory, cold start, per-decision latency, or total system cost. Select a method against that target, then report quality on the same task contract.",
+      "limitation": "Evidence from another architecture establishes feasibility of a technique, not a Laya result. Vocabulary deletion can harm language coverage and token length; early exit retains deeper weights and needs its own calibration and worst-case latency evaluation.",
+      "sources": [
+        "https://arxiv.org/abs/1909.11942",
+        "https://aclanthology.org/2020.acl-main.204/",
+        "https://aclanthology.org/2023.findings-emnlp.981/",
+        "https://onnxruntime.ai/docs/build/custom.html"
+      ],
+      "status": "Established prior art; transfer untested"
+    },
+    {
+      "id": "20",
+      "grade": "A",
+      "title": "The independent scorer can credit a failed answer as correct",
+      "evidence": "Static tracing finds that a missing answer receives a uniform distribution and ok=False. The scorer then uses argmax and compares it with the gold index without gating correctness on ok. A failed answer can therefore receive accuracy credit when the gold index is zero. Entire missing case IDs are skipped.",
+      "implication": "Inspect per-run failures and case coverage before accepting aggregate rankings. Recompute with an explicit failure policy if using this benchmark.",
+      "limitation": "This is a source-level edge case, not a measurement of actual ranking distortion. No effect is established for runs with no failed or missing predictions.",
+      "sources": [
+        "https://github.com/alilibx/system-one-bench/blob/add8472db7c92857ccaa77ab1f22a73b93110ba8/score.py"
+      ],
+      "status": "Source-verified scoring caveat; impact unmeasured"
+    },
+    {
+      "id": "19",
+      "grade": "C",
+      "title": "A narrowly scoped final-head computation shortcut may be exact",
+      "evidence": "In the audited forward path, two transformer head layers process every token, but the outputs consumed afterward are option marker rows and the first pooled row. In the final head layer, attention queries, output projection and tokenwise feed-forward work appear necessary only for those consumed rows, while keys and values must still cover every unmasked input row.",
+      "implication": "This suggests a selective-query final-layer evaluation that could preserve inference semantics in real arithmetic. It is more specific than generic token dropping: do not remove full-sequence keys/values or alter earlier layers. It could reduce some head computation and activation storage.",
+      "limitation": "This is a code-derived hypothesis, not a demonstrated optimization. We ran no parity or latency experiment. It does not reduce weights or improve accuracy. Masking, normalization order, dropout-disabled evaluation and kernel roundoff require verification; whole-model speedup may be small. No novelty claim is made.",
+      "sources": [
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/laya/common.py",
+        "https://github.com/NandhaKishorM/laya/blob/118d361a774c9a28cd02a78d6cf4d2af0614f422/laya/fast.py"
+      ],
+      "status": "Quarantined hypothesis; not an accepted result"
+    }
+  ],
+  "accounting": {
+    "laya": {
+      "parameters": 421293830,
+      "vocab_size": 50368,
+      "hidden_size": 1024,
+      "embedding_parameters": 51576832,
+      "embedding_share": 0.12242484538641356,
+      "fp16_weights_MB_theoretical": 842.58766,
+      "fp32_weights_MB_theoretical": 1685.17532,
+      "fp32_embeddings_MB": 206.307328,
+      "optimistic_matmul_only_int8_MB": 576.024326,
+      "optimistic_matmul_only_reduction_vs_fp32": 2.9255280444527614,
+      "factorized_128_parameters_theoretical": 376295174
+    },
+    "laya-multilingual": {
+      "parameters": 321908998,
+      "vocab_size": 256000,
+      "hidden_size": 768,
+      "embedding_parameters": 196608000,
+      "embedding_share": 0.6107564598116639,
+      "fp16_weights_MB_theoretical": 643.817996,
+      "fp32_weights_MB_theoretical": 1287.635992,
+      "fp32_embeddings_MB": 786.432,
+      "optimistic_matmul_only_int8_MB": 911.732998,
+      "optimistic_matmul_only_reduction_vs_fp32": 1.412295041228726,
+      "factorized_128_parameters_theoretical": 158167302
+    },
+    "published_macro_accuracy_recomputed": {
+      "laya_router": 0.6038625,
+      "jev": 0.7925625000000001,
+      "or_jev": 0.79009375,
+      "or_jev_114": 0.79290625
+    },
+    "position_probe": [
+      {
+        "pad_tokens": 4000,
+        "reps": 93,
+        "needle_position": 0.0,
+        "limit": 8192,
+        "n": 20,
+        "correct": 17,
+        "accuracy": 0.85,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.6,
+        "median_latency_s": 0.1409,
+        "median_input_tokens": 3973
+      },
+      {
+        "pad_tokens": 4000,
+        "reps": 93,
+        "needle_position": 0.25,
+        "limit": 8192,
+        "n": 20,
+        "correct": 11,
+        "accuracy": 0.55,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.65,
+        "median_latency_s": 0.1434,
+        "median_input_tokens": 3974
+      },
+      {
+        "pad_tokens": 4000,
+        "reps": 93,
+        "needle_position": 0.5,
+        "limit": 8192,
+        "n": 20,
+        "correct": 13,
+        "accuracy": 0.65,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.55,
+        "median_latency_s": 0.1419,
+        "median_input_tokens": 3974
+      },
+      {
+        "pad_tokens": 4000,
+        "reps": 93,
+        "needle_position": 0.75,
+        "limit": 8192,
+        "n": 20,
+        "correct": 12,
+        "accuracy": 0.6,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.6,
+        "median_latency_s": 0.1423,
+        "median_input_tokens": 3974
+      },
+      {
+        "pad_tokens": 4000,
+        "reps": 93,
+        "needle_position": 1.0,
+        "limit": 8192,
+        "n": 20,
+        "correct": 19,
+        "accuracy": 0.95,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.5,
+        "median_latency_s": 0.1423,
+        "median_input_tokens": 3972
+      },
+      {
+        "pad_tokens": 7000,
+        "reps": 163,
+        "needle_position": 0.0,
+        "limit": 8192,
+        "n": 20,
+        "correct": 17,
+        "accuracy": 0.85,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.6,
+        "median_latency_s": 0.3862,
+        "median_input_tokens": 6913
+      },
+      {
+        "pad_tokens": 7000,
+        "reps": 163,
+        "needle_position": 0.25,
+        "limit": 8192,
+        "n": 20,
+        "correct": 11,
+        "accuracy": 0.55,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.6,
+        "median_latency_s": 0.3959,
+        "median_input_tokens": 6914
+      },
+      {
+        "pad_tokens": 7000,
+        "reps": 163,
+        "needle_position": 0.5,
+        "limit": 8192,
+        "n": 20,
+        "correct": 10,
+        "accuracy": 0.5,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.75,
+        "median_latency_s": 0.3971,
+        "median_input_tokens": 6914
+      },
+      {
+        "pad_tokens": 7000,
+        "reps": 163,
+        "needle_position": 0.75,
+        "limit": 8192,
+        "n": 20,
+        "correct": 13,
+        "accuracy": 0.65,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.55,
+        "median_latency_s": 0.403,
+        "median_input_tokens": 6914
+      },
+      {
+        "pad_tokens": 7000,
+        "reps": 163,
+        "needle_position": 1.0,
+        "limit": 8192,
+        "n": 20,
+        "correct": 8,
+        "accuracy": 0.4,
+        "majority_class": 0.45,
+        "modal_prediction_share": 0.8,
+        "median_latency_s": 0.3951,
+        "median_input_tokens": 6912
+      }
+    ],
+    "last_head_layer_MAC_proxy": [
+      {
+        "tokens_L": 128,
+        "retained_query_rows": 5,
+        "hidden_d": 1024,
+        "baseline_proxy": 1644167168,
+        "selected_query_proxy": 322174976,
+        "fraction_of_last_layer_proxy": 0.1959502551020408
+      },
+      {
+        "tokens_L": 512,
+        "retained_query_rows": 5,
+        "hidden_d": 1024,
+        "baseline_proxy": 6979321856,
+        "selected_query_proxy": 1131413504,
+        "fraction_of_last_layer_proxy": 0.162109375
+      },
+      {
+        "tokens_L": 1024,
+        "retained_query_rows": 5,
+        "hidden_d": 1024,
+        "baseline_proxy": 15032385536,
+        "selected_query_proxy": 2210398208,
+        "fraction_of_last_layer_proxy": 0.14704241071428573
+      },
+      {
+        "tokens_L": 8192,
+        "retained_query_rows": 5,
+        "hidden_d": 1024,
+        "baseline_proxy": 240518168576,
+        "selected_query_proxy": 17316184064,
+        "fraction_of_last_layer_proxy": 0.07199532645089286
+      }
+    ]
+  },
+  "repository_pins": {
+    "laya": "118d361a774c9a28cd02a78d6cf4d2af0614f422",
+    "Verdict": "30f15564821626ca5c1ad5b2638c4eb7078787dd",
+    "system-one-bench": "add8472db7c92857ccaa77ab1f22a73b93110ba8",
+    "assay": "bbf66d2ab8e2e73137cc34b94224065e8d35e336"
+  }
+}
