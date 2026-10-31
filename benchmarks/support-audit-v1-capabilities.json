@@ -1,0 +1,33 @@
+{
+  "status": "Authored operational interpretations of the 18 supported label names, not official MTOP definitions or validated human ground truth",
+  "scope": "Judge the top-level requested action from the utterance. Merely mentioning a supported object or action is insufficient. Do not silently substitute a supported alternative for the action requested.",
+  "rules": [
+    "Supported means at least one listed capability directly performs the top-level request.",
+    "Unsupported means the top-level request is clear but no listed capability performs it.",
+    "Ambiguous means the wording admits materially different supported/unsupported actions or cannot resolve overlapping capability definitions.",
+    "Context missing means the requested top-level action cannot be determined without absent conversational context. Missing routine argument values alone do not make a clear action context-missing.",
+    "For compound or nested requests, identify the top-level action. If no single top-level action can be justified, mark ambiguous. This is a root-action classification contract, not a guarantee to execute all nested operations.",
+    "Questions about a hypothetical ability, quoted text or a third party's action do not automatically request execution of that action.",
+    "An unclear or contradictory capability definition must be recorded, not resolved by inventing new capabilities."
+  ],
+  "capabilities": {
+    "IN:CREATE_ALARM": "Create a new alarm, including specifying its time or recurrence.",
+    "IN:CREATE_CALL": "Initiate a new outgoing telephone call to a person or destination.",
+    "IN:CREATE_REMINDER": "Create a new reminder for a task or event.",
+    "IN:CREATE_TIMER": "Start a new countdown timer for a specified duration.",
+    "IN:GET_AGE": "Retrieve a person's age.",
+    "IN:GET_EMPLOYER": "Retrieve who a person works for or their employer.",
+    "IN:GET_LOCATION": "Retrieve a person's or named entity's location; this does not itself provide navigation or change the location.",
+    "IN:GET_RECIPES": "Retrieve or recommend recipes to prepare a dish or meal. A focused factual question about an existing recipe is not automatically a request to retrieve a recipe.",
+    "IN:GET_REMINDER": "Retrieve, list or check existing reminders.",
+    "IN:GET_STORIES_NEWS": "Retrieve or present news stories, headlines or news updates, including a requested topic.",
+    "IN:GET_TIMER": "Retrieve or check an existing timer's status or remaining time.",
+    "IN:GET_TRACK_INFO_MUSIC": "Retrieve identifying or descriptive information about a music track, such as its title, artist or album; this does not itself start playback.",
+    "IN:GET_WEATHER": "Retrieve weather conditions or a forecast for a place or time.",
+    "IN:QUESTION_NEWS": "Answer a focused factual question about a news event or news content, rather than simply retrieving a list of stories. If this cannot be distinguished from GET_STORIES_NEWS, record ambiguity.",
+    "IN:SEND_MESSAGE": "Compose or send a new outgoing message to a recipient.",
+    "IN:SET_UNAVAILABLE": "Set a person's or the user's availability status to unavailable or busy. Do not reverse the requested status.",
+    "IN:SNOOZE_ALARM": "Temporarily postpone a currently sounding alarm, rather than create or permanently remove an alarm.",
+    "IN:UPDATE_REMINDER_DATE_TIME": "Change the scheduled date or time of an existing reminder. This does not imply changing another kind of object."
+  }
+}
