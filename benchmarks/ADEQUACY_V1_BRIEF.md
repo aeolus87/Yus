@@ -30,11 +30,15 @@ Use 32-message batches: 16 distinct classes, two fitting messages each; random b
 
 Primary deployed models all use the same raw-feature logistic probe, C grid [.1,1,10,100] selected on selection accuracy, ties favor smaller C. Fit probes only on fitting vectors. Native CE/hybrid heads are secondary, never an extra lockbox-selected choice. All models retain one six-layer reader plus one linear head, whose class count differs by task.
 
+Warm heads and probes have a fixed 5,000-iteration cap. Preserve warnings and iteration counts. Exclude nonconverged probe candidates from selection; if all fail, block that run. A nonconverged warm head blocks the smoke/panel. The MPS optimizer uses its supported fused AdamW implementation for all arms. The smoke gate records encoder-only gradients independently of head gradients.
+
 ## Budget and selection
 
 Screen each task/objective with pilot seed 7, learning rates [.00002,.00005], 400 steps each. Select LR by common-probe selection accuracy, ties favor lower LR. Pilot seed is not a reported final seed. Preserve failures and do not substitute a test score. Main paired seeds are [87,137,2026], all run to 1,600 steps, saving checkpoints at [200,400,800,1600]. Each task/objective selects one common step across seeds by mean common-probe selection accuracy, ties favor earlier step. Per-checkpoint probe C follows the fixed grid rule. Checkpoint and screen choices never use calibration or lockbox scores.
 
 Select CE or hybrid as challenger using BANKING's mean selection score at its selected step, ties favor CE. Apply that objective to CLINC using CLINC's independently selection-chosen LR/step; this is recurrence across tasks, not zero-tuning transfer. SupCon is the comparator. Freeze all arm choices and head/weight hashes before calibration. Freeze all calibration results before final evaluation. Evaluate all three selected arms, all seeds. Fixed 200-versus-1600 endpoints are additional preregistered adequacy diagnostics for every objective; other checkpoint lockbox scores are not requested.
+
+The frozen-encoder baseline and every evaluated fixed endpoint receive the same calibration-only 95%-retention rule and final ID/OOS metrics. Native CE/hybrid heads share their encoder's rejection detector. Latency and fresh-process memory comparisons apply only to selected SupCon and the preselected challenger, not to endpoints or lexical models. No final metric chooses a checkpoint, scorer or objective.
 
 Total cap: 4,800 screen updates plus 28,800 main updates, 33,600 total, excluding the declared 40-step-per-CE/hybrid smoke tests. Probe fits add computation but no encoder updates. A timed first pilot provides a local extrapolation; no paid API or cloud is involved. The run remains a bounded search, not proof of convergence or global optimization.
 

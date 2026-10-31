@@ -6,6 +6,7 @@ import json
 import platform
 import random
 import time
+import warnings
 from pathlib import Path
 
 from .adequacy_data import partition
@@ -19,6 +20,7 @@ PROTOCOL={'tasks':['banking77','clinc150'],'objectives':['supcon','ce','hybrid']
     'head_lr':.001,'hybrid_weight':.1,'temperature':.1,'encoder_decay':.01,
     'clip':1.,'batch_classes':16,'per_class':2,'head_initialization':'fit-only raw logistic C=1',
     'optimizer':'AdamW, fused on MPS/CUDA; standard CPU; same setting in every arm',
+    'probe_max_iter':5000,'probe_nonconvergence':'record warnings and exclude candidate; warm C=1 failure blocks',
     'checkpoint_selection':'one common step across seeds by mean selection-probe accuracy; earlier wins ties',
     'screen_selection':'per task/objective selection-probe accuracy; smaller LR wins ties',
     'calibration_quantile':.05,'bootstrap_samples':2000,'bootstrap_seed':20261101,
@@ -59,14 +61,20 @@ def encode(model,cache,device):
 def probe(x,y,selection,selection_y,classes):
     import numpy as np
     from sklearn.linear_model import LogisticRegression
+    from sklearn.exceptions import ConvergenceWarning
     from threadpoolctl import threadpool_limits
     trials=[];best=None
     with threadpool_limits(limits=4):
         for c in PROTOCOL['head_C_grid']:
-            h=LogisticRegression(C=c,max_iter=1000).fit(x,y)
+            with warnings.catch_warnings(record=True) as observed:
+                warnings.simplefilter('always')
+                h=LogisticRegression(C=c,max_iter=5000).fit(x,y)
+            converged=not any(issubclass(w.category,ConvergenceWarning) for w in observed) and max(h.n_iter_)<5000
             acc=float(np.mean(h.predict(selection)==selection_y))
-            trials.append({'C':c,'selection_accuracy':acc,'iterations':h.n_iter_.tolist()})
-            if best is None or acc>best[0]:best=acc,c,h
+            trials.append({'C':c,'selection_accuracy':acc,'iterations':h.n_iter_.tolist(),
+                'converged':bool(converged),'warnings':[str(w.message) for w in observed]})
+            if converged and (best is None or acc>best[0]):best=acc,c,h
+    if best is None:raise ValueError('All probe candidates failed convergence')
     acc,c,h=best
     if list(h.classes_)!=classes:raise ValueError('Probe class mapping differs')
     return {'classes':classes,'coefficients':h.coef_.tolist(),'intercept':h.intercept_.tolist(),
@@ -74,7 +82,15 @@ def probe(x,y,selection,selection_y,classes):
 
 
 def base_artifact():
-    return json.loads(Path('benchmarks/models/banking77-linear-v1.json').read_text())
+    result=json.loads(Path('benchmarks/models/banking77-linear-v1.json').read_text())
+    if digest(result)!='38f69b9006b030efe8bd05f98ddddb50328595252ea9bda216e4f0e3982f3996':
+        raise ValueError('Frozen pretrained model configuration artifact changed')
+    return result
+
+
+def implementation_digest():
+    names=['adequacy.py','adequacy_data.py','adequacy_baselines.py','contrastive.py','benchmark.py','models.py','challenge.py','train_linear.py']
+    return digest({name:hashlib.sha256((Path(__file__).parent/name).read_bytes()).hexdigest() for name in names})
 
 
 def save_weights(model,path):
@@ -93,9 +109,14 @@ def restore(path,device):
 def warm_head(x,y,classes):
     from sklearn.linear_model import LogisticRegression
     from threadpoolctl import threadpool_limits
-    with threadpool_limits(limits=4):h=LogisticRegression(C=1,max_iter=1000).fit(x,y)
+    from sklearn.exceptions import ConvergenceWarning
+    with threadpool_limits(limits=4),warnings.catch_warnings(record=True) as observed:
+        warnings.simplefilter('always');h=LogisticRegression(C=1,max_iter=5000).fit(x,y)
+    if any(issubclass(w.category,ConvergenceWarning) for w in observed) or max(h.n_iter_)>=5000:
+        raise ValueError('Warm head did not converge')
     if list(h.classes_)!=classes:raise ValueError('Warm head mapping differs')
-    return {'classes':classes,'coefficients':h.coef_.tolist(),'intercept':h.intercept_.tolist(),'temperature':1.}
+    return {'classes':classes,'coefficients':h.coef_.tolist(),'intercept':h.intercept_.tolist(),'temperature':1.,
+            'iterations':h.n_iter_.tolist(),'warnings':[str(w.message) for w in observed]}
 
 
 def linear(warm,device):
@@ -136,18 +157,23 @@ def smoke(old,task,fit,warm,device):
         cache=Cache(model,task,[fit[i] for i in ix]);features=cache.batch(list(range(16)),device)
         model.eval()
         with torch.no_grad():initial=float(torch.nn.functional.cross_entropy(head(raw_forward(model,features)),y).cpu())
-        opt=optimizer_for(model,head,kind,2e-5,device);model.train();norms=[]
+        opt=optimizer_for(model,head,kind,2e-5,device);model.train();norms=[];encoder_norms=[]
         for _ in range(40):
             opt.zero_grad(set_to_none=True);loss,_,_,_=objective(raw_forward(model,features),head,y,kind)
-            loss.backward();norm=torch.nn.utils.clip_grad_norm_(list(model.parameters())+list(head.parameters()),1.)
+            loss.backward()
+            encoder_norm=torch.stack([p.grad.detach().norm() for p in model.parameters() if p.grad is not None]).norm()
+            if not torch.isfinite(encoder_norm):raise ValueError('Smoke nonfinite encoder gradients')
+            encoder_norms.append(float(encoder_norm.cpu()))
+            norm=torch.nn.utils.clip_grad_norm_(list(model.parameters())+list(head.parameters()),1.)
             if not torch.isfinite(norm):raise ValueError('Smoke nonfinite gradients')
             norms.append(float(norm.cpu()));opt.step()
         model.eval()
         with torch.no_grad():
             logits=head(raw_forward(model,features));final=float(torch.nn.functional.cross_entropy(logits,y).cpu())
             acc=float((logits.argmax(dim=1)==y).float().mean().cpu())
-        passed=acc>=.95 and (final<initial or initial<.02) and max(norms)>0
-        results[kind]={'initial_ce':initial,'final_ce':final,'accuracy':acc,'max_gradient_norm':max(norms),'passed':passed}
+        passed=acc>=.95 and (final<initial or initial<.02) and max(encoder_norms)>0
+        results[kind]={'initial_ce':initial,'final_ce':final,'accuracy':acc,'max_gradient_norm':max(norms),
+                      'max_encoder_gradient_norm':max(encoder_norms),'passed':passed}
         del model,opt,head;gc.collect()
         if device=='mps':torch.mps.empty_cache()
     if not all(r['passed'] for r in results.values()):raise ValueError('Smoke failed: '+json.dumps(results))
@@ -203,7 +229,8 @@ def trajectory(old,task,fit,selection,classes,warm,kind,seed,rate,checkpoints,pa
     metadata={'task':task,'objective':kind,'seed':seed,'rate':rate,'checkpoints':saved,
         'optimization_seconds':optimization_seconds,'total_seconds':time.perf_counter()-started,
         'updates':max(checkpoints),'message_slots':max(checkpoints)*32,'history':history,
-        'protocol_sha256':digest(PROTOCOL)}
+        'protocol_sha256':digest(PROTOCOL),'fit_rows_sha256':digest(fit),'selection_rows_sha256':digest(selection),
+        'base_model_sha256':digest(old),'implementation_sha256':implementation_digest()}
     write_new(path/'trajectory.json',metadata)
     del opt,model,head;gc.collect()
     if device=='mps':torch.mps.empty_cache()
@@ -232,7 +259,10 @@ def main():
     args=parser.parse_args();root=Path(args.output_dir);root.mkdir(parents=True,exist_ok=False)
     old=base_artifact()
     record=dict(PROTOCOL,brief_sha256=hashlib.sha256(Path(PROTOCOL['brief']).read_bytes()).hexdigest(),
-                data_manifest_sha256=digest(json.loads((Path(PROTOCOL['data_root'])/'manifest.json').read_text())))
+                data_manifest_sha256=digest(json.loads((Path(PROTOCOL['data_root'])/'manifest.json').read_text())),
+                implementation_sha256=implementation_digest(),base_model_sha256=digest(old))
+    if record!=json.loads(Path('benchmarks/models/adequacy-v1-protocol.json').read_text()):
+        raise ValueError('Implementation or protocol differs from committed freeze')
     write_new(root/'protocol.json',record)
     all_choices={}
     for task in PROTOCOL['tasks']:

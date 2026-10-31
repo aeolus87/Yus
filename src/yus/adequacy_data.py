@@ -99,6 +99,8 @@ def prepare(destination):
 def partition(root,task,name):
     rows=json.loads((Path(root)/task/(name+'.json')).read_text())
     manifest=json.loads((Path(root)/'manifest.json').read_text())
+    frozen=json.loads(Path('benchmarks/adequacy-v1-data-manifest.json').read_text())
+    if digest(manifest)!=digest(frozen):raise ValueError('Local manifest differs from committed data freeze')
     if digest(rows)!=manifest['tasks'][task]['splits'][name]['rows_sha256']:raise ValueError('Partition changed')
     return rows
 
