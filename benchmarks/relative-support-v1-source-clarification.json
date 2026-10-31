@@ -1,0 +1,534 @@
+{
+  "source_archive_sha256": "0c086500aed2ed48d3df383c91664b152e4a46e2adef6a635fa16d508ebaec0b",
+  "review_summary_sha256": "c2f0b72e82acd23a59c90593d29f104984cbea0d11a20988e801464e2c8402b1",
+  "sample_mapping_sha256": "837cd8936759b55bdc3961856f5b63d216adbb8508ecad2a67bacbd27bf98a48",
+  "records": [
+    {
+      "opaque_id": "8b559ee2f402ce6b751b",
+      "source_id": "mtop-en-train-02108",
+      "text_sha256": "7ead890c108153dc698e880449f9152d60f0a758ac84b005fa416b486a1b8496",
+      "annotated_root": "IN:SET_AVAILABLE",
+      "source_row_sha256": "1aa5271fa68ad58a4a3c0926c536b4df501df40eef6a1a8507351b88d3bfe163",
+      "source_parse_sha256": "a77c8e712d992c5c6dc4f05a2cc692b9c6d6d6df19919edc5e09c200b90b05aa",
+      "parse_intents": [
+        "IN:SET_AVAILABLE"
+      ],
+      "slot_types": [],
+      "source_binding_verified": true,
+      "semantic_status": "review_disagreement",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "ambiguous",
+        "unsupported"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-02108",
+          "root": "IN:SET_AVAILABLE",
+          "row_sha256": "1aa5271fa68ad58a4a3c0926c536b4df501df40eef6a1a8507351b88d3bfe163",
+          "parse_sha256": "a77c8e712d992c5c6dc4f05a2cc692b9c6d6d6df19919edc5e09c200b90b05aa"
+        }
+      ]
+    },
+    {
+      "opaque_id": "d7d4530afa9a23f52755",
+      "source_id": "mtop-en-train-03138",
+      "text_sha256": "02a766c36c7e439aed9da77e3713556bee5295607cc37b11926a4f0c820dc29e",
+      "annotated_root": "IN:SET_AVAILABLE",
+      "source_row_sha256": "f871e6ea8e1da07fd6a3b2586642b1e1bffdd3f374469a81b07f2e7e1950fda1",
+      "source_parse_sha256": "a77c8e712d992c5c6dc4f05a2cc692b9c6d6d6df19919edc5e09c200b90b05aa",
+      "parse_intents": [
+        "IN:SET_AVAILABLE"
+      ],
+      "slot_types": [],
+      "source_binding_verified": true,
+      "semantic_status": "context_missing",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "context_missing",
+        "context_missing"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-03138",
+          "root": "IN:SET_AVAILABLE",
+          "row_sha256": "f871e6ea8e1da07fd6a3b2586642b1e1bffdd3f374469a81b07f2e7e1950fda1",
+          "parse_sha256": "a77c8e712d992c5c6dc4f05a2cc692b9c6d6d6df19919edc5e09c200b90b05aa"
+        }
+      ]
+    },
+    {
+      "opaque_id": "56d5d448e1e50d2f7bb8",
+      "source_id": "mtop-en-train-03694",
+      "text_sha256": "a07053db24174702be39775517183ed2cce7ae7b2dabf6a146f4461ae9f5ba40",
+      "annotated_root": "IN:UPDATE_CALL",
+      "source_row_sha256": "69724a13136a805b397938d98896bdacce8fd7f82de2325fd833a0d55c366b19",
+      "source_parse_sha256": "9bc9e03e0f19b4963e021d884f6d701a887919f2bb288c33983c6f8636101b9e",
+      "parse_intents": [
+        "IN:GET_CONTACT",
+        "IN:UPDATE_CALL"
+      ],
+      "slot_types": [
+        "CONTACT_ADDED",
+        "TYPE_RELATION"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "ambiguous_action",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "ambiguous",
+        "ambiguous"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-03694",
+          "root": "IN:UPDATE_CALL",
+          "row_sha256": "69724a13136a805b397938d98896bdacce8fd7f82de2325fd833a0d55c366b19",
+          "parse_sha256": "9bc9e03e0f19b4963e021d884f6d701a887919f2bb288c33983c6f8636101b9e"
+        }
+      ]
+    },
+    {
+      "opaque_id": "e2d6ede8bc4314fe9078",
+      "source_id": "mtop-en-eval-00745",
+      "text_sha256": "b0c6115663921110f60d408840113a5ae25ecd5e8b11f1db7488a3b1e68164fe",
+      "annotated_root": "IN:UPDATE_CALL",
+      "source_row_sha256": "02fdb225e9ee29ead109185dce3006b55bd3a01600af4134956943e912faef4f",
+      "source_parse_sha256": "8861d77821eb64223209a630832a39cc57b01b73549185ac4f4892fdff6a4ef5",
+      "parse_intents": [
+        "IN:UPDATE_CALL"
+      ],
+      "slot_types": [
+        "CONTACT_ADDED"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "ambiguous_action",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "ambiguous",
+        "ambiguous"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-eval-00745",
+          "root": "IN:UPDATE_CALL",
+          "row_sha256": "02fdb225e9ee29ead109185dce3006b55bd3a01600af4134956943e912faef4f",
+          "parse_sha256": "8861d77821eb64223209a630832a39cc57b01b73549185ac4f4892fdff6a4ef5"
+        }
+      ]
+    },
+    {
+      "opaque_id": "288f352da1f8a5263d06",
+      "source_id": "mtop-en-train-13947",
+      "text_sha256": "9208ad7bbb044e0f25249e99f84999da7abc8c92f998b80a154ede2484da3f83",
+      "annotated_root": "IN:DELETE_TIMER",
+      "source_row_sha256": "03f3823c03b43df931bba43bc556ebd552c3f2a64633d66791a591af905e0831",
+      "source_parse_sha256": "73c0bcff5b73484d4b4c1ac001662ce9ec1deedab04b5227df459f8a319d4071",
+      "parse_intents": [
+        "IN:DELETE_TIMER"
+      ],
+      "slot_types": [
+        "METHOD_TIMER"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "ambiguous_action",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "ambiguous",
+        "ambiguous"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-13947",
+          "root": "IN:DELETE_TIMER",
+          "row_sha256": "03f3823c03b43df931bba43bc556ebd552c3f2a64633d66791a591af905e0831",
+          "parse_sha256": "73c0bcff5b73484d4b4c1ac001662ce9ec1deedab04b5227df459f8a319d4071"
+        }
+      ]
+    },
+    {
+      "opaque_id": "ecb014c9dc12e3bd6020",
+      "source_id": "mtop-en-train-10697",
+      "text_sha256": "022090e8c419e0e51ac1d93740ceec52a15b9653bf1cce07504b311d28b29dad",
+      "annotated_root": "IN:ADD_TIME_TIMER",
+      "source_row_sha256": "5c701bcacb8aa422373cd9902d1a005417e11ce12df3432d32ae022061a79c12",
+      "source_parse_sha256": "c28ff6df565e93440d57c49e40c80ed81897f94fd2ab18265aa17ef640e44988",
+      "parse_intents": [
+        "IN:ADD_TIME_TIMER"
+      ],
+      "slot_types": [
+        "DATE_TIME"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "context_missing",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "context_missing",
+        "context_missing"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-10697",
+          "root": "IN:ADD_TIME_TIMER",
+          "row_sha256": "5c701bcacb8aa422373cd9902d1a005417e11ce12df3432d32ae022061a79c12",
+          "parse_sha256": "c28ff6df565e93440d57c49e40c80ed81897f94fd2ab18265aa17ef640e44988"
+        }
+      ]
+    },
+    {
+      "opaque_id": "880ba84be8fc243bc2d4",
+      "source_id": "mtop-en-train-09161",
+      "text_sha256": "6b4eea89338a44caf25b5b9af2c9f3315ef8d5d9f2bff9c1e75e7c722cc3e1d0",
+      "annotated_root": "IN:UPDATE_CALL",
+      "source_row_sha256": "29c241c9e5bcd7f14c229f79cd8d94031b7eff0c300ca3afed264ebe0a9f8b6f",
+      "source_parse_sha256": "1d7785ecd01f71b38c3c1c5619eafa00d8ee74cdeb3047471fad1ffb80c1f2e3",
+      "parse_intents": [
+        "IN:UPDATE_CALL"
+      ],
+      "slot_types": [
+        "CONTACT_ADDED"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "ambiguous_action",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "ambiguous",
+        "ambiguous"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-09161",
+          "root": "IN:UPDATE_CALL",
+          "row_sha256": "29c241c9e5bcd7f14c229f79cd8d94031b7eff0c300ca3afed264ebe0a9f8b6f",
+          "parse_sha256": "1d7785ecd01f71b38c3c1c5619eafa00d8ee74cdeb3047471fad1ffb80c1f2e3"
+        }
+      ]
+    },
+    {
+      "opaque_id": "57da3aa460b3e5aa499f",
+      "source_id": "mtop-en-train-03026",
+      "text_sha256": "80eeafe64d7f9cee3ecf3969c0beccbdd92ee62da3475d1edaab871405cecfbe",
+      "annotated_root": "IN:DELETE_TIMER",
+      "source_row_sha256": "f735f07a526ecddff7eb3af009436c523edfd4533a9dcee489a5611c8578964a",
+      "source_parse_sha256": "b0c06bed3708192ccdc13c9c834460eb348e42a05a00594046c8177712a06387",
+      "parse_intents": [
+        "IN:DELETE_TIMER"
+      ],
+      "slot_types": [],
+      "source_binding_verified": true,
+      "semantic_status": "context_missing",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "context_missing",
+        "context_missing"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-03026",
+          "root": "IN:DELETE_TIMER",
+          "row_sha256": "f735f07a526ecddff7eb3af009436c523edfd4533a9dcee489a5611c8578964a",
+          "parse_sha256": "b0c06bed3708192ccdc13c9c834460eb348e42a05a00594046c8177712a06387"
+        }
+      ]
+    },
+    {
+      "opaque_id": "1e27d52bfaf8d53acf62",
+      "source_id": "mtop-en-train-07982",
+      "text_sha256": "353f8d62cb66a2c136c21eb0d3ff5abf04fbd1d0832edc14b8b5d3818f7f7d4c",
+      "annotated_root": "IN:UPDATE_CALL",
+      "source_row_sha256": "8d63b51e785df2d4385a99234538d353534b6c8a687cb4fc0a471c31731555df",
+      "source_parse_sha256": "8187095690a733a9dc975fe29d52d5d6f46556f871710f84b491cf5f1ecc41e8",
+      "parse_intents": [
+        "IN:UPDATE_CALL"
+      ],
+      "slot_types": [
+        "CONTACT_ADDED"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "context_missing",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "context_missing",
+        "context_missing"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-07982",
+          "root": "IN:UPDATE_CALL",
+          "row_sha256": "8d63b51e785df2d4385a99234538d353534b6c8a687cb4fc0a471c31731555df",
+          "parse_sha256": "8187095690a733a9dc975fe29d52d5d6f46556f871710f84b491cf5f1ecc41e8"
+        }
+      ]
+    },
+    {
+      "opaque_id": "97d00fe069c42f73bf17",
+      "source_id": "mtop-en-train-03538",
+      "text_sha256": "1e450438e93dc9c705a7353155bc1e29d422bf07ccecd0ad614c7df8147c8849",
+      "annotated_root": "IN:GET_EVENT",
+      "source_row_sha256": "6975fd5d1df25712d2b3569a354299a6accea367effa522e9169616170211eb4",
+      "source_parse_sha256": "c10bdd626f8dd965f0f8b9eb00c1e3393b62c94be164f80c08fe9f0f9d04ffff",
+      "parse_intents": [
+        "IN:GET_EVENT"
+      ],
+      "slot_types": [
+        "DATE_TIME",
+        "LOCATION"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "ambiguous_action",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "ambiguous",
+        "ambiguous"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-03538",
+          "root": "IN:GET_EVENT",
+          "row_sha256": "6975fd5d1df25712d2b3569a354299a6accea367effa522e9169616170211eb4",
+          "parse_sha256": "c10bdd626f8dd965f0f8b9eb00c1e3393b62c94be164f80c08fe9f0f9d04ffff"
+        }
+      ]
+    },
+    {
+      "opaque_id": "a65d5f73a3e7e4480f11",
+      "source_id": "mtop-en-train-02065",
+      "text_sha256": "1dbfc693a5d7f9cb8b4cc497446eae8c5ee78bd3d4d74b3e89173b6fb59f7736",
+      "annotated_root": "IN:DELETE_TIMER",
+      "source_row_sha256": "adebb411aede960d95dd346f8dd3dfbb0b8662dc503c17da9adbcad39aeaae50",
+      "source_parse_sha256": "73c0bcff5b73484d4b4c1ac001662ce9ec1deedab04b5227df459f8a319d4071",
+      "parse_intents": [
+        "IN:DELETE_TIMER"
+      ],
+      "slot_types": [
+        "METHOD_TIMER"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "ambiguous_action",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "ambiguous",
+        "ambiguous"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-02065",
+          "root": "IN:DELETE_TIMER",
+          "row_sha256": "adebb411aede960d95dd346f8dd3dfbb0b8662dc503c17da9adbcad39aeaae50",
+          "parse_sha256": "73c0bcff5b73484d4b4c1ac001662ce9ec1deedab04b5227df459f8a319d4071"
+        }
+      ]
+    },
+    {
+      "opaque_id": "13bbfb794135356c7638",
+      "source_id": "mtop-en-eval-01591",
+      "text_sha256": "e68f48cd74db1ff6743f3371cb2855e40133528e4cc85ba6d849d0786b2b93c9",
+      "annotated_root": "IN:GET_AVAILABILITY",
+      "source_row_sha256": "dd76ba85ab8b24af56b278508cf1d4420a9dbbc5bd5e6fe221684d09c02ab6a3",
+      "source_parse_sha256": "1c597920e7ad859578e8f65609084a77a7a6c2998c0962e20d372fa78b4198c3",
+      "parse_intents": [
+        "IN:GET_AVAILABILITY"
+      ],
+      "slot_types": [],
+      "source_binding_verified": true,
+      "semantic_status": "ambiguous_action",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "ambiguous",
+        "ambiguous"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-eval-01591",
+          "root": "IN:GET_AVAILABILITY",
+          "row_sha256": "dd76ba85ab8b24af56b278508cf1d4420a9dbbc5bd5e6fe221684d09c02ab6a3",
+          "parse_sha256": "1c597920e7ad859578e8f65609084a77a7a6c2998c0962e20d372fa78b4198c3"
+        }
+      ]
+    },
+    {
+      "opaque_id": "e5a5e54bad9a8eaa3dad",
+      "source_id": "mtop-en-train-09354",
+      "text_sha256": "6f3ac42a3eb1852760143e7143830bf256fd22a076bf6f6ffa11ae005d0d1791",
+      "annotated_root": "IN:SILENCE_ALARM",
+      "source_row_sha256": "fdbce7f9005c0573ae394ceb8910f984ab8d4ca78ea4116b89e927080ac42a40",
+      "source_parse_sha256": "4878d218876b9d082d1de762a244f802fc0d2041cf16d53541a2bdf85a853ef9",
+      "parse_intents": [
+        "IN:SILENCE_ALARM"
+      ],
+      "slot_types": [],
+      "source_binding_verified": true,
+      "semantic_status": "context_missing",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "context_missing",
+        "context_missing"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-09354",
+          "root": "IN:SILENCE_ALARM",
+          "row_sha256": "fdbce7f9005c0573ae394ceb8910f984ab8d4ca78ea4116b89e927080ac42a40",
+          "parse_sha256": "4878d218876b9d082d1de762a244f802fc0d2041cf16d53541a2bdf85a853ef9"
+        }
+      ]
+    },
+    {
+      "opaque_id": "a24177ae50df906f7776",
+      "source_id": "mtop-en-eval-01617",
+      "text_sha256": "f5feff24fc904f4933abd389f743bdf51985d2dc603ce0e8d5a2cc7aaa78a900",
+      "annotated_root": "IN:GET_CONTACT",
+      "source_row_sha256": "2a713eee1c95988e05a1eade92077007693bbd763074bcc8e6ceafc2b919786f",
+      "source_parse_sha256": "d4e7794dd84c0f251ca65438224ba6fbf5a8003b1c0fdc3d98f6dc7ba0e9a1ab",
+      "parse_intents": [
+        "IN:GET_CONTACT"
+      ],
+      "slot_types": [
+        "CONTACT_RELATED",
+        "TYPE_RELATION"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "review_disagreement",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "unsupported",
+        "context_missing"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-eval-01617",
+          "root": "IN:GET_CONTACT",
+          "row_sha256": "2a713eee1c95988e05a1eade92077007693bbd763074bcc8e6ceafc2b919786f",
+          "parse_sha256": "d4e7794dd84c0f251ca65438224ba6fbf5a8003b1c0fdc3d98f6dc7ba0e9a1ab"
+        }
+      ]
+    },
+    {
+      "opaque_id": "958b1e359d4daf891d90",
+      "source_id": "mtop-en-train-12885",
+      "text_sha256": "d16508dc791aa6ca7c7c130901cc9a51f1e2466674a595d55743f76c1d7af084",
+      "annotated_root": "IN:ADD_TIME_TIMER",
+      "source_row_sha256": "b17a7a72505263ab618edab8f4148b6f28f2a743a13c5aae84a9ac27664b2eb5",
+      "source_parse_sha256": "26fd97d9642433bfa81f57170422a34cfc481d13f7fa623473b265431d6195f4",
+      "parse_intents": [
+        "IN:ADD_TIME_TIMER"
+      ],
+      "slot_types": [
+        "DATE_TIME",
+        "METHOD_TIMER"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "review_disagreement",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "unsupported",
+        "ambiguous"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-12885",
+          "root": "IN:ADD_TIME_TIMER",
+          "row_sha256": "b17a7a72505263ab618edab8f4148b6f28f2a743a13c5aae84a9ac27664b2eb5",
+          "parse_sha256": "26fd97d9642433bfa81f57170422a34cfc481d13f7fa623473b265431d6195f4"
+        }
+      ]
+    },
+    {
+      "opaque_id": "4d8a76a8a7e4b6089a70",
+      "source_id": "mtop-en-train-07155",
+      "text_sha256": "0ab9919efca6146ea91b24cd0f9a2848effbc367b8ceee3993768b4ca959ee7f",
+      "annotated_root": "IN:SILENCE_ALARM",
+      "source_row_sha256": "758c1f73918bf0c3fef9e03393b197f0dc204232e3a5a22546bb7b5d25a0750a",
+      "source_parse_sha256": "4878d218876b9d082d1de762a244f802fc0d2041cf16d53541a2bdf85a853ef9",
+      "parse_intents": [
+        "IN:SILENCE_ALARM"
+      ],
+      "slot_types": [],
+      "source_binding_verified": true,
+      "semantic_status": "context_missing",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "context_missing",
+        "context_missing"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-07155",
+          "root": "IN:SILENCE_ALARM",
+          "row_sha256": "758c1f73918bf0c3fef9e03393b197f0dc204232e3a5a22546bb7b5d25a0750a",
+          "parse_sha256": "4878d218876b9d082d1de762a244f802fc0d2041cf16d53541a2bdf85a853ef9"
+        }
+      ]
+    },
+    {
+      "opaque_id": "f0680fb2fff41ef61cbb",
+      "source_id": "mtop-en-train-11788",
+      "text_sha256": "347bc97e1b3cc2eeac0831e8bfe86bfa9aefde2bf11a71f009b8001e8823e8c9",
+      "annotated_root": "IN:GET_EVENT",
+      "source_row_sha256": "847f29ac5b077569f015e291a3866817eac129c42a5a2fa7f4c83f2b01ab943c",
+      "source_parse_sha256": "98e109f74cb1d1e7718e4f58e9d367ee46da0b647f8b5a74cc838e2f904c3a75",
+      "parse_intents": [
+        "IN:GET_EVENT"
+      ],
+      "slot_types": [
+        "DATE_TIME",
+        "LOCATION"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "ambiguous_action",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "ambiguous",
+        "ambiguous"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-11788",
+          "root": "IN:GET_EVENT",
+          "row_sha256": "847f29ac5b077569f015e291a3866817eac129c42a5a2fa7f4c83f2b01ab943c",
+          "parse_sha256": "98e109f74cb1d1e7718e4f58e9d367ee46da0b647f8b5a74cc838e2f904c3a75"
+        }
+      ]
+    },
+    {
+      "opaque_id": "fc0689f270fad4731a20",
+      "source_id": "mtop-en-train-15369",
+      "text_sha256": "10285d504edd8ed91573e2951256bba1cb80fdc6d9092b07ca7b69be996e8423",
+      "annotated_root": "IN:GET_INFO_RECIPES",
+      "source_row_sha256": "671902bce0f7441fb5ca0499a02130ec097784938fc48befa2c061b58d9cab2e",
+      "source_parse_sha256": "efb618b0f9f57ae84ee1bbe511893c8057a2e23caada926792b8206d906f88c5",
+      "parse_intents": [
+        "IN:GET_INFO_RECIPES"
+      ],
+      "slot_types": [
+        "RECIPES_COOKING_METHOD",
+        "RECIPES_DISH"
+      ],
+      "source_binding_verified": true,
+      "semantic_status": "authored_contract_overlap",
+      "semantic_certainty_resolved": false,
+      "review_categories": [
+        "supported",
+        "supported"
+      ],
+      "train_eval_canonical_variants": [
+        {
+          "source_id": "mtop-en-train-15369",
+          "root": "IN:GET_INFO_RECIPES",
+          "row_sha256": "671902bce0f7441fb5ca0499a02130ec097784938fc48befa2c061b58d9cab2e",
+          "parse_sha256": "efb618b0f9f57ae84ee1bbe511893c8057a2e23caada926792b8206d906f88c5"
+        }
+      ]
+    }
+  ],
+  "flagged_n": 17,
+  "additional_contract_overlap_n": 1,
+  "structural_binding_errors": 0,
+  "decision": "Source integrity verified; ambiguity/context and authored-contract/root-label mismatch remain documented. Proceed only as retrospective unchanged-root-label diagnostic.",
+  "no_relabeling": true,
+  "no_case_deletion": true,
+  "no_human_validation": true,
+  "no_test_rows_read": true,
+  "local_evidence_sha256": "6fc07d50365e06b051f5746c4f2b448899a80fef1d19395e513e3dd68c6bd1f5",
+  "cpu_seconds": 0.8169219999999999
+}
