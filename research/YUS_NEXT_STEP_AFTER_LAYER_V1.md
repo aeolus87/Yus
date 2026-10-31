@@ -10,7 +10,7 @@ The last result demonstrates failure of the calibrated cosine gate, not absence 
 
 ## Primary evidence checked
 
-[Trust Score, NeurIPS2018](https://proceedings.neurips.cc/paper_files/paper/2018/hash/7180cffd6a8e829dacfc2a31b3f72ece-Abstract.html) compares a classifier's answer with local class support. The original density filtering matters; a nearest-example ratio is an adaptation. The paper includes weak/negative high-dimensional results. Correctness-ranking guarantees under assumptions are not unknown-intent rejection guarantees. An unknown far from all classes can still have a favorable distance ratio.
+[Trust Score, NeurIPS2018](https://proceedings.neurips.cc/paper_files/paper/2018/hash/7180cffd6a8e829dacfc2a31b3f72ece-Abstract.html) compares a classifier's answer with local class support. The original density filtering matters; a nearest-example ratio is an adaptation. The paper includes weak/negative high-dimensional results. Its theory concerns agreement with the Bayes-optimal classifier under assumptions, not a guarantee that individual errors or unknown intents will be detected. An unknown far from all classes can still have a favorable distance ratio.
 
 [DNNC, EMNLP2020](https://aclanthology.org/2020.emnlp-main.411/) supports learned query/example intent comparison using natural-language inference, including OOS evaluation. It involves training and pairwise comparison costs; it is not evidence that untrained label-description cosine will repair Yus.
 
@@ -37,3 +37,5 @@ If action definitions/annotations are unclear, repair the development specificat
 The ten development-unknown labels have now informed research decisions. Repeatedly trying candidates until these labels look good risks overfitting. Preserve the separate final groups and official test for one consequential evaluation after choices are fixed. Additional untouched development material or nested label-group validation may be needed for a larger search.
 
 This research pass selected a question worth answering, not a winning method. No100%success or universal reliability claim is possible from the current evidence.
+
+Follow-up research and independent challenges are recorded in [pre-audit verification](YUS_PRE_AUDIT_RESEARCH_VERIFICATION.md). That review adds fitting-only instruction-token arithmetic as a measurement caveat; no pooling or gate was changed.

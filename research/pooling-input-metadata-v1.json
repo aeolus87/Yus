@@ -1,0 +1,44 @@
+{
+  "scope": "Fitting-only tokenizer/denominator metadata; no encoder forward, new scores, outcome analysis or reserved requests",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "fit_rows_sha256": "7461c30b57c8fec651c629e693fa3bb324d28bbd0f5725e7b784138337a6c3f2",
+  "transformers_version": "5.22.1",
+  "rows": 1539,
+  "instruction": "Choose the support intent that best describes this customer request.",
+  "instruction_token_counts": [
+    11
+  ],
+  "special_token_counts": [
+    2
+  ],
+  "quantile_order": [
+    "min",
+    "q25",
+    "median",
+    "q75",
+    "max"
+  ],
+  "all_token_count_quantiles_min_q25_median_q75_max": [
+    14.0,
+    19.0,
+    21.0,
+    23.0,
+    42.0
+  ],
+  "instruction_fraction_of_mean_pool_denominator_quantiles": [
+    0.2619047619047619,
+    0.4782608695652174,
+    0.5238095238095238,
+    0.5789473684210527,
+    0.7857142857142857
+  ],
+  "instruction_plus_special_fraction_quantiles": [
+    0.30952380952380953,
+    0.5652173913043478,
+    0.6190476190476191,
+    0.6842105263157895,
+    0.9285714285714286
+  ],
+  "interpretation": "Equal-token arithmetic weights only, not hidden-vector magnitude, causal influence or explanation of rejection failures"
+}
