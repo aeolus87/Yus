@@ -1,0 +1,18 @@
+[project]
+name = "yus"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+yus = "yus.cli:main"
+
+[project.optional-dependencies]
+models = ["sentence-transformers>=5.1,<6"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

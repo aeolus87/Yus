@@ -1,0 +1,96 @@
+{
+  "status": "Exploratory pretrained baselines, no trained Yus model or Jev/Laya comparison",
+  "dataset_sha256": "aa8e23e799835273970de34531ac91622f2b0af68b43d5549be162b72750c156",
+  "implementation_sha256": "7b5eab63ccfc5be6147a68a2646d5bd289c8c40f24c26fb47f7c48313a332a52",
+  "models": [
+    {
+      "backend": "cosine",
+      "variant": "native",
+      "correct": 97,
+      "n": 200,
+      "accuracy": 0.485,
+      "median_ms": 4.878875493886881,
+      "p95_ms": 7.5951410472043746,
+      "failed": 0,
+      "model_info": {
+        "parameters": 22713216,
+        "parameter_bytes": 90852864,
+        "max_sequence_length": 256,
+        "max_observed_input_tokens": 94,
+        "requests_with_truncation": 0,
+        "memory_note": "Parameter bytes exclude activations, cache, runtime, tokenizer and allocator overhead; peak memory not measured."
+      },
+      "artifact": "v1-cosine-native.json"
+    },
+    {
+      "backend": "cosine",
+      "variant": "repeat",
+      "correct": 113,
+      "n": 200,
+      "accuracy": 0.565,
+      "median_ms": 5.311978995450772,
+      "p95_ms": 6.824781247996723,
+      "failed": 0,
+      "model_info": {
+        "parameters": 22713216,
+        "parameter_bytes": 90852864,
+        "max_sequence_length": 256,
+        "max_observed_input_tokens": 192,
+        "requests_with_truncation": 0,
+        "memory_note": "Parameter bytes exclude activations, cache, runtime, tokenizer and allocator overhead; peak memory not measured."
+      },
+      "artifact": "v1-cosine-repeat.json"
+    },
+    {
+      "backend": "cross",
+      "variant": "native",
+      "correct": 94,
+      "n": 200,
+      "accuracy": 0.47,
+      "median_ms": 56.0641040065093,
+      "p95_ms": 79.04010059282872,
+      "failed": 0,
+      "model_info": {
+        "parameters": 22713601,
+        "parameter_bytes": 90854404,
+        "max_sequence_length": 512,
+        "max_observed_input_tokens": 104,
+        "requests_with_truncation": 0,
+        "memory_note": "Parameter bytes exclude activations, cache, runtime, tokenizer and allocator overhead; peak memory not measured."
+      },
+      "artifact": "v1-cross-native.json"
+    },
+    {
+      "backend": "cross",
+      "variant": "repeat",
+      "correct": 71,
+      "n": 200,
+      "accuracy": 0.355,
+      "median_ms": 74.71689599333331,
+      "p95_ms": 100.80764308950164,
+      "failed": 0,
+      "model_info": {
+        "parameters": 22713601,
+        "parameter_bytes": 90854404,
+        "max_sequence_length": 512,
+        "max_observed_input_tokens": 202,
+        "requests_with_truncation": 0,
+        "memory_note": "Parameter bytes exclude activations, cache, runtime, tokenizer and allocator overhead; peak memory not measured."
+      },
+      "artifact": "v1-cross-repeat.json"
+    }
+  ],
+  "shard_validation": {
+    "physical_machines": 1,
+    "shards": 2,
+    "cases": 200,
+    "choices_and_metrics_match_full_run": true
+  },
+  "limitations": [
+    "One 200-case public-test sample with all 77 candidates; not broad decision-model evaluation.",
+    "Two local shards validate partition/merge, not a connection to a second machine.",
+    "Probabilities are uncalibrated normalized preferences.",
+    "Warm request timings exclude loading and candidate cache setup.",
+    "Repeating the query is not an exact reproduction of a larger model serving recipe."
+  ]
+}

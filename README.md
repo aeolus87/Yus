@@ -6,7 +6,15 @@ Yus explores whether models that choose among supplied answers can use less stor
 
 ## Status
 
-Research stage. No trained model, inference library, or verified performance improvement is available yet. Published measurements in the notes belong to their original authors and have not been independently reproduced here.
+Initial implementation: a command-line runner for pretrained compact baselines, deterministic benchmark preparation, multi-machine evaluation shards and strict result merging. No new Yus model has been trained, and no comparison with Jev or Laya has been run. Published competitor measurements in the research notes remain external results.
+
+```sh
+uv sync --extra models
+uv run pytest -q
+uv run yus --help
+```
+
+See the [benchmark protocol and multi-machine instructions](benchmarks/README.md) for installation, pinned models, attribution, reproducible commands and measurement limits. Workers run separate benchmark cases; distributed model training is not implemented.
 
 ## Current research
 
@@ -38,6 +46,6 @@ The inventory distinguishes permissively declared open weights, noncommercial/cu
 - [Structured agenda and source manifest](research/yus-research-agenda.json).
 - [Synthetic arithmetic examples](research/yus-numerical-checks.json) and [reproduction script](research/yus-numerical-checks.py).
 
-The agenda audits reading layout, compact-reader initialization, selective computation, training-data quality, candidate reuse, uncertainty and compression. All Yus model experiments remain proposed. The arithmetic examples are not model benchmarks or evidence of a trained-model improvement.
+The agenda audits reading layout, compact-reader initialization, selective computation, training-data quality, candidate reuse, uncertainty and compression. It records the research-stage proposals; initial pretrained-baseline experiments are now being recorded separately under `benchmarks/results`. The arithmetic examples are not model benchmarks or evidence of a trained-model improvement.
 
 The initial research was assembled on 31 October 2026. It contains no model weights or copied upstream implementation. No claim is made that Yus outperforms Laya or Jev.
