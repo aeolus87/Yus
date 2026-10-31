@@ -1,0 +1,165 @@
+{
+  "spec": {
+    "scores": [
+      "cosine",
+      "margin"
+    ],
+    "seeds": [
+      87,
+      137,
+      2026
+    ],
+    "tasks": [
+      "banking77",
+      "clinc150",
+      "hwu64"
+    ],
+    "quantile": 0.05,
+    "quantile_method": "lower",
+    "acceptance": "score >= threshold",
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 20261101,
+    "calibration_resamples": 1000,
+    "calibration_seed": 20261106,
+    "curves_coverage": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.99,
+      1.0
+    ],
+    "stop": "Exactly two scores; no model/head changes, threshold tuning, extra methods or promotion.",
+    "interpretation": "All evaluation cohorts inspected; retrospective diagnostic, never fresh confirmation."
+  },
+  "jobs": [
+    {
+      "job_id": "banking77-hybrid-87-800",
+      "job_sha256": "a4560920d5e8623422e2ff1c4c159ef8fc97a3a35c9ebf4d1e2ba1e842ef8b6f",
+      "task": "banking77",
+      "seed": 87
+    },
+    {
+      "job_id": "banking77-hybrid-137-800",
+      "job_sha256": "11653e6080c906043f5fb62395bb36f590d13c14a8900ecc5ea7fa9fdc8e7ad6",
+      "task": "banking77",
+      "seed": 137
+    },
+    {
+      "job_id": "banking77-hybrid-2026-800",
+      "job_sha256": "99674483936433e8a32cc71a8a96f71c0768b44fdf66ab5b6bbb2e06c9486157",
+      "task": "banking77",
+      "seed": 2026
+    },
+    {
+      "job_id": "clinc150-hybrid-87-1600",
+      "job_sha256": "11e01eccff91a6e0ea72486b28760c8b2a139df9bc3b7403000cf3d7869bfd1e",
+      "task": "clinc150",
+      "seed": 87
+    },
+    {
+      "job_id": "clinc150-hybrid-137-1600",
+      "job_sha256": "c864ba4dea05241050845887a2e00b6f4cc223111dc80063074d46a0eeae1cd3",
+      "task": "clinc150",
+      "seed": 137
+    },
+    {
+      "job_id": "clinc150-hybrid-2026-1600",
+      "job_sha256": "2f4d8804558e7e0f8293f66ee2d329a509c551651004be4accc784731ab12e01",
+      "task": "clinc150",
+      "seed": 2026
+    },
+    {
+      "job_id": "hwu64-hybrid-87",
+      "job_sha256": "8f1545ec90e11342382946af9d005e977bd6dd9d01f21ee3fc119a10e25e5621",
+      "task": "hwu64",
+      "seed": 87
+    },
+    {
+      "job_id": "hwu64-hybrid-137",
+      "job_sha256": "43038f33833013e03d71baa19eff89be658bc664f056f92bc57c45fb7f2a556c",
+      "task": "hwu64",
+      "seed": 137
+    },
+    {
+      "job_id": "hwu64-hybrid-2026",
+      "job_sha256": "4dde30f65efbac58dcb8523b2b311f8abf09665969548d7edf75a998321366c0",
+      "task": "hwu64",
+      "seed": 2026
+    }
+  ],
+  "source_files": {
+    "benchmarks/adequacy-v1-data-manifest.json": "bfbc96c32ee87ed302c059c5203cb76fee77e69b82183f79ffd3d2e542a4b945",
+    "benchmarks/hybrid-confirmation-v1-data-manifest.json": "d97744a2a4ee99992c7fbade8bf50e8837f4015b7c9848ce3228303d82d624a6",
+    "benchmarks/models/hybrid-confirmation-v1-freeze.json": "1adeef490770d1099d185fa1c9ee5f18c9779cba5c2cbeb12789b20e84339a3a",
+    "benchmarks/runs/adequacy-v1-data/banking77/calibration.json": "6057d540aad50583e0fdfe3bda8e7a63df1f74a7283d31f098d6b93daa5de786",
+    "benchmarks/runs/adequacy-v1-data/banking77/fit.json": "f7bb5207ce20026326eff55ed6152a78d25322b5e9ff96fc4ccbb6aaa7e5859b",
+    "benchmarks/runs/adequacy-v1-data/banking77/lockbox.json": "2f9d2eea694856cadfeaf273607c3caacbe2c42e72237f2f1eeb26f24221b3eb",
+    "benchmarks/runs/adequacy-v1-data/clinc150/calibration.json": "6c38c5c7b7e55351fc4f372b6b44552877cd7c9719300d1035afec73fd9b5753",
+    "benchmarks/runs/adequacy-v1-data/clinc150/fit.json": "f8dbaf0348db66afb4ce77925422f6c38dae30eeb98424b84fa4893f316df3d4",
+    "benchmarks/runs/adequacy-v1-data/clinc150/lockbox.json": "7be5ceadd85c467b637a0b9e6a76a26d23cc808050c213907d6480c91ccc0fc7",
+    "benchmarks/runs/adequacy-v1-data/clinc150/ood_lockbox.json": "f5a7564195fd5e7136f37399378f19e8429fda0c065e57ac76f56d7e23012dad",
+    "benchmarks/runs/adequacy-v1-data/manifest.json": "bfbc96c32ee87ed302c059c5203cb76fee77e69b82183f79ffd3d2e542a4b945",
+    "benchmarks/runs/adequacy-v1/banking77/hybrid-137/step-800/encoder.safetensors": "ae8fbc1328d0676c6010a904fffb4cfa26871e660eaf00c8c5ac455f9b89f1ab",
+    "benchmarks/runs/adequacy-v1/banking77/hybrid-2026/step-800/encoder.safetensors": "e62df453dce30397bca813e3dba9a8bd72340c7b750b449219a2fda4b6102a81",
+    "benchmarks/runs/adequacy-v1/banking77/hybrid-87/step-800/encoder.safetensors": "269d7e22f503b8e36b793e1e34449843def29c9dc7bda374949a71504ea95669",
+    "benchmarks/runs/adequacy-v1/calibration-sealed.json": "51d6e0c51397d1e03fd2816959e823b0526522ccfe0802f41ea042193403445f",
+    "benchmarks/runs/adequacy-v1/calibration/banking77-hybrid-137-800/features.npz": "7bcf2d7f763743259836aa3c40ebb6a6fc358321ebfb69161672e42f4f4e3e68",
+    "benchmarks/runs/adequacy-v1/calibration/banking77-hybrid-2026-800/features.npz": "98e2b3d537bc449e60d75fa5d7c192041c49ec86cb85009a2f7d280338db4527",
+    "benchmarks/runs/adequacy-v1/calibration/banking77-hybrid-87-800/features.npz": "08e605691a6a9ea4d2392b26ad1a41f097c4b006e6a52058c7bf3ee688d273f6",
+    "benchmarks/runs/adequacy-v1/calibration/clinc150-hybrid-137-1600/features.npz": "4c86af13c455f12f9945a3898cd7334aff812a3d8227c1587d298c7d34ec2bc7",
+    "benchmarks/runs/adequacy-v1/calibration/clinc150-hybrid-2026-1600/features.npz": "dd4c98efa620f948adcb0deb9d999b7e8a8e3aa04b6a2fc4834317eeb1bb997e",
+    "benchmarks/runs/adequacy-v1/calibration/clinc150-hybrid-87-1600/features.npz": "751c84494ed3b62c99e1046ec3a69dc6142fa0c3e4c1b045a9273117f3d7def1",
+    "benchmarks/runs/adequacy-v1/clinc150/hybrid-137/step-1600/encoder.safetensors": "4f47baf898a94266b916d27e22bcbf2f472c2c55f7c62e38cd4ce75fadff525d",
+    "benchmarks/runs/adequacy-v1/clinc150/hybrid-2026/step-1600/encoder.safetensors": "df3350194cb04cdbffef66655abecca9e7185e28083ee543088e8f9af5721274",
+    "benchmarks/runs/adequacy-v1/clinc150/hybrid-87/step-1600/encoder.safetensors": "5925bfe8f25c2c7146cb79754da6ddda4cc3da3e14484825a6cdd04e5fda7dfe",
+    "benchmarks/runs/adequacy-v1/evaluation-jobs-sealed.json": "eb4345fd381eeb5469427af40b7835e892b531539ab1138a717db31d57917489",
+    "benchmarks/runs/adequacy-v1/final-complete.json": "3b3026176c910d1babc615b593687db5060983936036bcc6b097929e29400663",
+    "benchmarks/runs/adequacy-v1/final/banking77-hybrid-137-800/result.json": "300e14659e175a48dd7056b625d49bf128b42f36b81d5b3d236393f079c5df3d",
+    "benchmarks/runs/adequacy-v1/final/banking77-hybrid-137-800/scores.npz": "25cf1351d3168a9a7daa7e0fe03a74ca609c7317fa48725205ce0fb9ad1ef109",
+    "benchmarks/runs/adequacy-v1/final/banking77-hybrid-2026-800/result.json": "66c3c5a7870105c6d634257c83e5cfa81fbb73ec2a5c5b9099111381e2fa4f46",
+    "benchmarks/runs/adequacy-v1/final/banking77-hybrid-2026-800/scores.npz": "6f5718391c47626cb4e89a2cdc57324f83b4dc58ab12fa38119d85b5b8d6df9b",
+    "benchmarks/runs/adequacy-v1/final/banking77-hybrid-87-800/result.json": "06ad42ad9cfba6958db4f5cc1c032f9732dd26fdbe83bbba4c38798ef964d31f",
+    "benchmarks/runs/adequacy-v1/final/banking77-hybrid-87-800/scores.npz": "b27ca8cedde986794c83ccc07a90c834e5618c7adc2285e95c382156d869d74d",
+    "benchmarks/runs/adequacy-v1/final/clinc150-hybrid-137-1600/result.json": "7812879e809fd85b8532e81e52d4f9f6e084b25520727094456350682fdb569a",
+    "benchmarks/runs/adequacy-v1/final/clinc150-hybrid-137-1600/scores.npz": "2b682ca2e8d640b6d10af813b251064fb375f4f89efdcbd13d8bda8cdcfcb0e4",
+    "benchmarks/runs/adequacy-v1/final/clinc150-hybrid-2026-1600/result.json": "692243f47ffaa1f959a1bc1bf8d57881869ba27b5fa8cf07b12db282e1312b04",
+    "benchmarks/runs/adequacy-v1/final/clinc150-hybrid-2026-1600/scores.npz": "7a33daba5a5921846954a566ffe46a775cbf2c1389095f77ee143b3edb6bd179",
+    "benchmarks/runs/adequacy-v1/final/clinc150-hybrid-87-1600/result.json": "dcc5260285fe4629b2305134195882dc056001b8fdb52ae0943a7e8427306e87",
+    "benchmarks/runs/adequacy-v1/final/clinc150-hybrid-87-1600/scores.npz": "960352e695bcf1406e4af144f0e72153f70417a545fdbb9d83445b842da7e843",
+    "benchmarks/runs/hybrid-confirmation-v1/calibration-sealed.json": "990321d761dbed12896b1e784a734d82e0cbe7cb83dfa3a7794e1aa3d46c8a92",
+    "benchmarks/runs/hybrid-confirmation-v1/calibration/hwu64-hybrid-137.npz": "0f0ebff0ab12d55034df33ab81251c0a8ae4909dc57818a2808eca38c3135000",
+    "benchmarks/runs/hybrid-confirmation-v1/calibration/hwu64-hybrid-2026.npz": "ebf0c635704de3c90d82ef5c52de03dcba1aa55dda1648bce561d6380c001e96",
+    "benchmarks/runs/hybrid-confirmation-v1/calibration/hwu64-hybrid-87.npz": "afa415ccf9351ed304394237a344145a3c1f97a9a3ec496fc9fa840f84ef6db3",
+    "benchmarks/runs/hybrid-confirmation-v1/choices-sealed.json": "fc6786730030e2f3826cf38a7f6afc4507003bca48cdd0c4da170dcea20f09f7",
+    "benchmarks/runs/hybrid-confirmation-v1/data/calibration.json": "cb6cb1e757817963772cfe0567e558cf422e5aa4edcd38cb478d8c171cd4a7fc",
+    "benchmarks/runs/hybrid-confirmation-v1/data/fit.json": "8b81b2989c7747d52eb6602e1448abc91645d481a8f32721787381a755fde953",
+    "benchmarks/runs/hybrid-confirmation-v1/data/test.json": "1c961eb5a70a821fe148f3b19091024297ec14312d2d10089530d48ac287179f",
+    "benchmarks/runs/hybrid-confirmation-v1/final/hwu64-hybrid-137.json": "aca4d06b6bd7a98235231a273162f555a8f1c22b803ab36fcfd65d4d242fdc87",
+    "benchmarks/runs/hybrid-confirmation-v1/final/hwu64-hybrid-137.npz": "7b5f7d37a29ce36abbbf7337b853b355d0b94c9c216d69b643af13d0da6b0767",
+    "benchmarks/runs/hybrid-confirmation-v1/final/hwu64-hybrid-2026.json": "ce16d65ede7cd353d8c07edd90231aa5f2afb00c3166555d316fb78d1e8eb561",
+    "benchmarks/runs/hybrid-confirmation-v1/final/hwu64-hybrid-2026.npz": "e28588e816aa2cafb23ac911dc81493ef93dabfd35af64d20442ffdef6595b76",
+    "benchmarks/runs/hybrid-confirmation-v1/final/hwu64-hybrid-87.json": "4ea4309eeac38742abbc0037838b2b3abd2b97152e93168c458327d20589a803",
+    "benchmarks/runs/hybrid-confirmation-v1/final/hwu64-hybrid-87.npz": "218bcfee0a98c3e4eabd0a5dcd0bb00b8d16a33eeb63c84db1d55c97d8c04528",
+    "benchmarks/runs/hybrid-confirmation-v1/hybrid-137/step-1600/encoder.safetensors": "f798df8373cad3b110835260a231cd2044574233baf51b609dfd45106f846d8d",
+    "benchmarks/runs/hybrid-confirmation-v1/hybrid-2026/step-1600/encoder.safetensors": "756e1f96b6d218da2df7dcbf2606fb6d7cb08e57f0b9c0c70d9de5ef4ec37363",
+    "benchmarks/runs/hybrid-confirmation-v1/hybrid-87/step-1600/encoder.safetensors": "90e8f4ef27ea0ae0ae6db690cee4a0fca1f47c7e082a873c390481ffcd751d30",
+    "benchmarks/runs/hybrid-confirmation-v1/manifest.json": "d97744a2a4ee99992c7fbade8bf50e8837f4015b7c9848ce3228303d82d624a6",
+    "benchmarks/runs/hybrid-confirmation-v1/summary.json": "382d06d9e4a9317dddba0844f6ba66b1ab147b32116666edea74ae99bb18cb7e",
+    "benchmarks/runs/hybrid-rejection-v1/final/clinc150-hybrid-137-1600.json": "1e398ebe2b0c0e07f7bfacde455aa7a07a683e604cc81b0f90e12e637c6966ef",
+    "benchmarks/runs/hybrid-rejection-v1/final/clinc150-hybrid-137-1600.npz": "6bbfc543b235a33a9551a75a33efadf93f61a628b9132167966a7c6a75d9053c",
+    "benchmarks/runs/hybrid-rejection-v1/final/clinc150-hybrid-2026-1600.json": "3859b9eec4ef4f4adc0cb7dae4127a86d01ec65f1877f9f6ca906eb9befe15fb",
+    "benchmarks/runs/hybrid-rejection-v1/final/clinc150-hybrid-2026-1600.npz": "d82745b3a059909d8cb1969d50dd72dcd9d00b03df6616c90f15da59c2a23871",
+    "benchmarks/runs/hybrid-rejection-v1/final/clinc150-hybrid-87-1600.json": "b58b22f3b0ce7b35c1e4c1bebc7c2bc7f7c34a19ac4b7a8780ea5c97ea477e8a",
+    "benchmarks/runs/hybrid-rejection-v1/final/clinc150-hybrid-87-1600.npz": "1724fb0a9b20c0e3d1383e310eb04a530ff20a3ff90d68863ab1f9283ab45409",
+    "benchmarks/runs/hybrid-rejection-v1/manifest.json": "2611302432b9db8669ee9cf724c72ff561f34526244e8bf6f2d395deccdb468a",
+    "benchmarks/runs/hybrid-rejection-v1/rows.json": "1f43d9c3e7014e47630e983030dcba06f418f1ddd7f6b1a39a312bfef3db0d37",
+    "benchmarks/runs/hybrid-rejection-v1/summary.json": "e20c0e3a5ad754e18bbda93304c930a8cb20bdc5e07db0c489c7ac4c159b8287"
+  },
+  "implementation_sha256": "b9679ff89bbc9ca0a636d568ecd08ba65264bf69dff7b5105bfb3e8fd180c6e2",
+  "brief_sha256": "80f7d424b962539616f870da390e196aa8b62f161b07c6ce1e7040317a8976fe"
+}
