@@ -22,7 +22,7 @@ from .train_linear import canonical, probabilities
 PROTOCOL = {
     'seeds':[87,137,2026], 'steps':200, 'batch_size':32,
     'classes_per_batch':16, 'examples_per_class':2,
-    'learning_rate':2e-5, 'weight_decay':.01, 'clip_norm':1.,
+    'learning_rate':2e-5, 'training_head_learning_rate':1e-3, 'weight_decay':.01, 'clip_norm':1.,
     'student_layers':[0,2,4], 'embedding_rank':64,
     'arms':['gold','distilled','factor64_distilled'],
     'objective':'gold CE; distilled adds KL(teacher||student) times T^2, equal weight',
@@ -183,8 +183,10 @@ def main():
             model=student(old,a.device,arm,initial)
             torch.manual_seed(seed)
             head_train=torch.nn.Linear(384,77).to(a.device)
-            optimizer=torch.optim.AdamW(list(model.parameters())+list(head_train.parameters()),
-                    lr=PROTOCOL['learning_rate'],weight_decay=PROTOCOL['weight_decay'])
+            optimizer=torch.optim.AdamW([
+                {'params':model.parameters(),'lr':PROTOCOL['learning_rate']},
+                {'params':head_train.parameters(),'lr':PROTOCOL['training_head_learning_rate']}],
+                weight_decay=PROTOCOL['weight_decay'])
             rng=random.Random(seed);torch.manual_seed(seed)
             losses=[];model.train();started=time.perf_counter()
             for step in range(PROTOCOL['steps']):
