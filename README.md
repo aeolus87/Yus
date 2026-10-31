@@ -21,4 +21,15 @@ Research stage. No trained model, inference library, or verified performance imp
 - [Evidence ledger](research/laya-evidence-ledger.json) — 20 notes with primary sources, limitations, and revision pins.
 - [Source manifests](research/laya-source-manifests.json) — source snapshot URLs and hashes.
 
+## Competitor research
+
+The expanded review covers 247 configurations in a pinned Decision Index 0.4.1 snapshot, with 63 primary-document method profiles and declared-license/file-list checks for 219 model repositories. Rankings from other benchmarks are kept separate. These are published external results, not evaluations run by Yus.
+
+- [Competitor report](research/yus-competitors.html) — download and open in a browser for filters, explanations and separate benchmark panels.
+- [Complete competitor data](research/yus-competitors.json) — ranked configurations, method profiles, provenance and limitations.
+- [Ranking CSV](research/yus-competitor-ranking.csv).
+- [Competitor source manifest](research/yus-competitor-source-manifest.json).
+
+The inventory distinguishes permissively declared open weights, noncommercial/custom licenses, training-free techniques and availability gaps. It is a dated discovery snapshot, not a guarantee that every existing competitor is included or that every training recipe is reproducible.
+
 The initial research was assembled on 31 October 2026. It contains no model weights or copied upstream implementation. No claim is made that Yus outperforms Laya or Jev.
