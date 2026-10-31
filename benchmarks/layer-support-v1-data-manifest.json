@@ -1,0 +1,1429 @@
+{
+  "spec": {
+    "layers": [
+      1,
+      3,
+      6
+    ],
+    "primary": "original",
+    "secondary_seeds": [
+      87,
+      137,
+      2026
+    ],
+    "intent_salt": "yus-layer-support-v1|intent|",
+    "row_salt": "yus-layer-support-v1|row|",
+    "eligibility_min_pool_groups": 60,
+    "min_eligible_labels": 33,
+    "final_unknown_fraction": 0.25,
+    "development_unknown_fraction": 0.25,
+    "development_groups": 3,
+    "known_split": [
+      0.6,
+      0.2,
+      0.2
+    ],
+    "fit_cap_per_intent": 100,
+    "unknown_cap_per_intent": 100,
+    "min_fit_per_known": 20,
+    "min_cal_per_known": 8,
+    "min_dev_per_known": 8,
+    "min_cal_total": 200,
+    "min_unknown_labels_each_set": 8,
+    "min_dev_group_labels": 3,
+    "min_dev_group_rows": 100,
+    "nested_rule": "Known rows exclude all withheld intents anywhere in parse; development unknown rows exclude final and other development-group intents anywhere in parse",
+    "duplicate_rule": "Canonical conflicts quarantined; test-canonical texts excluded from development; collapse within canonical group to smallest source id",
+    "classifier": {
+      "C": 1.0,
+      "max_iter": 5000,
+      "features": "raw layer6",
+      "nonconvergence": "stop; no fallback"
+    },
+    "instruction": "Choose the support intent that best describes this customer request.",
+    "max_tokens": 256,
+    "batch_size": 64,
+    "calibration_quantile": 0.05,
+    "quantile_method": "lower",
+    "accept": ">=",
+    "gate": "max cosine to same capped known fitting requests, separately at blocks1/3/6",
+    "select": "Original only: useful >= layer6, macro-intent OOD reduction >= .02, >=2/3 groups improve, no group worsens > .01; lowest macro OOD, ties favor layer3; otherwise6",
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 20261115,
+    "intent_resamples": 2000,
+    "intent_seed": 20261117,
+    "calibration_resamples": 1000,
+    "calibration_seed": 20261116,
+    "no_encoder_training": true,
+    "no_final_scoring": true,
+    "no_promotion": true,
+    "scope": "New project root-intent development transfer task; not certified absent from encoder pretraining. Secondary encoders previously Bitext-supervised."
+  },
+  "source": {
+    "url": "https://dl.fbaipublicfiles.com/mtop/mtop.zip",
+    "sha256": "0c086500aed2ed48d3df383c91664b152e4a46e2adef6a635fa16d508ebaec0b",
+    "license": "CC BY-SA 4.0",
+    "license_sha256": "3b2890eacd851373001c4a14623458e3adaf1b1967939aa9c38a318e28d61c00",
+    "english_files": {
+      "train": "1c1e137ca0f4d72279b3b4755f8202793b1d24a840e55b3c81e4db289656d692",
+      "eval": "950d49197df0ae660c27cf7a33a462b8c41c267ac579db788bd7812daf258a31",
+      "test": "b81158cb1a7d9d06caa3e4feb1b13568215a6b9ae3fb2a51fafbdc4df3817330"
+    }
+  },
+  "historical_bindings": {
+    "benchmarks/challenges/reliability-v1.json": "6805108470b08f52f26444c9b8a946d3dc57caa1fc85c9b6a5345c84fe9946e6",
+    "benchmarks/runs/adequacy-v1-data/banking77/calibration.json": "6057d540aad50583e0fdfe3bda8e7a63df1f74a7283d31f098d6b93daa5de786",
+    "benchmarks/runs/adequacy-v1-data/banking77/classes.json": "137e1cf01fee078b8a7f7bcc0ec13610e252540ce9f78c729c03e66f53c1e250",
+    "benchmarks/runs/adequacy-v1-data/banking77/fit.json": "f7bb5207ce20026326eff55ed6152a78d25322b5e9ff96fc4ccbb6aaa7e5859b",
+    "benchmarks/runs/adequacy-v1-data/banking77/lockbox.json": "2f9d2eea694856cadfeaf273607c3caacbe2c42e72237f2f1eeb26f24221b3eb",
+    "benchmarks/runs/adequacy-v1-data/banking77/selection.json": "1bd4fbbf49061910abcc347866dd1bb86c46d32833161724b3f378b78e312742",
+    "benchmarks/runs/adequacy-v1-data/clinc150/calibration.json": "6c38c5c7b7e55351fc4f372b6b44552877cd7c9719300d1035afec73fd9b5753",
+    "benchmarks/runs/adequacy-v1-data/clinc150/classes.json": "3b583ea6be3b939fe5833869e29d585d8227827f21e294c6fa458a47ffd11261",
+    "benchmarks/runs/adequacy-v1-data/clinc150/fit.json": "f8dbaf0348db66afb4ce77925422f6c38dae30eeb98424b84fa4893f316df3d4",
+    "benchmarks/runs/adequacy-v1-data/clinc150/lockbox.json": "7be5ceadd85c467b637a0b9e6a76a26d23cc808050c213907d6480c91ccc0fc7",
+    "benchmarks/runs/adequacy-v1-data/clinc150/ood_lockbox.json": "f5a7564195fd5e7136f37399378f19e8429fda0c065e57ac76f56d7e23012dad",
+    "benchmarks/runs/adequacy-v1-data/clinc150/selection.json": "627de0669aa10b1f935fe9e24f4eeb7150c39d692bacba4b4107053872cb4fea",
+    "benchmarks/runs/hybrid-confirmation-v1/data/calibration.json": "cb6cb1e757817963772cfe0567e558cf422e5aa4edcd38cb478d8c171cd4a7fc",
+    "benchmarks/runs/hybrid-confirmation-v1/data/fit.json": "8b81b2989c7747d52eb6602e1448abc91645d481a8f32721787381a755fde953",
+    "benchmarks/runs/hybrid-confirmation-v1/data/selection.json": "a9c5954e580595a30c0b2a2cd32cd2453de83df7a531313f7e4bb278aeda3057",
+    "benchmarks/runs/hybrid-confirmation-v1/data/test.json": "1c961eb5a70a821fe148f3b19091024297ec14312d2d10089530d48ac287179f",
+    "benchmarks/runs/hybrid-rejection-v1/rows.json": "1f43d9c3e7014e47630e983030dcba06f418f1ddd7f6b1a39a312bfef3db0d37",
+    "benchmarks/runs/projector-v1-source/historical-banking-test.csv": "d12d6e3bc4c3103966ae786dc435913c0c563dfa328f5a3646d0e62cfeeb474d",
+    "benchmarks/runs/projector-v1/data/fit.json": "f6e4c26f2db6677a85fb40c7b61b55a0dbb61b0b88f65ceb911c7887eead8810",
+    "benchmarks/runs/projector-v1/data/selection.json": "109d4e68146827f9f767c4b790f5abca6f8c4c005024c522bfabd06240c1ee14",
+    "benchmarks/runs/projector-v1/data/calibration.json": "3bc5aa5b29da871731e39474a414d4e914594b2665d7181bd6952e52c9d45b5b",
+    "benchmarks/runs/projector-v1/data/test_id.json": "8bbe087a246bbbb722cfd4d5ff366f8eccaf6d8636c2dc33497cfe5b83b3de5c",
+    "benchmarks/runs/projector-v1/data/test_ood.json": "5505743532ff9845f56516ab1a230741c0fe0f381ad7b7bf3306388a4e8742ac"
+  },
+  "known_classes": [
+    "IN:CREATE_ALARM",
+    "IN:CREATE_CALL",
+    "IN:CREATE_REMINDER",
+    "IN:CREATE_TIMER",
+    "IN:GET_AGE",
+    "IN:GET_EMPLOYER",
+    "IN:GET_LOCATION",
+    "IN:GET_RECIPES",
+    "IN:GET_REMINDER",
+    "IN:GET_STORIES_NEWS",
+    "IN:GET_TIMER",
+    "IN:GET_TRACK_INFO_MUSIC",
+    "IN:GET_WEATHER",
+    "IN:QUESTION_NEWS",
+    "IN:SEND_MESSAGE",
+    "IN:SET_UNAVAILABLE",
+    "IN:SNOOZE_ALARM",
+    "IN:UPDATE_REMINDER_DATE_TIME"
+  ],
+  "development_unknown_groups": [
+    [
+      "IN:GET_EVENT",
+      "IN:DELETE_TIMER",
+      "IN:GET_INFO_RECIPES",
+      "IN:ADD_TIME_TIMER"
+    ],
+    [
+      "IN:GET_CONTACT",
+      "IN:UPDATE_CALL",
+      "IN:GET_AVAILABILITY"
+    ],
+    [
+      "IN:SET_AVAILABLE",
+      "IN:SILENCE_ALARM",
+      "IN:GET_CALL"
+    ]
+  ],
+  "final_unknown_classes": [
+    "IN:DELETE_ALARM",
+    "IN:GET_MESSAGE",
+    "IN:DELETE_REMINDER",
+    "IN:IS_TRUE_RECIPES",
+    "IN:GET_EMPLOYMENT_TIME",
+    "IN:END_CALL",
+    "IN:GET_ALARM",
+    "IN:PLAY_MUSIC",
+    "IN:GET_INFO_CONTACT",
+    "IN:PAUSE_TIMER"
+  ],
+  "eligible_label_counts": {
+    "IN:DELETE_ALARM": 69,
+    "IN:GET_MESSAGE": 261,
+    "IN:DELETE_REMINDER": 413,
+    "IN:IS_TRUE_RECIPES": 101,
+    "IN:GET_EMPLOYMENT_TIME": 64,
+    "IN:END_CALL": 131,
+    "IN:GET_ALARM": 109,
+    "IN:PLAY_MUSIC": 999,
+    "IN:GET_INFO_CONTACT": 124,
+    "IN:PAUSE_TIMER": 90,
+    "IN:GET_EVENT": 806,
+    "IN:GET_CONTACT": 711,
+    "IN:SET_AVAILABLE": 61,
+    "IN:DELETE_TIMER": 63,
+    "IN:UPDATE_CALL": 246,
+    "IN:SILENCE_ALARM": 68,
+    "IN:GET_INFO_RECIPES": 877,
+    "IN:GET_AVAILABILITY": 227,
+    "IN:GET_CALL": 62,
+    "IN:ADD_TIME_TIMER": 128,
+    "IN:GET_TRACK_INFO_MUSIC": 79,
+    "IN:GET_TIMER": 217,
+    "IN:CREATE_ALARM": 1164,
+    "IN:GET_WEATHER": 1809,
+    "IN:GET_EMPLOYER": 115,
+    "IN:SNOOZE_ALARM": 89,
+    "IN:GET_LOCATION": 212,
+    "IN:SET_UNAVAILABLE": 88,
+    "IN:GET_STORIES_NEWS": 1212,
+    "IN:UPDATE_REMINDER_DATE_TIME": 154,
+    "IN:GET_RECIPES": 487,
+    "IN:QUESTION_NEWS": 151,
+    "IN:SEND_MESSAGE": 1048,
+    "IN:CREATE_REMINDER": 1357,
+    "IN:GET_REMINDER": 391,
+    "IN:CREATE_TIMER": 473,
+    "IN:GET_AGE": 63,
+    "IN:CREATE_CALL": 1355
+  },
+  "excluded": [
+    {
+      "id": "mtop-en-train-00009",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-01680",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03763",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01168",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-00143",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-00154",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-00212",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-15170",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12893",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12786",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13368",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-00626",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-00641",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-03095",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-00708",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-02496",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-00719",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-00744",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-00771",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14565",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04752",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01078",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01104",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01118",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10761",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01207",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-03215",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-09132",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14977",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06353",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14926",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07289",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14247",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12706",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01466",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01536",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01574",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-01657",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-07231",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06667",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06324",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04881",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01838",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-06017",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-09075",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06818",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15571",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-01956",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-05411",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03740",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-11416",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-02154",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-02265",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-02277",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-14170",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-02430",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03258",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-09425",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-02744",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10846",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06916",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-09544",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03112",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04880",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15367",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03148",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03219",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13769",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-09258",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15325",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07801",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-05865",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-11081",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03518",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03601",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-04851",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03645",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-03686",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-07152",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10936",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14073",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03842",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15526",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03908",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03914",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-03979",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-11357",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04002",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14644",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10154",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04115",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-04117",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04128",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-09648",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04848",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12803",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04377",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-09289",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04411",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-04412",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07249",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04433",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-05393",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07741",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04638",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-04683",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-04691",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10723",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14634",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-05149",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-00557",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-05152",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15360",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-05412",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-05431",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15041",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07400",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-05688",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-09995",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-05747",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-00346",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-05839",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-05846",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06693",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-05971",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-05981",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10984",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06098",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-06838",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-11356",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06280",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-11011",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06288",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-11379",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06434",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-06523",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06712",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-06735",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10065",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07002",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07020",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07063",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07077",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10703",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07114",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-07132",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12409",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13886",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07312",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-09577",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-08324",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-08242",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13868",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-07918",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-08037",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10249",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-08137",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-08139",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-09823",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-00914",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-08264",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10764",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-08397",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10664",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-08433",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-08646",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-08830",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-08855",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10057",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-08860",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-01845",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-08876",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13163",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-08983",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-09003",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-09010",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-11184",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15304",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15062",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10379",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-09383",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10729",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-11935",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12708",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12969",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14641",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-09720",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-09788",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10149",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10307",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-12523",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10338",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10502",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12219",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-10725",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10731",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-14727",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10735",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10782",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-10823",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-11142",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-11249",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-01956",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-11420",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-11682",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-11785",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-14243",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15483",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12127",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-15431",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12275",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-12337",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12446",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12516",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-13298",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12746",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12796",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-12990",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15424",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13115",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-13702",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-13721",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13803",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13837",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13873",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-02243",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-13898",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13905",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-13974",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-14055",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14102",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14538",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-14667",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-14732",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-14985",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15029",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-15141",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-train-15339",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-train-15616",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-00097",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-00278",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-00309",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-00317",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-00582",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-00592",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-00640",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-00712",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-00775",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-02515",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-00783",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-01461",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-00942",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-00962",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-eval-01219",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-01271",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-01483",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-01698",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-01762",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-02066",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-eval-02083",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-00103",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-02761",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-test-03551",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-test-00178",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-00330",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-00479",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-02190",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-test-02211",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-test-01047",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-01159",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-01194",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-03469",
+      "reason": "canonical duplicate or reserved-test overlap"
+    },
+    {
+      "id": "mtop-en-test-01349",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-01527",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-01536",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-01939",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-02154",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-03064",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-03351",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-03460",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-03558",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-04055",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-04170",
+      "reason": "historical exact"
+    },
+    {
+      "id": "mtop-en-test-04179",
+      "reason": "historical exact"
+    }
+  ],
+  "discarded_counts": {
+    "known_nested_withheld": 719,
+    "fit_cap": 4301,
+    "development_unknown_nested_other_holdout": 7,
+    "unknown_cap": 2394
+  },
+  "parts": {
+    "fit": {
+      "n": 1539,
+      "sha256": "7461c30b57c8fec651c629e693fa3bb324d28bbd0f5725e7b784138337a6c3f2",
+      "class_counts": {
+        "IN:CREATE_ALARM": 100,
+        "IN:CREATE_CALL": 100,
+        "IN:CREATE_REMINDER": 100,
+        "IN:CREATE_TIMER": 100,
+        "IN:GET_AGE": 37,
+        "IN:GET_EMPLOYER": 69,
+        "IN:GET_LOCATION": 100,
+        "IN:GET_RECIPES": 100,
+        "IN:GET_REMINDER": 100,
+        "IN:GET_STORIES_NEWS": 100,
+        "IN:GET_TIMER": 100,
+        "IN:GET_TRACK_INFO_MUSIC": 47,
+        "IN:GET_WEATHER": 100,
+        "IN:QUESTION_NEWS": 90,
+        "IN:SEND_MESSAGE": 100,
+        "IN:SET_UNAVAILABLE": 52,
+        "IN:SNOOZE_ALARM": 53,
+        "IN:UPDATE_REMINDER_DATE_TIME": 91
+      }
+    },
+    "calibration": {
+      "n": 1940,
+      "sha256": "cb872d733eeeace46f29f8701af35bc1776cc63d05f5540e9651de9ca3d59558",
+      "class_counts": {
+        "IN:CREATE_ALARM": 232,
+        "IN:CREATE_CALL": 182,
+        "IN:CREATE_REMINDER": 252,
+        "IN:CREATE_TIMER": 94,
+        "IN:GET_AGE": 12,
+        "IN:GET_EMPLOYER": 23,
+        "IN:GET_LOCATION": 42,
+        "IN:GET_RECIPES": 97,
+        "IN:GET_REMINDER": 76,
+        "IN:GET_STORIES_NEWS": 242,
+        "IN:GET_TIMER": 43,
+        "IN:GET_TRACK_INFO_MUSIC": 15,
+        "IN:GET_WEATHER": 361,
+        "IN:QUESTION_NEWS": 30,
+        "IN:SEND_MESSAGE": 175,
+        "IN:SET_UNAVAILABLE": 17,
+        "IN:SNOOZE_ALARM": 17,
+        "IN:UPDATE_REMINDER_DATE_TIME": 30
+      }
+    },
+    "development_id": {
+      "n": 1965,
+      "sha256": "9e2b6e49e9008adbcc302c11abc49219555dc7abe4c30b6c4ab6650e901300cf",
+      "class_counts": {
+        "IN:CREATE_ALARM": 234,
+        "IN:CREATE_CALL": 184,
+        "IN:CREATE_REMINDER": 253,
+        "IN:CREATE_TIMER": 96,
+        "IN:GET_AGE": 14,
+        "IN:GET_EMPLOYER": 23,
+        "IN:GET_LOCATION": 43,
+        "IN:GET_RECIPES": 98,
+        "IN:GET_REMINDER": 76,
+        "IN:GET_STORIES_NEWS": 243,
+        "IN:GET_TIMER": 44,
+        "IN:GET_TRACK_INFO_MUSIC": 17,
+        "IN:GET_WEATHER": 363,
+        "IN:QUESTION_NEWS": 31,
+        "IN:SEND_MESSAGE": 177,
+        "IN:SET_UNAVAILABLE": 19,
+        "IN:SNOOZE_ALARM": 19,
+        "IN:UPDATE_REMINDER_DATE_TIME": 31
+      }
+    },
+    "development_ood": {
+      "n": 848,
+      "sha256": "5e0762301d17e062aef7f8995e2a3d94ccd5e1dbf996a032e53461f7caddfe39",
+      "class_counts": {
+        "IN:GET_EVENT": 100,
+        "IN:DELETE_TIMER": 63,
+        "IN:GET_INFO_RECIPES": 100,
+        "IN:ADD_TIME_TIMER": 100,
+        "IN:GET_CONTACT": 100,
+        "IN:UPDATE_CALL": 100,
+        "IN:GET_AVAILABILITY": 100,
+        "IN:SET_AVAILABLE": 61,
+        "IN:SILENCE_ALARM": 68,
+        "IN:GET_CALL": 56
+      }
+    }
+  },
+  "reserve": {
+    "official_test_canonical_n": 4357,
+    "official_test_rows_sha256": "29ce2feeee44eff219a4309503b0f033f5af59ce2e1ed0200e48d728e56f696c",
+    "final_unknown_pool_n": 2361,
+    "no_features_or_scores": true
+  },
+  "preflight_errors": []
+}
