@@ -1,0 +1,54 @@
+{
+  "freeze_sha256": "9a1c799ecee0af3bba848a8e6742e7d3e1f10fbd2429007d58acb0266862fadf",
+  "n": 200,
+  "paired_false_acceptance_effect": {
+    "mean_difference": -0.030000000000000006,
+    "seed_differences": [
+      -0.045000000000000005,
+      -0.024999999999999994,
+      -0.019999999999999997
+    ],
+    "paired_group_bootstrap_95": [
+      -0.05833333333333333,
+      -0.005000000000000001
+    ],
+    "bootstrap_samples": 2000,
+    "canonical_groups": 200,
+    "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+  },
+  "source_subsets": {
+    "oos_train": {
+      "supcon": 0.07666666666666666,
+      "hybrid": 0.05333333333333334
+    },
+    "oos_val": {
+      "supcon": 0.08,
+      "hybrid": 0.043333333333333335
+    }
+  },
+  "mean_ood_false_acceptance": {
+    "supcon": 0.07833333333333334,
+    "hybrid": 0.04833333333333333
+  },
+  "seed_accepted_counts": {
+    "supcon": [
+      17,
+      15,
+      15
+    ],
+    "hybrid": [
+      8,
+      10,
+      11
+    ]
+  },
+  "note": "Rejection-only small public cohort, no threshold tuning, no new ID accuracy evidence; no multiplicity-adjusted confirmation.",
+  "result_sha256": {
+    "clinc150-supcon-87-200": "b58f5a5f83c9f62fba8a7a40d435bf7c8e3557b8306c602e6665050bcb591c40",
+    "clinc150-supcon-137-200": "af1e168aa13a944179bdfa6880b80e06aba141cfa5fca604e55b4283b0eed159",
+    "clinc150-supcon-2026-200": "5b6ba3211691bc4a83edff91a56e53eee1610756928ff14b02887bca29e6593d",
+    "clinc150-hybrid-87-1600": "17e9d332b572dddfd8a252b4a7d4f99cd4dfa2101ff64e9a3694b49a72d672ea",
+    "clinc150-hybrid-137-1600": "df2fbd7c5d4f0ee07d0a89e2a98bce6031ef2b183cfa09c00de5e24aded0c15d",
+    "clinc150-hybrid-2026-1600": "6189534b4a33226dda4b0d59836bd74fb21800a5519aaaee7b884b6a15ad6881"
+  }
+}

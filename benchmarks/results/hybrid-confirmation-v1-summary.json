@@ -1,0 +1,79 @@
+{
+  "freeze_sha256": "825f6762bd1c35d9c14c3aa5f132fc59826cc87f11a1c597dc2d48dcfc76036f",
+  "choices_sha256": "1fcc1a5cf243f2bd11a6d6bb5b1ef69f7ebeacb283fb392c8d580556867f42bc",
+  "calibration_sha256": "49389a2ea4ecc8c368877cfa68c0e9b56ec2fdd424551b21d3a0a546a2bff794",
+  "clean_n": 1076,
+  "typo_n": 1076,
+  "typo_changed_n": 1072,
+  "secondary_typos": {
+    "supcon": {
+      "mean_accuracy": 0.7342007434944238,
+      "mean_clean_correct_typo_wrong": 0.1855638166047088
+    },
+    "hybrid": {
+      "mean_accuracy": 0.7552664188351921,
+      "mean_clean_correct_typo_wrong": 0.1697645600991326
+    }
+  },
+  "mean_accuracy": {
+    "hybrid": 0.9132589838909542,
+    "supcon": 0.9048946716232962
+  },
+  "effect": {
+    "mean_difference": 0.008364312267657992,
+    "seed_differences": [
+      0.0037174721189591198,
+      0.013940520446096727,
+      0.0074349442379182396
+    ],
+    "paired_group_bootstrap_95": [
+      0.0003097893432465916,
+      0.017038413878562576
+    ],
+    "bootstrap_samples": 2000,
+    "canonical_groups": 1076,
+    "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+  },
+  "criteria": {
+    "gain_ge_075pp": true,
+    "interval_above_zero": true,
+    "all_seed_gains_positive": true,
+    "correct_accepted_nonregression": false
+  },
+  "all_accuracy_gates_pass": false,
+  "correct_accepted": {
+    "hybrid": 0.8726765799256506,
+    "supcon": 0.8751548946716233
+  },
+  "results": [
+    {
+      "job_id": "hwu64-hybrid-87",
+      "sha256": "ba31aa4480e4335084d30b40a182fc2105bd1dc104ec299e7204d81534844545"
+    },
+    {
+      "job_id": "hwu64-hybrid-137",
+      "sha256": "39b4134cd9f592532329151fa2cbaf0e18e31bb19305279ae34f1d231d483bd2"
+    },
+    {
+      "job_id": "hwu64-hybrid-2026",
+      "sha256": "36f1408d0b50436b2f4ed52bb220aa70fc140a05f8528f9b2170952dbd3bf391"
+    },
+    {
+      "job_id": "hwu64-supcon-87",
+      "sha256": "7664045a2f45f2c69fd0078686543b93bfd7d00757fcedf6a76b9c58f5f0aaee"
+    },
+    {
+      "job_id": "hwu64-supcon-137",
+      "sha256": "8ea8ac6f0e91398b328e598c1c41095b6b62020be9ce42b049dacea0e8d5f251"
+    },
+    {
+      "job_id": "hwu64-supcon-2026",
+      "sha256": "0937c5a60b508024b6e73fa2075bb7fddcde4f0243627534be1a72e66fecf37a"
+    }
+  ],
+  "limitations": [
+    "One new public task, pretrained exposure unknown; no broad generality claim.",
+    "No explicit HWU64 OOS evaluation.",
+    "No HWU64 latency measurement; existing-task timing supplement is separate."
+  ]
+}

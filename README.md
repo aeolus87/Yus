@@ -26,7 +26,9 @@ The [compression experiments](benchmarks/COMPRESSION_V1.md) test six shallow-rea
 
 The [token-matching ablation](benchmarks/TOKEN_MATCHING_V1.md) freezes the issue and success targets before six matched training runs. Token-level training fails the targets: 91.61% mean repeated-official accuracy versus 92.37% for whole-message training, at essentially equal pooled-serving latency. It is a bounded FastFit-inspired experiment, not a full FastFit reproduction.
 
-The [two-task training-adequacy panel](benchmarks/ADEQUACY_V1.md) uses new source-bound partitions, separate selection/calibration, 33,600 updates and independent research/verification roles. The preselected CE challenger fails its upgrade gates: BANKING improvement is inconclusive and CLINC unsupported acceptance worsens. A preregistered secondary hybrid recipe improves both task accuracies and rejection, but remains exploratory with hybrid latency unmeasured. No default model is promoted.
+The [two-task training-adequacy panel](benchmarks/ADEQUACY_V1.md) uses new source-bound partitions, separate selection/calibration, 33,600 updates and independent research/verification roles. The preselected CE challenger fails its upgrade gates: BANKING improvement is inconclusive and CLINC unsupported acceptance worsens. A preregistered secondary hybrid recipe improves both task accuracies and rejection, but remains exploratory on those inspected accuracy cohorts. No default model is promoted.
+
+The [new-task hybrid confirmation](benchmarks/HYBRID_CONFIRMATION_V1.md) improves HWU64 clean accuracy 90.49%→91.33%, but correctly accepted supported fraction falls 87.52%→87.27%, failing the complete upgrade rule. A separate 200-request CLINC rejection supplement improves false acceptance 7.83%→4.83%. Matched existing-checkpoint hybrid latency stays within 5% of SupCon on both tasks. These narrow findings do not establish broad reliability; compression and default promotion remain deferred.
 
 ## Current research
 
