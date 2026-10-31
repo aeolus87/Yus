@@ -65,3 +65,5 @@ The agenda audits reading layout, compact-reader initialization, selective compu
 The initial research was assembled on 31 October 2026. Research snapshots contain no upstream model weights or copied upstream implementation. The separately saved trained banking head is original fitted output and requires the pinned pretrained encoder. No claim is made that Yus outperforms Laya or Jev.
 
 The [deeper evidence review](research/YUS_DEEP_RESEARCH_V2.md) connects fifteen primary papers to post-outcome rejection diagnostics. It proposes cheap confidence controls, a disposable training projector and vocabulary codebooks that preserve transformer depth. Diagnostic swaps and byte estimates are hypothesis evidence, not a newly validated model improvement.
+
+The [two-score gate diagnostic](benchmarks/GATE_DIAGNOSTIC_V1.md) keeps hybrid predictions fixed and compares cosine familiarity with raw logit margin. Margin gives small supported-input gains but raises CLINC unsupported false acceptance to about 25%; it fails as a standalone replacement. This retrospective result leaves the current gate and default model unchanged.

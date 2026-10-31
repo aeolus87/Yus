@@ -1,0 +1,13 @@
+{
+  "scope": "Retrospective two-score diagnostic; no promotion, training, new encoder inference or extra score.",
+  "verifier": {
+    "pre_execution": "Requested originalcompletiondigests/calibrationsealequality/featureshape/sourcechecks and exact9recordthresholdcoverage. Rootimplementedbeforefreeze. Twoedgecasetests passed.",
+    "calibration": "Independently recomputed raw calibrationlogits\u2192sortedtop2margins,lower.05quantiles,scorehashes and counts; all9pairs pass; cosinecutoffs exactlymatchoriginal.66sourcebindings9jobsvalidate.",
+    "final": "Independently recomputed all18source-boundcohortrecords, gates/counts/riskcurves, paired2000groupbootstrap and1000calgroupresampling sensitivities. Classificationunchanged. No numericalmismatch. Jointmarginreplacementfails due CLINCOOS regression."
+  },
+  "researcher": {
+    "recommendation": "Fixed two-score test after separate consultation; interpret no favorabletask/seedchoice, no thirdscore afterfailure.",
+    "interpretation": "Clean usefulgainssmall with intervalsincludingzero; margin supports correctnessranking but OOSfalseacceptance rises~18/20points; typo usefulgain also accepts morewronganswers. Keepcosine, closescope. Futureprojector2\u00d72 needsreservedID/OOS andseparatetrainingfreeze."
+  },
+  "isolation": "Independent read-only reasoning contexts sharing host/filesystem, not isolated machines."
+}

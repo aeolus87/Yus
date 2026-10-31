@@ -1,0 +1,2667 @@
+{
+  "freeze_sha256": "bdc0bc82794a4a98344c2f6242acb0903b9dfa848711d04bfbf563852ad2c674",
+  "thresholds_sha256": "8df50687814a3c1a3c07a2d8cd0a4e38d71c406a7eaab8f00d57c489b6271fe7",
+  "spec": {
+    "scores": [
+      "cosine",
+      "margin"
+    ],
+    "seeds": [
+      87,
+      137,
+      2026
+    ],
+    "tasks": [
+      "banking77",
+      "clinc150",
+      "hwu64"
+    ],
+    "quantile": 0.05,
+    "quantile_method": "lower",
+    "acceptance": "score >= threshold",
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 20261101,
+    "calibration_resamples": 1000,
+    "calibration_seed": 20261106,
+    "curves_coverage": [
+      0.01,
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      0.95,
+      0.99,
+      1.0
+    ],
+    "stop": "Exactly two scores; no model/head changes, threshold tuning, extra methods or promotion.",
+    "interpretation": "All evaluation cohorts inspected; retrospective diagnostic, never fresh confirmation."
+  },
+  "cohorts": {
+    "banking77/id": {
+      "n": 1527,
+      "methods": {
+        "cosine": {
+          "accuracy": 0.9207596594629993,
+          "coverage": 0.9484828640034927,
+          "useful_fraction": 0.8910718183802663,
+          "wrong_accepted_fraction": 0.057411045623226374,
+          "selective_error": 0.06050943206095133,
+          "aurc": 0.024309930667341287
+        },
+        "margin": {
+          "accuracy": 0.9207596594629993,
+          "coverage": 0.946518227461253,
+          "useful_fraction": 0.892163283125955,
+          "wrong_accepted_fraction": 0.05435494433529797,
+          "selective_error": 0.05741077918027631,
+          "aurc": 0.011556384821273106
+        }
+      },
+      "effects": {
+        "useful": {
+          "mean_difference": 0.001091464745688775,
+          "seed_differences": [
+            0.0006548788474132206,
+            0.0052390307793057644,
+            -0.0026195153896528822
+          ],
+          "paired_group_bootstrap_95": [
+            -0.007645710543549443,
+            0.011132940406024883
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1527,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        },
+        "accepted_wrong": {
+          "mean_difference": -0.003056101287928395,
+          "seed_differences": [
+            -0.0019646365422396825,
+            0.001309757694826462,
+            -0.008513425016371964
+          ],
+          "paired_group_bootstrap_95": [
+            -0.008950010914647456,
+            0.003279851560794558
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1527,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        },
+        "coverage": {
+          "mean_difference": -0.0019646365422396617,
+          "seed_differences": [
+            -0.0013097576948264411,
+            0.006548788474132317,
+            -0.01113294040602486
+          ],
+          "paired_group_bootstrap_95": [
+            -0.013097576948264567,
+            0.010259768609473913
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1527,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        }
+      },
+      "seed_metrics": [
+        {
+          "job_id": "banking77-hybrid-87-800",
+          "job_sha256": "a4560920d5e8623422e2ff1c4c159ef8fc97a3a35c9ebf4d1e2ba1e842ef8b6f",
+          "task": "banking77",
+          "seed": 87,
+          "cohort": "id",
+          "thresholds": {
+            "cosine": 0.727508008480072,
+            "margin": 0.565534731407844
+          },
+          "methods": {
+            "cosine": {
+              "n": 1527,
+              "correct": 1411,
+              "accuracy": 0.9240340537000655,
+              "accepted": 1442,
+              "coverage": 0.9443352979698756,
+              "correct_accepted": 1363,
+              "useful_fraction": 0.8925998690242305,
+              "wrong_accepted": 79,
+              "wrong_accepted_fraction": 0.051735428945645055,
+              "selective_error": 0.054785020804438284,
+              "aurc": 0.023194350926458225,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 16,
+                  "coverage": 0.010478061558611657,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 77,
+                  "coverage": 0.0504256712508186,
+                  "selective_error": 0.025974025974025976
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 153,
+                  "coverage": 0.10019646365422397,
+                  "selective_error": 0.013071895424836602
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 382,
+                  "coverage": 0.2501637197118533,
+                  "selective_error": 0.013089005235602094
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 764,
+                  "coverage": 0.5003274394237066,
+                  "selective_error": 0.017015706806282723
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 1146,
+                  "coverage": 0.75049115913556,
+                  "selective_error": 0.028795811518324606
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 1375,
+                  "coverage": 0.9004584151931893,
+                  "selective_error": 0.04581818181818182
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1451,
+                  "coverage": 0.9502292075965947,
+                  "selective_error": 0.05651274982770503
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1512,
+                  "coverage": 0.9901768172888016,
+                  "selective_error": 0.07076719576719577
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1527,
+                  "coverage": 1.0,
+                  "selective_error": 0.07596594629993451
+                }
+              ]
+            },
+            "margin": {
+              "n": 1527,
+              "correct": 1411,
+              "accuracy": 0.9240340537000655,
+              "accepted": 1440,
+              "coverage": 0.9430255402750491,
+              "correct_accepted": 1364,
+              "useful_fraction": 0.8932547478716437,
+              "wrong_accepted": 76,
+              "wrong_accepted_fraction": 0.04977079240340537,
+              "selective_error": 0.05277777777777778,
+              "aurc": 0.011176501701401357,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 16,
+                  "coverage": 0.010478061558611657,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 77,
+                  "coverage": 0.0504256712508186,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 153,
+                  "coverage": 0.10019646365422397,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 382,
+                  "coverage": 0.2501637197118533,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 764,
+                  "coverage": 0.5003274394237066,
+                  "selective_error": 0.005235602094240838
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 1146,
+                  "coverage": 0.75049115913556,
+                  "selective_error": 0.011343804537521814
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 1375,
+                  "coverage": 0.9004584151931893,
+                  "selective_error": 0.03636363636363636
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1451,
+                  "coverage": 0.9502292075965947,
+                  "selective_error": 0.05651274982770503
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1512,
+                  "coverage": 0.9901768172888016,
+                  "selective_error": 0.07142857142857142
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1527,
+                  "coverage": 1.0,
+                  "selective_error": 0.07596594629993451
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 1442,
+            "coverage": 0.9443352979698756,
+            "cosine_selective_error": 0.054785020804438284,
+            "margin_selective_error": 0.05339805825242718,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        },
+        {
+          "job_id": "banking77-hybrid-137-800",
+          "job_sha256": "11653e6080c906043f5fb62395bb36f590d13c14a8900ecc5ea7fa9fdc8e7ad6",
+          "task": "banking77",
+          "seed": 137,
+          "cohort": "id",
+          "thresholds": {
+            "cosine": 0.7189211845397949,
+            "margin": 0.45584690705594433
+          },
+          "methods": {
+            "cosine": {
+              "n": 1527,
+              "correct": 1407,
+              "accuracy": 0.9214145383104125,
+              "accepted": 1445,
+              "coverage": 0.9462999345121152,
+              "correct_accepted": 1357,
+              "useful_fraction": 0.8886705959397512,
+              "wrong_accepted": 88,
+              "wrong_accepted_fraction": 0.05762933857236411,
+              "selective_error": 0.06089965397923876,
+              "aurc": 0.024631328417336555,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 16,
+                  "coverage": 0.010478061558611657,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 77,
+                  "coverage": 0.0504256712508186,
+                  "selective_error": 0.012987012987012988
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 153,
+                  "coverage": 0.10019646365422397,
+                  "selective_error": 0.013071895424836602
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 382,
+                  "coverage": 0.2501637197118533,
+                  "selective_error": 0.013089005235602094
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 764,
+                  "coverage": 0.5003274394237066,
+                  "selective_error": 0.01963350785340314
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 1146,
+                  "coverage": 0.75049115913556,
+                  "selective_error": 0.030541012216404886
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 1375,
+                  "coverage": 0.9004584151931893,
+                  "selective_error": 0.05454545454545454
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1451,
+                  "coverage": 0.9502292075965947,
+                  "selective_error": 0.061337008959338385
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1512,
+                  "coverage": 0.9901768172888016,
+                  "selective_error": 0.07341269841269842
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1527,
+                  "coverage": 1.0,
+                  "selective_error": 0.07858546168958742
+                }
+              ]
+            },
+            "margin": {
+              "n": 1527,
+              "correct": 1407,
+              "accuracy": 0.9214145383104125,
+              "accepted": 1455,
+              "coverage": 0.9528487229862476,
+              "correct_accepted": 1365,
+              "useful_fraction": 0.8939096267190569,
+              "wrong_accepted": 90,
+              "wrong_accepted_fraction": 0.05893909626719057,
+              "selective_error": 0.061855670103092786,
+              "aurc": 0.011659904944000609,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 16,
+                  "coverage": 0.010478061558611657,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 77,
+                  "coverage": 0.0504256712508186,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 153,
+                  "coverage": 0.10019646365422397,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 382,
+                  "coverage": 0.2501637197118533,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 764,
+                  "coverage": 0.5003274394237066,
+                  "selective_error": 0.006544502617801047
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 1146,
+                  "coverage": 0.75049115913556,
+                  "selective_error": 0.013961605584642234
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 1375,
+                  "coverage": 0.9004584151931893,
+                  "selective_error": 0.04072727272727273
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1451,
+                  "coverage": 0.9502292075965947,
+                  "selective_error": 0.06064782908339077
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1512,
+                  "coverage": 0.9901768172888016,
+                  "selective_error": 0.07407407407407407
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1527,
+                  "coverage": 1.0,
+                  "selective_error": 0.07858546168958742
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 1445,
+            "coverage": 0.9462999345121152,
+            "cosine_selective_error": 0.06089965397923876,
+            "margin_selective_error": 0.058823529411764705,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        },
+        {
+          "job_id": "banking77-hybrid-2026-800",
+          "job_sha256": "99674483936433e8a32cc71a8a96f71c0768b44fdf66ab5b6bbb2e06c9486157",
+          "task": "banking77",
+          "seed": 2026,
+          "cohort": "id",
+          "thresholds": {
+            "cosine": 0.7098294496536255,
+            "margin": 0.5360308429734344
+          },
+          "methods": {
+            "cosine": {
+              "n": 1527,
+              "correct": 1400,
+              "accuracy": 0.91683038637852,
+              "accepted": 1458,
+              "coverage": 0.9548133595284872,
+              "correct_accepted": 1362,
+              "useful_fraction": 0.8919449901768173,
+              "wrong_accepted": 96,
+              "wrong_accepted_fraction": 0.06286836935166994,
+              "selective_error": 0.06584362139917696,
+              "aurc": 0.02510411265822908,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 16,
+                  "coverage": 0.010478061558611657,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 77,
+                  "coverage": 0.0504256712508186,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 153,
+                  "coverage": 0.10019646365422397,
+                  "selective_error": 0.013071895424836602
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 382,
+                  "coverage": 0.2501637197118533,
+                  "selective_error": 0.015706806282722512
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 764,
+                  "coverage": 0.5003274394237066,
+                  "selective_error": 0.020942408376963352
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 1146,
+                  "coverage": 0.75049115913556,
+                  "selective_error": 0.029668411867364748
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 1375,
+                  "coverage": 0.9004584151931893,
+                  "selective_error": 0.05309090909090909
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1451,
+                  "coverage": 0.9502292075965947,
+                  "selective_error": 0.06616126809097174
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1512,
+                  "coverage": 0.9901768172888016,
+                  "selective_error": 0.0787037037037037
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1527,
+                  "coverage": 1.0,
+                  "selective_error": 0.08316961362148002
+                }
+              ]
+            },
+            "margin": {
+              "n": 1527,
+              "correct": 1400,
+              "accuracy": 0.91683038637852,
+              "accepted": 1441,
+              "coverage": 0.9436804191224624,
+              "correct_accepted": 1358,
+              "useful_fraction": 0.8893254747871644,
+              "wrong_accepted": 83,
+              "wrong_accepted_fraction": 0.05435494433529797,
+              "selective_error": 0.05759888965995836,
+              "aurc": 0.011832747818417352,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 16,
+                  "coverage": 0.010478061558611657,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 77,
+                  "coverage": 0.0504256712508186,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 153,
+                  "coverage": 0.10019646365422397,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 382,
+                  "coverage": 0.2501637197118533,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 764,
+                  "coverage": 0.5003274394237066,
+                  "selective_error": 0.006544502617801047
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 1146,
+                  "coverage": 0.75049115913556,
+                  "selective_error": 0.010471204188481676
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 1375,
+                  "coverage": 0.9004584151931893,
+                  "selective_error": 0.04
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1451,
+                  "coverage": 0.9502292075965947,
+                  "selective_error": 0.059269469331495524
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1512,
+                  "coverage": 0.9901768172888016,
+                  "selective_error": 0.07804232804232804
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1527,
+                  "coverage": 1.0,
+                  "selective_error": 0.08316961362148002
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 1458,
+            "coverage": 0.9548133595284872,
+            "cosine_selective_error": 0.06584362139917696,
+            "margin_selective_error": 0.06035665294924554,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        }
+      ],
+      "calibration_group_resampling_sensitivity": {
+        "percentiles_025_50_975": [
+          -0.01179873390089504,
+          0.0005457323728443875,
+          0.011569526304300378
+        ],
+        "metric": "useful_fraction",
+        "resamples": 1000,
+        "note": "Paired group calibration resamples only, conditional on fixed inspected cases and models; not fresh confidence guarantees."
+      }
+    },
+    "clinc150/id": {
+      "n": 4500,
+      "methods": {
+        "cosine": {
+          "accuracy": 0.9656296296296296,
+          "coverage": 0.9442222222222222,
+          "useful_fraction": 0.9257037037037037,
+          "wrong_accepted_fraction": 0.018518518518518517,
+          "selective_error": 0.019612883399758183,
+          "aurc": 0.005354396111727615
+        },
+        "margin": {
+          "accuracy": 0.9656296296296296,
+          "coverage": 0.9385185185185185,
+          "useful_fraction": 0.9272592592592592,
+          "wrong_accepted_fraction": 0.01125925925925926,
+          "selective_error": 0.011996296667231897,
+          "aurc": 0.003297051067110765
+        }
+      },
+      "effects": {
+        "useful": {
+          "mean_difference": 0.0015555555555555323,
+          "seed_differences": [
+            0.0048888888888888316,
+            -0.003555555555555534,
+            0.0033333333333332993
+          ],
+          "paired_group_bootstrap_95": [
+            -0.003259259259259259,
+            0.005925925925925926
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 4500,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        },
+        "accepted_wrong": {
+          "mean_difference": -0.007259259259259259,
+          "seed_differences": [
+            -0.008,
+            -0.008666666666666666,
+            -0.005111111111111111
+          ],
+          "paired_group_bootstrap_95": [
+            -0.009703703703703704,
+            -0.004888888888888889
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 4500,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        },
+        "coverage": {
+          "mean_difference": -0.005703703703703655,
+          "seed_differences": [
+            -0.0031111111111110645,
+            -0.012222222222222245,
+            -0.001777777777777767
+          ],
+          "paired_group_bootstrap_95": [
+            -0.011555555555555552,
+            -0.0005185185185185186
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 4500,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        }
+      },
+      "seed_metrics": [
+        {
+          "job_id": "clinc150-hybrid-87-1600",
+          "job_sha256": "11e01eccff91a6e0ea72486b28760c8b2a139df9bc3b7403000cf3d7869bfd1e",
+          "task": "clinc150",
+          "seed": 87,
+          "cohort": "id",
+          "thresholds": {
+            "cosine": 0.7908424735069275,
+            "margin": 1.5393476265711339
+          },
+          "methods": {
+            "cosine": {
+              "n": 4500,
+              "correct": 4340,
+              "accuracy": 0.9644444444444444,
+              "accepted": 4226,
+              "coverage": 0.9391111111111111,
+              "correct_accepted": 4139,
+              "useful_fraction": 0.9197777777777778,
+              "wrong_accepted": 87,
+              "wrong_accepted_fraction": 0.019333333333333334,
+              "selective_error": 0.020586843350686227,
+              "aurc": 0.005572091482541964,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 45,
+                  "coverage": 0.01,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 225,
+                  "coverage": 0.05,
+                  "selective_error": 0.0044444444444444444
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 450,
+                  "coverage": 0.1,
+                  "selective_error": 0.0022222222222222222
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 1125,
+                  "coverage": 0.25,
+                  "selective_error": 0.0008888888888888889
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 2250,
+                  "coverage": 0.5,
+                  "selective_error": 0.0022222222222222222
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 3375,
+                  "coverage": 0.75,
+                  "selective_error": 0.006518518518518518
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 4050,
+                  "coverage": 0.9,
+                  "selective_error": 0.014567901234567901
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 4275,
+                  "coverage": 0.95,
+                  "selective_error": 0.02175438596491228
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 4455,
+                  "coverage": 0.99,
+                  "selective_error": 0.030303030303030304
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 4500,
+                  "coverage": 1.0,
+                  "selective_error": 0.035555555555555556
+                }
+              ]
+            },
+            "margin": {
+              "n": 4500,
+              "correct": 4340,
+              "accuracy": 0.9644444444444444,
+              "accepted": 4212,
+              "coverage": 0.936,
+              "correct_accepted": 4161,
+              "useful_fraction": 0.9246666666666666,
+              "wrong_accepted": 51,
+              "wrong_accepted_fraction": 0.011333333333333334,
+              "selective_error": 0.012108262108262107,
+              "aurc": 0.0034829123826868183,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 45,
+                  "coverage": 0.01,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 225,
+                  "coverage": 0.05,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 450,
+                  "coverage": 0.1,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 1125,
+                  "coverage": 0.25,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 2250,
+                  "coverage": 0.5,
+                  "selective_error": 0.0026666666666666666
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 3375,
+                  "coverage": 0.75,
+                  "selective_error": 0.003259259259259259
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 4050,
+                  "coverage": 0.9,
+                  "selective_error": 0.007407407407407408
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 4275,
+                  "coverage": 0.95,
+                  "selective_error": 0.016842105263157894
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 4455,
+                  "coverage": 0.99,
+                  "selective_error": 0.030976430976430977
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 4500,
+                  "coverage": 1.0,
+                  "selective_error": 0.035555555555555556
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 4226,
+            "coverage": 0.9391111111111111,
+            "cosine_selective_error": 0.020586843350686227,
+            "margin_selective_error": 0.013251301467108376,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        },
+        {
+          "job_id": "clinc150-hybrid-137-1600",
+          "job_sha256": "c864ba4dea05241050845887a2e00b6f4cc223111dc80063074d46a0eeae1cd3",
+          "task": "clinc150",
+          "seed": 137,
+          "cohort": "id",
+          "thresholds": {
+            "cosine": 0.7704882621765137,
+            "margin": 1.5806435685224862
+          },
+          "methods": {
+            "cosine": {
+              "n": 4500,
+              "correct": 4344,
+              "accuracy": 0.9653333333333334,
+              "accepted": 4270,
+              "coverage": 0.9488888888888889,
+              "correct_accepted": 4182,
+              "useful_fraction": 0.9293333333333333,
+              "wrong_accepted": 88,
+              "wrong_accepted_fraction": 0.019555555555555555,
+              "selective_error": 0.020608899297423888,
+              "aurc": 0.00560723272254426,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 45,
+                  "coverage": 0.01,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 225,
+                  "coverage": 0.05,
+                  "selective_error": 0.0044444444444444444
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 450,
+                  "coverage": 0.1,
+                  "selective_error": 0.0022222222222222222
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 1125,
+                  "coverage": 0.25,
+                  "selective_error": 0.0008888888888888889
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 2250,
+                  "coverage": 0.5,
+                  "selective_error": 0.003111111111111111
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 3375,
+                  "coverage": 0.75,
+                  "selective_error": 0.006222222222222222
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 4050,
+                  "coverage": 0.9,
+                  "selective_error": 0.015061728395061728
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 4275,
+                  "coverage": 0.95,
+                  "selective_error": 0.020818713450292396
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 4455,
+                  "coverage": 0.99,
+                  "selective_error": 0.02850729517396184
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 4500,
+                  "coverage": 1.0,
+                  "selective_error": 0.034666666666666665
+                }
+              ]
+            },
+            "margin": {
+              "n": 4500,
+              "correct": 4344,
+              "accuracy": 0.9653333333333334,
+              "accepted": 4215,
+              "coverage": 0.9366666666666666,
+              "correct_accepted": 4166,
+              "useful_fraction": 0.9257777777777778,
+              "wrong_accepted": 49,
+              "wrong_accepted_fraction": 0.010888888888888889,
+              "selective_error": 0.01162514827995255,
+              "aurc": 0.00338356231351794,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 45,
+                  "coverage": 0.01,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 225,
+                  "coverage": 0.05,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 450,
+                  "coverage": 0.1,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 1125,
+                  "coverage": 0.25,
+                  "selective_error": 0.0008888888888888889
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 2250,
+                  "coverage": 0.5,
+                  "selective_error": 0.0017777777777777779
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 3375,
+                  "coverage": 0.75,
+                  "selective_error": 0.0023703703703703703
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 4050,
+                  "coverage": 0.9,
+                  "selective_error": 0.006666666666666667
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 4275,
+                  "coverage": 0.95,
+                  "selective_error": 0.015438596491228071
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 4455,
+                  "coverage": 0.99,
+                  "selective_error": 0.029854096520763186
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 4500,
+                  "coverage": 1.0,
+                  "selective_error": 0.034666666666666665
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 4270,
+            "coverage": 0.9488888888888889,
+            "cosine_selective_error": 0.020608899297423888,
+            "margin_selective_error": 0.014988290398126464,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        },
+        {
+          "job_id": "clinc150-hybrid-2026-1600",
+          "job_sha256": "2f4d8804558e7e0f8293f66ee2d329a509c551651004be4accc784731ab12e01",
+          "task": "clinc150",
+          "seed": 2026,
+          "cohort": "id",
+          "thresholds": {
+            "cosine": 0.7840710878372192,
+            "margin": 1.4984940834536884
+          },
+          "methods": {
+            "cosine": {
+              "n": 4500,
+              "correct": 4352,
+              "accuracy": 0.9671111111111111,
+              "accepted": 4251,
+              "coverage": 0.9446666666666667,
+              "correct_accepted": 4176,
+              "useful_fraction": 0.928,
+              "wrong_accepted": 75,
+              "wrong_accepted_fraction": 0.016666666666666666,
+              "selective_error": 0.017642907551164433,
+              "aurc": 0.004883864130096623,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 45,
+                  "coverage": 0.01,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 225,
+                  "coverage": 0.05,
+                  "selective_error": 0.0044444444444444444
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 450,
+                  "coverage": 0.1,
+                  "selective_error": 0.0022222222222222222
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 1125,
+                  "coverage": 0.25,
+                  "selective_error": 0.0008888888888888889
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 2250,
+                  "coverage": 0.5,
+                  "selective_error": 0.0017777777777777779
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 3375,
+                  "coverage": 0.75,
+                  "selective_error": 0.005037037037037037
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 4050,
+                  "coverage": 0.9,
+                  "selective_error": 0.011111111111111112
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 4275,
+                  "coverage": 0.95,
+                  "selective_error": 0.01847953216374269
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 4455,
+                  "coverage": 0.99,
+                  "selective_error": 0.027384960718294053
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 4500,
+                  "coverage": 1.0,
+                  "selective_error": 0.03288888888888889
+                }
+              ]
+            },
+            "margin": {
+              "n": 4500,
+              "correct": 4352,
+              "accuracy": 0.9671111111111111,
+              "accepted": 4243,
+              "coverage": 0.9428888888888889,
+              "correct_accepted": 4191,
+              "useful_fraction": 0.9313333333333333,
+              "wrong_accepted": 52,
+              "wrong_accepted_fraction": 0.011555555555555555,
+              "selective_error": 0.012255479613481028,
+              "aurc": 0.003024678505127536,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 45,
+                  "coverage": 0.01,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 225,
+                  "coverage": 0.05,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 450,
+                  "coverage": 0.1,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 1125,
+                  "coverage": 0.25,
+                  "selective_error": 0.0008888888888888889
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 2250,
+                  "coverage": 0.5,
+                  "selective_error": 0.0017777777777777779
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 3375,
+                  "coverage": 0.75,
+                  "selective_error": 0.0026666666666666666
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 4050,
+                  "coverage": 0.9,
+                  "selective_error": 0.006419753086419753
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 4275,
+                  "coverage": 0.95,
+                  "selective_error": 0.014035087719298246
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 4455,
+                  "coverage": 0.99,
+                  "selective_error": 0.026936026936026935
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 4500,
+                  "coverage": 1.0,
+                  "selective_error": 0.03288888888888889
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 4251,
+            "coverage": 0.9446666666666667,
+            "cosine_selective_error": 0.017642907551164433,
+            "margin_selective_error": 0.012467654669489531,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        }
+      ],
+      "calibration_group_resampling_sensitivity": {
+        "percentiles_025_50_975": [
+          -0.006670370370370376,
+          0.0012592592592592562,
+          0.009631481481481505
+        ],
+        "metric": "useful_fraction",
+        "resamples": 1000,
+        "note": "Paired group calibration resamples only, conditional on fixed inspected cases and models; not fresh confidence guarantees."
+      }
+    },
+    "clinc150/ood_original": {
+      "n": 1000,
+      "methods": {
+        "cosine": {
+          "false_acceptance": 0.06766666666666667
+        },
+        "margin": {
+          "false_acceptance": 0.24733333333333332
+        }
+      },
+      "effects": {
+        "false_acceptance": {
+          "mean_difference": 0.17966666666666664,
+          "seed_differences": [
+            0.199,
+            0.16299999999999998,
+            0.177
+          ],
+          "paired_group_bootstrap_95": [
+            0.15733333333333333,
+            0.2003333333333333
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1000,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        }
+      },
+      "seed_metrics": [
+        {
+          "job_id": "clinc150-hybrid-87-1600",
+          "job_sha256": "11e01eccff91a6e0ea72486b28760c8b2a139df9bc3b7403000cf3d7869bfd1e",
+          "task": "clinc150",
+          "seed": 87,
+          "cohort": "ood_original",
+          "thresholds": {
+            "cosine": 0.7908424735069275,
+            "margin": 1.5393476265711339
+          },
+          "methods": {
+            "cosine": {
+              "n": 1000,
+              "false_accepted": 55,
+              "false_acceptance": 0.055
+            },
+            "margin": {
+              "n": 1000,
+              "false_accepted": 254,
+              "false_acceptance": 0.254
+            }
+          },
+          "matched_coverage": null,
+          "predictions": null
+        },
+        {
+          "job_id": "clinc150-hybrid-137-1600",
+          "job_sha256": "c864ba4dea05241050845887a2e00b6f4cc223111dc80063074d46a0eeae1cd3",
+          "task": "clinc150",
+          "seed": 137,
+          "cohort": "ood_original",
+          "thresholds": {
+            "cosine": 0.7704882621765137,
+            "margin": 1.5806435685224862
+          },
+          "methods": {
+            "cosine": {
+              "n": 1000,
+              "false_accepted": 72,
+              "false_acceptance": 0.072
+            },
+            "margin": {
+              "n": 1000,
+              "false_accepted": 235,
+              "false_acceptance": 0.235
+            }
+          },
+          "matched_coverage": null,
+          "predictions": null
+        },
+        {
+          "job_id": "clinc150-hybrid-2026-1600",
+          "job_sha256": "2f4d8804558e7e0f8293f66ee2d329a509c551651004be4accc784731ab12e01",
+          "task": "clinc150",
+          "seed": 2026,
+          "cohort": "ood_original",
+          "thresholds": {
+            "cosine": 0.7840710878372192,
+            "margin": 1.4984940834536884
+          },
+          "methods": {
+            "cosine": {
+              "n": 1000,
+              "false_accepted": 76,
+              "false_acceptance": 0.076
+            },
+            "margin": {
+              "n": 1000,
+              "false_accepted": 253,
+              "false_acceptance": 0.253
+            }
+          },
+          "matched_coverage": null,
+          "predictions": null
+        }
+      ],
+      "calibration_group_resampling_sensitivity": {
+        "percentiles_025_50_975": [
+          0.14830833333333332,
+          0.18033333333333335,
+          0.22469999999999996
+        ],
+        "metric": "false_acceptance",
+        "resamples": 1000,
+        "note": "Paired group calibration resamples only, conditional on fixed inspected cases and models; not fresh confidence guarantees."
+      }
+    },
+    "clinc150/ood_extra": {
+      "n": 200,
+      "methods": {
+        "cosine": {
+          "false_acceptance": 0.04833333333333333
+        },
+        "margin": {
+          "false_acceptance": 0.24833333333333332
+        }
+      },
+      "effects": {
+        "false_acceptance": {
+          "mean_difference": 0.19999999999999998,
+          "seed_differences": [
+            0.215,
+            0.2,
+            0.185
+          ],
+          "paired_group_bootstrap_95": [
+            0.14833333333333332,
+            0.255
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 200,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        }
+      },
+      "seed_metrics": [
+        {
+          "job_id": "clinc150-hybrid-87-1600",
+          "job_sha256": "11e01eccff91a6e0ea72486b28760c8b2a139df9bc3b7403000cf3d7869bfd1e",
+          "task": "clinc150",
+          "seed": 87,
+          "cohort": "ood_extra",
+          "thresholds": {
+            "cosine": 0.7908424735069275,
+            "margin": 1.5393476265711339
+          },
+          "methods": {
+            "cosine": {
+              "n": 200,
+              "false_accepted": 8,
+              "false_acceptance": 0.04
+            },
+            "margin": {
+              "n": 200,
+              "false_accepted": 51,
+              "false_acceptance": 0.255
+            }
+          },
+          "matched_coverage": null,
+          "predictions": null
+        },
+        {
+          "job_id": "clinc150-hybrid-137-1600",
+          "job_sha256": "c864ba4dea05241050845887a2e00b6f4cc223111dc80063074d46a0eeae1cd3",
+          "task": "clinc150",
+          "seed": 137,
+          "cohort": "ood_extra",
+          "thresholds": {
+            "cosine": 0.7704882621765137,
+            "margin": 1.5806435685224862
+          },
+          "methods": {
+            "cosine": {
+              "n": 200,
+              "false_accepted": 10,
+              "false_acceptance": 0.05
+            },
+            "margin": {
+              "n": 200,
+              "false_accepted": 50,
+              "false_acceptance": 0.25
+            }
+          },
+          "matched_coverage": null,
+          "predictions": null
+        },
+        {
+          "job_id": "clinc150-hybrid-2026-1600",
+          "job_sha256": "2f4d8804558e7e0f8293f66ee2d329a509c551651004be4accc784731ab12e01",
+          "task": "clinc150",
+          "seed": 2026,
+          "cohort": "ood_extra",
+          "thresholds": {
+            "cosine": 0.7840710878372192,
+            "margin": 1.4984940834536884
+          },
+          "methods": {
+            "cosine": {
+              "n": 200,
+              "false_accepted": 11,
+              "false_acceptance": 0.055
+            },
+            "margin": {
+              "n": 200,
+              "false_accepted": 48,
+              "false_acceptance": 0.24
+            }
+          },
+          "matched_coverage": null,
+          "predictions": null
+        }
+      ],
+      "calibration_group_resampling_sensitivity": {
+        "percentiles_025_50_975": [
+          0.15666666666666665,
+          0.19333333333333336,
+          0.23504166666666665
+        ],
+        "metric": "false_acceptance",
+        "resamples": 1000,
+        "note": "Paired group calibration resamples only, conditional on fixed inspected cases and models; not fresh confidence guarantees."
+      }
+    },
+    "hwu64/id": {
+      "n": 1076,
+      "methods": {
+        "cosine": {
+          "accuracy": 0.9132589838909543,
+          "coverage": 0.9358736059479553,
+          "useful_fraction": 0.8726765799256505,
+          "wrong_accepted_fraction": 0.06319702602230483,
+          "selective_error": 0.0675266366433682,
+          "aurc": 0.02005970495888269
+        },
+        "margin": {
+          "accuracy": 0.9132589838909543,
+          "coverage": 0.9333952912019826,
+          "useful_fraction": 0.8801115241635689,
+          "wrong_accepted_fraction": 0.053283767038413886,
+          "selective_error": 0.05706220354533145,
+          "aurc": 0.01268066465677642
+        }
+      },
+      "effects": {
+        "useful": {
+          "mean_difference": 0.0074349442379182396,
+          "seed_differences": [
+            0.0027881040892193676,
+            0.006505576208178376,
+            0.013011152416356864
+          ],
+          "paired_group_bootstrap_95": [
+            -0.003407682775712515,
+            0.01828531598513007
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1076,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        },
+        "accepted_wrong": {
+          "mean_difference": -0.009913258983890949,
+          "seed_differences": [
+            -0.006505576208178439,
+            -0.014869888475836437,
+            -0.008364312267657992
+          ],
+          "paired_group_bootstrap_95": [
+            -0.01858736059479554,
+            -0.0012391573729863697
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1076,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        },
+        "coverage": {
+          "mean_difference": -0.0024783147459728205,
+          "seed_differences": [
+            -0.0037174721189591198,
+            -0.008364312267657992,
+            0.004646840148698872
+          ],
+          "paired_group_bootstrap_95": [
+            -0.01641883519206939,
+            0.012081784386617101
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1076,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        }
+      },
+      "seed_metrics": [
+        {
+          "job_id": "hwu64-hybrid-87",
+          "job_sha256": "8f1545ec90e11342382946af9d005e977bd6dd9d01f21ee3fc119a10e25e5621",
+          "task": "hwu64",
+          "seed": 87,
+          "cohort": "id",
+          "thresholds": {
+            "cosine": 0.6641280651092529,
+            "margin": 0.9581894872803112
+          },
+          "methods": {
+            "cosine": {
+              "n": 1076,
+              "correct": 981,
+              "accuracy": 0.9117100371747212,
+              "accepted": 1010,
+              "coverage": 0.9386617100371747,
+              "correct_accepted": 941,
+              "useful_fraction": 0.8745353159851301,
+              "wrong_accepted": 69,
+              "wrong_accepted_fraction": 0.06412639405204461,
+              "selective_error": 0.06831683168316832,
+              "aurc": 0.02039094976440575,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.0037174721189591076
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.007434944237918215
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.03469640644361834
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.058823529411764705
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.07331378299120235
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.0825515947467167
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.08828996282527882
+                }
+              ]
+            },
+            "margin": {
+              "n": 1076,
+              "correct": 981,
+              "accuracy": 0.9117100371747212,
+              "accepted": 1006,
+              "coverage": 0.9349442379182156,
+              "correct_accepted": 944,
+              "useful_fraction": 0.8773234200743495,
+              "wrong_accepted": 62,
+              "wrong_accepted_fraction": 0.05762081784386617,
+              "selective_error": 0.061630218687872766,
+              "aurc": 0.014063858876041517,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.0037174721189591076
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.0037174721189591076
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.013630731102850062
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.04643962848297214
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.06647116324535679
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.0825515947467167
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.08828996282527882
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 1010,
+            "coverage": 0.9386617100371747,
+            "cosine_selective_error": 0.06831683168316832,
+            "margin_selective_error": 0.062376237623762376,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        },
+        {
+          "job_id": "hwu64-hybrid-137",
+          "job_sha256": "43038f33833013e03d71baa19eff89be658bc664f056f92bc57c45fb7f2a556c",
+          "task": "hwu64",
+          "seed": 137,
+          "cohort": "id",
+          "thresholds": {
+            "cosine": 0.6722515225410461,
+            "margin": 0.7961752756594436
+          },
+          "methods": {
+            "cosine": {
+              "n": 1076,
+              "correct": 985,
+              "accuracy": 0.9154275092936803,
+              "accepted": 1006,
+              "coverage": 0.9349442379182156,
+              "correct_accepted": 940,
+              "useful_fraction": 0.8736059479553904,
+              "wrong_accepted": 66,
+              "wrong_accepted_fraction": 0.06133828996282528,
+              "selective_error": 0.06560636182902585,
+              "aurc": 0.019106099891457486,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.00929368029739777
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.02973977695167286
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.053663570691434466
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.07038123167155426
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.0825515947467167
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.0845724907063197
+                }
+              ]
+            },
+            "margin": {
+              "n": 1076,
+              "correct": 985,
+              "accuracy": 0.9154275092936803,
+              "accepted": 997,
+              "coverage": 0.9265799256505576,
+              "correct_accepted": 947,
+              "useful_fraction": 0.8801115241635687,
+              "wrong_accepted": 50,
+              "wrong_accepted_fraction": 0.046468401486988845,
+              "selective_error": 0.05015045135406219,
+              "aurc": 0.012101058610043845,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.0037174721189591076
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.0037174721189591076
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.011152416356877323
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.04024767801857585
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.06060606060606061
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.07879924953095685
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.0845724907063197
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 1006,
+            "coverage": 0.9349442379182156,
+            "cosine_selective_error": 0.06560636182902585,
+            "margin_selective_error": 0.0536779324055666,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        },
+        {
+          "job_id": "hwu64-hybrid-2026",
+          "job_sha256": "4dde30f65efbac58dcb8523b2b311f8abf09665969548d7edf75a998321366c0",
+          "task": "hwu64",
+          "seed": 2026,
+          "cohort": "id",
+          "thresholds": {
+            "cosine": 0.6758532524108887,
+            "margin": 0.7724618175440341
+          },
+          "methods": {
+            "cosine": {
+              "n": 1076,
+              "correct": 982,
+              "accuracy": 0.912639405204461,
+              "accepted": 1005,
+              "coverage": 0.9340148698884758,
+              "correct_accepted": 936,
+              "useful_fraction": 0.8698884758364313,
+              "wrong_accepted": 69,
+              "wrong_accepted_fraction": 0.06412639405204461,
+              "selective_error": 0.06865671641791045,
+              "aurc": 0.020682065220784834,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.0037174721189591076
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.007434944237918215
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.03717472118959108
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.05675954592363261
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.07331378299120235
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.0825515947467167
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.08736059479553904
+                }
+              ]
+            },
+            "margin": {
+              "n": 1076,
+              "correct": 982,
+              "accuracy": 0.912639405204461,
+              "accepted": 1010,
+              "coverage": 0.9386617100371747,
+              "correct_accepted": 950,
+              "useful_fraction": 0.8828996282527881,
+              "wrong_accepted": 60,
+              "wrong_accepted_fraction": 0.055762081784386616,
+              "selective_error": 0.0594059405940594,
+              "aurc": 0.011877076484243894,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.0037174721189591076
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.009913258983890954
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.04231166150670795
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.0635386119257087
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.0825515947467167
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.08736059479553904
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 1005,
+            "coverage": 0.9340148698884758,
+            "cosine_selective_error": 0.06865671641791045,
+            "margin_selective_error": 0.056716417910447764,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        }
+      ],
+      "calibration_group_resampling_sensitivity": {
+        "percentiles_025_50_975": [
+          -0.009921003717472114,
+          0.007744733581164824,
+          0.02324194547707559
+        ],
+        "metric": "useful_fraction",
+        "resamples": 1000,
+        "note": "Paired group calibration resamples only, conditional on fixed inspected cases and models; not fresh confidence guarantees."
+      }
+    },
+    "hwu64/typo": {
+      "n": 1076,
+      "methods": {
+        "cosine": {
+          "accuracy": 0.7552664188351921,
+          "coverage": 0.7881040892193308,
+          "useful_fraction": 0.674101610904585,
+          "wrong_accepted_fraction": 0.11400247831474597,
+          "selective_error": 0.14454976774324893,
+          "aurc": 0.08269703600274063
+        },
+        "margin": {
+          "accuracy": 0.7552664188351921,
+          "coverage": 0.8429368029739778,
+          "useful_fraction": 0.701363073110285,
+          "wrong_accepted_fraction": 0.14157372986369268,
+          "selective_error": 0.16782106091479146,
+          "aurc": 0.07464822954737527
+        }
+      },
+      "effects": {
+        "useful": {
+          "mean_difference": 0.027261462205700138,
+          "seed_differences": [
+            0.021375464684014855,
+            0.014869888475836368,
+            0.04553903345724908
+          ],
+          "paired_group_bootstrap_95": [
+            0.013940520446096654,
+            0.04213135068153655
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1076,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        },
+        "accepted_wrong": {
+          "mean_difference": 0.027571251548946712,
+          "seed_differences": [
+            0.03624535315985131,
+            0.012081784386617098,
+            0.03438661710037175
+          ],
+          "paired_group_bootstrap_95": [
+            0.013622986369268897,
+            0.04244888475836427
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1076,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        },
+        "coverage": {
+          "mean_difference": 0.05483271375464682,
+          "seed_differences": [
+            0.05762081784386608,
+            0.02695167286245359,
+            0.0799256505576208
+          ],
+          "paired_group_bootstrap_95": [
+            0.03438661710037175,
+            0.0758983890954151
+          ],
+          "bootstrap_samples": 2000,
+          "canonical_groups": 1076,
+          "note": "Case sampling conditional on these three trained seeds; strata use group label sets, not extra independent datasets."
+        }
+      },
+      "seed_metrics": [
+        {
+          "job_id": "hwu64-hybrid-87",
+          "job_sha256": "8f1545ec90e11342382946af9d005e977bd6dd9d01f21ee3fc119a10e25e5621",
+          "task": "hwu64",
+          "seed": 87,
+          "cohort": "typo",
+          "thresholds": {
+            "cosine": 0.6641280651092529,
+            "margin": 0.9581894872803112
+          },
+          "methods": {
+            "cosine": {
+              "n": 1076,
+              "correct": 808,
+              "accuracy": 0.7509293680297398,
+              "accepted": 859,
+              "coverage": 0.7983271375464684,
+              "correct_accepted": 731,
+              "useful_fraction": 0.679368029739777,
+              "wrong_accepted": 128,
+              "wrong_accepted_fraction": 0.11895910780669144,
+              "selective_error": 0.1490104772991851,
+              "aurc": 0.08358703249750614,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.018518518518518517
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.009259259259259259
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.022304832713754646
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.06505576208178439
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.12639405204460966
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.19607843137254902
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.21700879765395895
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.24390243902439024
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.24907063197026022
+                }
+              ]
+            },
+            "margin": {
+              "n": 1076,
+              "correct": 808,
+              "accuracy": 0.7509293680297398,
+              "accepted": 921,
+              "coverage": 0.8559479553903345,
+              "correct_accepted": 754,
+              "useful_fraction": 0.7007434944237918,
+              "wrong_accepted": 167,
+              "wrong_accepted_fraction": 0.15520446096654275,
+              "selective_error": 0.18132464712269272,
+              "aurc": 0.07749653420321688,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.018518518518518517
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.026022304832713755
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.040892193308550186
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.11895910780669144
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.20536635706914344
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.22580645161290322
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.24390243902439024
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.24907063197026022
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 859,
+            "coverage": 0.7983271375464684,
+            "cosine_selective_error": 0.1490104772991851,
+            "margin_selective_error": 0.14551804423748546,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        },
+        {
+          "job_id": "hwu64-hybrid-137",
+          "job_sha256": "43038f33833013e03d71baa19eff89be658bc664f056f92bc57c45fb7f2a556c",
+          "task": "hwu64",
+          "seed": 137,
+          "cohort": "typo",
+          "thresholds": {
+            "cosine": 0.6722515225410461,
+            "margin": 0.7961752756594436
+          },
+          "methods": {
+            "cosine": {
+              "n": 1076,
+              "correct": 818,
+              "accuracy": 0.7602230483271375,
+              "accepted": 861,
+              "coverage": 0.800185873605948,
+              "correct_accepted": 734,
+              "useful_fraction": 0.6821561338289963,
+              "wrong_accepted": 127,
+              "wrong_accepted_fraction": 0.11802973977695168,
+              "selective_error": 0.14750290360046459,
+              "aurc": 0.08146144678995702,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.022304832713754646
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.06505576208178439
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.12763320941759604
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.19091847265221878
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.2130987292277615
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.2326454033771107
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.23977695167286245
+                }
+              ]
+            },
+            "margin": {
+              "n": 1076,
+              "correct": 818,
+              "accuracy": 0.7602230483271375,
+              "accepted": 890,
+              "coverage": 0.8271375464684015,
+              "correct_accepted": 750,
+              "useful_fraction": 0.6970260223048327,
+              "wrong_accepted": 140,
+              "wrong_accepted_fraction": 0.13011152416356878,
+              "selective_error": 0.15730337078651685,
+              "aurc": 0.0728358404347558,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.018518518518518517
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.027777777777777776
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.022304832713754646
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.03903345724907063
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.11400247831474597
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.18988648090815274
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.21896383186705767
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.2354596622889306
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.23977695167286245
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 861,
+            "coverage": 0.800185873605948,
+            "cosine_selective_error": 0.14750290360046459,
+            "margin_selective_error": 0.1440185830429733,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        },
+        {
+          "job_id": "hwu64-hybrid-2026",
+          "job_sha256": "4dde30f65efbac58dcb8523b2b311f8abf09665969548d7edf75a998321366c0",
+          "task": "hwu64",
+          "seed": 2026,
+          "cohort": "typo",
+          "thresholds": {
+            "cosine": 0.6758532524108887,
+            "margin": 0.7724618175440341
+          },
+          "methods": {
+            "cosine": {
+              "n": 1076,
+              "correct": 812,
+              "accuracy": 0.7546468401486989,
+              "accepted": 824,
+              "coverage": 0.7657992565055762,
+              "correct_accepted": 711,
+              "useful_fraction": 0.6607806691449815,
+              "wrong_accepted": 113,
+              "wrong_accepted_fraction": 0.1050185873605948,
+              "selective_error": 0.13713592233009708,
+              "aurc": 0.0830426287207587,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.018518518518518517
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.018518518518518517
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.026022304832713755
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.05390334572490706
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.13135068153655513
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.19298245614035087
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.21505376344086022
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.2401500938086304
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.24535315985130113
+                }
+              ]
+            },
+            "margin": {
+              "n": 1076,
+              "correct": 812,
+              "accuracy": 0.7546468401486989,
+              "accepted": 910,
+              "coverage": 0.845724907063197,
+              "correct_accepted": 760,
+              "useful_fraction": 0.7063197026022305,
+              "wrong_accepted": 150,
+              "wrong_accepted_fraction": 0.13940520446096655,
+              "selective_error": 0.16483516483516483,
+              "aurc": 0.07361231400415313,
+              "risk_coverage": [
+                {
+                  "coverage_requested": 0.01,
+                  "accepted_n": 11,
+                  "coverage": 0.010223048327137546,
+                  "selective_error": 0.0
+                },
+                {
+                  "coverage_requested": 0.05,
+                  "accepted_n": 54,
+                  "coverage": 0.05018587360594796,
+                  "selective_error": 0.018518518518518517
+                },
+                {
+                  "coverage_requested": 0.1,
+                  "accepted_n": 108,
+                  "coverage": 0.10037174721189591,
+                  "selective_error": 0.009259259259259259
+                },
+                {
+                  "coverage_requested": 0.25,
+                  "accepted_n": 269,
+                  "coverage": 0.25,
+                  "selective_error": 0.022304832713754646
+                },
+                {
+                  "coverage_requested": 0.5,
+                  "accepted_n": 538,
+                  "coverage": 0.5,
+                  "selective_error": 0.03345724907063197
+                },
+                {
+                  "coverage_requested": 0.75,
+                  "accepted_n": 807,
+                  "coverage": 0.75,
+                  "selective_error": 0.11524163568773234
+                },
+                {
+                  "coverage_requested": 0.9,
+                  "accepted_n": 969,
+                  "coverage": 0.9005576208178439,
+                  "selective_error": 0.19298245614035087
+                },
+                {
+                  "coverage_requested": 0.95,
+                  "accepted_n": 1023,
+                  "coverage": 0.9507434944237918,
+                  "selective_error": 0.22189638318670576
+                },
+                {
+                  "coverage_requested": 0.99,
+                  "accepted_n": 1066,
+                  "coverage": 0.9907063197026023,
+                  "selective_error": 0.2401500938086304
+                },
+                {
+                  "coverage_requested": 1.0,
+                  "accepted_n": 1076,
+                  "coverage": 1.0,
+                  "selective_error": 0.24535315985130113
+                }
+              ]
+            }
+          },
+          "matched_coverage": {
+            "accepted_n": 824,
+            "coverage": 0.7657992565055762,
+            "cosine_selective_error": 0.13713592233009708,
+            "margin_selective_error": 0.12378640776699029,
+            "note": "Descriptive rank truncation to cosine accepted count; source-ID tie break, no replacement threshold."
+          },
+          "predictions": null
+        }
+      ],
+      "calibration_group_resampling_sensitivity": {
+        "percentiles_025_50_975": [
+          -0.004344795539033488,
+          0.026796778190830244,
+          0.05515024783147456
+        ],
+        "metric": "useful_fraction",
+        "resamples": 1000,
+        "note": "Paired group calibration resamples only, conditional on fixed inspected cases and models; not fresh confidence guarantees."
+      }
+    }
+  },
+  "result_files": {
+    "banking77-hybrid-137-800-id.json": "9630d8eba5bd9b0cb17d1c84b747d558b64516afe4be971dc9d5adb20b859dc6",
+    "banking77-hybrid-2026-800-id.json": "168fc200bb51d850f38933d040c1625021f185692a7ada51d9f1e55d7cd06178",
+    "banking77-hybrid-87-800-id.json": "49c894ec76623dd51f1874c4f66fd68c23b62f906b1b39235532165686d0e79e",
+    "clinc150-hybrid-137-1600-id.json": "185719e0e5b15ff078da13bb757ed9b4833d6e7acba6d2dd1319cab0308152d5",
+    "clinc150-hybrid-137-1600-ood_extra.json": "91a6a1dbec60bc00baf1948bc8562cba925ef86221bf6e0ec7e4fdc017dbdddf",
+    "clinc150-hybrid-137-1600-ood_original.json": "a296e306d3418aadf89a09622863b6b1439262cac765ff086aea1f16e6cb8311",
+    "clinc150-hybrid-2026-1600-id.json": "17adbb711052cc8036fb646c74642745626294d7979e604993e4fcf8035ef2de",
+    "clinc150-hybrid-2026-1600-ood_extra.json": "276ca6ee2429f3d5739c75616d23d0c7faea22209768249b87bb7c56a73a47b5",
+    "clinc150-hybrid-2026-1600-ood_original.json": "2d4f8b18ba6874f599716a245d85e5f255ff5e2fea10f81fe29ed0885dbb5ea7",
+    "clinc150-hybrid-87-1600-id.json": "0165e715869e399c398362f4826e1d154950fd229ff7ebde109f780e5c8ff62e",
+    "clinc150-hybrid-87-1600-ood_extra.json": "bcf4c4fcd582899457034d91efeee5144cbd114f8689acfb82d1d2fe100454e7",
+    "clinc150-hybrid-87-1600-ood_original.json": "fdb805b5415a2078dfeedc6f9453e96b4ff645744eb74fc7723a52f06512cc52",
+    "hwu64-hybrid-137-id.json": "31bb7e85ef2845018321c47ebe9d7dccd82d5a08c17eeb785f207a5ff1edcc3e",
+    "hwu64-hybrid-137-typo.json": "3993b15a826266c8741dc5afb7fc474385d075e29c476a73546dabefd0140731",
+    "hwu64-hybrid-2026-id.json": "42fb831ac7bf457f2204d206be952e3eea0661064b07b906e336d0d313905ce8",
+    "hwu64-hybrid-2026-typo.json": "243ca8422fa0a61da2df5ca7ee2ce1b630f38a7762250a93dfd5d415f3b2e0fb",
+    "hwu64-hybrid-87-id.json": "bbe37ec6b4ac2fc81da13ab6f00c7a8090e33e86604f46ba2202eb94b79613a5",
+    "hwu64-hybrid-87-typo.json": "6f47381a51c6a992666c696e796ef31f0fc89d3474fb40013a32e97c37d2eadf"
+  },
+  "no_promotion": true,
+  "classification_unchanged": true
+}
