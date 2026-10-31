@@ -1,0 +1,291 @@
+{
+  "freeze_sha256": "782570474e32587364317f0e578f69f33baeb7d742f7cfb16a0e448a24c331cc",
+  "calibration_seal_sha256": "13fa770741a5ad1a174251bae73d3c5e0e15960b66dd09e156cd6e7fdc09ed99",
+  "development_arrays_sha256": "e9afa4e88da1e322529c3132a6c9fb5f795304756034cfd94d975e748fbd5106",
+  "predictions_sha256": "4e0af2adc54b1a9ba1e6b02e7acc9309a3be1fa2519576a1d5cfae314499c580",
+  "metrics": {
+    "cosine": {
+      "threshold": 0.6891077160835266,
+      "id_retention": 0.9465648854961832,
+      "useful": 0.8824427480916031,
+      "accepted_wrong": 0.06412213740458016,
+      "conditional_id_error": 0.06774193548387097,
+      "ood_micro": 0.8820754716981132,
+      "ood_macro": 0.9,
+      "ood_by_intent": {
+        "IN:ADD_TIME_TIMER": 1.0,
+        "IN:DELETE_TIMER": 1.0,
+        "IN:GET_AVAILABILITY": 1.0,
+        "IN:GET_CALL": 1.0,
+        "IN:GET_CONTACT": 0.79,
+        "IN:GET_EVENT": 0.79,
+        "IN:GET_INFO_RECIPES": 0.44,
+        "IN:SET_AVAILABLE": 1.0,
+        "IN:SILENCE_ALARM": 1.0,
+        "IN:UPDATE_CALL": 0.98
+      },
+      "ood_by_group_macro": {
+        "0": 0.8075,
+        "1": 0.9233333333333333,
+        "2": 1.0
+      }
+    },
+    "ratio": {
+      "threshold": 0.8917514681816101,
+      "id_retention": 0.9623409669211196,
+      "useful": 0.8926208651399491,
+      "accepted_wrong": 0.06972010178117048,
+      "conditional_id_error": 0.07244843997884717,
+      "ood_micro": 0.8195754716981132,
+      "ood_macro": 0.820061915476573,
+      "ood_by_intent": {
+        "IN:ADD_TIME_TIMER": 0.95,
+        "IN:DELETE_TIMER": 0.8888888888888888,
+        "IN:GET_AVAILABILITY": 0.75,
+        "IN:GET_CALL": 0.7142857142857143,
+        "IN:GET_CONTACT": 0.79,
+        "IN:GET_EVENT": 0.67,
+        "IN:GET_INFO_RECIPES": 0.87,
+        "IN:SET_AVAILABLE": 0.9180327868852459,
+        "IN:SILENCE_ALARM": 0.7794117647058824,
+        "IN:UPDATE_CALL": 0.87
+      },
+      "ood_by_group_macro": {
+        "0": 0.8447222222222222,
+        "1": 0.8033333333333333,
+        "2": 0.8039100886256142
+      }
+    }
+  },
+  "effects": {
+    "useful": {
+      "difference": 0.010178117048346057,
+      "paired_class_stratified_95": [
+        -0.0015267175572519084,
+        0.021374045801526718
+      ]
+    },
+    "ood_micro": {
+      "difference": -0.0625,
+      "paired_class_stratified_95": [
+        -0.09436910377358491,
+        -0.030660377358490566
+      ]
+    },
+    "accepted_wrong": {
+      "difference": 0.0055979643765903305,
+      "paired_class_stratified_95": [
+        -0.0005089058524173028,
+        0.011195928753180661
+      ]
+    },
+    "ood_macro": {
+      "difference": -0.07993808452342686,
+      "paired_intent_cluster_95": [
+        -0.17840820590531292,
+        0.04796870092299204
+      ]
+    }
+  },
+  "candidate_oracle": {
+    "useful_floor": 0.877442748091603,
+    "macro_ood_ceiling": 0.1,
+    "feasible": false,
+    "minimum_macro_ood_at_useful_floor": 0.7728000336746713,
+    "maximum_useful_at_macro_ood_ceiling": 0.4015267175572548,
+    "oracle_threshold": 0.9187509417533875,
+    "whole_tied_groups": true,
+    "scope": "Retrospective development feasibility only; no cutoff deployed"
+  },
+  "baseline_oracle": {
+    "useful_floor": 0.877442748091603,
+    "macro_ood_ceiling": 0.1,
+    "feasible": false,
+    "minimum_macro_ood_at_useful_floor": 0.890999999999999,
+    "maximum_useful_at_macro_ood_ceiling": 0.19033078880407225,
+    "oracle_threshold": 0.694668710231781,
+    "whole_tied_groups": true,
+    "scope": "Retrospective development feasibility only; no cutoff deployed"
+  },
+  "criteria": {
+    "useful_floor": true,
+    "macro_ood_ceiling": false,
+    "accepted_wrong_nonincrease": false
+  },
+  "all_criteria_pass": false,
+  "review_slices": {
+    "ai_both_unsupported": {
+      "n": 82,
+      "ids": [
+        "5e0f7fef983c79353173",
+        "1a8746d60a5dbf33bd74",
+        "ea0f6699e37eacefc4ab",
+        "9cd5e3fda087a26f8226",
+        "5232d6bb0dcf83de00ea",
+        "7e1083369f622955521c",
+        "a40b8b76b333be0cde6f",
+        "5910a800423a92a6ead9",
+        "c85e3f1eaa9b302d8212",
+        "9095ae4d9e1060a82f9f",
+        "bd9909d6e48ab7d8746e",
+        "dd285abfe2ff92a6cb27",
+        "82ba522cd2741b93feb9",
+        "9f628cd7edc29ba40304",
+        "ae6d0feb76c2c3da3a16",
+        "f01a29564aba12d4fa90",
+        "f3c97d20c79064fe0705",
+        "6d2bad3745dbd53a4e31",
+        "aab0282170c3eb96c71f",
+        "a9b5a6ab6c3fc1795425",
+        "23456b854e0cf8f4983e",
+        "d0019e2676ae6f76ceb1",
+        "618d4463ea40d3f9cc5a",
+        "882f733d98eb7c4e6f14",
+        "98366748d42dc15f506c",
+        "f26e75fca6c28ac7d284",
+        "21602c8d5c4f4970510f",
+        "9f22414fa82272ea2599",
+        "77d220254615ba0e604d",
+        "5d4fa2efa47a480ea47e",
+        "60901d380c77323e0522",
+        "32eac4a9c3caecf46370",
+        "bbe831aeaed9ea75f2fd",
+        "96dc8eba06b1c0c43e48",
+        "1f9eb0bdb36bf0869620",
+        "a3c73db724225f625d1a",
+        "74e5b1369ee6efed379f",
+        "4fee5d64e8745800e353",
+        "0b726144d1cb7c2162c4",
+        "d8ba532e0764e11447ea",
+        "8ae98acbe539698e89cc",
+        "1f3ba916cf9ef95be5b6",
+        "4d0c2971d1cff8c85ca0",
+        "0fb52efcda72731fd249",
+        "0df09f7a7ccc6369f326",
+        "73a64b5888b5a9e569dd",
+        "43e9e1b3a9addab31066",
+        "4f0012e819f410a749bb",
+        "0223bf8b24807870f245",
+        "d657220227919d56ea74",
+        "677f61b0c1bd30075bde",
+        "8cefaf6a1223fdb621a5",
+        "dfe53dc505956d8d37d6",
+        "03a6bb4788b66e94be47",
+        "19efdc616b734b03f773",
+        "c57ae2f5f856fb2eb7a9",
+        "53c46e81e40705d067cc",
+        "2cd27c04afdcdf1fb477",
+        "52aebb4227ce8feaf03f",
+        "f350d67d0f0333d3c39b",
+        "2e0dde23f8f2683dfdd8",
+        "8a2b2ae5d715efc81b6f",
+        "5089772a6371e398d430",
+        "8d4e38ae85bb07305d42",
+        "8501797b131c4bd3ebc4",
+        "b86bd929224be7375cc8",
+        "15404cde43ac7baa9665",
+        "a483f3cb8da19b841d02",
+        "22bc7e71aabe152c5253",
+        "90dc0857c7d32acb0225",
+        "92c186b01fc020155a9e",
+        "7aea4fc9df70dc467046",
+        "97d27490e879d8d9187f",
+        "3686c52a79d63b68956d",
+        "7e4825993ce47324867e",
+        "8fc4db14b7ad4ea2edf2",
+        "1f25147652f38b41ecd0",
+        "29dadbb73ce73ce41cc9",
+        "083a67ecae9caeaab75d",
+        "dbb5bb8335f65db59aa3",
+        "5b417fb2320d34152ae9",
+        "59c938db95d30d448359"
+      ],
+      "cosine": {
+        "accepted": 70,
+        "fraction": 0.8536585365853658
+      },
+      "ratio": {
+        "accepted": 64,
+        "fraction": 0.7804878048780488
+      },
+      "scope": "Review-selected provisional AI slice, not independent confirmation or primary-cohort replacement"
+    },
+    "ai_flagged_unknown": {
+      "n": 17,
+      "ids": [
+        "8b559ee2f402ce6b751b",
+        "d7d4530afa9a23f52755",
+        "56d5d448e1e50d2f7bb8",
+        "e2d6ede8bc4314fe9078",
+        "288f352da1f8a5263d06",
+        "ecb014c9dc12e3bd6020",
+        "880ba84be8fc243bc2d4",
+        "57da3aa460b3e5aa499f",
+        "1e27d52bfaf8d53acf62",
+        "97d00fe069c42f73bf17",
+        "a65d5f73a3e7e4480f11",
+        "13bbfb794135356c7638",
+        "e5a5e54bad9a8eaa3dad",
+        "a24177ae50df906f7776",
+        "958b1e359d4daf891d90",
+        "4d8a76a8a7e4b6089a70",
+        "f0680fb2fff41ef61cbb"
+      ],
+      "cosine": {
+        "accepted": 17,
+        "fraction": 1.0
+      },
+      "ratio": {
+        "accepted": 16,
+        "fraction": 0.9411764705882353
+      },
+      "scope": "Review-selected provisional AI slice, not independent confirmation or primary-cohort replacement"
+    },
+    "ai_both_supported_unknown": {
+      "n": 1,
+      "ids": [
+        "fc0689f270fad4731a20"
+      ],
+      "cosine": {
+        "accepted": 1,
+        "fraction": 1.0
+      },
+      "ratio": {
+        "accepted": 1,
+        "fraction": 1.0
+      },
+      "scope": "Review-selected provisional AI slice, not independent confirmation or primary-cohort replacement"
+    }
+  },
+  "calibration_sensitivity": {
+    "columns": [
+      "useful_difference",
+      "macro_ood_difference",
+      "accepted_wrong_difference"
+    ],
+    "percentiles_2_5_50_97_5": [
+      [
+        -0.0005089058524172547,
+        -0.1115186052563103,
+        0.0015267175572519082
+      ],
+      [
+        0.009669211195928784,
+        -0.07943808452342699,
+        0.005089058524173032
+      ],
+      [
+        0.01984732824427482,
+        -0.047094853706509864,
+        0.007124681933842247
+      ]
+    ],
+    "scope": "Conditional threshold resampling; fixed fitting references/head/development scores, not new population confidence intervals"
+  },
+  "review_escalation_carried": true,
+  "source_clarification_sha256": "a060dfdd2b0e04e1d03ccd88d48950adfc80f0d044b68b0c7dad03d7b6d6e72d",
+  "scope": "Retrospective opened MTOP development; unresolved semantic/context uncertainty, not validated capability routing",
+  "no_promotion": true,
+  "no_final_access": true,
+  "cpu_seconds": 2.0035760000000002
+}

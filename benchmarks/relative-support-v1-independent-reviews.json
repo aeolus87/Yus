@@ -1,0 +1,35 @@
+{
+  "scope": "Separate-context read-only researcher and verifier on shared host/filesystem, not separate machines or human annotators",
+  "source_clarification": {
+    "status": "pass for all 18 selected train/eval rows and canonical variants",
+    "flagged_cases": 17, "additional_authored_contract_overlap": 1,
+    "structural_extraction_errors": 0,
+    "semantic_uncertainty_resolved": false,
+    "decision": "Retrospective unchanged corpus-root benchmark can proceed; no relabeling, deletion, validated capability-routing claim or confirmation"
+  },
+  "prefreeze_review": {
+    "status": "passes with reuse, shape/finite/coverage and review-provenance guards",
+    "freeze_commit": "53ddc4b",
+    "oracle_scope": "Useful plus macro-OOD targets only, not the extra accepted-wrong constraint"
+  },
+  "calibration_verifier": {
+    "status": "pass before development evaluation",
+    "rows": 1940, "accepted": 1844, "ratio_threshold": 0.8917514681816101,
+    "verified": ["All raw-head predictions", "Same/other neighbors and distances", "Exact ratios", "Original cosine scores/cutoff", "Source/review chains", "Frozen code and brief", "No candidate frontier/operating-point result existed"],
+    "calibration_commit": "d59296c"
+  },
+  "final_verifier": {
+    "status": "audit passes, candidate fails two of three targets",
+    "verified": ["All 2813 source-bound choices and decisions", "Unchanged classifier", "All ratios and acceptances", "Per-intent/group metrics", "Case and intent intervals", "Calibration sensitivity", "Whole-tie frontier/oracle", "82/17/1 review slices", "No final access"],
+    "numerical_mismatch_found": false,
+    "conclusion": "Close without retuning/fusion/training/promotion; ranking signal does not establish acceptable rejection tradeoff"
+  },
+  "independent_researcher": {
+    "interpretation": "Useful and request-weighted OOD point estimates improve, accepted mistakes rise, and macro-intent uncertainty remains broad. The recipe-info intent and first group worsen. Oracle gain is retrospective and still misses the useful/unknown goal.",
+    "future_proposal_only": "Learned same-action versus different-action comparison with frozen encoder, separately designed and validated before any encoder updates"
+  },
+  "tests": 56,
+  "root_cpu_seconds": 4.424353,
+  "no_encoder_forward": true, "no_training": true, "no_final_access": true,
+  "no_relabeling": true, "no_case_deletion": true, "no_promotion": true
+}
