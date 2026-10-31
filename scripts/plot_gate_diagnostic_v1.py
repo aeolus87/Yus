@@ -34,3 +34,7 @@ ax.set(xticks=x,xticklabels=['Original OOS · 1,000 requests','Supplemental OOS 
 ax.spines[['top','right']].set_visible(False);ax.legend(frameon=False)
 fig.supxlabel('Source: gate-diagnostic-v1 · mean of 3 paired seeds. Both public cohorts already inspected; reported separately.',fontsize=8)
 for ext in ['png','svg']:fig.savefig(out/('gate-diagnostic-v1-ood.'+ext),dpi=160)
+
+# Normalize generated XML whitespace for clean repository checks.
+for path in out.glob("gate-diagnostic-v1-*.svg"):
+ path.write_text("\n".join(line.rstrip() for line in path.read_text().splitlines())+"\n")
