@@ -50,4 +50,4 @@ The inventory distinguishes permissively declared open weights, noncommercial/cu
 
 The agenda audits reading layout, compact-reader initialization, selective computation, training-data quality, candidate reuse, uncertainty and compression. It records the research-stage proposals; initial pretrained-baseline experiments are now being recorded separately under `benchmarks/results`. The arithmetic examples are not model benchmarks or evidence of a trained-model improvement.
 
-The initial research was assembled on 31 October 2026. It contains no model weights or copied upstream implementation. No claim is made that Yus outperforms Laya or Jev.
+The initial research was assembled on 31 October 2026. Research snapshots contain no upstream model weights or copied upstream implementation. The separately saved trained banking head is original fitted output and requires the pinned pretrained encoder. No claim is made that Yus outperforms Laya or Jev.

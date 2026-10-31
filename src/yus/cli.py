@@ -43,6 +43,30 @@ def implementation_hash():
     return digest({p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(Path(__file__).parent.glob("*.py"))})
 
 
+def classify(args):
+    import numpy as np
+    from sentence_transformers import SentenceTransformer
+    from .train_linear import probabilities
+    artifact = json.loads(Path(args.model).read_text())
+    if (artifact["encoder"], artifact["revision"]) != MODELS["cosine"]:
+        raise ValueError("This classifier supports the pinned MiniLM encoder only")
+    classes = artifact["classes"]
+    coefficients = np.asarray(artifact["coefficients"])
+    intercept = np.asarray(artifact["intercept"])
+    if (not args.text.strip() or len(classes) != len(set(classes)) or
+            coefficients.shape != (len(classes), 384) or intercept.shape != (len(classes),) or
+            not np.isfinite(coefficients).all() or not np.isfinite(intercept).all() or
+            not np.isfinite(artifact["temperature"]) or artifact["temperature"] <= 0):
+        raise ValueError("Empty text or invalid classifier artifact")
+    model = SentenceTransformer(artifact["encoder"], revision=artifact["revision"], device=args.device,
+                                trust_remote_code=False).float().eval()
+    features = model.encode([artifact["query_instruction"] + "\n" + args.text], normalize_embeddings=True)
+    p = probabilities(features, artifact)[0]
+    order = p.argsort()[::-1][:5]
+    print(json.dumps({"choice": classes[int(order[0])], "top_5": [{"intent": classes[int(i)], "probability": float(p[i])} for i in order],
+                      "scope": artifact["scope"], "warning": "No unknown-intent rejection; probabilities are not a reliability guarantee."}, indent=2))
+
+
 def run(args):
     from .models import Baseline
     data, identity = read_dataset(args.dataset)
@@ -87,6 +111,11 @@ def run(args):
 def main():
     parser = argparse.ArgumentParser(description="Yus reproducible baseline and multi-machine benchmark runner")
     sub = parser.add_subparsers(dest="command", required=True)
+    p = sub.add_parser("classify", help="Use the task-specific trained banking head")
+    p.add_argument("--model", required=True)
+    p.add_argument("--text", required=True)
+    p.add_argument("--device", choices=["cpu", "mps", "cuda"], default="cpu")
+    p.set_defaults(func=classify)
     p = sub.add_parser("prepare-banking77")
     p.add_argument("--limit", type=int, default=200)
     p.add_argument("--seed", type=int, default=87)

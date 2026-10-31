@@ -36,6 +36,14 @@ Use new output filenames if artifacts already exist. Use `cpu` or `cuda` as appr
 
 Artifacts: [learned head](models/banking77-linear-v1.json), [training and evaluation report](results/banking77-linear-v1.json), [implementation](../src/yus/train_linear.py).
 
+The training measurement corresponds to code commit `e75c01a`. A later CLI command loads the frozen learned head for individual requests:
+
+```sh
+uv run yus classify --model benchmarks/models/banking77-linear-v1.json --device mps --text "My new card still has not arrived"
+```
+
+It returns an intent and five leading class probabilities. Out-of-domain requests still receive a banking label, so the command must not be used as a general decision engine.
+
 ## Limits
 
 The learned label set is fixed to 77 banking intents. The model has no validated unknown-intent rejection, arbitrary candidate descriptions, ordinal scoring, arithmetic, multilingual support, or robustness guarantee. A 91.70% in-domain result does not establish 91.70% accuracy on another workflow. No matching Jev or Laya run was performed. The head probabilities are normalized classifier probabilities with a development-fitted temperature, not a guaranteed reliability score.
