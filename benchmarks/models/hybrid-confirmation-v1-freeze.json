@@ -1,0 +1,37 @@
+{
+  "spec": {
+    "task": "hwu64",
+    "objectives": [
+      "supcon",
+      "hybrid"
+    ],
+    "seeds": [
+      87,
+      137,
+      2026
+    ],
+    "lr": 2e-05,
+    "steps": 1600,
+    "probe_C_grid": [
+      0.1,
+      1,
+      10,
+      100
+    ],
+    "validation_split_salt": "yus-hybrid-confirmation-v1",
+    "device": "mps",
+    "primary_gain": 0.0075,
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 20261101,
+    "typo_seed": 20261102,
+    "typo_rule": "One internal adjacent unequal letter transposition in one ASCII word of >=4 letters; hash-seeded per source ID; unchanged if ineligible",
+    "source_revision": "fa9553312b1dba54b1be0aae2d30b13171f898e5",
+    "selection": "Fixed LR/steps; only probe C selected on selection rows, lower C wins ties",
+    "threshold": "Calibration cosine lower .05 quantile, method=lower; no OOS threshold tuning",
+    "scope": "New task recipe recurrence; separately trained heads, not zero-shot checkpoint transfer",
+    "no_ood_claim": "HWU64 has no explicit OOS set; no OOS performance conclusion permitted"
+  },
+  "implementation_sha256": "1ec7131e9b8921997ea6ccb1537d48d45e634e5c1dc692e8716c2d52875d149c",
+  "manifest_sha256": "b166696c736ee2b95a8d189c8d2235a8993a16549af061289c3bab1c64e55267",
+  "brief_sha256": "0d919c1a7f2015e3676c8f44e83adede507d7526df598ce548e91fad96a58726"
+}
