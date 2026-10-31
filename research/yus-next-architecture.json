@@ -1,0 +1,116 @@
+{
+  "date": "2026-10-31",
+  "scope": "Research priorities for Yus; not a competitor leaderboard or new measured model result",
+  "methods": [
+    {
+      "id": "1",
+      "method": "Distill a three-layer reader",
+      "priority": "Best first speed experiment",
+      "plain_english": "Teach a shallower reader the teacher\u2019s relationships, not just its winning label.",
+      "evidence": "MiniLMv2 transfers attention relations across differently shaped students.",
+      "source": "https://arxiv.org/abs/2012.15828",
+      "limitation": "Different training setting; shrinking our reader may lose negation and close distinctions.",
+      "test": "Compare gold-only training, probability distillation, and relation distillation at identical student size."
+    },
+    {
+      "id": "2",
+      "method": "Factor the word lookup table",
+      "priority": "Best structural size experiment",
+      "plain_english": "Replace the big word table with a smaller code table and a shared expansion matrix.",
+      "evidence": "ALBERT establishes factorized embeddings as prior art.",
+      "source": "https://arxiv.org/abs/1909.11942",
+      "limitation": "Changing pretrained embeddings requires recovery training; added projection can cost latency.",
+      "test": "Try ranks 64 and 128; measure rare names, typos, unknown inputs and real runtime."
+    },
+    {
+      "id": "3",
+      "method": "Token-level teaching, sentence-level deployment",
+      "priority": "Accuracy experiment with bounded serving cost",
+      "plain_english": "Train with evidence from individual tokens, then teach the deployed student to reproduce decisions.",
+      "evidence": "FastFit combines batch contrastive learning and token-level matching; its headline speedup concerns training.",
+      "source": "https://arxiv.org/html/2404.12365v1",
+      "limitation": "Serving full token matching adds work; small-data paper results are not our full-data results.",
+      "test": "Ablate pooled versus token-level teacher, then distill into the same shallow student."
+    },
+    {
+      "id": "4",
+      "method": "Average compatible trained weights",
+      "priority": "Accuracy without extra deployed models",
+      "plain_english": "Train several compatible readers, mix weights, and fit a new head.",
+      "evidence": "Model soups reports gains without additional deployed inference or memory cost.",
+      "source": "https://arxiv.org/abs/2203.05482",
+      "limitation": "Weight averages can fail across incompatible solutions; this is not a latency reduction.",
+      "test": "Three seeds from the same initialization; select any mixture using development data only."
+    },
+    {
+      "id": "5",
+      "method": "Train intermediate layers to be useful",
+      "priority": "Speed through reduced depth",
+      "plain_english": "Teach early layers to produce usable representations instead of simply chopping layers off.",
+      "evidence": "2DMSE reports 1.46x observed versus 2x theoretical speedup, with a 7.15-point STS drop at middle depth.",
+      "source": "https://arxiv.org/html/2402.14776v3",
+      "limitation": "STS evidence is not intent accuracy; output-vector truncation alone does not remove transformer work.",
+      "test": "Compare fixed-depth distilled students against trained intermediate exits on the same hardware."
+    },
+    {
+      "id": "6",
+      "method": "Static embeddings as a fast first stage",
+      "priority": "High speed, limited context",
+      "plain_english": "Use token lookup and pooling for easy messages; invoke the reader when needed.",
+      "evidence": "Model2Vec distills token embeddings and supports compact static models.",
+      "source": "https://github.com/MinishLab/model2vec",
+      "limitation": "Pooling loses ordering information; confident mistakes can pass a routing gate.",
+      "test": "Require reorder/negation tests and report escalation fraction, p95 and combined model memory."
+    },
+    {
+      "id": "7",
+      "method": "Exit when predictions stabilize",
+      "priority": "Conditional speed, unchanged maximum size",
+      "plain_english": "Stop processing easy requests after early classifiers agree.",
+      "evidence": "PABEE uses agreement across internal classifiers to stop inference early.",
+      "source": "https://arxiv.org/abs/2006.04152",
+      "limitation": "Agreement can be consistently wrong; branching overhead can erase gains on a tiny MPS workload.",
+      "test": "Compare measured batch-one and concurrent latency against a fixed shallow reader."
+    },
+    {
+      "id": "8",
+      "method": "Separate winner knowledge from alternatives",
+      "priority": "Student-training objective ablation",
+      "plain_english": "Teach both the right answer and relationships among the wrong alternatives.",
+      "evidence": "DKD separates target and non-target distillation; its reported experiments are vision tasks.",
+      "source": "https://arxiv.org/abs/2203.08679",
+      "limitation": "Transfer to banking intent is a hypothesis; inaccurate teachers can transmit errors.",
+      "test": "Compare ordinary distillation and DKD with gold supervision at the same training budget."
+    },
+    {
+      "id": "9",
+      "method": "Character-triplet embeddings",
+      "priority": "Higher-risk small-vocabulary redesign",
+      "plain_english": "Build word representations from shared character fragments instead of a large fixed vocabulary.",
+      "evidence": "T-FREE studies sparse character-triplet representations and embedding compression.",
+      "source": "https://arxiv.org/abs/2406.19223",
+      "limitation": "Generative-model evidence is not a drop-in fix for pretrained MiniLM; collisions and retraining matter.",
+      "test": "Keep as a separate research branch after the factorized-table baseline."
+    },
+    {
+      "id": "10",
+      "method": "Sharpness-aware continuation",
+      "priority": "Evidence warns against prioritizing it",
+      "plain_english": "Train toward flatter solutions, paying extra training computation.",
+      "evidence": "DeepOpen reports a BANKING77 SAM comparison whose interval includes no improvement.",
+      "source": "https://arxiv.org/abs/2610.31104",
+      "limitation": "A higher displayed best-seed score does not establish a reliable method gain; no serving speed benefit.",
+      "test": "Do not prioritize over compression and stronger supervision; retain as a controlled later ablation."
+    }
+  ],
+  "local_parameter_audit": {
+    "word_embeddings": 11720448,
+    "transformer_layers": 10646784,
+    "other": 345984,
+    "encoder_total": 22713216,
+    "head": 29645,
+    "three_layer_encoder_estimate": 17389824,
+    "rank64_three_layer_plus_head_estimate": 7677005
+  },
+  "recommendation": "Stronger token-aware teacher, distilled fixed three-layer student, separately ablate factorized embeddings. Train-time sophistication, one small deployed reader. Unvalidated combination; no novelty claim."
+}
