@@ -1,0 +1,40 @@
+{
+  "scope": "Separate-context read-only researcher and verifier on the shared host/filesystem; not isolated machines or independent retraining",
+  "data_audit": {
+    "status": "pass before feature extraction",
+    "source": "Pinned official MTOP ZIP, English train/eval/test schema and source hashes",
+    "verified": ["Historical exact exclusions", "Canonical duplicate/conflict and official-test priority rules", "First parse intent equals declared root", "Conservative duplicate parse-intent union", "Nested withheld-label exclusions", "Frozen label hashing", "Exact row splitting and caps", "Known/development/final label and canonical separation"],
+    "counts": {"fit": 1539, "calibration": 1940, "development_id": 1965, "development_ood": 848},
+    "labels": {"known": 18, "development_unknown": 10, "final_unknown": 10},
+    "preflight_completion_note": "Intent-bootstrap analysis settings added before the first freeze/inference; partition rules and membership hashes unchanged",
+    "code_data_freeze_commit": "dfaeda4"
+  },
+  "feature_head_calibration_audit": {
+    "status": "pass before development gate outcomes",
+    "encoders": 4,
+    "verified": ["Source/feature/seal hashes", "Permitted partition coverage", "Finite block1/3/6 feature arrays", "Exact fitting-only C1 head refits", "Convergence and class order", "Every calibration cosine score, cutoff and acceptance count"],
+    "separate_manual_pooling_requests_per_encoder": 6,
+    "manual_pooling_max_absolute_error_bound": 4.77e-7,
+    "head_calibration_freeze_commit": "8944c89",
+    "reserved_requests_scored": false
+  },
+  "development_verifier": {
+    "status": "pass, no early candidate qualifies",
+    "verified": ["All 12 layer/encoder score paths", "Source-bound predictions", "Unchanged classifications across gates", "Gates and metrics", "Class-case bootstrap", "Intent-cluster bootstrap", "Calibration sensitivities", "Original-only selection rule"],
+    "selected_primary_layer": 6,
+    "eligible_early_layers": [],
+    "expected_development_calibration_npz_files": 24,
+    "reserved_feature_files_found": false,
+    "numerical_mismatch_found": false
+  },
+  "independent_researcher": {
+    "status": "agrees early-layer cosine hypothesis fails joint development criterion",
+    "interpretation": "Small useful gains accompany greater unknown acceptance. All secondary models have the same unfavorable early-versus-final direction. This does not establish that useful intermediate information cannot exist under other representations/scores.",
+    "next_direction_proposal_only": "Separately specified development-only classifier-conditioned or residual-membership evidence before encoder training; reserve final groups."
+  },
+  "tests_before_freeze": 52,
+  "no_encoder_updates": true,
+  "official_test_encoded": false,
+  "final_unknown_encoded": false,
+  "no_promotion": true
+}

@@ -1,0 +1,660 @@
+{
+  "freeze_sha256": "78be58226dd49eca0d452e9d0af7db334f99d07310f55aa6463a470219a536d3",
+  "head_calibration_seal_sha256": "2625066d960a2a1ed5d53ea54eabb6b06daf18007a49e732a68403323d5a9910",
+  "jobs": {
+    "original": {
+      "result_sha256": "a1b9bde5e13b8abd219d0af289bd6e0906b27726bd81640f496ee307dbd399e2",
+      "metrics": {
+        "1": {
+          "accuracy": 0.9236641221374046,
+          "useful": 0.8880407124681934,
+          "coverage": 0.95470737913486,
+          "accepted_wrong": 0.06666666666666667,
+          "ood_micro": 0.9433962264150944,
+          "ood_macro_intent": 0.9501563958916901,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 0.99,
+            "IN:DELETE_TIMER": 0.9841269841269841,
+            "IN:GET_AVAILABILITY": 1.0,
+            "IN:GET_CALL": 0.9821428571428571,
+            "IN:GET_CONTACT": 0.84,
+            "IN:GET_EVENT": 0.9,
+            "IN:GET_INFO_RECIPES": 0.87,
+            "IN:SET_AVAILABLE": 1.0,
+            "IN:SILENCE_ALARM": 0.9852941176470589,
+            "IN:UPDATE_CALL": 0.95
+          },
+          "by_unknown_group_macro": {
+            "0": 0.936031746031746,
+            "1": 0.93,
+            "2": 0.9891456582633054
+          }
+        },
+        "3": {
+          "accuracy": 0.9236641221374046,
+          "useful": 0.8849872773536895,
+          "coverage": 0.9506361323155216,
+          "accepted_wrong": 0.06564885496183206,
+          "ood_micro": 0.9115566037735849,
+          "ood_macro_intent": 0.9230009337068161,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 0.99,
+            "IN:DELETE_TIMER": 0.9841269841269841,
+            "IN:GET_AVAILABILITY": 0.99,
+            "IN:GET_CALL": 1.0,
+            "IN:GET_CONTACT": 0.8,
+            "IN:GET_EVENT": 0.76,
+            "IN:GET_INFO_RECIPES": 0.77,
+            "IN:SET_AVAILABLE": 1.0,
+            "IN:SILENCE_ALARM": 0.9558823529411765,
+            "IN:UPDATE_CALL": 0.98
+          },
+          "by_unknown_group_macro": {
+            "0": 0.876031746031746,
+            "1": 0.9233333333333333,
+            "2": 0.9852941176470589
+          }
+        },
+        "6": {
+          "accuracy": 0.9236641221374046,
+          "useful": 0.8824427480916031,
+          "coverage": 0.9465648854961832,
+          "accepted_wrong": 0.06412213740458016,
+          "ood_micro": 0.8820754716981132,
+          "ood_macro_intent": 0.9,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 1.0,
+            "IN:DELETE_TIMER": 1.0,
+            "IN:GET_AVAILABILITY": 1.0,
+            "IN:GET_CALL": 1.0,
+            "IN:GET_CONTACT": 0.79,
+            "IN:GET_EVENT": 0.79,
+            "IN:GET_INFO_RECIPES": 0.44,
+            "IN:SET_AVAILABLE": 1.0,
+            "IN:SILENCE_ALARM": 1.0,
+            "IN:UPDATE_CALL": 0.98
+          },
+          "by_unknown_group_macro": {
+            "0": 0.8075,
+            "1": 0.9233333333333333,
+            "2": 1.0
+          }
+        }
+      },
+      "effects_vs_layer6": {
+        "1": {
+          "useful": {
+            "difference": 0.0055979643765903305,
+            "paired_class_stratified_95": [
+              -0.005089058524173028,
+              0.015776081424936386
+            ]
+          },
+          "ood_micro": {
+            "difference": 0.06132075471698113,
+            "paired_class_stratified_95": [
+              0.0412441037735849,
+              0.08136792452830188
+            ]
+          },
+          "ood_macro_intent": {
+            "difference": 0.050156395891689985,
+            "paired_intent_cluster_95": [
+              -0.010786764705882365,
+              0.1380715802987861
+            ]
+          },
+          "calibration_sensitivity": {
+            "useful_and_macro_ood_percentiles": [
+              [
+                -0.004083969465648889,
+                0.03215639589168995
+              ],
+              [
+                0.005597964376590325,
+                0.04615639589168996
+              ],
+              [
+                0.016793893129770976,
+                0.06315639589168998
+              ]
+            ],
+            "scope": "Conditional threshold resampling, fixed representations/head/requests; not fresh confidence intervals"
+          }
+        },
+        "3": {
+          "useful": {
+            "difference": 0.002544529262086514,
+            "paired_class_stratified_95": [
+              -0.008142493638676845,
+              0.013231552162849873
+            ]
+          },
+          "ood_micro": {
+            "difference": 0.0294811320754717,
+            "paired_class_stratified_95": [
+              0.008254716981132075,
+              0.049528301886792456
+            ]
+          },
+          "ood_macro_intent": {
+            "difference": 0.023000933706816058,
+            "paired_intent_cluster_95": [
+              -0.019409897292250233,
+              0.09341799719887954
+            ]
+          },
+          "calibration_sensitivity": {
+            "useful_and_macro_ood_percentiles": [
+              [
+                -0.00661577608142494,
+                0.003040417833800028
+              ],
+              [
+                0.0030534351145037886,
+                0.024471521942110108
+              ],
+              [
+                0.01477099236641217,
+                0.04694211017740424
+              ]
+            ],
+            "scope": "Conditional threshold resampling, fixed representations/head/requests; not fresh confidence intervals"
+          }
+        }
+      }
+    },
+    "projected_hybrid-87": {
+      "result_sha256": "bd8b6e37fa10abb7c63cc19b58d3e67f784334799cb8204941f2cf800e1c47e1",
+      "metrics": {
+        "1": {
+          "accuracy": 0.9302798982188295,
+          "useful": 0.8926208651399491,
+          "coverage": 0.9526717557251908,
+          "accepted_wrong": 0.06005089058524173,
+          "ood_micro": 0.9363207547169812,
+          "ood_macro_intent": 0.9441563958916899,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 0.99,
+            "IN:DELETE_TIMER": 0.9841269841269841,
+            "IN:GET_AVAILABILITY": 1.0,
+            "IN:GET_CALL": 0.9821428571428571,
+            "IN:GET_CONTACT": 0.81,
+            "IN:GET_EVENT": 0.89,
+            "IN:GET_INFO_RECIPES": 0.85,
+            "IN:SET_AVAILABLE": 1.0,
+            "IN:SILENCE_ALARM": 0.9852941176470589,
+            "IN:UPDATE_CALL": 0.95
+          },
+          "by_unknown_group_macro": {
+            "0": 0.928531746031746,
+            "1": 0.9199999999999999,
+            "2": 0.9891456582633054
+          }
+        },
+        "3": {
+          "accuracy": 0.9302798982188295,
+          "useful": 0.8905852417302799,
+          "coverage": 0.9491094147582697,
+          "accepted_wrong": 0.058524173027989825,
+          "ood_micro": 0.9233490566037735,
+          "ood_macro_intent": 0.932685807656396,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 0.99,
+            "IN:DELETE_TIMER": 0.9841269841269841,
+            "IN:GET_AVAILABILITY": 0.99,
+            "IN:GET_CALL": 0.9821428571428571,
+            "IN:GET_CONTACT": 0.81,
+            "IN:GET_EVENT": 0.89,
+            "IN:GET_INFO_RECIPES": 0.74,
+            "IN:SET_AVAILABLE": 1.0,
+            "IN:SILENCE_ALARM": 0.9705882352941176,
+            "IN:UPDATE_CALL": 0.97
+          },
+          "by_unknown_group_macro": {
+            "0": 0.9010317460317461,
+            "1": 0.9233333333333333,
+            "2": 0.9842436974789917
+          }
+        },
+        "6": {
+          "accuracy": 0.9302798982188295,
+          "useful": 0.8931297709923665,
+          "coverage": 0.9491094147582697,
+          "accepted_wrong": 0.05597964376590331,
+          "ood_micro": 0.7924528301886793,
+          "ood_macro_intent": 0.8150534891552249,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 1.0,
+            "IN:DELETE_TIMER": 0.9841269841269841,
+            "IN:GET_AVAILABILITY": 0.66,
+            "IN:GET_CALL": 0.875,
+            "IN:GET_CONTACT": 0.67,
+            "IN:GET_EVENT": 0.6,
+            "IN:GET_INFO_RECIPES": 0.62,
+            "IN:SET_AVAILABLE": 0.9508196721311475,
+            "IN:SILENCE_ALARM": 0.9705882352941176,
+            "IN:UPDATE_CALL": 0.82
+          },
+          "by_unknown_group_macro": {
+            "0": 0.8010317460317461,
+            "1": 0.7166666666666667,
+            "2": 0.932135969141755
+          }
+        }
+      },
+      "effects_vs_layer6": {
+        "1": {
+          "useful": {
+            "difference": -0.0005089058524173028,
+            "paired_class_stratified_95": [
+              -0.011195928753180661,
+              0.009669211195928753
+            ]
+          },
+          "ood_micro": {
+            "difference": 0.14386792452830188,
+            "paired_class_stratified_95": [
+              0.11556603773584906,
+              0.1721698113207547
+            ]
+          },
+          "ood_macro_intent": {
+            "difference": 0.12910290673646507,
+            "paired_intent_cluster_95": [
+              0.06032365339578457,
+              0.20284016393442622
+            ]
+          },
+          "calibration_sensitivity": {
+            "useful_and_macro_ood_percentiles": [
+              [
+                -0.007137404580152733,
+                0.0894771012230029
+              ],
+              [
+                0.0025445292620864812,
+                0.13310290673646497
+              ],
+              [
+                0.01577608142493636,
+                0.18956641066262556
+              ]
+            ],
+            "scope": "Conditional threshold resampling, fixed representations/head/requests; not fresh confidence intervals"
+          }
+        },
+        "3": {
+          "useful": {
+            "difference": -0.002544529262086514,
+            "paired_class_stratified_95": [
+              -0.013231552162849873,
+              0.007137404580152603
+            ]
+          },
+          "ood_micro": {
+            "difference": 0.13089622641509435,
+            "paired_class_stratified_95": [
+              0.10259433962264151,
+              0.15919811320754718
+            ]
+          },
+          "ood_macro_intent": {
+            "difference": 0.11763231850117095,
+            "paired_intent_cluster_95": [
+              0.0537469555035129,
+              0.19063436768149883
+            ]
+          },
+          "calibration_sensitivity": {
+            "useful_and_macro_ood_percentiles": [
+              [
+                -0.012735368956743058,
+                0.0738965804901196
+              ],
+              [
+                -0.0015267175572519776,
+                0.11869593301801606
+              ],
+              [
+                0.010687022900763291,
+                0.1746736585617853
+              ]
+            ],
+            "scope": "Conditional threshold resampling, fixed representations/head/requests; not fresh confidence intervals"
+          }
+        }
+      }
+    },
+    "projected_hybrid-137": {
+      "result_sha256": "193254ff5ac861fc9905ceb801b72171680d07d109e8c1d628523484c299a64e",
+      "metrics": {
+        "1": {
+          "accuracy": 0.9333333333333333,
+          "useful": 0.8956743002544529,
+          "coverage": 0.9521628498727736,
+          "accepted_wrong": 0.05648854961832061,
+          "ood_micro": 0.9375,
+          "ood_macro_intent": 0.94515639589169,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 0.99,
+            "IN:DELETE_TIMER": 0.9841269841269841,
+            "IN:GET_AVAILABILITY": 1.0,
+            "IN:GET_CALL": 0.9821428571428571,
+            "IN:GET_CONTACT": 0.81,
+            "IN:GET_EVENT": 0.88,
+            "IN:GET_INFO_RECIPES": 0.87,
+            "IN:SET_AVAILABLE": 1.0,
+            "IN:SILENCE_ALARM": 0.9852941176470589,
+            "IN:UPDATE_CALL": 0.95
+          },
+          "by_unknown_group_macro": {
+            "0": 0.931031746031746,
+            "1": 0.9199999999999999,
+            "2": 0.9891456582633054
+          }
+        },
+        "3": {
+          "accuracy": 0.9333333333333333,
+          "useful": 0.8936386768447837,
+          "coverage": 0.9480916030534351,
+          "accepted_wrong": 0.0544529262086514,
+          "ood_micro": 0.910377358490566,
+          "ood_macro_intent": 0.9216858076563959,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 0.99,
+            "IN:DELETE_TIMER": 0.9841269841269841,
+            "IN:GET_AVAILABILITY": 0.97,
+            "IN:GET_CALL": 0.9821428571428571,
+            "IN:GET_CONTACT": 0.77,
+            "IN:GET_EVENT": 0.85,
+            "IN:GET_INFO_RECIPES": 0.73,
+            "IN:SET_AVAILABLE": 1.0,
+            "IN:SILENCE_ALARM": 0.9705882352941176,
+            "IN:UPDATE_CALL": 0.97
+          },
+          "by_unknown_group_macro": {
+            "0": 0.888531746031746,
+            "1": 0.9033333333333333,
+            "2": 0.9842436974789917
+          }
+        },
+        "6": {
+          "accuracy": 0.9333333333333333,
+          "useful": 0.8931297709923665,
+          "coverage": 0.9455470737913486,
+          "accepted_wrong": 0.052417302798982185,
+          "ood_micro": 0.7747641509433962,
+          "ood_macro_intent": 0.7902934288469486,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 1.0,
+            "IN:DELETE_TIMER": 1.0,
+            "IN:GET_AVAILABILITY": 0.66,
+            "IN:GET_CALL": 0.6428571428571429,
+            "IN:GET_CONTACT": 0.62,
+            "IN:GET_EVENT": 0.64,
+            "IN:GET_INFO_RECIPES": 0.62,
+            "IN:SET_AVAILABLE": 0.9836065573770492,
+            "IN:SILENCE_ALARM": 0.9264705882352942,
+            "IN:UPDATE_CALL": 0.81
+          },
+          "by_unknown_group_macro": {
+            "0": 0.8150000000000001,
+            "1": 0.6966666666666667,
+            "2": 0.8509780961564953
+          }
+        }
+      },
+      "effects_vs_layer6": {
+        "1": {
+          "useful": {
+            "difference": 0.002544529262086514,
+            "paired_class_stratified_95": [
+              -0.008142493638676845,
+              0.013231552162849873
+            ]
+          },
+          "ood_micro": {
+            "difference": 0.16273584905660377,
+            "paired_class_stratified_95": [
+              0.13443396226415094,
+              0.19103773584905662
+            ]
+          },
+          "ood_macro_intent": {
+            "difference": 0.15486296704474137,
+            "paired_intent_cluster_95": [
+              0.07504066943717377,
+              0.2342442812370849
+            ]
+          },
+          "calibration_sensitivity": {
+            "useful_and_macro_ood_percentiles": [
+              [
+                -0.007124681933842303,
+                0.11286737880944736
+              ],
+              [
+                0.003562340966921096,
+                0.15407725275902706
+              ],
+              [
+                0.0132442748091603,
+                0.18975510094748282
+              ]
+            ],
+            "scope": "Conditional threshold resampling, fixed representations/head/requests; not fresh confidence intervals"
+          }
+        },
+        "3": {
+          "useful": {
+            "difference": 0.0005089058524173028,
+            "paired_class_stratified_95": [
+              -0.009681933842239185,
+              0.011195928753180661
+            ]
+          },
+          "ood_micro": {
+            "difference": 0.13561320754716982,
+            "paired_class_stratified_95": [
+              0.10849056603773585,
+              0.16391509433962265
+            ]
+          },
+          "ood_macro_intent": {
+            "difference": 0.13139237880944726,
+            "paired_intent_cluster_95": [
+              0.060098786563805844,
+              0.20727281133764977
+            ]
+          },
+          "calibration_sensitivity": {
+            "useful_and_macro_ood_percentiles": [
+              [
+                -0.00865139949109417,
+                0.0898640874929205
+              ],
+              [
+                0.0005089058524172518,
+                0.13327729944436795
+              ],
+              [
+                0.009160305343511421,
+                0.16905435398203006
+              ]
+            ],
+            "scope": "Conditional threshold resampling, fixed representations/head/requests; not fresh confidence intervals"
+          }
+        }
+      }
+    },
+    "projected_hybrid-2026": {
+      "result_sha256": "bc57595bdd3cd2d11557dd99a06ca442d0bf617d5a273402fb1dcafc4938746c",
+      "metrics": {
+        "1": {
+          "accuracy": 0.934351145038168,
+          "useful": 0.8972010178117048,
+          "coverage": 0.9521628498727736,
+          "accepted_wrong": 0.0549618320610687,
+          "ood_micro": 0.9363207547169812,
+          "ood_macro_intent": 0.9441563958916899,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 0.99,
+            "IN:DELETE_TIMER": 0.9841269841269841,
+            "IN:GET_AVAILABILITY": 1.0,
+            "IN:GET_CALL": 0.9821428571428571,
+            "IN:GET_CONTACT": 0.81,
+            "IN:GET_EVENT": 0.88,
+            "IN:GET_INFO_RECIPES": 0.86,
+            "IN:SET_AVAILABLE": 1.0,
+            "IN:SILENCE_ALARM": 0.9852941176470589,
+            "IN:UPDATE_CALL": 0.95
+          },
+          "by_unknown_group_macro": {
+            "0": 0.9285317460317459,
+            "1": 0.9199999999999999,
+            "2": 0.9891456582633054
+          }
+        },
+        "3": {
+          "accuracy": 0.934351145038168,
+          "useful": 0.8921119592875318,
+          "coverage": 0.9455470737913486,
+          "accepted_wrong": 0.05343511450381679,
+          "ood_micro": 0.9139150943396226,
+          "ood_macro_intent": 0.9240985060690944,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 0.98,
+            "IN:DELETE_TIMER": 0.9682539682539683,
+            "IN:GET_AVAILABILITY": 0.99,
+            "IN:GET_CALL": 0.9821428571428571,
+            "IN:GET_CONTACT": 0.81,
+            "IN:GET_EVENT": 0.88,
+            "IN:GET_INFO_RECIPES": 0.69,
+            "IN:SET_AVAILABLE": 1.0,
+            "IN:SILENCE_ALARM": 0.9705882352941176,
+            "IN:UPDATE_CALL": 0.97
+          },
+          "by_unknown_group_macro": {
+            "0": 0.879563492063492,
+            "1": 0.9233333333333333,
+            "2": 0.9842436974789917
+          }
+        },
+        "6": {
+          "accuracy": 0.934351145038168,
+          "useful": 0.8951653944020356,
+          "coverage": 0.944529262086514,
+          "accepted_wrong": 0.04936386768447837,
+          "ood_micro": 0.8066037735849056,
+          "ood_macro_intent": 0.8237775558310757,
+          "by_unknown_intent": {
+            "IN:ADD_TIME_TIMER": 1.0,
+            "IN:DELETE_TIMER": 0.9841269841269841,
+            "IN:GET_AVAILABILITY": 0.84,
+            "IN:GET_CALL": 0.8035714285714286,
+            "IN:GET_CONTACT": 0.73,
+            "IN:GET_EVENT": 0.57,
+            "IN:GET_INFO_RECIPES": 0.62,
+            "IN:SET_AVAILABLE": 0.9836065573770492,
+            "IN:SILENCE_ALARM": 0.9264705882352942,
+            "IN:UPDATE_CALL": 0.78
+          },
+          "by_unknown_group_macro": {
+            "0": 0.793531746031746,
+            "1": 0.7833333333333332,
+            "2": 0.9045495247279239
+          }
+        }
+      },
+      "effects_vs_layer6": {
+        "1": {
+          "useful": {
+            "difference": 0.002035623409669211,
+            "paired_class_stratified_95": [
+              -0.008651399491094147,
+              0.01222646310432563
+            ]
+          },
+          "ood_micro": {
+            "difference": 0.12971698113207547,
+            "paired_class_stratified_95": [
+              0.10259433962264151,
+              0.15568985849056588
+            ]
+          },
+          "ood_macro_intent": {
+            "difference": 0.12037884006061442,
+            "paired_intent_cluster_95": [
+              0.062448966799834665,
+              0.1817424369747899
+            ]
+          },
+          "calibration_sensitivity": {
+            "useful_and_macro_ood_percentiles": [
+              [
+                -0.007633587786259555,
+                0.09044117647058814
+              ],
+              [
+                0.0025445292620864812,
+                0.12195026863204284
+              ],
+              [
+                0.014249363867684495,
+                0.15827097396335554
+              ]
+            ],
+            "scope": "Conditional threshold resampling, fixed representations/head/requests; not fresh confidence intervals"
+          }
+        },
+        "3": {
+          "useful": {
+            "difference": -0.0030534351145038168,
+            "paired_class_stratified_95": [
+              -0.013231552162849873,
+              0.007633587786259542
+            ]
+          },
+          "ood_micro": {
+            "difference": 0.10731132075471699,
+            "paired_class_stratified_95": [
+              0.08018867924528301,
+              0.1332547169811321
+            ]
+          },
+          "ood_macro_intent": {
+            "difference": 0.10032095023801871,
+            "paired_intent_cluster_95": [
+              0.04313908137025302,
+              0.16277450444658734
+            ]
+          },
+          "calibration_sensitivity": {
+            "useful_and_macro_ood_percentiles": [
+              [
+                -0.012226463104325696,
+                0.06737687908496721
+              ],
+              [
+                -0.0022900763358778553,
+                0.10389237880944746
+              ],
+              [
+                0.006119592875318108,
+                0.13980038572806175
+              ]
+            ],
+            "scope": "Conditional threshold resampling, fixed representations/head/requests; not fresh confidence intervals"
+          }
+        }
+      }
+    }
+  },
+  "selected_primary_layer": 6,
+  "eligible_early_layers": [],
+  "final_opened": false,
+  "no_promotion": true,
+  "scope": "New project root-intent development transfer task; not certified absent from encoder pretraining. Secondary encoders previously Bitext-supervised.",
+  "interpretation_limit": "Development selection, not confirmation; intermediate detector still requires layer6 classification and does not truncate encoder."
+}

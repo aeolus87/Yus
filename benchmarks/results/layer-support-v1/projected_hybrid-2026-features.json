@@ -1,0 +1,48 @@
+{
+  "job": {
+    "id": "projected_hybrid-2026",
+    "weights": "benchmarks/runs/projector-v1/projected_hybrid-2026/encoder.safetensors",
+    "weights_sha256": "a9a37ec1a2b0efd9ab03aba5e7b47fe1f60ff588e8568ea49509fae83d1b9bcc"
+  },
+  "parts": {
+    "fit": {
+      "rows_sha256": "7461c30b57c8fec651c629e693fa3bb324d28bbd0f5725e7b784138337a6c3f2",
+      "features_sha256": "a41c0017fe71b2cf3f72560f1f9e93057bd783c15a04ea283e24b2490390404b"
+    },
+    "calibration": {
+      "rows_sha256": "cb872d733eeeace46f29f8701af35bc1776cc63d05f5540e9651de9ca3d59558",
+      "features_sha256": "7191bc9f693709da16ad0464381c3c3a79fed767b596621052876712f41f3535"
+    },
+    "development_id": {
+      "rows_sha256": "9e2b6e49e9008adbcc302c11abc49219555dc7abe4c30b6c4ab6650e901300cf",
+      "features_sha256": "b53880a2013a546bc28fdc35ed23c5c3cac80244f31c214b61c719970e330c19"
+    },
+    "development_ood": {
+      "rows_sha256": "5e0762301d17e062aef7f8995e2a3d94ccd5e1dbf996a032e53461f7caddfe39",
+      "features_sha256": "2a4e8d81f0fb15639b09cccea6fc0429e6c388e0067d99a96367d46a32ad48c6"
+    }
+  },
+  "token_audit": {
+    "fit": {
+      "n": 1539,
+      "max_tokens": 42,
+      "over_256": 0
+    },
+    "calibration": {
+      "n": 1940,
+      "max_tokens": 47,
+      "over_256": 0
+    },
+    "development_id": {
+      "n": 1965,
+      "max_tokens": 45,
+      "over_256": 0
+    },
+    "development_ood": {
+      "n": 848,
+      "max_tokens": 34,
+      "over_256": 0
+    }
+  },
+  "layer6_pool_matches_serving": true
+}
