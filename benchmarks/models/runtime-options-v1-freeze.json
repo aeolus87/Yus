@@ -1,0 +1,97 @@
+{
+  "spec": {
+    "candidate": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "preprocessing": "raw-text-v1",
+    "device": "mps",
+    "dtype": "float32",
+    "lexical": "TF-IDF word unigrams+bigrams, default lowercasing/L2; fit only current options+request, no corpus fit",
+    "development": {
+      "supported": 20,
+      "none": 20
+    },
+    "acceptance": {
+      "supported": 80,
+      "none": 20
+    },
+    "calibration": "per backend, one threshold = nextafter(max development-none top score,+infinity); no grid or rescue",
+    "gates": {
+      "supported_forced_choice_correct_min": 72,
+      "supported_correct_accepted_min": 68,
+      "none_accepted_max": 1,
+      "cached_warm_p95_ms_max": 20.0,
+      "parameter_bytes_max": 100000000,
+      "peak_process_rss_bytes_max": 1000000000,
+      "no_worse_useful_count_than_lexical": true
+    },
+    "cached_timing": "100 acceptance decisions once each; prepare current options and synchronize before timer; query+validation+scoring+output included",
+    "changed_options_timing": "20 supported development cases, cache cleared before each timed full decide call",
+    "cold": "3 fresh processes, same first development case/profile; wall launch-to-exit and load+first decision separate",
+    "fixtures": "all100 warmed reverse permutations and renamedIDs; first10dev cold reverse+rename; changedtext sameID vs clearedcache <=1e-5; actual overlength error",
+    "score_budget_seconds": 3600,
+    "no_training": true,
+    "no_post_acceptance_retuning": true,
+    "scope": "AI-authored, independently AI-reviewed commerce acceptance prototype; no production/abstention guarantee or general decision accuracy"
+  },
+  "source": {
+    "data": {
+      "benchmarks/challenges/runtime-options-v1-development.json": "660393a0c9bc94677e9c05ab8f706d1a2deb65626cfb3614f1db2bcbfb0c034d",
+      "benchmarks/challenges/runtime-options-v1-acceptance.json": "f1cc8133780722734e6bce1b148578e779dfe7e5e87ab368975fbeb209bf7b68"
+    },
+    "review": "50d6bb57eb9b367f05e65d37172599e18e7d184d920863d201a8d297ea767798",
+    "contract": "9df2871565ffb62d0f84bb6ee6150273b3ac373790edc1a7e44e6ce75b598d16",
+    "public_review": "115dc852d795b5c5c0e82f5980f787f529e760b328142b661a44856156c20dcf"
+  },
+  "assets": {
+    "config.json": {
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "bytes": 612
+    },
+    "config_sentence_transformers.json": {
+      "sha256": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+      "bytes": 116
+    },
+    "model.safetensors": {
+      "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "bytes": 90868376
+    },
+    "modules.json": {
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "bytes": 349
+    },
+    "sentence_bert_config.json": {
+      "sha256": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+      "bytes": 53
+    },
+    "special_tokens_map.json": {
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "bytes": 112
+    },
+    "tokenizer.json": {
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "bytes": 466247
+    },
+    "tokenizer_config.json": {
+      "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "bytes": 350
+    },
+    "vocab.txt": {
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "bytes": 231508
+    },
+    "1_Pooling/config.json": {
+      "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+      "bytes": 190
+    }
+  },
+  "code": "07f9987c338e6cd0b3f7337227da0a0ee8267a0699bafd4a5e0b6addc072d4fb",
+  "brief": "44addf85c11cfa40bf3be8904e6f663202806bb59481fda095f59487f2cb6a7c",
+  "tokens": "92b341d41d44fed78b35b17278b4765d68e89baf1a0b57aa5578a442c209cb59",
+  "packages": {
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "sentence-transformers": "5.7.0",
+    "transformers": "5.22.1",
+    "torch": "2.15.0"
+  }
+}

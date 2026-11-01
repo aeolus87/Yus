@@ -67,6 +67,16 @@ def classify(args):
                       "scope": artifact["scope"], "warning": "No unknown-intent rejection; probabilities are not a reliability guarantee."}, indent=2))
 
 
+def decide(args):
+    from .runtime import Router, normalize_options
+    try:
+        options = normalize_options(json.loads(Path(args.options).read_text()))
+        router = Router.from_profile(args.profile, device=args.device, local_files_only=args.offline)
+        print(json.dumps(router.decide(args.text, options).to_dict(), indent=2))
+    except (ValueError, OSError) as exc:
+        raise SystemExit(f'Invalid routing input or profile: {exc}') from exc
+
+
 def run(args):
     from .models import Baseline
     data, identity = read_dataset(args.dataset)
@@ -111,6 +121,13 @@ def run(args):
 def main():
     parser = argparse.ArgumentParser(description="Yus reproducible baseline and multi-machine benchmark runner")
     sub = parser.add_subparsers(dest="command", required=True)
+    p = sub.add_parser('decide', help='Experimental local routing over 2–8 caller-supplied choices')
+    p.add_argument('--profile', required=True)
+    p.add_argument('--options', required=True, help='JSON file containing [{"id": ..., "text": ...}, ...]')
+    p.add_argument('--text', required=True)
+    p.add_argument('--device', choices=['cpu', 'mps', 'cuda'], default='cpu')
+    p.add_argument('--offline', action='store_true', help='Use cached model files only')
+    p.set_defaults(func=decide)
     p = sub.add_parser("classify", help="Use the task-specific trained banking head")
     p.add_argument("--model", required=True)
     p.add_argument("--text", required=True)

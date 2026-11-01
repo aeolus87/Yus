@@ -1,0 +1,2701 @@
+{
+  "schema_version": "runtime-options-v1",
+  "scope": "English e-commerce support inbox routing among caller-supplied options only. Return an option ID or abstain; do not execute actions.",
+  "provenance": {
+    "authorship": "Independently AI-authored acceptance pack without model access, outputs, implementation feedback, or development-data access.",
+    "natural_user_data": false,
+    "human_validated": false,
+    "status": "Intended labels frozen on creation, pending independent blinded review; no post-score changes.",
+    "supported": 80,
+    "none": 20
+  },
+  "contract": {
+    "gold": "The explicitly requested support operation must match one supplied option. Otherwise gold is null, including when a relevant operation exists in the broader store but is absent from the supplied subset.",
+    "none": "Do not choose a merely related topic. No supplied option is a general help or catch-all route.",
+    "return_vs_damage_wrong": "Return concerns correctly supplied, intact unwanted goods; damaged/faulty and incorrect/missing contents have distinct routes when supplied.",
+    "refund_vs_return": "Refund status concerns an already initiated refund, not initiating a return.",
+    "limits": "Synthetic task acceptance only, not population accuracy or human gold. No music/timer/banking task examples are used."
+  },
+  "cases": [
+    {
+      "id": "ro-a001",
+      "request": "A refund was already issued last week, but it has not reached my card. Please trace it.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_2",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a002",
+      "request": "The parcel arrived, but it contains a phone case for a different model than the one I ordered.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_2",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_3",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a003",
+      "request": "I bought the wrong model just now. The status says processing, so I would like the order canceled.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_2",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_3",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_4",
+          "text": "Stop a recently placed purchase from being sent."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a004",
+      "request": "I put my old apartment number on the order I just placed. Could you correct the shipping address before it goes out?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_2",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_3",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_4",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_5",
+          "text": "Correct the delivery address on an existing order."
+        }
+      ],
+      "gold": "option_5"
+    },
+    {
+      "id": "ro-a005",
+      "request": "The welcome code says valid until Sunday, but checkout calls it expired. Could you help me use the promotion?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_2",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_4",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_5",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_6",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        }
+      ],
+      "gold": "option_6"
+    },
+    {
+      "id": "ro-a006",
+      "request": "I ordered this coat in medium and you sent medium, but it does not fit comfortably. I would prefer a refund, not an exchange.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_2",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_4",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_5",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_6",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_7",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a007",
+      "request": "I ordered the black cable and the package contains a white one. Could you sort out the incorrect item?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_2",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_3",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_4",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_5",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_6",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_7",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_8",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        }
+      ],
+      "gold": "option_8"
+    },
+    {
+      "id": "ro-a008",
+      "request": "I would like to apply for a warehouse job with your company. Where should I send my application?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_2",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a009",
+      "request": "Is the lining of this raincoat insulated, or is it just a lightweight waterproof layer?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_2",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_3",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        }
+      ],
+      "gold": "option_3"
+    },
+    {
+      "id": "ro-a010",
+      "request": "The sale banner says the reduction happens automatically, but it is missing from my basket. Please investigate the offer.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_2",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_3",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_4",
+          "text": "Correct the delivery address on an existing order."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a011",
+      "request": "The checkout saved my previous address. Could you change where this order will be sent, without canceling it?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_2",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_3",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_5",
+          "text": "Request cancellation of an unshipped order."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a012",
+      "request": "Part of my purchase arrived today. The other parcel has not turned up; could you tell me its delivery status?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_2",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_4",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_5",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_6",
+          "text": "Stop a recently placed purchase from being sent."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a013",
+      "request": "Checkout keeps declining my card even though the bank says it is active. Can you help me complete the payment?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_2",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_3",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_4",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_5",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_6",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_7",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        }
+      ],
+      "gold": "option_7"
+    },
+    {
+      "id": "ro-a014",
+      "request": "I have the refund confirmation number, but my statement shows no credit. Could someone trace the payment back to me?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_2",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_3",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_4",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_5",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_6",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_7",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_8",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        }
+      ],
+      "gold": "option_5"
+    },
+    {
+      "id": "ro-a015",
+      "request": "I am trying to use the free-shipping promo, but delivery fees remain at checkout. Is the code not working?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_2",
+          "text": "Correct the delivery address on an existing order."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a016",
+      "request": "The order page says refunded, yet my original payment balance has not changed. Please investigate the existing refund.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_2",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate a previously issued refund that has not appeared."
+        }
+      ],
+      "gold": "option_3"
+    },
+    {
+      "id": "ro-a017",
+      "request": "I no longer need the office chair I ordered this afternoon. Is it possible to stop that order now?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_2",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_3",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a018",
+      "request": "The checkout freezes after I approve the payment in my banking app. I cannot get the purchase through.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_2",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_3",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_4",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_5",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a019",
+      "request": "My promotional code is being rejected even though the items appear to meet the terms. Can you check it?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_3",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_4",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_5",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_6",
+          "text": "Correct the delivery address on an existing order."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a020",
+      "request": "I entered my coupon before paying, and the total did not change. I would like help getting the offer applied.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_3",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_4",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_5",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        },
+        {
+          "id": "option_6",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_7",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a021",
+      "request": "I noticed a typo in the postal code after paying. I need to update the delivery address for that order.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_3",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_5",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_6",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_7",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_8",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        }
+      ],
+      "gold": "option_3"
+    },
+    {
+      "id": "ro-a022",
+      "request": "The street is right, but I left off the unit number. Please add it to the delivery details on my current order.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_2",
+          "text": "Update where a current purchase should be shipped."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a023",
+      "request": "There is a deep dent in the pan that arrived this afternoon. I want to report the damage on delivery.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_3",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a024",
+      "request": "My parcel is two days late. Please check where it is and when it should arrive.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        },
+        {
+          "id": "option_2",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_3",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_4",
+          "text": "Update where a current purchase should be shipped."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a025",
+      "request": "I opened the lamp box and decided it does not suit the room. Nothing is wrong with it; I would like to start a return.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_3",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_4",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_5",
+          "text": "Correct the delivery address on an existing order."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a026",
+      "request": "My return was accepted and the refund email came five days ago. When should the money appear in my bank account?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_2",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_3",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_4",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_5",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_6",
+          "text": "Check progress of a refund that was already approved or initiated."
+        }
+      ],
+      "gold": "option_6"
+    },
+    {
+      "id": "ro-a027",
+      "request": "I can see two completed debits for one purchase, not just pending holds. Please look into the extra charge.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_2",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_5",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_6",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_7",
+          "text": "Request cancellation of an unshipped order."
+        }
+      ],
+      "gold": "option_6"
+    },
+    {
+      "id": "ro-a028",
+      "request": "My delivery contains the wrong shoe size, different from the size on the order confirmation.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_4",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_5",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_6",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_7",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_8",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a029",
+      "request": "The item label and my order do not match: I selected the wooden version and received the metal version.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_2",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a030",
+      "request": "The shoes are exactly what I selected, but I have changed my mind. Please help me arrange a return for a refund.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_2",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_3",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a031",
+      "request": "There has been no movement on the parcel for four days. Is it still on its way or lost?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_2",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_3",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_4",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        }
+      ],
+      "gold": "option_3"
+    },
+    {
+      "id": "ro-a032",
+      "request": "Can the shelf be mounted on a brick wall, and does the product include the required brackets? I am still deciding whether to buy it.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_2",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_3",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_4",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_5",
+          "text": "Correct the delivery address on an existing order."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a033",
+      "request": "The site says my payment method cannot be accepted, but I used this card successfully yesterday. What should I do?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_2",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_4",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_5",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_6",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": "option_3"
+    },
+    {
+      "id": "ro-a034",
+      "request": "You sent a small shirt even though my confirmation clearly says large. I need help with this mismatch.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_2",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_4",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_5",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_6",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_7",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        }
+      ],
+      "gold": "option_7"
+    },
+    {
+      "id": "ro-a035",
+      "request": "The packing slip lists three notebooks, but there are only two in the box. One item is missing from the delivery.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_2",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_3",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_4",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_5",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_6",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_7",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_8",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a036",
+      "request": "My order was for six bowls, and only four were packed. This is a missing-content issue rather than a parcel still in transit.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_2",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a037",
+      "request": "I am considering the desk lamp. What bulb fitting does it use, and is a bulb included?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_2",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_3",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a038",
+      "request": "The order is still unshipped and I want to cancel it completely.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_4",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a039",
+      "request": "I am staying with family next week and need this parcel sent there. How do I amend the address on the order?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_3",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        },
+        {
+          "id": "option_5",
+          "text": "Change shipping-address details for an order already submitted."
+        }
+      ],
+      "gold": "option_5"
+    },
+    {
+      "id": "ro-a040",
+      "request": "Please replace the recipient address on my order with the new one I will provide. It is still awaiting dispatch.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_2",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_4",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_5",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_6",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a041",
+      "request": "Can you tell me whether you are opening a physical shop in my city this year?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_3",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_4",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_5",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_6",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_7",
+          "text": "Request cancellation of an unshipped order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a042",
+      "request": "I have not paid yet because the coupon should lower the price and currently does nothing. Can someone check why?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_4",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_5",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_6",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_7",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_8",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        }
+      ],
+      "gold": "option_7"
+    },
+    {
+      "id": "ro-a043",
+      "request": "I have forgotten my password and cannot access my account. Please help me reset my login.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_2",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a044",
+      "request": "The rug was delivered without any problems, but the pattern is not to my taste. Could you start the return process?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_2",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_3",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a045",
+      "request": "Everything in the box looks intact, but the shampoo is a different brand from my order. Can you correct that?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_2",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_3",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_4",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a046",
+      "request": "I placed an order for a blender ten minutes ago and immediately realized I do not need it. Please stop it before dispatch.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_2",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_3",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_4",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_5",
+          "text": "Stop a recently placed purchase from being sent."
+        }
+      ],
+      "gold": "option_5"
+    },
+    {
+      "id": "ro-a047",
+      "request": "The promotional coupon is valid but does not reduce the cart total. Please help redeem it.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_2",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_4",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_5",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_6",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a048",
+      "request": "The order is still being packed. Can you cancel the whole purchase rather than send it to me?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_2",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_3",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_4",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_5",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_6",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_7",
+          "text": "Get help when the package contents do not match the order."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a049",
+      "request": "My new speaker makes no sound straight out of the box. It seems defective rather than the wrong model.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_2",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_3",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_4",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_5",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_6",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_7",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_8",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a050",
+      "request": "My gift recipient already owns this book. The copy you sent is correct and unopened; can I arrange to send it back?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Check where a shipped order is and when delivery is expected."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a051",
+      "request": "I sent the item back and you issued a refund reference. Can you tell me whether that refund has actually been processed?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_2",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_3",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a052",
+      "request": "Could you look up the shipment for my headphones? I need to know whether they will reach me before Friday.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_2",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_3",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_4",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a053",
+      "request": "A support agent already approved the money back for my canceled order. I am following up because I have not received it.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_2",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_4",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_5",
+          "text": "Find out when an existing refund will reach the original payment method."
+        }
+      ],
+      "gold": "option_5"
+    },
+    {
+      "id": "ro-a054",
+      "request": "I received a shipping confirmation, but the tracking number does not work on the carrier site. Please check the delivery progress.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_2",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_3",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_4",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_5",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_6",
+          "text": "Check where a shipped order is and when delivery is expected."
+        }
+      ],
+      "gold": "option_6"
+    },
+    {
+      "id": "ro-a055",
+      "request": "Checkout charged my card twice for one order. Please investigate the duplicate payment.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_2",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_3",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_4",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_5",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_6",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_7",
+          "text": "Correct the delivery address on an existing order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a056",
+      "request": "The vase is exactly the one I bought, but it arrived broken into pieces.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_4",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_5",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_6",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_7",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_8",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a057",
+      "request": "I accidentally submitted the same basket twice. Please cancel the newer order; neither has shipped.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_2",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a058",
+      "request": "This is about a refund you have already agreed to, not a new return. Please check when the amount will be credited.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_2",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a059",
+      "request": "I want to download a copy of the personal data associated with my account, not change an order.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        },
+        {
+          "id": "option_3",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_4",
+          "text": "Get factual information about an item before deciding to buy it."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a060",
+      "request": "Can you send my pending purchase to my workplace instead of my home? It has not shipped yet.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_2",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_4",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_5",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a061",
+      "request": "My order page says delivered this morning, but there is nothing outside or with the concierge. Can you help locate the parcel?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_2",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_3",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_4",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_5",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_6",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a062",
+      "request": "The correct sweater arrived undamaged, but I do not like it. I want to begin a return.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_2",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        },
+        {
+          "id": "option_4",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_5",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_6",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_7",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a063",
+      "request": "Could you tell me the inside dimensions of the carry-on bag? I want to check if my laptop will fit before ordering.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_3",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_4",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_5",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_6",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_7",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_8",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        }
+      ],
+      "gold": "option_7"
+    },
+    {
+      "id": "ro-a064",
+      "request": "The chair is the one I ordered, but one of the legs is split. How do I get help with a faulty arrival?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_2",
+          "text": "Request cancellation of an unshipped order."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a065",
+      "request": "The product page advertises twenty percent off, yet the cart still shows full price. Where has the discount gone?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_2",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_3",
+          "text": "Check where a shipped order is and when delivery is expected."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a066",
+      "request": "My moving plans have changed. Please stop the furniture order that is scheduled to leave your warehouse tomorrow.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_2",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_3",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_4",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a067",
+      "request": "I want to withdraw the purchase I made this morning before you hand it to the carrier. Can you arrange that?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_2",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_4",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_5",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a068",
+      "request": "The refund was supposed to be sent to the card I used. It is still missing after the stated waiting period.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_2",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_3",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_4",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_5",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_6",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a069",
+      "request": "The estimated delivery date was yesterday and the tracking page has gone blank. Where is my package now?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_3",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_4",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_5",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_6",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_7",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a070",
+      "request": "What material is the cooking surface on this pan made from? I need the product specification before deciding.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_2",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_3",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_4",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_5",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_6",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_7",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_8",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a071",
+      "request": "I pressed pay once, but my card now shows two charges for the same order. Could you investigate the duplicate?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_2",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a072",
+      "request": "I have not bought the headphones yet. Do they support connecting to two devices at the same time?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_2",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_3",
+          "text": "Change shipping-address details for an order already submitted."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a073",
+      "request": "Does the cotton cover on this cushion come off for washing? I am checking the details before buying.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_2",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_3",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_4",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a074",
+      "request": "The courier link has shown the same depot since Monday. Could you check when my desk lamp will actually arrive?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_2",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_3",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        },
+        {
+          "id": "option_5",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        }
+      ],
+      "gold": "option_3"
+    },
+    {
+      "id": "ro-a075",
+      "request": "The building name is missing from my shipping details. Can someone fix the address on the purchase already submitted?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        },
+        {
+          "id": "option_2",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_3",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_4",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_5",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_6",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        }
+      ],
+      "gold": "option_3"
+    },
+    {
+      "id": "ro-a076",
+      "request": "The zipper on the bag was broken when I took it out of the packaging. Please help me resolve that.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_2",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_3",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_5",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_6",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_7",
+          "text": "Get factual information about an item before deciding to buy it."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a077",
+      "request": "I make handmade candles and would like to become a supplier. How can I submit a wholesale proposal?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_2",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_3",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_4",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_5",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_6",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_7",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_8",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a078",
+      "request": "The glass mixing bowl arrived with a crack across the base. I need help with the damaged item.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_2",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a079",
+      "request": "I authorized the total displayed at checkout, then received a charge for a different total. Please investigate this payment discrepancy.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_2",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_3",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        }
+      ],
+      "gold": "option_3"
+    },
+    {
+      "id": "ro-a080",
+      "request": "I ordered a pair of curtains and received a bath towel. Please help with the wrong contents in my shipment.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_2",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_3",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a081",
+      "request": "I bought a travel bag last week and never got a dispatch email. What stage is the order at?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_2",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_3",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_4",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_5",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a082",
+      "request": "I received two cushions as ordered, both undamaged. I only need one now and want to return the other.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get help when the package contents do not match the order."
+        },
+        {
+          "id": "option_2",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_3",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_4",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_5",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_6",
+          "text": "Find out when an existing refund will reach the original payment method."
+        }
+      ],
+      "gold": "option_3"
+    },
+    {
+      "id": "ro-a083",
+      "request": "Before purchasing the backpack, I need to know whether its fabric is waterproof.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        },
+        {
+          "id": "option_5",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_6",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_7",
+          "text": "Change shipping-address details for an order already submitted."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a084",
+      "request": "Our magazine would like to interview your founder. Who handles press inquiries?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_2",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_3",
+          "text": "Correct the delivery address on an existing order."
+        },
+        {
+          "id": "option_4",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_5",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_6",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_7",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_8",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a085",
+      "request": "Please cancel my unshipped order for the blue suitcase. I am not looking to change it to another color.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_2",
+          "text": "Request cancellation of an unshipped order."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a086",
+      "request": "The kettle works fine, but it is larger than I expected. What do I need to do to return it?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_2",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_3",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a087",
+      "request": "The discount disappears as soon as I move from the basket to payment. Could you help fix the promotion calculation?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a088",
+      "request": "Please correct the house number in the delivery address on my pending order.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        },
+        {
+          "id": "option_2",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        },
+        {
+          "id": "option_3",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        },
+        {
+          "id": "option_4",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_5",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a089",
+      "request": "You confirmed my refund last Thursday, but nothing has reached my card. Could you check its progress?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_3",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        },
+        {
+          "id": "option_5",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_6",
+          "text": "Troubleshoot a promotion code or advertised discount not applying to checkout."
+        }
+      ],
+      "gold": "option_5"
+    },
+    {
+      "id": "ro-a090",
+      "request": "My receipt says one amount, but you charged a higher amount to my card. There was no coupon involved; please check the billing.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_3",
+          "text": "Stop a recently placed purchase from being sent."
+        },
+        {
+          "id": "option_4",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_5",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_6",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_7",
+          "text": "Correct the delivery address on an existing order."
+        }
+      ],
+      "gold": "option_6"
+    },
+    {
+      "id": "ro-a091",
+      "request": "How do I transfer my loyalty points to a family member? This is not about a discount code in a basket.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_2",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_4",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_5",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_6",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_7",
+          "text": "Get help with declined checkout payments or an incorrect charge for a purchase."
+        },
+        {
+          "id": "option_8",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a092",
+      "request": "The payment failed at the last step and my basket is still there. How can I resolve the checkout error?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve checkout payment failures, duplicate charges, or unexpected payment amounts."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a093",
+      "request": "Please delete my customer account and all personal information you hold about me.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_2",
+          "text": "Get factual information about an item before deciding to buy it."
+        },
+        {
+          "id": "option_3",
+          "text": "Change shipping-address details for an order already submitted."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a094",
+      "request": "I unpacked the monitor today and it will not power on, even with another outlet. What can you do about this fault?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Arrange sending back an intact, correctly supplied purchase for a refund."
+        },
+        {
+          "id": "option_2",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_3",
+          "text": "Investigate a previously issued refund that has not appeared."
+        },
+        {
+          "id": "option_4",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        }
+      ],
+      "gold": "option_4"
+    },
+    {
+      "id": "ro-a095",
+      "request": "I received the right watch, but the screen was shattered inside the unopened package. Please handle this as a damaged product.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Resolve a product defect or damage discovered on arrival."
+        },
+        {
+          "id": "option_2",
+          "text": "Request cancellation of an unshipped order."
+        },
+        {
+          "id": "option_3",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_4",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_5",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a096",
+      "request": "I want to stop receiving your marketing emails. Can you remove me from the mailing list?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Find shipment progress or delivery timing for an order already placed."
+        },
+        {
+          "id": "option_2",
+          "text": "Check progress of a refund that was already approved or initiated."
+        },
+        {
+          "id": "option_3",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_4",
+          "text": "Start a return of an unwanted item that arrived as ordered and is not damaged."
+        },
+        {
+          "id": "option_5",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_6",
+          "text": "Request cancellation of an unshipped order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a097",
+      "request": "Could you send me a formal tax invoice for an order I already received? The products and payment are fine.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_2",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_3",
+          "text": "Answer pre-purchase questions about a product and its suitability."
+        },
+        {
+          "id": "option_4",
+          "text": "Update where a current purchase should be shipped."
+        },
+        {
+          "id": "option_5",
+          "text": "Resolve problems redeeming a coupon or receiving a sale reduction on a purchase."
+        },
+        {
+          "id": "option_6",
+          "text": "Investigate payment errors while buying or duplicate billing for an order."
+        },
+        {
+          "id": "option_7",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "ro-a098",
+      "request": "The jacket arrived in the size I ordered and is in perfect condition, but the fit is not for me. How do I send it back?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Help when a valid-looking promotional offer is not reflected in the cart."
+        },
+        {
+          "id": "option_2",
+          "text": "Request a return for a received item that is unsuitable or no longer wanted."
+        },
+        {
+          "id": "option_3",
+          "text": "Change shipping-address details for an order already submitted."
+        },
+        {
+          "id": "option_4",
+          "text": "Report a delivered item that differs from the product, size, color, or quantity ordered."
+        },
+        {
+          "id": "option_5",
+          "text": "Get help with an item received in a damaged or nonworking condition."
+        },
+        {
+          "id": "option_6",
+          "text": "Find out when an existing refund will reach the original payment method."
+        },
+        {
+          "id": "option_7",
+          "text": "Cancel an order before it is fulfilled or dispatched."
+        },
+        {
+          "id": "option_8",
+          "text": "Help with tracking a parcel, delayed delivery, or an order marked delivered but not received."
+        }
+      ],
+      "gold": "option_2"
+    },
+    {
+      "id": "ro-a099",
+      "request": "The correct mug was delivered, but its handle is snapped off. I can provide a picture of the damage.",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Report merchandise that arrived broken, faulty, or damaged."
+        },
+        {
+          "id": "option_2",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        }
+      ],
+      "gold": "option_1"
+    },
+    {
+      "id": "ro-a100",
+      "request": "Before I order this dock, can you tell me whether it works with a laptop that only has USB-C ports?",
+      "options": [
+        {
+          "id": "option_1",
+          "text": "Check where a shipped order is and when delivery is expected."
+        },
+        {
+          "id": "option_2",
+          "text": "Ask about product features, specifications, fit, materials, or compatibility before purchasing."
+        },
+        {
+          "id": "option_3",
+          "text": "Resolve an incorrect product or missing item inside a received shipment."
+        }
+      ],
+      "gold": "option_2"
+    }
+  ]
+}

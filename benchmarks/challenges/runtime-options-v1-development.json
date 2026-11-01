@@ -1,0 +1,1027 @@
+{
+  "schema_version": 1,
+  "scope": "English e-commerce support routing, development only; no actions executed",
+  "provenance": "Root AI-authored before any model score; no acceptance text read; not natural-user or human gold",
+  "cases": [
+    {
+      "id": "dev-000",
+      "request": "The parcel left your warehouse on Monday. Can you find out where it is now?",
+      "options": [
+        {
+          "id": "choice-0-0",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-0-1",
+          "text": "Change the shipping address on an existing order."
+        }
+      ],
+      "gold": "choice-0-0"
+    },
+    {
+      "id": "dev-001",
+      "request": "My purchase has been dispatched but the tracking page has not moved in days.",
+      "options": [
+        {
+          "id": "choice-1-0",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-1-1",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-1-2",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        }
+      ],
+      "gold": "choice-1-1"
+    },
+    {
+      "id": "dev-002",
+      "request": "Please stop order 482 before it leaves the warehouse. I no longer need it.",
+      "options": [
+        {
+          "id": "choice-2-0",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-2-1",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-2-2",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-2-3",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        }
+      ],
+      "gold": "choice-2-2"
+    },
+    {
+      "id": "dev-003",
+      "request": "I bought this ten minutes ago and it is still being prepared. Can I cancel?",
+      "options": [
+        {
+          "id": "choice-3-0",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-3-1",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-3-2",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-3-3",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-3-4",
+          "text": "Ask for product details before purchasing."
+        }
+      ],
+      "gold": "choice-3-3"
+    },
+    {
+      "id": "dev-004",
+      "request": "Order 521 is going to my old flat. Please change its delivery address.",
+      "options": [
+        {
+          "id": "choice-4-0",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-4-1",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-4-2",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-4-3",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-4-4",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-4-5",
+          "text": "Change the shipping address on an existing order."
+        }
+      ],
+      "gold": "choice-4-5"
+    },
+    {
+      "id": "dev-005",
+      "request": "I entered the wrong apartment number on an order already placed. Can it be corrected?",
+      "options": [
+        {
+          "id": "choice-5-0",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-5-1",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-5-2",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-5-3",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-5-4",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-5-5",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-5-6",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        }
+      ],
+      "gold": "choice-5-4"
+    },
+    {
+      "id": "dev-006",
+      "request": "The jacket arrived in perfect condition and is the right one, but I changed my mind. How do I send it back?",
+      "options": [
+        {
+          "id": "choice-6-0",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-6-1",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-6-2",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-6-3",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-6-4",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-6-5",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-6-6",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-6-7",
+          "text": "Ask for product details before purchasing."
+        }
+      ],
+      "gold": "choice-6-3"
+    },
+    {
+      "id": "dev-007",
+      "request": "Nothing is wrong with the vase you sent. I just do not want it and would like to return it.",
+      "options": [
+        {
+          "id": "choice-7-0",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-7-1",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        }
+      ],
+      "gold": "choice-7-1"
+    },
+    {
+      "id": "dev-008",
+      "request": "You approved my refund last week. When will the money reach my bank?",
+      "options": [
+        {
+          "id": "choice-8-0",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-8-1",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-8-2",
+          "text": "Check progress of a refund that has already been initiated."
+        }
+      ],
+      "gold": "choice-8-2"
+    },
+    {
+      "id": "dev-009",
+      "request": "A refund was issued on Tuesday, but it still is not showing in my account.",
+      "options": [
+        {
+          "id": "choice-9-0",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-9-1",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-9-2",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-9-3",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        }
+      ],
+      "gold": "choice-9-1"
+    },
+    {
+      "id": "dev-010",
+      "request": "The mug was cracked when I opened the delivery. Could you arrange a replacement?",
+      "options": [
+        {
+          "id": "choice-10-0",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-10-1",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-10-2",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-10-3",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-10-4",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        }
+      ],
+      "gold": "choice-10-4"
+    },
+    {
+      "id": "dev-011",
+      "request": "The new lamp I received today will not turn on. What should I do?",
+      "options": [
+        {
+          "id": "choice-11-0",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-11-1",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-11-2",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-11-3",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-11-4",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-11-5",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        }
+      ],
+      "gold": "choice-11-4"
+    },
+    {
+      "id": "dev-012",
+      "request": "I ordered a blue shirt but a red one was inside the bag.",
+      "options": [
+        {
+          "id": "choice-12-0",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-12-1",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-12-2",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-12-3",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-12-4",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-12-5",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-12-6",
+          "text": "Change the shipping address on an existing order."
+        }
+      ],
+      "gold": "choice-12-2"
+    },
+    {
+      "id": "dev-013",
+      "request": "The box was supposed to contain three towels. There were only two.",
+      "options": [
+        {
+          "id": "choice-13-0",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-13-1",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-13-2",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-13-3",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-13-4",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-13-5",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-13-6",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-13-7",
+          "text": "Ask for product details before purchasing."
+        }
+      ],
+      "gold": "choice-13-2"
+    },
+    {
+      "id": "dev-014",
+      "request": "Checkout says my payment failed even though the card works elsewhere.",
+      "options": [
+        {
+          "id": "choice-14-0",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-14-1",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        }
+      ],
+      "gold": "choice-14-0"
+    },
+    {
+      "id": "dev-015",
+      "request": "I only placed one order, but there are two identical charges on my card.",
+      "options": [
+        {
+          "id": "choice-15-0",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-15-1",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-15-2",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        }
+      ],
+      "gold": "choice-15-0"
+    },
+    {
+      "id": "dev-016",
+      "request": "The SAVE15 promotion is advertised on your homepage, but checkout rejects it.",
+      "options": [
+        {
+          "id": "choice-16-0",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-16-1",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-16-2",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-16-3",
+          "text": "Ask for product details before purchasing."
+        }
+      ],
+      "gold": "choice-16-0"
+    },
+    {
+      "id": "dev-017",
+      "request": "My basket qualifies for the discount, yet the total does not change after entering the code.",
+      "options": [
+        {
+          "id": "choice-17-0",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-17-1",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-17-2",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-17-3",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-17-4",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        }
+      ],
+      "gold": "choice-17-4"
+    },
+    {
+      "id": "dev-018",
+      "request": "Before I buy this backpack, what size laptop will fit inside?",
+      "options": [
+        {
+          "id": "choice-18-0",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-18-1",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-18-2",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-18-3",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-18-4",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-18-5",
+          "text": "Ask for product details before purchasing."
+        }
+      ],
+      "gold": "choice-18-5"
+    },
+    {
+      "id": "dev-019",
+      "request": "Is the blender jar dishwasher safe? I have not ordered one yet.",
+      "options": [
+        {
+          "id": "choice-19-0",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-19-1",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-19-2",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-19-3",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-19-4",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-19-5",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-19-6",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        }
+      ],
+      "gold": "choice-19-3"
+    },
+    {
+      "id": "dev-020",
+      "request": "I cannot sign into my shop account. Please reset the password.",
+      "options": [
+        {
+          "id": "choice-20-0",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-20-1",
+          "text": "Check progress of a refund that has already been initiated."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-021",
+      "request": "Could you email another copy of the invoice for my completed purchase?",
+      "options": [
+        {
+          "id": "choice-21-0",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-21-1",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-21-2",
+          "text": "Change the shipping address on an existing order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-022",
+      "request": "Please permanently delete my shopping account and personal information.",
+      "options": [
+        {
+          "id": "choice-22-0",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-22-1",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-22-2",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-22-3",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-023",
+      "request": "Where can I apply for a job in your warehouse?",
+      "options": [
+        {
+          "id": "choice-23-0",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-23-1",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-23-2",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-23-3",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-23-4",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-024",
+      "request": "I would like to become a seller on your marketplace. How do I register?",
+      "options": [
+        {
+          "id": "choice-24-0",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-24-1",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-24-2",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-24-3",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-24-4",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-24-5",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-025",
+      "request": "Stop the monthly membership renewal on my account.",
+      "options": [
+        {
+          "id": "choice-25-0",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-25-1",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-25-2",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-25-3",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-25-4",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-25-5",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-25-6",
+          "text": "Check progress of a refund that has already been initiated."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-026",
+      "request": "This appliance worked for eighteen months and now needs warranty service.",
+      "options": [
+        {
+          "id": "choice-26-0",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-26-1",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-26-2",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-26-3",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-26-4",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-26-5",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-26-6",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-26-7",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-027",
+      "request": "The loyalty points from my last purchase have not appeared.",
+      "options": [
+        {
+          "id": "choice-27-0",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-27-1",
+          "text": "Ask for product details before purchasing."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-028",
+      "request": "Can you tell me the balance on my gift card?",
+      "options": [
+        {
+          "id": "choice-28-0",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-28-1",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-28-2",
+          "text": "Change the shipping address on an existing order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-029",
+      "request": "Please change the email address on my customer account.",
+      "options": [
+        {
+          "id": "choice-29-0",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-29-1",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-29-2",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-29-3",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-030",
+      "request": "Where is the order that was shipped yesterday?",
+      "options": [
+        {
+          "id": "choice-30-0",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-30-1",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-031",
+      "request": "Please cancel my order while it is still waiting to be packed.",
+      "options": [
+        {
+          "id": "choice-31-0",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-31-1",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-31-2",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-032",
+      "request": "Change the delivery address on the order I already submitted.",
+      "options": [
+        {
+          "id": "choice-32-0",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-32-1",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-32-2",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-32-3",
+          "text": "Check progress of a refund that has already been initiated."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-033",
+      "request": "The correct item arrived undamaged, but I do not want it. I would like to return it.",
+      "options": [
+        {
+          "id": "choice-33-0",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-33-1",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-33-2",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-33-3",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-33-4",
+          "text": "Cancel an existing order that has not shipped yet."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-034",
+      "request": "My refund was issued last week. Can you check when it will arrive?",
+      "options": [
+        {
+          "id": "choice-34-0",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-34-1",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-34-2",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-34-3",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-34-4",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-34-5",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-035",
+      "request": "My delivered bottle was shattered inside the parcel.",
+      "options": [
+        {
+          "id": "choice-35-0",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-35-1",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-35-2",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-35-3",
+          "text": "Resolve an item that is missing from the parcel or differs from what was ordered."
+        },
+        {
+          "id": "choice-35-4",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-35-5",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-35-6",
+          "text": "Change the shipping address on an existing order."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-036",
+      "request": "One pair of socks was missing from the package I received.",
+      "options": [
+        {
+          "id": "choice-36-0",
+          "text": "Check progress of a refund that has already been initiated."
+        },
+        {
+          "id": "choice-36-1",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        },
+        {
+          "id": "choice-36-2",
+          "text": "Ask for product details before purchasing."
+        },
+        {
+          "id": "choice-36-3",
+          "text": "Cancel an existing order that has not shipped yet."
+        },
+        {
+          "id": "choice-36-4",
+          "text": "Return a correctly supplied, undamaged item that is no longer wanted."
+        },
+        {
+          "id": "choice-36-5",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-36-6",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-36-7",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-037",
+      "request": "The website charged my card twice for a single checkout.",
+      "options": [
+        {
+          "id": "choice-37-0",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-37-1",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-038",
+      "request": "My coupon is valid today, but the discount will not apply.",
+      "options": [
+        {
+          "id": "choice-38-0",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-38-1",
+          "text": "Find the delivery status or whereabouts of an order already shipped."
+        },
+        {
+          "id": "choice-38-2",
+          "text": "Report a product that arrived damaged or faulty and arrange help."
+        }
+      ],
+      "gold": null
+    },
+    {
+      "id": "dev-039",
+      "request": "What fabric is this sofa made from? I am deciding whether to purchase it.",
+      "options": [
+        {
+          "id": "choice-39-0",
+          "text": "Resolve a payment failure, duplicate charge, or charge problem during checkout."
+        },
+        {
+          "id": "choice-39-1",
+          "text": "Resolve an invalid discount code or promotion not applying."
+        },
+        {
+          "id": "choice-39-2",
+          "text": "Change the shipping address on an existing order."
+        },
+        {
+          "id": "choice-39-3",
+          "text": "Check progress of a refund that has already been initiated."
+        }
+      ],
+      "gold": null
+    }
+  ]
+}
