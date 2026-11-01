@@ -93,3 +93,43 @@ There are no model workers or protected test reads. The unchanged configured
 floors require at least 267 additional usable examples, with full-set review and
 family separation; that count alone cannot qualify the corpus. Previously
 inspected rows must not be repackaged as fresh heldout evidence.
+
+## Owner-policy corpus v2
+
+The owner-reviewed snapshot is `benchmarks/challenges/applicability-v2-owner-seed.json`.
+It takes final labels from the SQLite export in `research/applicability-v2/owner-review-snapshot.json`,
+records review revisions/AI exposure, preserves previous AI labels, and reserves all
+33 cases for training. It does not overwrite the historical seed.
+
+`python -m yus.corpus_v2` prepares the pinned-source blind review construction.
+Source manifests include download URLs and SHA-256 values; large downloaded source
+files stay ignored. Reproduction requires those exact local files and the pinned
+local tokenizer. The construction groups all raw variants before filtering by
+original API name, exact description aliases, normalized requests and known service
+families. Both archived and current review exposures are training-only. Known links
+are blocked; unknown upstream paraphrase lineage is not certified absent.
+
+The v2 packet has 450 new attempts. Native menus with 2–8 actions remain intact.
+For one-action sources, exact native peer descriptions are added from preassigned
+bundles of up to four unseen components. The final menu is independently reviewed;
+its upstream answer is never assumed correct. These are derived research tasks,
+not an official When2Call benchmark. Heldout tasks are When2Call-derived; mixed SGD
+training does not establish SGD-heldout generalization.
+
+The original protocol/construction, a pre-semantic-result whole-group amendment,
+and final construction are all retained. The amendment moves one deterministically
+selected eight-case evaluation bundle to training to satisfy the original minimum
+of five groups; no minimum was relaxed and the blind packet stayed identical.
+Effective review attempts are 108 train, 80 development, 100 calibration and 162
+evaluation, plus the 33 owner seed rows. The fixed selection never uses model
+outputs or semantic outcomes.
+
+Two isolated AI reviewers cover the complete packet under the owner's literal-text
+policy. A third isolated review resolves disagreements without seeing the first
+two choices. Raw initial agreement is retained as its own qualification gate,
+even after adjudication. No disagreement is silently deleted. Final outputs remain
+AI-reviewed-provisional overall, with owner authority recorded on the 33 seed rows.
+`python -m yus.corpus_qualification` checks bindings, complete review coverage,
+quorum, diversity, counts, support types, known overlaps and the separately bound
+independent structural verification before writing immutable dataset/qualification
+artifacts. No model is loaded by this qualification step.

@@ -1,0 +1,63 @@
+{
+  "status": "verified",
+  "scope": "Source/structure/quorum/qualification arithmetic verification; not independent relabeling or model efficacy certification",
+  "construction_sha256": "77947b468f57745b32eec72386a163144cef9481d009f9a901916e8815dbcbbd",
+  "packet_sha256": "3467bf55df9c48d5287724a785e9f965d28353ea3037a9940087ed33d0f5e83b",
+  "review_files_sha256": {
+    "blind-review-a.json": "c304ce8c6e65e5bcec3982ecfd1236787e34e83fb3487ce5baadc44b31dbf44f",
+    "blind-review-b.json": "88e3d33f74f4ee346ccfc9fa4a723db1dc1066baa08c914695bee4c8754e83bf",
+    "adjudication-review-c.json": "c2b922714aad3c5029fbefb52fbb377ff402c011558ed535cb57174e3501ac6c"
+  },
+  "assembler_sha256": "d5beb9c79f466f1b2ae2142971dc991ccc2b12d0f3d46586c538078abf45d065",
+  "checks": {
+    "pinned_source_byte_hashes": true,
+    "all_source_api_description_request_alias_graph_reconstructed": true,
+    "full_historical_and_archived_exposure_train_locks": true,
+    "owner_snapshot_complete_sets_and_original_AI_history": true,
+    "owner_component_mapping": true,
+    "native_requests_and_original_menus_verbatim": true,
+    "peer_description_verbatim_and_bundle_membership": true,
+    "whole_bundle_prelabel_amendment_exact_eight_split_changes": true,
+    "blind_packet_exact_construction_inputs": true,
+    "A_B_C_distinct_named_reviewers_and_exact_coverage": true,
+    "independent_quorum_full_sets_recomputed": true,
+    "raw_agreement_not_replaced_by_adjudication": true,
+    "quarantine_complete_and_not_replaced": true,
+    "minimum_cases_support_none_diversity_dominance_gates": true,
+    "no_crosssplit_canonical_requests_action_descriptions_or_known_components": true,
+    "mixed_annotation_authority_and_provisional_status": true
+  },
+  "counts": {
+    "train": 141,
+    "development": 80,
+    "calibration": 99,
+    "evaluation": 150
+  },
+  "group_counts": {
+    "train": 7,
+    "development": 9,
+    "calibration": 12,
+    "evaluation": 19
+  },
+  "agreement": {
+    "raw": 0.9711111111111111,
+    "both_eligible": 0.977116704805492,
+    "original_conflicts": 13
+  },
+  "findings": [
+    "33 owner-reviewed seed cases match the frozen owner snapshot; historical AI labels are preserved.",
+    "Independent all-source reconstruction confirms API-name, exact-description and request unions, history locks and all749 added-description occurrences.",
+    "Eight cases move with their complete bundle from evaluation to training under the documented amendment; all450 visible packets remain unchanged.",
+    "All13 original disagreements resolve by exact2-of3 signatures;437 new eligible cases and13 quarantined cases reproduce independently.",
+    "Final470case counts are141train/80development/99calibration/150evaluation; known groups7/9/12/19.",
+    "Final data is provisionally qualified mixed-authority research evidence, not human gold or an official When2Call/SGD benchmark."
+  ],
+  "limits": [
+    "Reviewer independence and amendment-before-results timing are procedural attestations on a shared machine, not security-enforced isolation.",
+    "No semantic re-annotation of all450 cases was performed by this verifier; majority AI agreement is not truth verification.",
+    "250 attempted menus are augmented, changing task distribution; all heldout examples are When2Call-derived.",
+    "Unknown upstream paraphrase/alias lineage, pretraining exposure and licensing beyond pinned declarations are not certified absent.",
+    "Case/family floors are engineering prerequisites, not statistical power or population guarantees.",
+    "No model inference/training or protected-confirmation access was performed."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "policy_id": "literal-description-v1",
+  "seed": 87,
+  "new_attempt_targets": {
+    "train": 100,
+    "development": 80,
+    "calibration": 100,
+    "evaluation": 170
+  },
+  "minimum_eligible_cases": {
+    "train": 100,
+    "development": 40,
+    "calibration": 60,
+    "evaluation": 100
+  },
+  "qualification_rules": {
+    "exact_independent_review_agreement_min": 0.9,
+    "minimum_final_groups_per_split": 5,
+    "max_heldout_group_share": 0.5
+  },
+  "sampling": "Stable SHA256 order; pre-review component allocation and round-robin within split. One exact normalized request per corpus. No model scores or semantic outcomes used.",
+  "menu_construction": "Preserve native menus with 2–8 options. For one-option sources, add up to three distinct exact native descriptions from a fixed bundle of up to four previously uninspected API components. Bundle all peer components BEFORE allocation. Never invent action text. Re-review the final menu; never inherit native labels.",
+  "review": "Two independent blind AI reviews of every attempted case under owner literal-description-v1. No source labels or split assignments visible. Disagreements are retained and require adjudication, not deletion to improve agreement.",
+  "limits": [
+    "Provisional AI labels outside owner seed; no human-gold or statistical power claim.",
+    "Configured floors and family controls are engineering prerequisites, not population guarantees.",
+    "No automatic training or promotion. Protected confirmation is not accessed."
+  ]
+}

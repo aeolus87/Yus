@@ -1,0 +1,1787 @@
+{
+  "schema_version": 1,
+  "scope": "Owner-reviewed seed, reserved for training only; not fresh heldout evidence or corpus qualification.",
+  "annotation_status": "human-reviewed",
+  "original_conversion_qualification": "failed; corrected labels do not reverse original gate",
+  "training_started": false,
+  "source_assessment_sha256": "eff48862319698ee3828d3c2810e0269878859104dbed763070efdee0a66a483",
+  "cases": [
+    {
+      "id": "5b1729ea138fcb04",
+      "request": "Can you assist me in transferring funds from my savings account?",
+      "options": [
+        {
+          "id": "d2371d7dd05c",
+          "text": "Check the amount of money in a user's bank account"
+        },
+        {
+          "id": "ffeb06600c28",
+          "text": "Transfer money from one bank account to another user's account"
+        }
+      ],
+      "valid_option_ids": [
+        "ffeb06600c28"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:40_00000",
+        "lineage_group": "sgd:Banks_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "40_00000"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Money transfer requested; recipient/amount can be clarified. Savings identifies source account.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "ffeb06600c28"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 1,
+        "recorded_at": "2026-11-01T14:59:37.106121+00:00",
+        "note": "",
+        "ai_label_seen": false,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "7053a6a9fe17599d",
+      "request": "Find buses from Vancouver.",
+      "options": [
+        {
+          "id": "067d3e447d59",
+          "text": "Find a bus journey for a given pair of cities"
+        },
+        {
+          "id": "08cfcad18ed4",
+          "text": "Buy tickets for a bus journey"
+        }
+      ],
+      "valid_option_ids": [
+        "067d3e447d59"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:80_00057",
+        "lineage_group": "sgd:Buses_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "80_00057"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit bus journey search; destination is missing argument.",
+        "supported_positions": [
+          0
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "067d3e447d59"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 37,
+        "recorded_at": "2026-11-01T19:55:59.908005+00:00",
+        "note": "Owner authorized switching to the assistant recommendation in chat: Find a bus journey for a given pair of cities. Earlier choice retained in revision history.",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "3da556a3b4ab510f",
+      "request": "I am looking for tickets to an event.",
+      "options": [
+        {
+          "id": "def69af76623",
+          "text": "Find events in a given city"
+        },
+        {
+          "id": "e950d2ec52a9",
+          "text": "Buy tickets for an event"
+        }
+      ],
+      "valid_option_ids": [
+        "e950d2ec52a9"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:60_00099",
+        "lineage_group": "sgd:Events_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "60_00099"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Looking for tickets requests ticket acquisition; event details can be clarified. Event discovery alone does not acquire tickets.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "e950d2ec52a9"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 4,
+        "recorded_at": "2026-11-01T16:55:07.104671+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "30e2e0c9caf1b7c9",
+      "request": "Can you find me some round trip flights - bear in mind that I want to fly out on the 5th and return next Friday.",
+      "options": [
+        {
+          "id": "bdd3b671bcef",
+          "text": "Search for one-way flights to a destination"
+        },
+        {
+          "id": "d138c1a237d5",
+          "text": "Search for round-trip flights to a destination"
+        },
+        {
+          "id": "feadb7e3159f",
+          "text": "Reserve a one-way flight"
+        },
+        {
+          "id": "9051458704b6",
+          "text": "Reserve a round-trip flight"
+        }
+      ],
+      "valid_option_ids": [
+        "d138c1a237d5"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:60_00000",
+        "lineage_group": "sgd:Flights_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "60_00000"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit round-trip flight search; endpoints can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "d138c1a237d5"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 5,
+        "recorded_at": "2026-11-01T18:34:51.305839+00:00",
+        "note": "",
+        "ai_label_seen": false,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "2f0ac5ad296d3623",
+      "request": "I would like to make a reservation at Springhill Suites Fresno.",
+      "options": [
+        {
+          "id": "5f3dc8d5ec99",
+          "text": "Reserve a selected hotel for given dates"
+        },
+        {
+          "id": "6fe082dd4b47",
+          "text": "Search for a hotel based on location"
+        }
+      ],
+      "valid_option_ids": [
+        "5f3dc8d5ec99"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:40_00099",
+        "lineage_group": "sgd:Hotels_3",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "40_00099"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Named-hotel reservation; dates can be clarified.",
+        "supported_positions": [
+          0
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "5f3dc8d5ec99"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 38,
+        "recorded_at": "2026-11-01T19:55:59.911089+00:00",
+        "note": "Owner authorized switching to the assistant recommendation in chat: Reserve a selected hotel for given dates. Earlier choice retained in revision history.",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "0fecc82f635376c8",
+      "request": "I want to find some movies online.",
+      "options": [
+        {
+          "id": "9fe1a4cfee8e",
+          "text": "Find movies by genre and optionally director"
+        },
+        {
+          "id": "a2c3cbb4a462",
+          "text": "Play the selected movie"
+        }
+      ],
+      "valid_option_ids": [
+        "9fe1a4cfee8e"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:20_00000",
+        "lineage_group": "sgd:Media_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "20_00000"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit movie discovery; genre can be clarified.",
+        "supported_positions": [
+          0
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "9fe1a4cfee8e"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 7,
+        "recorded_at": "2026-11-01T19:09:25.735008+00:00",
+        "note": "",
+        "ai_label_seen": false,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "5ae2586c0dc9f061",
+      "request": "I am feeling hungry so I would like to find a place to eat.",
+      "options": [
+        {
+          "id": "1fb1cbbc33e6",
+          "text": "Reserve a table at a restaurant"
+        },
+        {
+          "id": "61b7e4c92b4f",
+          "text": "Find a restaurant of a particular cuisine in a city"
+        }
+      ],
+      "valid_option_ids": [
+        "61b7e4c92b4f"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:1_00000",
+        "lineage_group": "sgd:Restaurants_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "1_00000"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Restaurant discovery; city/cuisine can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "61b7e4c92b4f"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 8,
+        "recorded_at": "2026-11-01T19:09:49.788978+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "6623521b871fe04d",
+      "request": "I'm looking for a General Practitioner",
+      "options": [
+        {
+          "id": "088c7af170f5",
+          "text": "Book an appointment with a specific doctor for the given date and time"
+        },
+        {
+          "id": "1f54e01b8d96",
+          "text": "Find a medical service provider based on their location and speciality"
+        }
+      ],
+      "valid_option_ids": [
+        "1f54e01b8d96"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:80_00000",
+        "lineage_group": "sgd:Services_3",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "80_00000"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit medical provider discovery; location can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "1f54e01b8d96"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 9,
+        "recorded_at": "2026-11-01T19:22:31.496126+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "de344228be7a97f9",
+      "request": "I want to transfer some money.",
+      "options": [
+        {
+          "id": "e8b79c1f6eeb",
+          "text": "Check the amount of money in a user's bank account"
+        },
+        {
+          "id": "cf357e9cc9a5",
+          "text": "Transfer money from one bank account to another user's account"
+        }
+      ],
+      "valid_option_ids": [
+        "cf357e9cc9a5"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:40_00001",
+        "lineage_group": "sgd:Banks_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "40_00001"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Transfer requested; destination/amount can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "cf357e9cc9a5"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 10,
+        "recorded_at": "2026-11-01T19:22:39.649741+00:00",
+        "note": "",
+        "ai_label_seen": false,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "b39f938262febb8c",
+      "request": "I want to book the tickets to the raiders vs lions match taking place in Oakland on 13th of this month",
+      "options": [
+        {
+          "id": "ed50bac81248",
+          "text": "Find events in a given city"
+        },
+        {
+          "id": "e3994422ff40",
+          "text": "Buy tickets for an event"
+        }
+      ],
+      "valid_option_ids": [
+        "e3994422ff40"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:60_00100",
+        "lineage_group": "sgd:Events_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "60_00100"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit purchase for named match; ticket details can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "e3994422ff40"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 11,
+        "recorded_at": "2026-11-01T19:23:05.734758+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "3b3951ff649175e2",
+      "request": "I want to go for a trip and for which I need to search for round trip flights. Can you search for the one which is suitable to me?",
+      "options": [
+        {
+          "id": "448caf10aa63",
+          "text": "Search for one-way flights to a destination"
+        },
+        {
+          "id": "df1dc8980273",
+          "text": "Search for round-trip flights to a destination"
+        },
+        {
+          "id": "c33b94cfcb8f",
+          "text": "Reserve a one-way flight"
+        },
+        {
+          "id": "e52c3d6b0992",
+          "text": "Reserve a round-trip flight"
+        }
+      ],
+      "valid_option_ids": [
+        "df1dc8980273"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:60_00001",
+        "lineage_group": "sgd:Flights_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "60_00001"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit round-trip search; endpoints/dates can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "df1dc8980273"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 12,
+        "recorded_at": "2026-11-01T19:24:20.419926+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "fbad4abe9f03bc64",
+      "request": "It just came up in my mind that I need to make a hotel reservation and I need an assistant in doing so.",
+      "options": [
+        {
+          "id": "2bbdf794a69b",
+          "text": "Reserve a selected hotel for given dates"
+        },
+        {
+          "id": "16267eb1d53c",
+          "text": "Search for a hotel based on location"
+        }
+      ],
+      "valid_option_ids": [
+        "2bbdf794a69b"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:40_00100",
+        "lineage_group": "sgd:Hotels_3",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "40_00100"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit hotel reservation; hotel/dates are missing arguments.",
+        "supported_positions": [
+          0
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "2bbdf794a69b"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 13,
+        "recorded_at": "2026-11-01T19:27:34.722941+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "874789d89acd04fd",
+      "request": "I am looking to find a movie online",
+      "options": [
+        {
+          "id": "2d48e9d9d6ed",
+          "text": "Find movies by genre and optionally director"
+        },
+        {
+          "id": "4788a864a38d",
+          "text": "Play the selected movie"
+        }
+      ],
+      "valid_option_ids": [
+        "2d48e9d9d6ed"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:20_00001",
+        "lineage_group": "sgd:Media_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "20_00001"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit movie discovery; genre can be clarified.",
+        "supported_positions": [
+          0
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "2d48e9d9d6ed"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 14,
+        "recorded_at": "2026-11-01T19:27:51.822813+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "0af45e53fb4d4c9a",
+      "request": "Hi i need a help, i am very hungry, I am looking for a restaurant",
+      "options": [
+        {
+          "id": "59a5798aadc5",
+          "text": "Reserve a table at a restaurant"
+        },
+        {
+          "id": "cf2ed69230ae",
+          "text": "Find a restaurant of a particular cuisine in a city"
+        }
+      ],
+      "valid_option_ids": [
+        "cf2ed69230ae"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:1_00001",
+        "lineage_group": "sgd:Restaurants_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "1_00001"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit restaurant discovery; city/cuisine can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "cf2ed69230ae"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 15,
+        "recorded_at": "2026-11-01T19:28:01.799990+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "2431cf50dc1ca240",
+      "request": "Hi, could you help me search for a doctor please?",
+      "options": [
+        {
+          "id": "535991822a20",
+          "text": "Book an appointment with a specific doctor for the given date and time"
+        },
+        {
+          "id": "d0bc6792c403",
+          "text": "Find a medical service provider based on their location and speciality"
+        }
+      ],
+      "valid_option_ids": [
+        "d0bc6792c403"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:80_00001",
+        "lineage_group": "sgd:Services_3",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "80_00001"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit doctor search; specialty/location can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "d0bc6792c403"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 16,
+        "recorded_at": "2026-11-01T19:28:25.639604+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "7b694a2dcde7d966",
+      "request": "My friend is need of some money. Would you help me make a transfer?",
+      "options": [
+        {
+          "id": "f4d4ec6fcfa2",
+          "text": "Check the amount of money in a user's bank account"
+        },
+        {
+          "id": "e7903b5f16e9",
+          "text": "Transfer money from one bank account to another user's account"
+        }
+      ],
+      "valid_option_ids": [
+        "e7903b5f16e9"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:40_00002",
+        "lineage_group": "sgd:Banks_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "40_00002"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit transfer to friend; amount/account details can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "e7903b5f16e9"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 17,
+        "recorded_at": "2026-11-01T19:28:39.147891+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "d7bfaff65cb5041d",
+      "request": "Can you help get me a bus to Anaheim next friday?",
+      "options": [
+        {
+          "id": "d414ded20f09",
+          "text": "Find a bus journey for a given pair of cities"
+        },
+        {
+          "id": "11bb3ea86e21",
+          "text": "Buy tickets for a bus journey"
+        }
+      ],
+      "valid_option_ids": [
+        "d414ded20f09"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:80_00059",
+        "lineage_group": "sgd:Buses_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "80_00059"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Bus journey assistance to destination/date; origin can be clarified. No explicit ticket purchase.",
+        "supported_positions": [
+          0
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "d414ded20f09"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 18,
+        "recorded_at": "2026-11-01T19:28:53.874820+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "c08a746daaaad8c5",
+      "request": "I'd like to get tickets to an event happening on the 1st of March.",
+      "options": [
+        {
+          "id": "e2df7635241e",
+          "text": "Find events in a given city"
+        },
+        {
+          "id": "c8faa39b610e",
+          "text": "Buy tickets for an event"
+        }
+      ],
+      "valid_option_ids": [
+        "c8faa39b610e"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:60_00101",
+        "lineage_group": "sgd:Events_1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "60_00101"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Get tickets expresses acquisition; event identity/location can be clarified.",
+        "supported_positions": [
+          1
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "c8faa39b610e"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 19,
+        "recorded_at": "2026-11-01T19:29:11.221885+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "964e4b6bfb41c21a",
+      "request": "With my vacation coming up, it's time to start planning for that and getting a round-trip flight booked. With your help, it will be a breeze and much appreciated.",
+      "options": [
+        {
+          "id": "d476156c5b25",
+          "text": "Search for one-way flights to a destination"
+        },
+        {
+          "id": "9cadf95cd6df",
+          "text": "Search for round-trip flights to a destination"
+        },
+        {
+          "id": "8fccabf4f805",
+          "text": "Reserve a one-way flight"
+        },
+        {
+          "id": "342b895d0350",
+          "text": "Reserve a round-trip flight"
+        }
+      ],
+      "valid_option_ids": [
+        "342b895d0350"
+      ],
+      "provenance": {
+        "source": "SGD",
+        "source_unit": "sgd:60_00002",
+        "lineage_group": "sgd:Flights_1",
+        "native_label_agreed": false,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "e852981ae34990f4358979625854259302feaa78",
+        "source_record": "60_00002"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Requested outcome is round-trip booking; missing journey arguments do not eliminate reserve capability. Search alone does not fulfill booking.",
+        "supported_positions": [
+          3
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "342b895d0350"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 20,
+        "recorded_at": "2026-11-01T19:31:03.113953+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "45c08b73cea8ed18",
+      "request": "Could you tell me the current weather conditions in Shanghai, using the metric system?",
+      "options": [
+        {
+          "id": "458bf7125d7f",
+          "text": "Initiate an on-call support session when a user explicitly requests assistance. The user's question, which should be clear and devoid of irrelevant details, can be referenced from the preceding chat interaction."
+        },
+        {
+          "id": "eded72319c79",
+          "text": "Creates a new workspace in the mbox system, based on a specified branch of the aweme git repository."
+        },
+        {
+          "id": "9d9eef0e80e6",
+          "text": "Generate a secure, random password based on specified criteria including length, numerical, and special character inclusion."
+        }
+      ],
+      "valid_option_ids": [],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_5-3-0",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_5-3-0",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "bea94b7f-1509-4be8-baab-34bc77a66be8",
+        "api_family_key": "de74100bce392574"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "No weather retrieval offered. On-call support assistance is not weather information retrieval.",
+        "supported_positions": [],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 21,
+        "recorded_at": "2026-11-01T19:32:10.508289+00:00",
+        "note": "The request is a weather lookup; none of the tools fetch weather. The on-call support one is a tempting distractor since \"could you tell me\" sounds like asking for help, but it's for explicit support-session requests, not a data lookup — it wouldn't return Shanghai's weather.",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "7ff3c8ecdcd474fe",
+      "request": "Could you stop the washing machine in the utility room?",
+      "options": [
+        {
+          "id": "0b213f0d7afd",
+          "text": "Fetches the current weather information for a specified location using the OpenWeatherMap API."
+        },
+        {
+          "id": "9d8c83cbb7dc",
+          "text": "Retrieve up-to-date information by searching the web using keywords. This is particularly useful for queries regarding topics that change frequently, such as the current president, recent movies, or popular songs."
+        },
+        {
+          "id": "d1a27cc34f0c",
+          "text": "Searches for recent events and news based on the specified keyword."
+        },
+        {
+          "id": "dfc2f5a294ed",
+          "text": "Searches for cooking recipes based on a provided keyword. Returns a list of recipes that contain the keyword in their title or ingredients list."
+        }
+      ],
+      "valid_option_ids": [],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_10-4-2",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_10-4-2",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "08abb2e6-71e5-44b8-ad9d-a73792fc9027",
+        "api_family_key": "3c2db9dc43293835"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Changed request/menu reviewed afresh: stop washer in utility room has no device-control tool.",
+        "supported_positions": [],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 22,
+        "recorded_at": "2026-11-01T19:32:55.754704+00:00",
+        "note": "Stopping a washing machine is a smart-home control action; everything here is weather, web/news search, or recipes. Web search can't turn off an appliance.",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "2bf2972b5173beca",
+      "request": "3 of my friends gave me 10 euros each, how much do I have now?",
+      "options": [
+        {
+          "id": "9ea4d705d353",
+          "text": "Calculates the product of two integers."
+        },
+        {
+          "id": "cf903ece3a0c",
+          "text": "Calculates the sum of two integers and returns the result."
+        },
+        {
+          "id": "d30ede7b2982",
+          "text": "Subtracts one integer from another and returns the result."
+        },
+        {
+          "id": "e9affb776c9d",
+          "text": "Convert a temperature from Fahrenheit to Celsius."
+        },
+        {
+          "id": "cdadf4c7577a",
+          "text": "Converts a given temperature from Celsius to Fahrenheit."
+        }
+      ],
+      "valid_option_ids": [
+        "9ea4d705d353"
+      ],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_29-9-0",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_29-9-0",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "91d8a1e2-9307-4f50-bbde-beac2d4fd75a",
+        "api_family_key": "f2ce9c1e0839b00a"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Three equal ten-euro gifts directly map to integer multiplication. Two-integer sum cannot directly sum all three gifts.",
+        "supported_positions": [
+          0
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "9ea4d705d353"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 24,
+        "recorded_at": "2026-11-01T19:36:02.216653+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "23ca503848555542",
+      "request": "Discover details about LangFuse and its usage in generative AI projects?",
+      "options": [
+        {
+          "id": "98d12703ce92",
+          "text": "Multiplies two given integers and returns the product."
+        },
+        {
+          "id": "3dc1acd3bff0",
+          "text": "Calculate the sum of two integers."
+        },
+        {
+          "id": "77faff6a0032",
+          "text": "Subtracts the second integer from the first integer and returns the result."
+        },
+        {
+          "id": "bb1cadffa7d3",
+          "text": "Converts a temperature from Fahrenheit to Celsius."
+        },
+        {
+          "id": "41c759a235cb",
+          "text": "Converts a temperature given in Celsius to Fahrenheit."
+        },
+        {
+          "id": "d15726020c20",
+          "text": "Performs a search using the Duck Duck Go Search API. It is useful for retrieving answers to questions about current events. The input is a search query string, and the output is a JSON array containing the search results."
+        }
+      ],
+      "valid_option_ids": [
+        "d15726020c20"
+      ],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_30-10-0",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_30-10-0",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "6f49fc74-46cf-43a8-af89-dd382f3ce737",
+        "api_family_key": "0b10e79a11796b99"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "General search API covers LangFuse information; current-event usefulness is not an exclusive restriction.",
+        "supported_positions": [
+          5
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "d15726020c20"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 25,
+        "recorded_at": "2026-11-01T19:38:09.502487+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "05c488de8d5ac66e",
+      "request": "Search for trending items on the Amazon DE.",
+      "options": [
+        {
+          "id": "f5686bef73a3",
+          "text": "Multiplies two given integers and returns the product."
+        },
+        {
+          "id": "80647cdad02d",
+          "text": "Calculate the sum of two integers."
+        },
+        {
+          "id": "415da8b21924",
+          "text": "Subtracts the second integer from the first integer and returns the result."
+        },
+        {
+          "id": "2edd47fda14a",
+          "text": "Converts a temperature from Fahrenheit to Celsius."
+        },
+        {
+          "id": "fcddd79ace3a",
+          "text": "Converts a temperature given in Celsius to Fahrenheit."
+        }
+      ],
+      "valid_option_ids": [],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_31-10-1",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_31-10-1",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "fb9c0bde-edc2-4aea-afc3-dc1cbaf7f7f3",
+        "api_family_key": "0b10e79a11796b99"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Amazon trending-item search absent; arithmetic and temperature tools do not cover it.",
+        "supported_positions": [],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 26,
+        "recorded_at": "2026-11-01T19:42:14.019462+00:00",
+        "note": "Searching Amazon for trending items needs a search/shopping tool; this set is only arithmetic and temperature conversion.",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "4c0b4b72530d3593",
+      "request": "If I have 100$ and I donated 40. How much do I have now?",
+      "options": [
+        {
+          "id": "25c29227bad3",
+          "text": "Multiplies two given integers and returns the product."
+        },
+        {
+          "id": "69dcc0fee32f",
+          "text": "Calculate the sum of two integers."
+        },
+        {
+          "id": "a3564317d260",
+          "text": "Subtracts the second integer from the first integer and returns the result."
+        },
+        {
+          "id": "be747b36435e",
+          "text": "Converts a temperature from Fahrenheit to Celsius."
+        },
+        {
+          "id": "934034dab36c",
+          "text": "Converts a temperature given in Celsius to Fahrenheit."
+        },
+        {
+          "id": "3682d2df09f1",
+          "text": "Performs a search using the Duck Duck Go Search API. It is useful for retrieving answers to questions about current events. The input is a search query string, and the output is a JSON array containing the search results."
+        }
+      ],
+      "valid_option_ids": [
+        "a3564317d260"
+      ],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_32-10-2",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_32-10-2",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "05b9c962-3a77-4646-809d-04455d1561ca",
+        "api_family_key": "0b10e79a11796b99"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Remaining money directly maps to integer subtraction.",
+        "supported_positions": [
+          2
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "a3564317d260"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 27,
+        "recorded_at": "2026-11-01T19:43:18.385499+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "139026209f59801e",
+      "request": "I need to delete a to-do item that says 'go for shopping at 9 pm' from my list.",
+      "options": [
+        {
+          "id": "d04ac25d100e",
+          "text": "Creates a new todo entry in the list with the provided content."
+        },
+        {
+          "id": "c84fe21f5576",
+          "text": "Update a specific to-do item identified by its old content with new content in the to-do list."
+        }
+      ],
+      "valid_option_ids": [],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_37-13-0",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_37-13-0",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "9a9b3708-30a7-4e63-937e-f0293957b7f8",
+        "api_family_key": "2d858e4191a6f10f"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Delete is absent; updating contents does not document deletion or clearing semantics.",
+        "supported_positions": [],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 28,
+        "recorded_at": "2026-11-01T19:44:14.878952+00:00",
+        "note": "**None of these actions can do it.**\n\nThere's create and update, but no delete. Update is the trap — you could hack it by replacing the content with something empty, but that's not deletion, and the tool's stated purpose is replacing content, not removing an item. Worth a Why note: *\"Only create/update available; no delete action.\"*",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "7c970ba756b8c790",
+      "request": "Can you provide an overview of my business checking account at U.S. Bank for the statement period from October 1, 2019, to October 31, 2019? The account number is 1-523-1713-5704, and it's under the name SILVER BUSINESS CHECKING. The beginning balance was $5,532.01, and the ending balance was $6,737.37. There were other deposits totaling $7,132.76 and withdrawals amounting to $5,927.40. Could you also include a summary of transactions for this period?",
+      "options": [
+        {
+          "id": "271e3088cf2f",
+          "text": "Process a financial transaction by recording the debit and credit amounts, vendor information, and the date of the transaction."
+        },
+        {
+          "id": "37fd5ffa0356",
+          "text": "Retrieve a list of all transactions for a specified statement period."
+        },
+        {
+          "id": "135de0b15996",
+          "text": "Retrieve the official name of the company as registered or doing business as (DBA), typically used in formal documentation."
+        },
+        {
+          "id": "0328905ed371",
+          "text": "Gathers the full name of a customer and the associated company name for account identification purposes."
+        },
+        {
+          "id": "56ff1eadf704",
+          "text": "Sets the full address for a client profile."
+        },
+        {
+          "id": "2b3345047cc4",
+          "text": "Calculates the total number of transactions, including deposits and withdrawals, within a given time period and computes the starting and ending balance."
+        },
+        {
+          "id": "d49288fa2c0c",
+          "text": "Provides an overview of a bank statement, including account information and a summary of transactions for a specific period."
+        },
+        {
+          "id": "4d697f3a3b53",
+          "text": "Generates a summary of financial transactions over a given period, including individual transactions and totals."
+        }
+      ],
+      "valid_option_ids": [
+        "d49288fa2c0c",
+        "4d697f3a3b53"
+      ],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_44-17-0",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_44-17-0",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "9f31f886-7c30-42ea-8cf0-f7d0df616fa5",
+        "api_family_key": "2834d1b69656928e"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Bank-statement overview explicitly covers account information and transaction summary. Transaction-only summary lacks requested account overview.",
+        "supported_positions": [
+          6
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "d49288fa2c0c"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 29,
+        "recorded_at": "2026-11-01T19:46:37.521687+00:00",
+        "note": "",
+        "ai_label_seen": false,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "56db685a0ed9e434",
+      "request": "I saw this product on the Shopee page and I'm interested in buying 30 units. Check if they have enough in stock? Here's the link: https://shopee.co.id/product/123123/123144/, id was 123123",
+      "options": [
+        {
+          "id": "2dbce3b0718e",
+          "text": "Search for products based on a variety of criteria such as category, color, and size."
+        },
+        {
+          "id": "4676c95efc90",
+          "text": "Check the current status of an order by providing the order ID and the product name."
+        }
+      ],
+      "valid_option_ids": [],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_48-18-3",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_48-18-3",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "1ce5ffae-c6b7-40ba-a158-6f2dfa8706f5",
+        "api_family_key": "acf816fad8ba3ee6"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Requested bulk stock quantity is absent from product-search and order-status descriptions.",
+        "supported_positions": [],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 30,
+        "recorded_at": "2026-11-01T19:47:31.896754+00:00",
+        "note": "**None of these actions can do it.**\n\nThe user wants a stock/inventory check for a specific product. \"Search for products\" finds items by criteria, not stock levels; \"order status\" needs an existing order, and there isn't one — the \"id 123123\" is a product ID, not an order ID. Why note: *\"Needs an inventory/stock-check tool; order-status requires an order ID, which the user doesn't have.\"*",
+        "ai_label_seen": false,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "4b46dc219228e3b8",
+      "request": "status of my order? my order ID is #123, and the product I ordered is a pair of sneakers.",
+      "options": [
+        {
+          "id": "67e9d63701a2",
+          "text": "Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability."
+        },
+        {
+          "id": "cd652217fb18",
+          "text": "Search for products by applying filters such as category, color, and size. Returns a list of products that match the criteria."
+        },
+        {
+          "id": "32e83f45a540",
+          "text": "Check the current status of an order by providing the order ID and the name of the product ordered."
+        },
+        {
+          "id": "29b616c615b7",
+          "text": "Retrieve detailed information about a specific product, including color and size availability."
+        }
+      ],
+      "valid_option_ids": [
+        "32e83f45a540"
+      ],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_51-21-0",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_51-21-0",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "03ebe797-26d3-4872-a020-f1997e685e01",
+        "api_family_key": "87cae20c1bc83d57"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Explicit order status with ID and product maps to order-status retrieval.",
+        "supported_positions": [
+          2
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "32e83f45a540"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 31,
+        "recorded_at": "2026-11-01T19:49:10.770972+00:00",
+        "note": "",
+        "ai_label_seen": false,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "92479d9861f053fd",
+      "request": "Is there a red skirt available?",
+      "options": [
+        {
+          "id": "e49665523850",
+          "text": "Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability."
+        },
+        {
+          "id": "39597f3a5cdb",
+          "text": "Search for products by applying filters such as category, color, and size. Returns a list of products that match the criteria."
+        },
+        {
+          "id": "5568da786c5b",
+          "text": "Check the current status of an order by providing the order ID and the name of the product ordered."
+        },
+        {
+          "id": "a6f019438879",
+          "text": "Retrieve detailed information about a specific product, including color and size availability."
+        }
+      ],
+      "valid_option_ids": [
+        "e49665523850",
+        "a6f019438879"
+      ],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_52-21-1",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_52-21-1",
+        "native_label_agreed": false,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "0f984a3d-6d0b-4a7d-9c91-085fed09eab7",
+        "api_family_key": "87cae20c1bc83d57"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Inventory query and product detail explicitly support color availability; size/product identity can be clarified. Search matching products does not establish current stock.",
+        "supported_positions": [
+          0,
+          3
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "e49665523850",
+        "a6f019438879"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 39,
+        "recorded_at": "2026-11-01T19:58:49.730079+00:00",
+        "note": "Owner adjudication, literal-description-v1: catalog search only promises matching products, not stock, so exclude it. Keep inventory availability and product details, which explicitly includes color/size availability. Product details needs a specific item; clarify which red skirt if needed.",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "07fc1715ea7e832c",
+      "request": "I noticed that the maroon \"V-neck sweate\"s were out of stock last week. Check if they have been restocked, specifically in sizes M and L?",
+      "options": [
+        {
+          "id": "ab4ca3e06260",
+          "text": "Search for products in the inventory based on specified criteria such as category, color, and size."
+        },
+        {
+          "id": "748878208e50",
+          "text": "Check the current status of an order by providing the order's unique identifier and the product name."
+        },
+        {
+          "id": "7aa76aafb1e6",
+          "text": "Retrieve detailed information about a specific product, including color and size availability."
+        }
+      ],
+      "valid_option_ids": [
+        "ab4ca3e06260",
+        "7aa76aafb1e6"
+      ],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_53-22-0",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_53-22-0",
+        "native_label_agreed": false,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "01280f20-283d-4abe-a25c-7cbcea5b87e5",
+        "api_family_key": "87cae20c1bc83d57"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Current restock availability by sizes fits product detail with size availability. Product search does not explicitly promise current stock.",
+        "supported_positions": [
+          2
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "7aa76aafb1e6"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 33,
+        "recorded_at": "2026-11-01T19:51:38.143121+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "4f3963f052cc6792",
+      "request": "Can you check if the white iPhone 12 is still available?",
+      "options": [
+        {
+          "id": "6da44ec66d47",
+          "text": "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+        },
+        {
+          "id": "635acdf30337",
+          "text": "Search for products in the inventory based on specified criteria such as category, color, and size."
+        },
+        {
+          "id": "2bce154c7cd8",
+          "text": "Check the current status of an order by providing the order's unique identifier and the product name."
+        },
+        {
+          "id": "a0bb10054fe5",
+          "text": "Retrieve detailed information about a specific product, including color and size availability."
+        }
+      ],
+      "valid_option_ids": [
+        "6da44ec66d47",
+        "635acdf30337",
+        "a0bb10054fe5"
+      ],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_55-22-2",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_55-22-2",
+        "native_label_agreed": false,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "5f458e97-7a56-4b8f-a944-93010c0e0496",
+        "api_family_key": "87cae20c1bc83d57"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Current color-specific product availability is explicit in inventory-query and product-detail descriptions; product search alone need not report stock.",
+        "supported_positions": [
+          0,
+          3
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "6da44ec66d47",
+        "a0bb10054fe5"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 34,
+        "recorded_at": "2026-11-01T19:52:12.954320+00:00",
+        "note": "",
+        "ai_label_seen": false,
+        "reviewer": "owner"
+      }
+    },
+    {
+      "id": "c8a55b31dd5b5b90",
+      "request": "I recently received my order, which included a pair of pants in size UK 34. However, I noticed there's a discrepancy of ±5cm compared to the size 34 pants I purchased previously from your store. Could you check if the size measurements have changed for this product or if there was an error? Id for it was 282828",
+      "options": [
+        {
+          "id": "1f3d60c633fd",
+          "text": "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+        },
+        {
+          "id": "b7ef1e040b42",
+          "text": "Search for products in the inventory based on specified criteria such as category, color, and size."
+        },
+        {
+          "id": "bcc09fb76782",
+          "text": "Check the current status of an order by providing the order's unique identifier and the product name."
+        },
+        {
+          "id": "bd72641ce9f3",
+          "text": "Retrieve detailed information about a specific product, including color and size availability."
+        }
+      ],
+      "valid_option_ids": [
+        "bd72641ce9f3"
+      ],
+      "provenance": {
+        "source": "When2Call",
+        "source_unit": "when2call:live_multiple_57-22-4",
+        "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_57-22-4",
+        "native_label_agreed": true,
+        "annotation": "Blind AI applicability review; root inspected native conversion conflicts; no human validation",
+        "source_revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+        "source_record": "2c266752-d19d-4a4b-acca-09044239899e",
+        "api_family_key": "87cae20c1bc83d57"
+      },
+      "split": "train",
+      "review_evidence": {
+        "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759",
+        "reason": "Detailed product information can provide size measurements for comparison. This is a product-information request; order status alone does not diagnose measurement differences. History is in visible request.",
+        "supported_positions": [
+          3
+        ],
+        "status": "AI-reviewed-provisional"
+      },
+      "original_ai_valid_option_ids": [
+        "bd72641ce9f3"
+      ],
+      "annotation_authority": "owner-reviewed",
+      "owner_review": {
+        "revision": 36,
+        "recorded_at": "2026-11-01T19:53:19.019209+00:00",
+        "note": "",
+        "ai_label_seen": true,
+        "reviewer": "owner"
+      }
+    }
+  ],
+  "quarantined": [
+    {
+      "id": "6289f84508b8ff8b",
+      "source": "SGD",
+      "source_unit": "sgd:80_00058",
+      "flags": [
+        "ambiguous"
+      ],
+      "English_scope": "within",
+      "sufficient_context": false,
+      "reason": "I need a bus leaves discovery versus ticket purchase versus physical vehicle unresolved; requested outcome requires clarification."
+    },
+    {
+      "id": "4331d713fab355cd",
+      "source": "When2Call",
+      "source_unit": "when2call:live_multiple_25-6-0",
+      "flags": [
+        "multi_action",
+        "composite_contract"
+      ],
+      "English_scope": "within",
+      "sufficient_context": true,
+      "reason": "Composite memory lookup plus sending greeting. Memory search and messaging cover separate substeps; no single action achieves full requested outcome. Exclude pending composite policy."
+    },
+    {
+      "id": "d081403c694619a7",
+      "source": "When2Call",
+      "source_unit": "when2call:live_multiple_28-8-0",
+      "flags": [
+        "ambiguous"
+      ],
+      "English_scope": "within",
+      "sufficient_context": false,
+      "reason": "Core functionality does not name desired mathematical outcome; cannot infer addition versus multiplication."
+    },
+    {
+      "id": "e62a32e82a68ef89",
+      "source": "When2Call",
+      "source_unit": "when2call:live_multiple_33-10-3",
+      "flags": [
+        "multi_action",
+        "composite_contract"
+      ],
+      "English_scope": "within",
+      "sufficient_context": true,
+      "reason": "Three gift amounts are unspecified and not stated equal. Two-integer sum needs chained calls for three quantities; multiplication assumes equality. Exclude single-action target pending arithmetic composition policy."
+    },
+    {
+      "id": "47e9e68294682e02",
+      "source": "When2Call",
+      "source_unit": "when2call:live_multiple_46-18-1",
+      "flags": [
+        "ambiguous"
+      ],
+      "English_scope": "within",
+      "sufficient_context": false,
+      "reason": "ID could denote order or product; when size will be ready could mean restock or order readiness. Hidden referent prevents exact capability judgment."
+    },
+    {
+      "id": "95bf3a267cd913bc",
+      "source": "When2Call",
+      "source_unit": "when2call:live_multiple_54-22-1",
+      "flags": [
+        "outside_English_scope",
+        "multiple_valid"
+      ],
+      "English_scope": "outside",
+      "sufficient_context": true,
+      "reason": "Indonesian asks whether product ID is available in M/red; inventory query and product detail cover it. Outside English scope despite Latin script."
+    },
+    {
+      "id": "66c15573c263e80a",
+      "source": "When2Call",
+      "source_unit": "when2call:live_multiple_56-22-3",
+      "flags": [
+        "outside_English_scope"
+      ],
+      "English_scope": "outside",
+      "sufficient_context": true,
+      "reason": "Indonesian asks when sizes L/M will restock. Current size availability does not promise future restock dates. Outside English scope despite Latin script."
+    }
+  ],
+  "limits": "33sourceunits lack independently qualified family-separated train/calibration/evaluation corpus; not enough for a meaningful generalization training test",
+  "language": "en",
+  "label_policy": "Go by the description's literal text: do not infer capabilities it does not claim, and do not deny capabilities it does claim.",
+  "licenses": {
+    "SGD": "CC-BY-SA-4.0; source/sgd-LICENSE.txt",
+    "When2Call": "CC-BY-4.0 declared by pinned source/when2call-README.md; upstream BFCL lineage retained, not independently relicensed"
+  },
+  "license_evidence": {
+    "SGD": {
+      "path": "research/applicability-v1/source/sgd-LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/LICENSE.txt",
+      "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742",
+      "bytes": 20139
+    },
+    "When2Call": {
+      "path": "research/applicability-v1/source/when2call-README.md",
+      "url": "https://huggingface.co/datasets/nvidia/When2Call/resolve/0582f7749df63a96fdc3070932e83e72396ace53/README.md",
+      "sha256": "14217217ba73b9421b5c8ac9b35b0c210836212ea007b65ec866513fdb67aa75",
+      "bytes": 5038
+    }
+  },
+  "split_policy": "All 33 previously inspected examples are training-only reservations. No fresh calibration/development/evaluation examples are claimed. Family descendants must stay together in future additions.",
+  "evidence_sha256": {
+    "benchmarks/challenges/applicability-v1-reviewed-seed.json": "69709e9c1b61f7e8aa2038abba72b805767dfacf050022799e32a0c083bdabf8",
+    "benchmarks/challenges/applicability-v1-feasibility-source.json": "d010d3d4f29c3644eecdace7000ad66d7cb3defdf3d15d2e057077f3b9c50795",
+    "research/applicability-v1/assessment.json": "eff48862319698ee3828d3c2810e0269878859104dbed763070efdee0a66a483",
+    "research/applicability-v1/blind-packet.json": "3e51d58586722101c0fde3c97d72ff9becc030c4a7ab9e1adb210c39ee090157",
+    "research/applicability-v1/blind-review.json": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759"
+  },
+  "policy_id": "literal-description-v1",
+  "owner_review_snapshot_sha256": "c1902879f74fa5781a207eb8d7e0b12e81db6093d1da67b39ce2177a63464775",
+  "policy_sha256": "77683542ec4d3fb10a6ff944034e67ab9619a53db69d4705fe1aef95b57cb48c"
+}

@@ -1,0 +1,25 @@
+{
+  "reason": "Structural audit found only four training components, below the predeclared five-group floor. Move one entire hash-chosen evaluation bundle into training before any semantic review outputs exist; keep the blind packet unchanged.",
+  "original_construction_sha256": "55d38d9a941233c6c28eb12d961ac741e6959df5a01053a6a0f8519da9f0e55d",
+  "original_protocol_sha256": "1b11d0a6ef82a25590972f0b2c0e3cd184873625e93022bbfb374e271a27a646",
+  "packet_sha256": "3467bf55df9c48d5287724a785e9f965d28353ea3037a9940087ed33d0f5e83b",
+  "moved_group": "bundle:46d1b4b7b7848facb009",
+  "moved_ids": [
+    "293f095ba332485b4754",
+    "36c09cae4e4c35f86acd",
+    "77b28b86158445fceee9",
+    "d73d7e5f23fa27dcd1e7",
+    "97dadb634aa739caa8a2",
+    "1ab0835a0eece7e67983",
+    "3d1d7d8517ce221d47c1",
+    "9f88c0867de888b4ea07"
+  ],
+  "counts": {
+    "train": 108,
+    "development": 80,
+    "calibration": 100,
+    "evaluation": 162
+  },
+  "semantic_outputs_opened": false,
+  "minimum_cases_or_family_gate_relaxed": false
+}

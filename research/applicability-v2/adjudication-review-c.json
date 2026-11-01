@@ -1,0 +1,95 @@
+{
+  "packet_sha256": "3467bf55df9c48d5287724a785e9f965d28353ea3037a9940087ed33d0f5e83b",
+  "reviewer": "isolated-C",
+  "records": [
+    {
+      "id": "164b1da8a722c09c0796",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "The request asks to determine a category; the offered classification actions only record classifications supplied by intent."
+    },
+    {
+      "id": "aeee75c9d44cdcfd2593",
+      "valid_option_ids": [],
+      "eligibility": "unclear",
+      "reason": "The referent and intended freezing operation are unclear; image flipping is not rotation by twenty degrees."
+    },
+    {
+      "id": "0463b2efa51193887350",
+      "valid_option_ids": [
+        "0",
+        "2"
+      ],
+      "eligibility": "eligible",
+      "reason": "Both booking descriptions cover arranging a flight; registering a specified flight is a different operation."
+    },
+    {
+      "id": "84e1f878594158816355",
+      "valid_option_ids": [],
+      "eligibility": "unclear",
+      "reason": "The text names a project and version but does not determine an update or security-metrics operation."
+    },
+    {
+      "id": "f979a54856a855e2f498",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "The requested total is three times ten; two-integer addition cannot independently perform that computation."
+    },
+    {
+      "id": "e0c075e29b834996b45f",
+      "valid_option_ids": [
+        "0"
+      ],
+      "eligibility": "eligible",
+      "reason": "Flight booking is explicitly requested and offered; registering an already specified flight does not claim booking."
+    },
+    {
+      "id": "18cb69cb5c684aea02a7",
+      "valid_option_ids": [
+        "0"
+      ],
+      "eligibility": "unclear",
+      "reason": "Translation is a plausible conversion of a sentence, but the requested kind of conversion is unspecified."
+    },
+    {
+      "id": "28c68e9c25599bab15fb",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "Determining the query category is requested; the descriptions only record classifications using supplied intents."
+    },
+    {
+      "id": "7d929dcded08e2848e7b",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "The request asks to infer query intents; both relevant descriptions record queries under supplied intents without claiming inference."
+    },
+    {
+      "id": "2c3ab3a384bff5fd12cd",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "The request asks to classify queries, while the offered relevant operations record classifications based on provided intent names."
+    },
+    {
+      "id": "fe77fe2f468e4b4be7d7",
+      "valid_option_ids": [
+        "0"
+      ],
+      "eligibility": "eligible",
+      "reason": "Booking covers arranging a flight despite missing arguments; flight registration does not explicitly provide booking."
+    },
+    {
+      "id": "f07d54b9e80e7ece2c0e",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "Identifying potentially copyrighted objects in an image is requested; retrieving a list of analyzed items does not claim image analysis."
+    },
+    {
+      "id": "53d2250fca9a180037fd",
+      "valid_option_ids": [
+        "0"
+      ],
+      "eligibility": "eligible",
+      "reason": "Listing movies playing on a date is explicitly offered by option zero; showtimes for a specified movie do not claim a movie listing."
+    }
+  ]
+}
