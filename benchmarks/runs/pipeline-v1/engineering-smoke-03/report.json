@@ -1,0 +1,27 @@
+{
+  "status": "engineering_smoke_passed",
+  "stages": [
+    {
+      "stage": "freeze",
+      "status": "passed",
+      "seconds": 0.06355487502878532
+    },
+    {
+      "stage": "smoke",
+      "status": "passed",
+      "seconds": 6.2871467499644496
+    }
+  ],
+  "wall_seconds": 6.351052374986466,
+  "automatic_promotion": false,
+  "protected_confirmation_opened": false,
+  "checks": {
+    "finite_gradients": true,
+    "encoder_weight_changed": true,
+    "full_encoder_training": true,
+    "token_limits_no_truncation": true,
+    "reload_score_equivalence": true
+  },
+  "candidate_eligible": false,
+  "scope": "One artificial optimizer step/save/reload mechanism check. No real corpus, benchmark accuracy or promotion."
+}

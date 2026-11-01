@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "stages": [
+    {
+      "stage": "freeze",
+      "status": "passed",
+      "seconds": 0.09864024998387322
+    },
+    {
+      "stage": "smoke",
+      "status": "failed",
+      "seconds": 4.254950749978889
+    }
+  ],
+  "wall_seconds": 4.354196750035044,
+  "automatic_promotion": false,
+  "protected_confirmation_opened": false,
+  "error": "RuntimeError",
+  "reason": "smoke worker failed; inspect smoke.worker.json and smoke.log",
+  "candidate_eligible": false
+}

@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "stage": "training",
+  "mode": "smoke",
+  "seed": 17,
+  "timings": {
+    "cold_load_seconds": 2.5472947499947622
+  },
+  "encoder_parameters": 22713216,
+  "scalar_parameters": 2,
+  "encoder_live_bytes": 90852864,
+  "scalar_live_bytes": 8,
+  "total_parameters": 22713218,
+  "total_parameter_bytes": 90852872,
+  "serialized_weights_bytes": 90868376,
+  "device": "mps",
+  "dtype": "float32",
+  "local_files_only": true,
+  "error": "AttributeError: 'str' object has no attribute 'to'",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/src/yus/experiment_worker.py\", line 284, in main\n    job = json.loads(Path(args.job).read_text()); run(job, report)\n                                                  ~~~^^^^^^^^^^^^^\n  File \"/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/src/yus/experiment_worker.py\", line 211, in run\n    loss = encoder.train_batch(batch)\n  File \"/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/src/yus/experiment_worker.py\", line 153, in train_batch\n    queries = self.vectors([c['request'] for c in cases], 'request')\n  File \"/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/src/yus/experiment_worker.py\", line 126, in vectors\n    features = {k: v.to(self.device) for k, v in self.model.tokenize(texts).items()}\n                   ^^^^\nAttributeError: 'str' object has no attribute 'to'\n"
+}

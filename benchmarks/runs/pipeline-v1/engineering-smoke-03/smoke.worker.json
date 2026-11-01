@@ -1,0 +1,238 @@
+{
+  "status": "ok",
+  "stage": "complete",
+  "mode": "smoke",
+  "seed": 17,
+  "timings": {
+    "cold_load_seconds": 2.364294374943711,
+    "save_seconds": 0.15983320900704712,
+    "reload_seconds": 0.15533991699339822
+  },
+  "encoder_parameters": 22713216,
+  "scalar_parameters": 2,
+  "encoder_live_bytes": 90852864,
+  "scalar_live_bytes": 8,
+  "total_parameters": 22713218,
+  "total_parameter_bytes": 90852872,
+  "serialized_weights_bytes": 90865944,
+  "device": "mps",
+  "dtype": "float32",
+  "local_files_only": true,
+  "missing_gradient_parameter_names": [
+    "0.model.pooler.dense.weight",
+    "0.model.pooler.dense.bias"
+  ],
+  "used_gradient_parameter_names": [
+    "0.model.embeddings.word_embeddings.weight",
+    "0.model.embeddings.position_embeddings.weight",
+    "0.model.embeddings.token_type_embeddings.weight",
+    "0.model.embeddings.LayerNorm.weight",
+    "0.model.embeddings.LayerNorm.bias",
+    "0.model.encoder.layer.0.attention.self.query.weight",
+    "0.model.encoder.layer.0.attention.self.query.bias",
+    "0.model.encoder.layer.0.attention.self.key.weight",
+    "0.model.encoder.layer.0.attention.self.key.bias",
+    "0.model.encoder.layer.0.attention.self.value.weight",
+    "0.model.encoder.layer.0.attention.self.value.bias",
+    "0.model.encoder.layer.0.attention.output.dense.weight",
+    "0.model.encoder.layer.0.attention.output.dense.bias",
+    "0.model.encoder.layer.0.attention.output.LayerNorm.weight",
+    "0.model.encoder.layer.0.attention.output.LayerNorm.bias",
+    "0.model.encoder.layer.0.intermediate.dense.weight",
+    "0.model.encoder.layer.0.intermediate.dense.bias",
+    "0.model.encoder.layer.0.output.dense.weight",
+    "0.model.encoder.layer.0.output.dense.bias",
+    "0.model.encoder.layer.0.output.LayerNorm.weight",
+    "0.model.encoder.layer.0.output.LayerNorm.bias",
+    "0.model.encoder.layer.1.attention.self.query.weight",
+    "0.model.encoder.layer.1.attention.self.query.bias",
+    "0.model.encoder.layer.1.attention.self.key.weight",
+    "0.model.encoder.layer.1.attention.self.key.bias",
+    "0.model.encoder.layer.1.attention.self.value.weight",
+    "0.model.encoder.layer.1.attention.self.value.bias",
+    "0.model.encoder.layer.1.attention.output.dense.weight",
+    "0.model.encoder.layer.1.attention.output.dense.bias",
+    "0.model.encoder.layer.1.attention.output.LayerNorm.weight",
+    "0.model.encoder.layer.1.attention.output.LayerNorm.bias",
+    "0.model.encoder.layer.1.intermediate.dense.weight",
+    "0.model.encoder.layer.1.intermediate.dense.bias",
+    "0.model.encoder.layer.1.output.dense.weight",
+    "0.model.encoder.layer.1.output.dense.bias",
+    "0.model.encoder.layer.1.output.LayerNorm.weight",
+    "0.model.encoder.layer.1.output.LayerNorm.bias",
+    "0.model.encoder.layer.2.attention.self.query.weight",
+    "0.model.encoder.layer.2.attention.self.query.bias",
+    "0.model.encoder.layer.2.attention.self.key.weight",
+    "0.model.encoder.layer.2.attention.self.key.bias",
+    "0.model.encoder.layer.2.attention.self.value.weight",
+    "0.model.encoder.layer.2.attention.self.value.bias",
+    "0.model.encoder.layer.2.attention.output.dense.weight",
+    "0.model.encoder.layer.2.attention.output.dense.bias",
+    "0.model.encoder.layer.2.attention.output.LayerNorm.weight",
+    "0.model.encoder.layer.2.attention.output.LayerNorm.bias",
+    "0.model.encoder.layer.2.intermediate.dense.weight",
+    "0.model.encoder.layer.2.intermediate.dense.bias",
+    "0.model.encoder.layer.2.output.dense.weight",
+    "0.model.encoder.layer.2.output.dense.bias",
+    "0.model.encoder.layer.2.output.LayerNorm.weight",
+    "0.model.encoder.layer.2.output.LayerNorm.bias",
+    "0.model.encoder.layer.3.attention.self.query.weight",
+    "0.model.encoder.layer.3.attention.self.query.bias",
+    "0.model.encoder.layer.3.attention.self.key.weight",
+    "0.model.encoder.layer.3.attention.self.key.bias",
+    "0.model.encoder.layer.3.attention.self.value.weight",
+    "0.model.encoder.layer.3.attention.self.value.bias",
+    "0.model.encoder.layer.3.attention.output.dense.weight",
+    "0.model.encoder.layer.3.attention.output.dense.bias",
+    "0.model.encoder.layer.3.attention.output.LayerNorm.weight",
+    "0.model.encoder.layer.3.attention.output.LayerNorm.bias",
+    "0.model.encoder.layer.3.intermediate.dense.weight",
+    "0.model.encoder.layer.3.intermediate.dense.bias",
+    "0.model.encoder.layer.3.output.dense.weight",
+    "0.model.encoder.layer.3.output.dense.bias",
+    "0.model.encoder.layer.3.output.LayerNorm.weight",
+    "0.model.encoder.layer.3.output.LayerNorm.bias",
+    "0.model.encoder.layer.4.attention.self.query.weight",
+    "0.model.encoder.layer.4.attention.self.query.bias",
+    "0.model.encoder.layer.4.attention.self.key.weight",
+    "0.model.encoder.layer.4.attention.self.key.bias",
+    "0.model.encoder.layer.4.attention.self.value.weight",
+    "0.model.encoder.layer.4.attention.self.value.bias",
+    "0.model.encoder.layer.4.attention.output.dense.weight",
+    "0.model.encoder.layer.4.attention.output.dense.bias",
+    "0.model.encoder.layer.4.attention.output.LayerNorm.weight",
+    "0.model.encoder.layer.4.attention.output.LayerNorm.bias",
+    "0.model.encoder.layer.4.intermediate.dense.weight",
+    "0.model.encoder.layer.4.intermediate.dense.bias",
+    "0.model.encoder.layer.4.output.dense.weight",
+    "0.model.encoder.layer.4.output.dense.bias",
+    "0.model.encoder.layer.4.output.LayerNorm.weight",
+    "0.model.encoder.layer.4.output.LayerNorm.bias",
+    "0.model.encoder.layer.5.attention.self.query.weight",
+    "0.model.encoder.layer.5.attention.self.query.bias",
+    "0.model.encoder.layer.5.attention.self.key.weight",
+    "0.model.encoder.layer.5.attention.self.key.bias",
+    "0.model.encoder.layer.5.attention.self.value.weight",
+    "0.model.encoder.layer.5.attention.self.value.bias",
+    "0.model.encoder.layer.5.attention.output.dense.weight",
+    "0.model.encoder.layer.5.attention.output.dense.bias",
+    "0.model.encoder.layer.5.attention.output.LayerNorm.weight",
+    "0.model.encoder.layer.5.attention.output.LayerNorm.bias",
+    "0.model.encoder.layer.5.intermediate.dense.weight",
+    "0.model.encoder.layer.5.intermediate.dense.bias",
+    "0.model.encoder.layer.5.output.dense.weight",
+    "0.model.encoder.layer.5.output.dense.bias",
+    "0.model.encoder.layer.5.output.LayerNorm.weight",
+    "0.model.encoder.layer.5.output.LayerNorm.bias"
+  ],
+  "allowed_unused_parameter_names": [
+    "0.model.pooler.dense.bias",
+    "0.model.pooler.dense.weight"
+  ],
+  "changed_encoder_weights": {
+    "0.model.embeddings.word_embeddings.weight": true,
+    "0.model.encoder.layer.0.attention.self.query.weight": true
+  },
+  "losses": [
+    0.6465754508972168
+  ],
+  "steps": 1,
+  "learned_scale": 1.3132761716842651,
+  "learned_bias": -1.99999976757681e-05,
+  "checks": {
+    "finite_gradients": true,
+    "encoder_weight_changed": true,
+    "full_encoder_training": true,
+    "token_limits_no_truncation": true,
+    "reload_score_equivalence": true
+  },
+  "reload_max_abs_error": 0.0,
+  "reload_tolerance": 0.0001,
+  "artificial_batch_audit": {
+    "case_option_counts": [
+      2,
+      8,
+      3
+    ],
+    "includes_none_valid": true,
+    "includes_multiple_valid": true
+  },
+  "scores": [
+    {
+      "id": "artificial-positive",
+      "scores": {
+        "calendar": 1.0981428623199463,
+        "music": 0.04286174476146698
+      }
+    },
+    {
+      "id": "artificial-none",
+      "scores": {
+        "0": 0.015938464552164078,
+        "1": 0.1140759214758873,
+        "2": 0.12915173172950745,
+        "3": 0.0049520800821483135,
+        "4": 0.2826380729675293,
+        "5": 0.09132954478263855,
+        "6": 0.2288391888141632,
+        "7": 0.13624781370162964
+      }
+    },
+    {
+      "id": "artificial-multiple",
+      "scores": {
+        "calendar": 0.602735698223114,
+        "agenda": 0.5125454068183899,
+        "music": -0.03836284577846527
+      }
+    }
+  ],
+  "first_pass_handler_timings": [
+    {
+      "case_id": "artificial-positive",
+      "seconds": 0.011648540967144072
+    },
+    {
+      "case_id": "artificial-none",
+      "seconds": 0.033342416980303824
+    },
+    {
+      "case_id": "artificial-multiple",
+      "seconds": 0.014826208003796637
+    }
+  ],
+  "cached_handler_timings": [
+    {
+      "case_id": "artificial-positive",
+      "seconds": 0.0043470829841680825
+    },
+    {
+      "case_id": "artificial-none",
+      "seconds": 0.0043825419852510095
+    },
+    {
+      "case_id": "artificial-multiple",
+      "seconds": 0.004188791033811867
+    }
+  ],
+  "changed_options_handler_timings": [
+    {
+      "case_id": "artificial-positive",
+      "seconds": 0.011290708964224905
+    },
+    {
+      "case_id": "artificial-none",
+      "seconds": 0.03373070800444111
+    },
+    {
+      "case_id": "artificial-multiple",
+      "seconds": 0.014998917002230883
+    }
+  ],
+  "timing_protocol": "first-pass full handler timed per case before preparation/warm call with cleared cache, including new shapes and cache misses; one subsequent warm call per case; all options cached before cached timer; changed-options timer starts with empty cache; synchronization included; full validation and current-ID mapping included",
+  "resource_scope": "training/smoke process; excluded from inference resource gate",
+  "mps_driver_allocated_bytes": 1153318912,
+  "process_peak_rss_bytes": 585940992,
+  "mps_current_allocated_bytes": 272901120,
+  "scope": "Artificial mechanism smoke only; no accuracy benchmark or candidate promotion"
+}

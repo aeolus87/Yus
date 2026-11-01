@@ -34,6 +34,8 @@ The [new-task hybrid confirmation](benchmarks/HYBRID_CONFIRMATION_V1.md) improve
 
 ## Current research
 
+The [reusable experiment pipeline](docs/experiment-pipeline.md) now runs data checks, frozen-input smoke/training stages, independent calibration and gated evaluation. Real optimizer/save/reload and fresh-process scoring checks pass on artificial inputs; the current real corpus correctly remains blocked. [Pipeline verification](benchmarks/PIPELINE_V1.md).
+
 The [action-applicability source qualification](benchmarks/APPLICABILITY_V1_FEASIBILITY.md) completed 40 public-source attempts with blind AI review. Exact native-label conversion agreement is 29/33 eligible cases (87.88%), below the proposed 90% screen. A corrected 33-case seed is saved, but larger-corpus qualification remains necessary; no training or promotion occurred.
 
 The [post-failure reliability research decision](research/YUS_RELIABILITY_DECISION_2026_11.md) recommends qualifying action-applicability labels before one role-marked, task-trained shared-encoder experiment. It includes independent methods, architecture and skeptical reviews, prior art and negative results. This is a research proposal; no new model was trained or promoted.

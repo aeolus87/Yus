@@ -92,13 +92,14 @@ def test_config_cannot_silently_relax_resource_contract(tmp_path):
     with pytest.raises(ValueError,match='silently relax'):p.validate_config(config)
 
 
-def fake_stage_workers(tmp_path,monkeypatch,regress_evaluation=False):
+def fake_stage_workers(tmp_path,monkeypatch,regress_evaluation=False,fail_evaluation=False):
     config,_=fixture(tmp_path)
     monkeypatch.setattr(p,'token_audit',lambda parts:{'truncation':False})
     monkeypatch.setattr(p,'freeze',lambda run,paths:{'packages':{},'files':{}})
     calls=[]
     def worker(run,name,job,timeout):
         calls.append(name)
+        if fail_evaluation and name=='evaluation-candidate':raise RuntimeError('Fixture scoring crash')
         if job['mode'] in ('smoke','train'):
             art=run.path/(name+'-artifacts');art.mkdir();(art/'weights.safetensors').write_bytes(b'weights');dump(art/'manifest.json',{'fixture':True})
             return {'status':'ok','checks':{k:True for k in ('finite_gradients','encoder_weight_changed','full_encoder_training','token_limits_no_truncation','reload_score_equivalence')}}
@@ -130,6 +131,12 @@ def test_heldout_regression_rejects_candidate(tmp_path,monkeypatch):
     report,_=fake_stage_workers(tmp_path,monkeypatch,regress_evaluation=True)
     assert report['status']=='candidate_rejected'
     assert not report['evaluation']['candidate']['gates']['no_supported_ranking_regression']
+
+
+def test_evaluation_crash_preserves_that_scoring_already_started(tmp_path,monkeypatch):
+    report,calls=fake_stage_workers(tmp_path,monkeypatch,fail_evaluation=True)
+    assert report['status']=='failed' and report['evaluation_scored']
+    assert 'evaluation-baseline' in calls and (tmp_path/'run/evaluation-candidate.failed.json').exists()
 
 
 def test_worker_loss_balances_cases_and_retains_multiple_valid_targets():

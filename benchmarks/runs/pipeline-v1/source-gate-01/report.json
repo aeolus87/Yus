@@ -1,0 +1,204 @@
+{
+  "status": "blocked",
+  "stages": [
+    {
+      "stage": "config",
+      "status": "passed",
+      "seconds": 0.0002115829847753048
+    },
+    {
+      "stage": "data",
+      "status": "blocked",
+      "seconds": 1.0374991688877344e-05
+    }
+  ],
+  "wall_seconds": 0.0019982500234618783,
+  "automatic_promotion": false,
+  "protected_confirmation_opened": false,
+  "error": "GateFailure",
+  "reason": "Prerequisites failed: case_schema (33), label_contract (1), licenses (1), qualification_binding (1), qualification_failed (1), split_count (4), split_support (4)",
+  "issues": [
+    {
+      "code": "qualification_failed",
+      "message": "Source/label qualification has not passed; corrected seed labels do not override it."
+    },
+    {
+      "code": "qualification_binding",
+      "message": "Qualification must bind this exact dataset with dataset_sha256."
+    },
+    {
+      "code": "label_contract",
+      "message": "Declare English scope, full-valid-set label policy and human/provisional-AI review status."
+    },
+    {
+      "code": "licenses",
+      "message": "Declare source license/attribution references."
+    },
+    {
+      "code": "case_schema",
+      "message": "5b1729ea138fcb04: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "7053a6a9fe17599d: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "3da556a3b4ab510f: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "30e2e0c9caf1b7c9: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "2f0ac5ad296d3623: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "0fecc82f635376c8: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "5ae2586c0dc9f061: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "6623521b871fe04d: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "de344228be7a97f9: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "b39f938262febb8c: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "3b3951ff649175e2: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "fbad4abe9f03bc64: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "874789d89acd04fd: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "0af45e53fb4d4c9a: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "2431cf50dc1ca240: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "7b694a2dcde7d966: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "d7bfaff65cb5041d: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "c08a746daaaad8c5: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "964e4b6bfb41c21a: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "45c08b73cea8ed18: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "7ff3c8ecdcd474fe: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "2bf2972b5173beca: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "23ca503848555542: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "05c488de8d5ac66e: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "4c0b4b72530d3593: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "139026209f59801e: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "7c970ba756b8c790: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "56db685a0ed9e434: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "4b46dc219228e3b8: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "92479d9861f053fd: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "07fc1715ea7e832c: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "4f3963f052cc6792: Missing/invalid explicit split"
+    },
+    {
+      "code": "case_schema",
+      "message": "c8a55b31dd5b5b90: Missing/invalid explicit split"
+    },
+    {
+      "code": "split_count",
+      "message": "train: 0 cases, need 100."
+    },
+    {
+      "code": "split_support",
+      "message": "train: both supported and no-match cases required."
+    },
+    {
+      "code": "split_count",
+      "message": "development: 0 cases, need 40."
+    },
+    {
+      "code": "split_support",
+      "message": "development: both supported and no-match cases required."
+    },
+    {
+      "code": "split_count",
+      "message": "calibration: 0 cases, need 60."
+    },
+    {
+      "code": "split_support",
+      "message": "calibration: both supported and no-match cases required."
+    },
+    {
+      "code": "split_count",
+      "message": "evaluation: 0 cases, need 100."
+    },
+    {
+      "code": "split_support",
+      "message": "evaluation: both supported and no-match cases required."
+    }
+  ],
+  "evaluation_scored": false,
+  "next_action": "Repair the named prerequisite; preserve this run and use a new output directory. No fallback or retry performed."
+}

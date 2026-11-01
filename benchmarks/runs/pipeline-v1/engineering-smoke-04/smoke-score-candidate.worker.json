@@ -1,0 +1,97 @@
+{
+  "status": "ok",
+  "stage": "complete",
+  "mode": "score",
+  "seed": 17,
+  "timings": {
+    "cold_load_seconds": 1.5961070830235258
+  },
+  "encoder_parameters": 22713216,
+  "scalar_parameters": 2,
+  "encoder_live_bytes": 90852864,
+  "scalar_live_bytes": 8,
+  "total_parameters": 22713218,
+  "total_parameter_bytes": 90852872,
+  "serialized_weights_bytes": 90865944,
+  "device": "mps",
+  "dtype": "float32",
+  "local_files_only": true,
+  "scores": [
+    {
+      "id": "artificial-positive",
+      "scores": {
+        "calendar": 1.0981428623199463,
+        "music": 0.04286180064082146
+      }
+    },
+    {
+      "id": "artificial-none",
+      "scores": {
+        "0": 0.015938499942421913,
+        "1": 0.1140759065747261,
+        "2": 0.12915179133415222,
+        "3": 0.004952047951519489,
+        "4": 0.2826380729675293,
+        "5": 0.09132950752973557,
+        "6": 0.22883917391300201,
+        "7": 0.13624779880046844
+      }
+    },
+    {
+      "id": "artificial-multiple",
+      "scores": {
+        "calendar": 0.602735698223114,
+        "agenda": 0.5125454068183899,
+        "music": -0.038362856954336166
+      }
+    }
+  ],
+  "first_pass_handler_timings": [
+    {
+      "case_id": "artificial-positive",
+      "seconds": 0.11006408400135115
+    },
+    {
+      "case_id": "artificial-none",
+      "seconds": 0.035084082977846265
+    },
+    {
+      "case_id": "artificial-multiple",
+      "seconds": 0.015076750016305596
+    }
+  ],
+  "cached_handler_timings": [
+    {
+      "case_id": "artificial-positive",
+      "seconds": 0.0056284579914063215
+    },
+    {
+      "case_id": "artificial-none",
+      "seconds": 0.004142792022321373
+    },
+    {
+      "case_id": "artificial-multiple",
+      "seconds": 0.004022875044029206
+    }
+  ],
+  "changed_options_handler_timings": [
+    {
+      "case_id": "artificial-positive",
+      "seconds": 0.013791540986858308
+    },
+    {
+      "case_id": "artificial-none",
+      "seconds": 0.03324508300283924
+    },
+    {
+      "case_id": "artificial-multiple",
+      "seconds": 0.015410833002533764
+    }
+  ],
+  "timing_protocol": "first-pass full handler timed per case before preparation/warm call with cleared cache, including new shapes and cache misses; one subsequent warm call per case; all options cached before cached timer; changed-options timer starts with empty cache; synchronization included; full validation and current-ID mapping included",
+  "resource_scope": "fresh scoring subprocess",
+  "mps_driver_allocated_bytes": 1093402624,
+  "process_peak_rss_bytes": 530481152,
+  "mps_current_allocated_bytes": 91170304,
+  "scope": "Fixed training/scoring only; no validation selection or promotion"
+}

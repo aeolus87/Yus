@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "stage": "cold_load",
+  "mode": "smoke",
+  "seed": 17,
+  "timings": {
+    "cold_load_seconds": 2.9803937500109896
+  },
+  "encoder_parameters": 22713216,
+  "scalar_parameters": 2,
+  "encoder_live_bytes": 90852864,
+  "scalar_live_bytes": 8,
+  "total_parameters": 22713218,
+  "total_parameter_bytes": 90852872,
+  "serialized_weights_bytes": 90868376,
+  "device": "mps",
+  "dtype": "float32",
+  "local_files_only": true,
+  "error": "ValueError: Pinned parameter names differ",
+  "traceback": "Traceback (most recent call last):\n  File \"/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/src/yus/experiment_worker.py\", line 280, in main\n    job = json.loads(Path(args.job).read_text()); run(job, report)\n                                                  ~~~^^^^^^^^^^^^^\n  File \"/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/src/yus/experiment_worker.py\", line 200, in run\n    raise ValueError('Pinned parameter names differ')\nValueError: Pinned parameter names differ\n"
+}

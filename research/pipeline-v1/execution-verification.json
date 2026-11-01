@@ -1,0 +1,24 @@
+{
+  "verdict": "verified_engineering_only",
+  "remaining_blockers": [],
+  "inspected_run": "benchmarks/runs/pipeline-v1/engineering-smoke-04",
+  "checks": {
+    "current_code_and_asset_freeze_hashes_match": true,
+    "checkpoint_and_manifest_binding_match": true,
+    "manifest_weight_sha256_matches": true,
+    "five_optimizer_reload_checks_true": true,
+    "fresh_baseline_and_candidate_score_checks_true": true,
+    "fresh_score_jobs_only_artificial_cases": true,
+    "real_source_gate_blocked_before_any_worker": true,
+    "failed_smoke_01_02_records_retained": true,
+    "no_real_train_or_protected_evaluation_stage": true,
+    "explicit_candidate_ineligible_and_no_accuracy_claim": true
+  },
+  "observations": {
+    "artificial_optimizer_steps": 1,
+    "reload_max_abs_error": 0.0,
+    "report_protected_confirmation_opened": false,
+    "report_candidate_eligible": false
+  },
+  "scope": "Independent saved-record/code/hash verification only; no model execution and no protected case content opened. This verifies engineering plumbing, not corpus qualification, accuracy, serving eligibility or promotion."
+}

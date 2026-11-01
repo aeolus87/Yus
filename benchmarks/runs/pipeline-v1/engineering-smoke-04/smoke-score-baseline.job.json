@@ -1,0 +1,85 @@
+{
+  "mode": "score",
+  "device": "mps",
+  "cases": [
+    {
+      "id": "artificial-positive",
+      "request": "Open the calendar",
+      "options": [
+        {
+          "id": "calendar",
+          "text": "Open calendar"
+        },
+        {
+          "id": "music",
+          "text": "Play music"
+        }
+      ],
+      "valid_option_ids": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "artificial-none",
+      "request": "Water the garden",
+      "options": [
+        {
+          "id": "0",
+          "text": "Open calendar"
+        },
+        {
+          "id": "1",
+          "text": "Play music"
+        },
+        {
+          "id": "2",
+          "text": "Read email"
+        },
+        {
+          "id": "3",
+          "text": "Set alarm"
+        },
+        {
+          "id": "4",
+          "text": "Show weather"
+        },
+        {
+          "id": "5",
+          "text": "Start timer"
+        },
+        {
+          "id": "6",
+          "text": "Take photo"
+        },
+        {
+          "id": "7",
+          "text": "Call friend"
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "artificial-multiple",
+      "request": "Show my appointments",
+      "options": [
+        {
+          "id": "calendar",
+          "text": "Open calendar"
+        },
+        {
+          "id": "agenda",
+          "text": "Show agenda"
+        },
+        {
+          "id": "music",
+          "text": "Play music"
+        }
+      ],
+      "valid_option_ids": [
+        "calendar",
+        "agenda"
+      ]
+    }
+  ],
+  "artifact_dir": "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/pipeline-v1/engineering-smoke-04/smoke-score-baseline-artifacts"
+}

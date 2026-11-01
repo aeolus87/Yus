@@ -1,0 +1,44 @@
+{
+  "status": "engineering_smoke_passed",
+  "stages": [
+    {
+      "stage": "freeze",
+      "status": "passed",
+      "seconds": 0.07386791700264439
+    },
+    {
+      "stage": "smoke",
+      "status": "passed",
+      "seconds": 5.175141166953836
+    },
+    {
+      "stage": "smoke-binding",
+      "status": "passed",
+      "seconds": 0.03600512497359887
+    },
+    {
+      "stage": "smoke-score-baseline",
+      "status": "passed",
+      "seconds": 3.372524458973203
+    },
+    {
+      "stage": "smoke-score-candidate",
+      "status": "passed",
+      "seconds": 2.870854082982987
+    }
+  ],
+  "wall_seconds": 11.530444959003944,
+  "automatic_promotion": false,
+  "protected_confirmation_opened": false,
+  "checks": {
+    "finite_gradients": true,
+    "encoder_weight_changed": true,
+    "full_encoder_training": true,
+    "token_limits_no_truncation": true,
+    "reload_score_equivalence": true,
+    "fresh_process_baseline_scoring": true,
+    "fresh_process_candidate_scoring": true
+  },
+  "candidate_eligible": false,
+  "scope": "One artificial optimizer step/save/reload mechanism check. No real corpus, benchmark accuracy or promotion."
+}

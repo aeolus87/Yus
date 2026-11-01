@@ -20,7 +20,7 @@ uv run --no-sync python -m yus.experiment_pipeline smoke \
   --output benchmarks/runs/my-artificial-smoke-01
 ```
 
-Use `--device cpu` if MPS is unavailable. This uses three artificial cases with 2, 8 and 3 options: positive, no-match and multiple-valid. It performs one real optimizer step, verifies finite gradients and actual changes to word embeddings and a transformer block, writes a safetensors checkpoint, reloads it and compares scores. The known unused BERT pooler is the only permitted missing-gradient exception. This is neither a candidate training run nor an accuracy benchmark; it cannot unlock a failed real-data gate.
+Use `--device cpu` if MPS is unavailable. This uses three artificial cases with 2, 8 and 3 options: positive, no-match and multiple-valid. It performs one real optimizer step, verifies finite gradients and actual changes to word embeddings and a transformer block, writes a safetensors checkpoint, reloads it and compares scores. Original-baseline and saved-artificial-checkpoint scoring are then exercised in separate fresh processes. The known unused BERT pooler is the only permitted missing-gradient exception; its tensors are identified independently of library wrapper names. This is neither a candidate training run nor an accuracy benchmark; it cannot unlock a failed real-data gate.
 
 ## Stages and outputs
 
