@@ -1,0 +1,102 @@
+{
+  "scope": "Separate conversational contexts on same host; no human validation or independent teacher training",
+  "freeze_commit": "1a3f626",
+  "freeze_sha256": "4cd2f1d7f6ef12134f38ed2df9d3dd1f1877064bc9f569420f902012c58b30a3",
+  "data_sha256": "adba53e418cab41ccafd52f0d7f0823e9defcda8358962bfe0ece9278b464ba2",
+  "summary_sha256": "a36f9afd2df116d9a357d6b0a8d44e7badf355033a24947866a781f99523c11c",
+  "score_export_sha256": "54a79eff69b9adb3e4c6658436312deb6c42d873501cc19dd21e2221999a64bc",
+  "prescore_researcher": {
+    "verdict": "science go",
+    "checks": [
+      "explicit three-operation contract",
+      "full balancedfactorial",
+      "matchedcombinedcontextcontrasts",
+      "fixedreferencesandreadouts",
+      "exposureandnumericalcouplinglimitations"
+    ]
+  },
+  "prescore_verifier": {
+    "verdict": "go",
+    "authored_queries": 36,
+    "references": 6,
+    "directions_including_controls": 522,
+    "checks": [
+      "target/operation clarity",
+      "exactfactorcoverage",
+      "canonicalsourceandtokenregeneration",
+      "reviewpacketcoverage",
+      "ongoingcontractintegrity",
+      "oldcutoffpaironly",
+      "fixedmean2referenceclassscores",
+      "replay/budget/no-retryguards"
+    ]
+  },
+  "fresh_label_review": {
+    "agent": "/root/operation_label_review",
+    "fork_turns": "none",
+    "allowed_inputs": [
+      "contract.json",
+      "blind-labels.json"
+    ],
+    "reviewed": 42,
+    "label_agreement": 42,
+    "unclear": 0,
+    "intended_labels_hidden": true,
+    "no_draft_revisions": true,
+    "human_validated": false
+  },
+  "postscore_verifier": {
+    "verdict": "correctness pass",
+    "directional_logits_replayed": 522,
+    "pair_means_replayed": 261,
+    "maximum_absolute_replay_error": 0.0,
+    "method": "canonical raw-pair tokenizer and direct strict-loaded model on same MPS host, not experiment batching helper",
+    "original_control_parent_difference": 9.5367431640625e-07,
+    "control_tolerance": 0.0001,
+    "checks": [
+      "36classscorevectorsandargmax/margins",
+      "3x3confusion",
+      "72same/144differentpairacceptance",
+      "12familiesandfactorgroups",
+      "18matchedcontextcomparisons",
+      "namedconfusionflags",
+      "allsource/review/token/scorehashes"
+    ],
+    "mismatches": 0,
+    "no_retraining_retuning_or_protected_access": true
+  },
+  "postscore_researcher": {
+    "verdict": "specific music-duration weakness, not global asking/doing failure",
+    "findings": [
+      "music2/12",
+      "timerremaining12/12",
+      "creation12/12",
+      "twooppositecontextflips",
+      "oldcutoffacceptsall216pairs"
+    ],
+    "limits": [
+      "authoredtemplates",
+      "sharednumericalbackground",
+      "twofixedreferencesperclass",
+      "asymmetrictrainingexposure",
+      "no naturalaccuracyclaim"
+    ]
+  },
+  "software_tests_passed": 71,
+  "parent_teacher_qualification": "failed, unchanged",
+  "no_training": true,
+  "no_promotion": true,
+  "protected_final_untouched": true,
+  "final_artifact_verifier": {
+    "verdict": "go",
+    "mismatches": 0,
+    "checks": [
+      "exported 216 authored and 45 control means plus 522 directional scores match sealed evidence",
+      "query/reference IDs and class order match",
+      "public authored review packet, mapping, contract, seal and judgments match",
+      "report quantities, exposure limits and unchanged qualification are consistent",
+      "historical tolerance replay distinguished from exact new independent replay"
+    ],
+    "no_additional_model_work": true
+  }
+}

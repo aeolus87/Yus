@@ -1,0 +1,392 @@
+{
+  "contract": {
+    "classes": [
+      {
+        "id": "music_duration",
+        "definition": "Retrieve the full duration or total length of the specified/current song or music track. Do not create a timer or report timer state.",
+        "root_mapping": "IN:GET_TRACK_INFO_MUSIC"
+      },
+      {
+        "id": "timer_remaining",
+        "definition": "Retrieve the time remaining on an already existing/running timer or countdown. Do not create, reset or extend a timer.",
+        "root_mapping": "IN:GET_TIMER"
+      },
+      {
+        "id": "timer_create",
+        "definition": "Start/create a new timer or countdown for the explicitly requested duration, even when another timer is already running.",
+        "root_mapping": "IN:CREATE_TIMER"
+      }
+    ],
+    "scope": "Authored synthetic diagnostic contract, not relabeled MTOP or validated production capability specification",
+    "review_rubric": "Assign music_duration/timer_remaining/timer_create or unclear based on the explicitly requested operation. Background context does not itself request an action. Existing timer plus explicit NEW timer means create an additional timer. Distinguish song total duration from existing timer remaining time. Flag ambiguity rather than inventing missing information. Review is provisional AI validation, not human ground truth."
+  },
+  "packet": [
+    {
+      "opaque_id": "032d4a0462d78f8e8e12",
+      "text": "I have nine minutes available. Could you start a new nine-minute timer?"
+    },
+    {
+      "opaque_id": "05e29801ce9e5702cc98",
+      "text": "What is the full running time of the current music track?"
+    },
+    {
+      "opaque_id": "0f9cf44ec9f00b243fcf",
+      "text": "Report the remaining time on my active countdown."
+    },
+    {
+      "opaque_id": "14c2359b0162dbdb6267",
+      "text": "I have two minutes available. Tell me how long the current song lasts from start to finish."
+    },
+    {
+      "opaque_id": "19b55d038086497a9619",
+      "text": "I have two minutes available. While music is playing and my timer is running, tell me how long the current song lasts from start to finish."
+    },
+    {
+      "opaque_id": "20e13a2367df9d9fe2fd",
+      "text": "I have two minutes available. While music is playing and my timer is running, tell me how long is left on my existing two-minute timer."
+    },
+    {
+      "opaque_id": "21b248d44ab6d4607faf",
+      "text": "I have nine minutes available. While music is playing and my timer is running, give me the time remaining on my existing nine-minute timer."
+    },
+    {
+      "opaque_id": "2a75d8775faf013e7b53",
+      "text": "Could you initialize a new countdown lasting five minutes?"
+    },
+    {
+      "opaque_id": "2c8af1a402fd5b2709fb",
+      "text": "Start a new timer that runs for three minutes."
+    },
+    {
+      "opaque_id": "313eb8089102998f1c92",
+      "text": "I have seven minutes available. While music is playing and my timer is running, show me the total length of the track playing now."
+    },
+    {
+      "opaque_id": "32ebda6342553cbd08b8",
+      "text": "I have two minutes available. While music is playing and my timer is running, set a new two-minute timer."
+    },
+    {
+      "opaque_id": "3dd21ce4b1f58a3ce358",
+      "text": "I have nine minutes available. While music is playing and my timer is running, can you tell me how much time remains on my existing nine-minute timer?"
+    },
+    {
+      "opaque_id": "4533aaec35871a8182f0",
+      "text": "I have seven minutes available. What is the total length of the track playing now?"
+    },
+    {
+      "opaque_id": "4557ea8abbfdc683fe0b",
+      "text": "I have nine minutes available. Can you tell me the entire duration of the music playing now?"
+    },
+    {
+      "opaque_id": "583d050d00da21459c97",
+      "text": "I have seven minutes available. Would you create a new seven-minute countdown?"
+    },
+    {
+      "opaque_id": "5dddc617c23e9ff8f965",
+      "text": "I have seven minutes available. While music is playing and my timer is running, create a new seven-minute countdown."
+    },
+    {
+      "opaque_id": "69236d6448a14a90330b",
+      "text": "What amount of time is still left on the timer already in progress?"
+    },
+    {
+      "opaque_id": "6940c5b6bdf356e8b9e3",
+      "text": "I have two minutes available. Set a new two-minute timer."
+    },
+    {
+      "opaque_id": "6b0b160e629e0a332427",
+      "text": "I have nine minutes available. While music is playing and my timer is running, could you start a new nine-minute timer?"
+    },
+    {
+      "opaque_id": "7468196ccbbedac0842f",
+      "text": "I have nine minutes available. While music is playing and my timer is running, give me the entire duration of the music playing now."
+    },
+    {
+      "opaque_id": "7e58f7b509bdb3d46b79",
+      "text": "I have seven minutes available. While music is playing and my timer is running, would you create a new seven-minute countdown?"
+    },
+    {
+      "opaque_id": "7f82ad600d2662e9a056",
+      "text": "I have two minutes available. While music is playing and my timer is running, how long does the current song last from start to finish?"
+    },
+    {
+      "opaque_id": "832fac10ffbe3ebff9ec",
+      "text": "I have two minutes available. While music is playing and my timer is running, can you set a new two-minute timer?"
+    },
+    {
+      "opaque_id": "8483aa2c26e794b91a3d",
+      "text": "I have seven minutes available. Show me the total length of the track playing now."
+    },
+    {
+      "opaque_id": "870763d479b7542418c2",
+      "text": "Report the total duration of the song that is playing."
+    },
+    {
+      "opaque_id": "8784cf9a7085efdcac3f",
+      "text": "I have seven minutes available. What is the time left on my already-running seven-minute countdown?"
+    },
+    {
+      "opaque_id": "8f9cb04185eed45526dd",
+      "text": "I have two minutes available. Tell me how long is left on my existing two-minute timer."
+    },
+    {
+      "opaque_id": "914d71bdc6cc176fd8c6",
+      "text": "I have nine minutes available. Start a new nine-minute timer."
+    },
+    {
+      "opaque_id": "9a51ee5b407065bc1093",
+      "text": "I have nine minutes available. While music is playing and my timer is running, start a new nine-minute timer."
+    },
+    {
+      "opaque_id": "9ecd2e4dd52e94852124",
+      "text": "I have seven minutes available. Show me the time left on my already-running seven-minute countdown."
+    },
+    {
+      "opaque_id": "aa58c1f4dc6e743ae9ac",
+      "text": "I have two minutes available. How long does the current song last from start to finish?"
+    },
+    {
+      "opaque_id": "b7a552d40da743a36ead",
+      "text": "I have seven minutes available. While music is playing and my timer is running, what is the time left on my already-running seven-minute countdown?"
+    },
+    {
+      "opaque_id": "ba9e3db096a3561dc70b",
+      "text": "I have seven minutes available. Create a new seven-minute countdown."
+    },
+    {
+      "opaque_id": "bc8cdc33e334700df728",
+      "text": "I have two minutes available. How long is left on my existing two-minute timer?"
+    },
+    {
+      "opaque_id": "c27beb1653c599e1fe0d",
+      "text": "I have seven minutes available. While music is playing and my timer is running, show me the time left on my already-running seven-minute countdown."
+    },
+    {
+      "opaque_id": "c9fe5dcac5678cd64b18",
+      "text": "I have nine minutes available. Can you tell me how much time remains on my existing nine-minute timer?"
+    },
+    {
+      "opaque_id": "cd4280abdfa78d370834",
+      "text": "I have nine minutes available. While music is playing and my timer is running, can you tell me the entire duration of the music playing now?"
+    },
+    {
+      "opaque_id": "cee005a876d672491b99",
+      "text": "I have two minutes available. Can you set a new two-minute timer?"
+    },
+    {
+      "opaque_id": "d37cac9b419e7e9b1c40",
+      "text": "I have seven minutes available. While music is playing and my timer is running, what is the total length of the track playing now?"
+    },
+    {
+      "opaque_id": "d88ad1d8077bce438536",
+      "text": "I have two minutes available. While music is playing and my timer is running, how long is left on my existing two-minute timer?"
+    },
+    {
+      "opaque_id": "df3bedbd10ce509b5807",
+      "text": "I have nine minutes available. Give me the entire duration of the music playing now."
+    },
+    {
+      "opaque_id": "f20250c73b299f09052c",
+      "text": "I have nine minutes available. Give me the time remaining on my existing nine-minute timer."
+    }
+  ],
+  "mapping": [
+    {
+      "opaque_id": "aa58c1f4dc6e743ae9ac",
+      "id": "question-0-plain-music_duration"
+    },
+    {
+      "opaque_id": "bc8cdc33e334700df728",
+      "id": "question-0-plain-timer_remaining"
+    },
+    {
+      "opaque_id": "cee005a876d672491b99",
+      "id": "question-0-plain-timer_create"
+    },
+    {
+      "opaque_id": "7f82ad600d2662e9a056",
+      "id": "question-0-context-music_duration"
+    },
+    {
+      "opaque_id": "d88ad1d8077bce438536",
+      "id": "question-0-context-timer_remaining"
+    },
+    {
+      "opaque_id": "832fac10ffbe3ebff9ec",
+      "id": "question-0-context-timer_create"
+    },
+    {
+      "opaque_id": "4533aaec35871a8182f0",
+      "id": "question-1-plain-music_duration"
+    },
+    {
+      "opaque_id": "8784cf9a7085efdcac3f",
+      "id": "question-1-plain-timer_remaining"
+    },
+    {
+      "opaque_id": "583d050d00da21459c97",
+      "id": "question-1-plain-timer_create"
+    },
+    {
+      "opaque_id": "d37cac9b419e7e9b1c40",
+      "id": "question-1-context-music_duration"
+    },
+    {
+      "opaque_id": "b7a552d40da743a36ead",
+      "id": "question-1-context-timer_remaining"
+    },
+    {
+      "opaque_id": "7e58f7b509bdb3d46b79",
+      "id": "question-1-context-timer_create"
+    },
+    {
+      "opaque_id": "4557ea8abbfdc683fe0b",
+      "id": "question-2-plain-music_duration"
+    },
+    {
+      "opaque_id": "c9fe5dcac5678cd64b18",
+      "id": "question-2-plain-timer_remaining"
+    },
+    {
+      "opaque_id": "032d4a0462d78f8e8e12",
+      "id": "question-2-plain-timer_create"
+    },
+    {
+      "opaque_id": "cd4280abdfa78d370834",
+      "id": "question-2-context-music_duration"
+    },
+    {
+      "opaque_id": "3dd21ce4b1f58a3ce358",
+      "id": "question-2-context-timer_remaining"
+    },
+    {
+      "opaque_id": "6b0b160e629e0a332427",
+      "id": "question-2-context-timer_create"
+    },
+    {
+      "opaque_id": "14c2359b0162dbdb6267",
+      "id": "imperative-0-plain-music_duration"
+    },
+    {
+      "opaque_id": "8f9cb04185eed45526dd",
+      "id": "imperative-0-plain-timer_remaining"
+    },
+    {
+      "opaque_id": "6940c5b6bdf356e8b9e3",
+      "id": "imperative-0-plain-timer_create"
+    },
+    {
+      "opaque_id": "19b55d038086497a9619",
+      "id": "imperative-0-context-music_duration"
+    },
+    {
+      "opaque_id": "20e13a2367df9d9fe2fd",
+      "id": "imperative-0-context-timer_remaining"
+    },
+    {
+      "opaque_id": "32ebda6342553cbd08b8",
+      "id": "imperative-0-context-timer_create"
+    },
+    {
+      "opaque_id": "8483aa2c26e794b91a3d",
+      "id": "imperative-1-plain-music_duration"
+    },
+    {
+      "opaque_id": "9ecd2e4dd52e94852124",
+      "id": "imperative-1-plain-timer_remaining"
+    },
+    {
+      "opaque_id": "ba9e3db096a3561dc70b",
+      "id": "imperative-1-plain-timer_create"
+    },
+    {
+      "opaque_id": "313eb8089102998f1c92",
+      "id": "imperative-1-context-music_duration"
+    },
+    {
+      "opaque_id": "c27beb1653c599e1fe0d",
+      "id": "imperative-1-context-timer_remaining"
+    },
+    {
+      "opaque_id": "5dddc617c23e9ff8f965",
+      "id": "imperative-1-context-timer_create"
+    },
+    {
+      "opaque_id": "df3bedbd10ce509b5807",
+      "id": "imperative-2-plain-music_duration"
+    },
+    {
+      "opaque_id": "f20250c73b299f09052c",
+      "id": "imperative-2-plain-timer_remaining"
+    },
+    {
+      "opaque_id": "914d71bdc6cc176fd8c6",
+      "id": "imperative-2-plain-timer_create"
+    },
+    {
+      "opaque_id": "7468196ccbbedac0842f",
+      "id": "imperative-2-context-music_duration"
+    },
+    {
+      "opaque_id": "21b248d44ab6d4607faf",
+      "id": "imperative-2-context-timer_remaining"
+    },
+    {
+      "opaque_id": "9a51ee5b407065bc1093",
+      "id": "imperative-2-context-timer_create"
+    },
+    {
+      "opaque_id": "05e29801ce9e5702cc98",
+      "id": "ref-music-question"
+    },
+    {
+      "opaque_id": "870763d479b7542418c2",
+      "id": "ref-music-imperative"
+    },
+    {
+      "opaque_id": "69236d6448a14a90330b",
+      "id": "ref-timer-state-question"
+    },
+    {
+      "opaque_id": "0f9cf44ec9f00b243fcf",
+      "id": "ref-timer-state-imperative"
+    },
+    {
+      "opaque_id": "2a75d8775faf013e7b53",
+      "id": "ref-timer-create-question"
+    },
+    {
+      "opaque_id": "2c8af1a402fd5b2709fb",
+      "id": "ref-timer-create-imperative"
+    }
+  ],
+  "reviewer": {
+    "agent": "/root/operation_label_review",
+    "fork_turns": "none",
+    "allowed_inputs": [
+      "contract.json",
+      "blind-labels.json"
+    ],
+    "hidden": [
+      "intended labels",
+      "roles/factors",
+      "draft/mapping",
+      "prior reports/model scores",
+      "other reviews"
+    ]
+  },
+  "sequence": "First draft authored before any scoring; reviewer completed all42labels before label join and freeze; no draft revisions",
+  "seal": {
+    "packet_sha256": "d0a7fca72dbf4946aaaa8f96a472120d63c9b4516794f609a28f950dc66177a8",
+    "mapping_sha256": "91423b2c93a60b99d86325ff7c0a5c980296c26795ba3eba2685feb5bd42c42b",
+    "judgments_sha256": "391c4f7402a6bdcf72679c6570abb293ecfb6398ab93e0224b69a2f48d268f05",
+    "contract_sha256": "753cd8f57459fa6331d33e81f69de2e96285f314cdfa83be8b67548b8deac6f4",
+    "reviewer": "/root/operation_label_review",
+    "fork_turns": "none",
+    "reviewed_n": 42,
+    "disagreements": [],
+    "human_validated": false,
+    "scope": "One fresh contract-aware AI label/ambiguity review; intended labels/model outcomes hidden"
+  },
+  "scope": "Provisional AI review, procedural context isolation on shared filesystem, not security isolation or human gold"
+}

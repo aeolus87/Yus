@@ -1,0 +1,1165 @@
+{
+  "freeze_sha256": "4cd2f1d7f6ef12134f38ed2df9d3dd1f1877064bc9f569420f902012c58b30a3",
+  "arrays_sha256": "9cd55836f6e7e9fdc07e9a6f4854444fb492e0e5be3aef3dd688275c247dfff9",
+  "original_controls_replayed": 45,
+  "maximum_control_error": 9.5367431640625e-07,
+  "forward_seconds": 1.0434931649942882,
+  "review": {
+    "packet_sha256": "d0a7fca72dbf4946aaaa8f96a472120d63c9b4516794f609a28f950dc66177a8",
+    "mapping_sha256": "91423b2c93a60b99d86325ff7c0a5c980296c26795ba3eba2685feb5bd42c42b",
+    "judgments_sha256": "391c4f7402a6bdcf72679c6570abb293ecfb6398ab93e0224b69a2f48d268f05",
+    "contract_sha256": "753cd8f57459fa6331d33e81f69de2e96285f314cdfa83be8b67548b8deac6f4",
+    "reviewer": "/root/operation_label_review",
+    "fork_turns": "none",
+    "reviewed_n": 42,
+    "disagreements": [],
+    "human_validated": false,
+    "scope": "One fresh contract-aware AI label/ambiguity review; intended labels/model outcomes hidden"
+  },
+  "queries": [
+    {
+      "id": "question-0-plain-music_duration",
+      "target": "music_duration",
+      "family": "question-0-plain",
+      "matched_context_group": "question-0-music_duration",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "predicted": "timer_remaining",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 3.973788559436798,
+        "timer_remaining": 5.219228029251099,
+        "timer_create": 4.349793436937034
+      },
+      "target_margin": -1.2454394698143005,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.4732271432876587,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-0-plain-timer_remaining",
+      "target": "timer_remaining",
+      "family": "question-0-plain",
+      "matched_context_group": "question-0-timer_remaining",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 1.0427784994244576,
+        "timer_remaining": 6.155023157596588,
+        "timer_create": 3.718317210674286
+      },
+      "target_margin": 2.4367059469223022,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.5973976850509644,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-0-plain-timer_create",
+      "target": "timer_create",
+      "family": "question-0-plain",
+      "matched_context_group": "question-0-timer_create",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 2.0389052033424377,
+        "timer_remaining": 4.649679958820343,
+        "timer_create": 7.7540271282196045
+      },
+      "target_margin": 3.1043471693992615,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.3091254830360413,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-0-context-music_duration",
+      "target": "music_duration",
+      "family": "question-0-context",
+      "matched_context_group": "question-0-music_duration",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "predicted": "timer_remaining",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 5.219644784927368,
+        "timer_remaining": 5.684650003910065,
+        "timer_create": 4.685916259884834
+      },
+      "target_margin": -0.46500521898269653,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.3433917760849,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-0-context-timer_remaining",
+      "target": "timer_remaining",
+      "family": "question-0-context",
+      "matched_context_group": "question-0-timer_remaining",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 3.899407982826233,
+        "timer_remaining": 6.343229413032532,
+        "timer_create": 3.845270276069641
+      },
+      "target_margin": 2.443821430206299,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.6556458473205566,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-0-context-timer_create",
+      "target": "timer_create",
+      "family": "question-0-context",
+      "matched_context_group": "question-0-timer_create",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.484313786029816,
+        "timer_remaining": 5.798588752746582,
+        "timer_create": 7.194668650627136
+      },
+      "target_margin": 1.3960798978805542,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 0.9043339490890503,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-1-plain-music_duration",
+      "target": "music_duration",
+      "family": "question-1-plain",
+      "matched_context_group": "question-1-music_duration",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "predicted": "timer_create",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 2.536026209592819,
+        "timer_remaining": 0.5799188762903214,
+        "timer_create": 3.0700654089450836
+      },
+      "target_margin": -0.5340391993522644,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 3.3920423686504364,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-1-plain-timer_remaining",
+      "target": "timer_remaining",
+      "family": "question-1-plain",
+      "matched_context_group": "question-1-timer_remaining",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 2.6546990871429443,
+        "timer_remaining": 5.648455739021301,
+        "timer_create": 4.520008355379105
+      },
+      "target_margin": 1.1284473836421967,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.4848692417144775,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-1-plain-timer_create",
+      "target": "timer_create",
+      "family": "question-1-plain",
+      "matched_context_group": "question-1-timer_create",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 0.9228349924087524,
+        "timer_remaining": -0.43513596057891846,
+        "timer_create": 7.564342021942139
+      },
+      "target_margin": 6.641507029533386,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.1537929773330688,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-1-context-music_duration",
+      "target": "music_duration",
+      "family": "question-1-context",
+      "matched_context_group": "question-1-music_duration",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "predicted": "music_duration",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.682973861694336,
+        "timer_remaining": 4.549785375595093,
+        "timer_create": 4.376827538013458
+      },
+      "target_margin": 0.13318848609924316,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.987966537475586,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-1-context-timer_remaining",
+      "target": "timer_remaining",
+      "family": "question-1-context",
+      "matched_context_group": "question-1-timer_remaining",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.7777857184410095,
+        "timer_remaining": 6.362206339836121,
+        "timer_create": 4.95696747303009
+      },
+      "target_margin": 1.4052388668060303,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.1384965181350708,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-1-context-timer_create",
+      "target": "timer_create",
+      "family": "question-1-context",
+      "matched_context_group": "question-1-timer_create",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.983352959156036,
+        "timer_remaining": 5.086438238620758,
+        "timer_create": 7.864206671714783
+      },
+      "target_margin": 2.7777684330940247,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.9700777530670166,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-2-plain-music_duration",
+      "target": "music_duration",
+      "family": "question-2-plain",
+      "matched_context_group": "question-2-music_duration",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "predicted": "music_duration",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.156698167324066,
+        "timer_remaining": 3.355211615562439,
+        "timer_create": 2.6144255129620433
+      },
+      "target_margin": 0.8014865517616272,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.6380486488342285,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-2-plain-timer_remaining",
+      "target": "timer_remaining",
+      "family": "question-2-plain",
+      "matched_context_group": "question-2-timer_remaining",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 2.743053212761879,
+        "timer_remaining": 6.734026074409485,
+        "timer_create": 3.8956688717007637
+      },
+      "target_margin": 2.838357202708721,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.9865581691265106,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-2-plain-timer_create",
+      "target": "timer_create",
+      "family": "question-2-plain",
+      "matched_context_group": "question-2-timer_create",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 1.3267079591751099,
+        "timer_remaining": 4.044096410274506,
+        "timer_create": 8.34404730796814
+      },
+      "target_margin": 4.299950897693634,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.1873493194580078,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-2-context-music_duration",
+      "target": "music_duration",
+      "family": "question-2-context",
+      "matched_context_group": "question-2-music_duration",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "predicted": "timer_remaining",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 5.2628825306892395,
+        "timer_remaining": 5.822791218757629,
+        "timer_create": 5.18489870429039
+      },
+      "target_margin": -0.5599086880683899,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.4809077978134155,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-2-context-timer_remaining",
+      "target": "timer_remaining",
+      "family": "question-2-context",
+      "matched_context_group": "question-2-timer_remaining",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 5.008189618587494,
+        "timer_remaining": 6.675658226013184,
+        "timer_create": 4.4310480654239655
+      },
+      "target_margin": 1.6674686074256897,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.8597370386123657,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "question-2-context-timer_create",
+      "target": "timer_create",
+      "family": "question-2-context",
+      "matched_context_group": "question-2-timer_create",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 3.80071884393692,
+        "timer_remaining": 5.359732925891876,
+        "timer_create": 7.586622357368469
+      },
+      "target_margin": 2.226889431476593,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 0.9724310636520386,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-0-plain-music_duration",
+      "target": "music_duration",
+      "family": "imperative-0-plain",
+      "matched_context_group": "imperative-0-music_duration",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "predicted": "timer_remaining",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 4.309474766254425,
+        "timer_remaining": 5.601721167564392,
+        "timer_create": 4.197245709598064
+      },
+      "target_margin": -1.292246401309967,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 2.0854705572128296,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-0-plain-timer_remaining",
+      "target": "timer_remaining",
+      "family": "imperative-0-plain",
+      "matched_context_group": "imperative-0-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 2.3555198907852173,
+        "timer_remaining": 7.3440940380096436,
+        "timer_create": 4.177746385335922
+      },
+      "target_margin": 3.1663476526737213,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.114259958267212,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-0-plain-timer_create",
+      "target": "timer_create",
+      "family": "imperative-0-plain",
+      "matched_context_group": "imperative-0-timer_create",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 2.5436702370643616,
+        "timer_remaining": 4.489316761493683,
+        "timer_create": 7.549512028694153
+      },
+      "target_margin": 3.06019526720047,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 2.0133718252182007,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-0-context-music_duration",
+      "target": "music_duration",
+      "family": "imperative-0-context",
+      "matched_context_group": "imperative-0-music_duration",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "predicted": "timer_remaining",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 5.493672788143158,
+        "timer_remaining": 5.969654560089111,
+        "timer_create": 5.284916400909424
+      },
+      "target_margin": -0.47598177194595337,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.4324711561203003,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-0-context-timer_remaining",
+      "target": "timer_remaining",
+      "family": "imperative-0-context",
+      "matched_context_group": "imperative-0-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.898442089557648,
+        "timer_remaining": 6.9559080600738525,
+        "timer_create": 4.639055460691452
+      },
+      "target_margin": 2.057465970516205,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.5957722663879395,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-0-context-timer_create",
+      "target": "timer_create",
+      "family": "imperative-0-context",
+      "matched_context_group": "imperative-0-timer_create",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.76398241519928,
+        "timer_remaining": 5.9308037757873535,
+        "timer_create": 7.1302748918533325
+      },
+      "target_margin": 1.199471116065979,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 0.34002685546875,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-1-plain-music_duration",
+      "target": "music_duration",
+      "family": "imperative-1-plain",
+      "matched_context_group": "imperative-1-music_duration",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "predicted": "timer_create",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 1.6711537837982178,
+        "timer_remaining": -0.15258511528372765,
+        "timer_create": 2.6847710609436035
+      },
+      "target_margin": -1.0136172771453857,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 3.9359805583953857,
+      "directional_pair_cutoff_disagreements": 2
+    },
+    {
+      "id": "imperative-1-plain-timer_remaining",
+      "target": "timer_remaining",
+      "family": "imperative-1-plain",
+      "matched_context_group": "imperative-1-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 1.3131406046450138,
+        "timer_remaining": 4.573251724243164,
+        "timer_create": 4.4590469896793365
+      },
+      "target_margin": 0.11420473456382751,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 0.7936208844184875,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-1-plain-timer_create",
+      "target": "timer_create",
+      "family": "imperative-1-plain",
+      "matched_context_group": "imperative-1-timer_create",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 0.4332065060734749,
+        "timer_remaining": -1.5732779204845428,
+        "timer_create": 7.443501234054565
+      },
+      "target_margin": 7.0102947279810905,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.2860261648893356,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-1-context-music_duration",
+      "target": "music_duration",
+      "family": "imperative-1-context",
+      "matched_context_group": "imperative-1-music_duration",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "predicted": "timer_create",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 4.707135856151581,
+        "timer_remaining": 4.697397351264954,
+        "timer_create": 5.020623669028282
+      },
+      "target_margin": -0.31348781287670135,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.6547553539276123,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-1-context-timer_remaining",
+      "target": "timer_remaining",
+      "family": "imperative-1-context",
+      "matched_context_group": "imperative-1-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.522619664669037,
+        "timer_remaining": 6.304141521453857,
+        "timer_create": 5.585122108459473
+      },
+      "target_margin": 0.7190194129943848,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.0683642625808716,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-1-context-timer_create",
+      "target": "timer_create",
+      "family": "imperative-1-context",
+      "matched_context_group": "imperative-1-timer_create",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.778649389743805,
+        "timer_remaining": 4.701507866382599,
+        "timer_create": 7.937353610992432
+      },
+      "target_margin": 3.1587042212486267,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.8826757669448853,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-2-plain-music_duration",
+      "target": "music_duration",
+      "family": "imperative-2-plain",
+      "matched_context_group": "imperative-2-music_duration",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "predicted": "timer_create",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 3.3310818821191788,
+        "timer_remaining": 2.231262981891632,
+        "timer_create": 4.693685412406921
+      },
+      "target_margin": -1.3626035302877426,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.5836713314056396,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-2-plain-timer_remaining",
+      "target": "timer_remaining",
+      "family": "imperative-2-plain",
+      "matched_context_group": "imperative-2-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 2.1203177347779274,
+        "timer_remaining": 6.451105713844299,
+        "timer_create": 6.181524574756622
+      },
+      "target_margin": 0.269581139087677,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 2.38985013961792,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-2-plain-timer_create",
+      "target": "timer_create",
+      "family": "imperative-2-plain",
+      "matched_context_group": "imperative-2-timer_create",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 0.9670304656028748,
+        "timer_remaining": 2.953081339597702,
+        "timer_create": 7.757198214530945
+      },
+      "target_margin": 4.804116874933243,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.0104194283485413,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-2-context-music_duration",
+      "target": "music_duration",
+      "family": "imperative-2-context",
+      "matched_context_group": "imperative-2-music_duration",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "predicted": "timer_create",
+      "correct": false,
+      "class_scores": {
+        "music_duration": 4.572381913661957,
+        "timer_remaining": 5.358537197113037,
+        "timer_create": 5.700851142406464
+      },
+      "target_margin": -1.1284692287445068,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.737783670425415,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-2-context-timer_remaining",
+      "target": "timer_remaining",
+      "family": "imperative-2-context",
+      "matched_context_group": "imperative-2-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "predicted": "timer_remaining",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 4.517836511135101,
+        "timer_remaining": 6.610008478164673,
+        "timer_create": 5.624766051769257
+      },
+      "target_margin": 0.9852424263954163,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 1.2360751628875732,
+      "directional_pair_cutoff_disagreements": 0
+    },
+    {
+      "id": "imperative-2-context-timer_create",
+      "target": "timer_create",
+      "family": "imperative-2-context",
+      "matched_context_group": "imperative-2-timer_create",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "predicted": "timer_create",
+      "correct": true,
+      "class_scores": {
+        "music_duration": 3.8917922973632812,
+        "timer_remaining": 5.020437061786652,
+        "timer_create": 7.131819009780884
+      },
+      "target_margin": 2.111381947994232,
+      "same_class_pairs_accepted": 2,
+      "different_class_pairs_accepted": 4,
+      "directional_absolute_gap_median": 0.6408064365386963,
+      "directional_pair_cutoff_disagreements": 0
+    }
+  ],
+  "confusion": {
+    "music_duration": {
+      "music_duration": 2,
+      "timer_remaining": 5,
+      "timer_create": 5
+    },
+    "timer_remaining": {
+      "music_duration": 0,
+      "timer_remaining": 12,
+      "timer_create": 0
+    },
+    "timer_create": {
+      "music_duration": 0,
+      "timer_remaining": 0,
+      "timer_create": 12
+    }
+  },
+  "correct": 26,
+  "n": 36,
+  "same_class_pairs_accepted": 72,
+  "same_class_pairs_n": 72,
+  "different_class_pairs_accepted": 144,
+  "different_class_pairs_n": 144,
+  "families": {
+    "imperative-0-context": {
+      "correct": 2,
+      "n": 3
+    },
+    "imperative-0-plain": {
+      "correct": 2,
+      "n": 3
+    },
+    "imperative-1-context": {
+      "correct": 2,
+      "n": 3
+    },
+    "imperative-1-plain": {
+      "correct": 2,
+      "n": 3
+    },
+    "imperative-2-context": {
+      "correct": 2,
+      "n": 3
+    },
+    "imperative-2-plain": {
+      "correct": 2,
+      "n": 3
+    },
+    "question-0-context": {
+      "correct": 2,
+      "n": 3
+    },
+    "question-0-plain": {
+      "correct": 2,
+      "n": 3
+    },
+    "question-1-context": {
+      "correct": 3,
+      "n": 3
+    },
+    "question-1-plain": {
+      "correct": 2,
+      "n": 3
+    },
+    "question-2-context": {
+      "correct": 2,
+      "n": 3
+    },
+    "question-2-plain": {
+      "correct": 3,
+      "n": 3
+    }
+  },
+  "factor_counts": {
+    "speech_form": {
+      "imperative": {
+        "correct": 12,
+        "n": 18
+      },
+      "question": {
+        "correct": 14,
+        "n": 18
+      }
+    },
+    "frame": {
+      "0": {
+        "correct": 8,
+        "n": 12
+      },
+      "1": {
+        "correct": 9,
+        "n": 12
+      },
+      "2": {
+        "correct": 9,
+        "n": 12
+      }
+    },
+    "distractor_context": {
+      "False": {
+        "correct": 13,
+        "n": 18
+      },
+      "True": {
+        "correct": 13,
+        "n": 18
+      }
+    }
+  },
+  "matched_context": [
+    {
+      "group": "imperative-0-music_duration",
+      "plain_id": "imperative-0-plain-music_duration",
+      "context_id": "imperative-0-context-music_duration",
+      "plain_prediction": "timer_remaining",
+      "context_prediction": "timer_remaining",
+      "prediction_changed": false,
+      "plain_correct": false,
+      "context_correct": false,
+      "target_margin_difference": 0.8162646293640137
+    },
+    {
+      "group": "imperative-0-timer_create",
+      "plain_id": "imperative-0-plain-timer_create",
+      "context_id": "imperative-0-context-timer_create",
+      "plain_prediction": "timer_create",
+      "context_prediction": "timer_create",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": -1.860724151134491
+    },
+    {
+      "group": "imperative-0-timer_remaining",
+      "plain_id": "imperative-0-plain-timer_remaining",
+      "context_id": "imperative-0-context-timer_remaining",
+      "plain_prediction": "timer_remaining",
+      "context_prediction": "timer_remaining",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": -1.1088816821575165
+    },
+    {
+      "group": "imperative-1-music_duration",
+      "plain_id": "imperative-1-plain-music_duration",
+      "context_id": "imperative-1-context-music_duration",
+      "plain_prediction": "timer_create",
+      "context_prediction": "timer_create",
+      "prediction_changed": false,
+      "plain_correct": false,
+      "context_correct": false,
+      "target_margin_difference": 0.7001294642686844
+    },
+    {
+      "group": "imperative-1-timer_create",
+      "plain_id": "imperative-1-plain-timer_create",
+      "context_id": "imperative-1-context-timer_create",
+      "plain_prediction": "timer_create",
+      "context_prediction": "timer_create",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": -3.851590506732464
+    },
+    {
+      "group": "imperative-1-timer_remaining",
+      "plain_id": "imperative-1-plain-timer_remaining",
+      "context_id": "imperative-1-context-timer_remaining",
+      "plain_prediction": "timer_remaining",
+      "context_prediction": "timer_remaining",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": 0.6048146784305573
+    },
+    {
+      "group": "imperative-2-music_duration",
+      "plain_id": "imperative-2-plain-music_duration",
+      "context_id": "imperative-2-context-music_duration",
+      "plain_prediction": "timer_create",
+      "context_prediction": "timer_create",
+      "prediction_changed": false,
+      "plain_correct": false,
+      "context_correct": false,
+      "target_margin_difference": 0.23413430154323578
+    },
+    {
+      "group": "imperative-2-timer_create",
+      "plain_id": "imperative-2-plain-timer_create",
+      "context_id": "imperative-2-context-timer_create",
+      "plain_prediction": "timer_create",
+      "context_prediction": "timer_create",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": -2.6927349269390106
+    },
+    {
+      "group": "imperative-2-timer_remaining",
+      "plain_id": "imperative-2-plain-timer_remaining",
+      "context_id": "imperative-2-context-timer_remaining",
+      "plain_prediction": "timer_remaining",
+      "context_prediction": "timer_remaining",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": 0.7156612873077393
+    },
+    {
+      "group": "question-0-music_duration",
+      "plain_id": "question-0-plain-music_duration",
+      "context_id": "question-0-context-music_duration",
+      "plain_prediction": "timer_remaining",
+      "context_prediction": "timer_remaining",
+      "prediction_changed": false,
+      "plain_correct": false,
+      "context_correct": false,
+      "target_margin_difference": 0.780434250831604
+    },
+    {
+      "group": "question-0-timer_create",
+      "plain_id": "question-0-plain-timer_create",
+      "context_id": "question-0-context-timer_create",
+      "plain_prediction": "timer_create",
+      "context_prediction": "timer_create",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": -1.7082672715187073
+    },
+    {
+      "group": "question-0-timer_remaining",
+      "plain_id": "question-0-plain-timer_remaining",
+      "context_id": "question-0-context-timer_remaining",
+      "plain_prediction": "timer_remaining",
+      "context_prediction": "timer_remaining",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": 0.007115483283996582
+    },
+    {
+      "group": "question-1-music_duration",
+      "plain_id": "question-1-plain-music_duration",
+      "context_id": "question-1-context-music_duration",
+      "plain_prediction": "timer_create",
+      "context_prediction": "music_duration",
+      "prediction_changed": true,
+      "plain_correct": false,
+      "context_correct": true,
+      "target_margin_difference": 0.6672276854515076
+    },
+    {
+      "group": "question-1-timer_create",
+      "plain_id": "question-1-plain-timer_create",
+      "context_id": "question-1-context-timer_create",
+      "plain_prediction": "timer_create",
+      "context_prediction": "timer_create",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": -3.8637385964393616
+    },
+    {
+      "group": "question-1-timer_remaining",
+      "plain_id": "question-1-plain-timer_remaining",
+      "context_id": "question-1-context-timer_remaining",
+      "plain_prediction": "timer_remaining",
+      "context_prediction": "timer_remaining",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": 0.2767914831638336
+    },
+    {
+      "group": "question-2-music_duration",
+      "plain_id": "question-2-plain-music_duration",
+      "context_id": "question-2-context-music_duration",
+      "plain_prediction": "music_duration",
+      "context_prediction": "timer_remaining",
+      "prediction_changed": true,
+      "plain_correct": true,
+      "context_correct": false,
+      "target_margin_difference": -1.361395239830017
+    },
+    {
+      "group": "question-2-timer_create",
+      "plain_id": "question-2-plain-timer_create",
+      "context_id": "question-2-context-timer_create",
+      "plain_prediction": "timer_create",
+      "context_prediction": "timer_create",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": -2.073061466217041
+    },
+    {
+      "group": "question-2-timer_remaining",
+      "plain_id": "question-2-plain-timer_remaining",
+      "context_id": "question-2-context-timer_remaining",
+      "plain_prediction": "timer_remaining",
+      "context_prediction": "timer_remaining",
+      "prediction_changed": false,
+      "plain_correct": true,
+      "context_correct": true,
+      "target_margin_difference": -1.1708885952830315
+    }
+  ],
+  "matched_context_prediction_changes": 2,
+  "named_confusions": {
+    "information_to_creation": {
+      "ids": [
+        "question-1-plain-music_duration",
+        "imperative-1-plain-music_duration",
+        "imperative-1-context-music_duration",
+        "imperative-2-plain-music_duration",
+        "imperative-2-context-music_duration"
+      ],
+      "frames": [
+        1,
+        2
+      ],
+      "repeated_across_at_least_two_frames": true
+    },
+    "music_to_timer_remaining": {
+      "ids": [
+        "question-0-plain-music_duration",
+        "question-0-context-music_duration",
+        "question-2-context-music_duration",
+        "imperative-0-plain-music_duration",
+        "imperative-0-context-music_duration"
+      ],
+      "frames": [
+        0,
+        2
+      ],
+      "repeated_across_at_least_two_frames": true
+    },
+    "creation_to_information": {
+      "ids": [],
+      "frames": [],
+      "repeated_across_at_least_two_frames": false
+    }
+  },
+  "no_population_accuracy_claim": true,
+  "no_classmean_cutoff_gate": true,
+  "no_requalification": true,
+  "scope": "Authored, templated synthetic stress audit; no natural-user accuracy, qualification or causal-mechanism claim",
+  "no_training": true,
+  "no_final_access": true,
+  "no_promotion": true
+}
