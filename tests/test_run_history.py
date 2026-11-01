@@ -1,0 +1,100 @@
+import json
+from pathlib import Path
+import threading
+from functools import partial
+from http.server import ThreadingHTTPServer
+from urllib.request import urlopen,Request
+from urllib.error import HTTPError
+
+import pytest
+
+from yus.run_history import History,safe
+from yus.dashboard_server import Handler
+
+def save(path,data):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(data))
+
+def fixture(tmp_path,status='blocked'):
+    directory=tmp_path/'benchmarks/runs/pipeline-v1/test-run';directory.mkdir(parents=True)
+    save(directory/'config.started.json',{'started_utc':'2026-11-01T13:00:00+00:00'})
+    save(directory/'report.json',{'status':status,'wall_seconds':1.5,'stages':[{'stage':'config','status':'passed','seconds':.1}],
+         'reason':'Source qualification failed','protected_confirmation_opened':False,'evaluation_scored':False})
+    history=History(tmp_path/'history.sqlite3',repo=tmp_path)
+    return history,directory
+
+def test_import_is_idempotent_and_durable_after_source_removal(tmp_path):
+    history,directory=fixture(tmp_path);history.sync(force=True);history.sync(force=True)
+    record=history.list()['runs'][0];assert history.list()['total']==1
+    assert len(history.detail(record['id'])['events'])==1
+    (directory/'report.json').unlink();(directory/'config.started.json').unlink()
+    restarted=History(tmp_path/'history.sqlite3',repo=tmp_path);restarted.sync(force=True)
+    assert restarted.list()['total']==1 and restarted.detail(record['id'])['status']=='blocked'
+
+def test_observed_changes_append_history_without_duplicating_run(tmp_path):
+    history,directory=fixture(tmp_path);history.sync(force=True);record=history.list()['runs'][0]
+    d=json.loads((directory/'report.json').read_text());d['status']='failed';d['reason']='New failure';save(directory/'report.json',d)
+    history.sync(force=True);history.sync(force=True)
+    assert history.list()['total']==1
+    detail=history.detail(record['id']);assert detail['status']=='failed' and len(detail['events'])==2
+    assert detail['events'][0]['old_status']=='blocked'
+
+def test_removed_final_report_does_not_erase_completed_snapshot(tmp_path):
+    history,directory=fixture(tmp_path);history.sync(force=True)
+    (directory/'report.json').unlink()
+    history.sync(force=True)
+    assert history.list()['runs'][0]['status']=='blocked'
+
+@pytest.mark.parametrize('bad',['{','{"status":"failed","stages":[null]}'])
+def test_malformed_partial_write_keeps_last_good_history(tmp_path,bad):
+    history,directory=fixture(tmp_path);history.sync(force=True)
+    (directory/'report.json').write_text(bad)
+    history.sync(force=True)
+    assert history.list()['total']==1 and history.list()['runs'][0]['status']=='blocked'
+    assert history.warnings
+
+def test_filters_paging_and_sql_parameters(tmp_path):
+    history,_=fixture(tmp_path);history.sync(force=True)
+    assert history.list(q="' OR 1=1 --")['total']==0
+    assert history.list(status='blocked',kind='experiment')['total']==1
+    assert history.list(status='failed')['total']==0
+    assert history.list(offset=1)['runs']==[]
+
+def test_safe_summary_does_not_publish_local_paths_or_raw_worker_cases(tmp_path):
+    history,directory=fixture(tmp_path,'failed')
+    save(directory/'smoke.failed.json',{'message':'See /Users/private/person/secret.txt'})
+    save(directory/'smoke.worker.json',{'error':'ValueError: Bad input at /Users/private/person/a.py','scores':[{'secret':'raw request'}]})
+    report=json.loads((directory/'report.json').read_text());report['stages'].append({'stage':'smoke','status':'failed','seconds':.2});save(directory/'report.json',report)
+    history.sync(force=True);detail=history.detail(history.list()['runs'][0]['id']);encoded=json.dumps(detail)
+    assert '/Users/' not in encoded and 'raw request' not in encoded and '[local path]' in encoded
+    assert detail['stages'][1]['reason'].startswith('ValueError: Bad input')
+
+def test_unfinished_runs_do_not_invent_execution_timestamps(tmp_path):
+    history,directory=fixture(tmp_path);(directory/'report.json').unlink()
+    history.sync(force=True);r=history.list()['runs'][0]
+    assert r['status']=='awaiting_report' and r['duration_seconds'] is None
+    assert r['started_at']=='2026-11-01T13:00:00+00:00'
+
+def test_real_history_has_six_pipeline_and_three_explicit_legacy_records(tmp_path):
+    from yus.run_history import REPO
+    history=History(tmp_path/'actual.sqlite3',repo=REPO);history.sync(force=True)
+    rows=history.list(limit=200)['runs']
+    expected={'engineering-smoke-01','engineering-smoke-02','engineering-smoke-03','engineering-smoke-04','source-gate-01','source-gate-final'}
+    assert expected<={r['name'] for r in rows}
+    assert {r['name'] for r in rows if r['origin']=='Reusable pipeline'}>=expected
+    for r in rows:
+        if r['kind'] in ('legacy_experiment','data_audit'):assert r['started_at'] is None
+    assert sum(r['status']=='engineering_smoke_passed' for r in rows)>=2
+
+def test_http_serves_dashboard_only_and_denies_repo_database_and_mutations(tmp_path):
+    history,_=fixture(tmp_path);history.sync(force=True)
+    server=ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,history=history))
+    thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start();base=f'http://127.0.0.1:{server.server_port}'
+    try:
+        with urlopen(base+'/runs') as response:
+            assert response.status==200 and b'Pipeline runs' in response.read()
+            assert 'frame-ancestors' in response.headers['Content-Security-Policy']
+        with urlopen(base+'/api/runs') as response:assert json.load(response)['total']==1
+        for path in ['/../pyproject.toml','/%2e%2e/pyproject.toml','/benchmarks/runs/run-history.sqlite3','/.hallmark/','/api/runs/not-a-run','/api/runs?limit=oops']:
+            with pytest.raises(HTTPError):urlopen(base+path)
+        with pytest.raises(HTTPError) as exc:urlopen(Request(base+'/api/runs',data=b'{}',method='POST'))
+        assert exc.value.code==405
+    finally:server.shutdown();server.server_close();thread.join(timeout=2)

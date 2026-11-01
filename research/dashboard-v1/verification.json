@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-01",
+  "public_url": "https://pointer-departmental-legends-cherry.trycloudflare.com/runs.html",
+  "total_records": 9,
+  "summary": {
+    "total": 9,
+    "by_status": {
+      "blocked": 3,
+      "candidate_rejected": 2,
+      "engineering_smoke_passed": 2,
+      "failed": 2
+    }
+  },
+  "implementation": "Python standard-library HTTP server + SQLite WAL + existing HTML/CSS/JS site; no model inference or pipeline-code changes",
+  "verification": {
+    "full_test_suite": "119 passed",
+    "targeted_history_http_tests": "10 tests including invalid schemas and deleted final-report retention",
+    "javascript_syntax": "node --check passed",
+    "public_page_api_and_journey": "HTTP 200",
+    "public_detail": "HTTP200; stage/index history present",
+    "browser": "Search/status filter combined, successful-run detail open/close, public rendering, stable row controls and visible narrow-screen horizontal table"
+  },
+  "limits": [
+    "Quick-tunnel link lasts while computer/server/tunnel are running.",
+    "Legacy missing execution timestamps/durations are displayed as not recorded.",
+    "Initial import covers six reusable-pipeline runs and three explicit legacy adapters, not every historical Yus experiment.",
+    "SQLite database stays local and git-ignored; no arbitrary-file/raw-corpus/model-weight or training endpoint."
+  ]
+}
