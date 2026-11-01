@@ -99,16 +99,16 @@ def fake_stage_workers(tmp_path,monkeypatch,regress_evaluation=False):
     calls=[]
     def worker(run,name,job,timeout):
         calls.append(name)
-        if job['mode']=='smoke':return {'status':'ok','checks':{'passed':True}}
-        if job['mode']=='train':
-            art=run.path/'train-artifacts';art.mkdir();(art/'weights.safetensors').write_bytes(b'weights');dump(art/'manifest.json',{'fixture':True});return {'status':'ok'}
+        if job['mode'] in ('smoke','train'):
+            art=run.path/(name+'-artifacts');art.mkdir();(art/'weights.safetensors').write_bytes(b'weights');dump(art/'manifest.json',{'fixture':True})
+            return {'status':'ok','checks':{k:True for k in ('finite_gradients','encoder_weight_changed','full_encoder_training','token_limits_no_truncation','reload_score_equivalence')}}
         candidate='candidate' in name
         rows=[]
         for c in job['cases']:
             positive=c['valid_option_ids']
-            values={'a':4. if candidate else 3.,'b':0.}
-            if not positive:values={'a':-3. if candidate else 4.,'b':-5.}
-            if regress_evaluation and name=='evaluation-candidate' and positive:values={'a':0.,'b':5.}
+            keys=[o['id'] for o in c['options']];values={key:-5. for key in keys}
+            values[positive[0] if positive else keys[0]]=(4. if candidate else 3.) if positive else (-3. if candidate else 4.)
+            if regress_evaluation and name=='evaluation-candidate' and positive:values={keys[0]:0.,keys[1]:5.}
             rows.append({'id':c['id'],'scores':values})
         return {'status':'ok','scores':rows,'total_parameter_bytes':90_852_872,'serialized_weights_bytes':90_900_000,'process_peak_rss_bytes':700_000_000,
             'first_pass_handler_timings':[{'seconds':.015}],'cached_handler_timings':[{'seconds':.005}],'changed_options_handler_timings':[{'seconds':.01}]}
@@ -160,3 +160,16 @@ def test_parameter_identity_binding_survives_wrapper_rename():
     for prefix in ('0.auto_model.','0.model.'):
         unused,tracked=parameter_bindings(Wrapper(prefix))
         assert unused=={prefix+'0',prefix+'1'} and tracked==(prefix+'2',prefix+'3')
+
+
+def test_tokenization_metadata_is_preserved_alongside_tensors():
+    import torch
+    from yus.experiment_worker import Encoder
+    class Model:
+        def tokenize(self,texts):return {'input_ids':torch.ones((len(texts),2),dtype=torch.long),'modality':'text'}
+        def __call__(self,features):
+            assert features['modality']=='text' and isinstance(features['input_ids'],torch.Tensor)
+            return {'sentence_embedding':torch.ones((features['input_ids'].shape[0],4))}
+    encoder=Encoder.__new__(Encoder);encoder.torch=torch;encoder.model=Model();encoder.device='cpu';encoder.validate=lambda text,role:text
+    values=encoder.vectors(['request'],'request')
+    assert tuple(values.shape)==(1,4) and float(values.norm())==pytest.approx(1.)

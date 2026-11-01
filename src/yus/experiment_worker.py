@@ -123,7 +123,8 @@ class Encoder:
 
     def vectors(self, texts, role):
         texts = [self.validate(t, role) for t in texts]
-        features = {k: v.to(self.device) for k, v in self.model.tokenize(texts).items()}
+        features = {k: v.to(self.device) if isinstance(v, self.torch.Tensor) else v
+                    for k, v in self.model.tokenize(texts).items()}
         return self.torch.nn.functional.normalize(self.model(features)['sentence_embedding'].float(), dim=-1)
 
     def prepare(self, options):

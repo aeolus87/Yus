@@ -1,0 +1,11 @@
+{
+  "failed_run": "benchmarks/runs/pipeline-v1/engineering-smoke-02",
+  "failure": "SentenceTransformer tokenization includes string modality metadata alongside tensors",
+  "before_any_forward": true,
+  "before_any_optimizer_step": true,
+  "fix": "Transfer only tensors to device and preserve non-tensor tokenizer metadata",
+  "regression_test": "test_tokenization_metadata_is_preserved_alongside_tensors",
+  "successful_mechanism_run": "benchmarks/runs/pipeline-v1/engineering-smoke-03",
+  "next_full_smoke": "engineering-smoke-04 adds fresh-process baseline and saved artificial candidate scoring",
+  "real_corpus_still_ineligible": true
+}

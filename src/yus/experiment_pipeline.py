@@ -144,6 +144,8 @@ def check_freeze(run):
     if (run.path/'candidate-binding.json').exists():
         binding=read(run.path/'candidate-binding.json')
         if any(not Path(p).is_file() or sha(p)!=value for p,value in binding['files'].items()) or sha(run.path/'train.json')!=binding['train_record_sha256']:raise ValueError('Trained candidate checkpoint changed after sealing')
+    if (run.path/'smoke-binding.json').exists():
+        if any(not Path(p).is_file() or sha(p)!=value for p,value in read(run.path/'smoke-binding.json')['files'].items()):raise ValueError('Artificial checkpoint changed after sealing')
 
 def bind_candidate(run):
     directory=run.path/'train-artifacts'
@@ -208,6 +210,21 @@ def comparison_gates(candidate,baseline):
 
 def visible(cases):return [{k:c[k] for k in ('id','request','options','valid_option_ids')} for c in cases]
 
+def mechanism_smoke(run,device,remaining):
+    from .experiment_worker import ARTIFICIAL_CASES
+    record=run.stage('smoke',lambda:worker(run,'smoke',{'mode':'smoke','device':device},remaining()))
+    required=('finite_gradients','encoder_weight_changed','full_encoder_training','token_limits_no_truncation','reload_score_equivalence')
+    if any(record.get('checks',{}).get(k) is not True for k in required):raise ValueError('Incomplete artificial mechanism checks')
+    directory=run.path/'smoke-artifacts'
+    run.stage('smoke-binding',lambda:{'files':{str(directory/n):sha(directory/n) for n in ('weights.safetensors','manifest.json')}})
+    checks=dict(record['checks'])
+    for backend in ('baseline','candidate'):
+        name='smoke-score-'+backend;job={'mode':'score','device':device,'cases':ARTIFICIAL_CASES}
+        if backend=='candidate':job['candidate_artifact']=str(directory)
+        scored=run.stage(name,lambda name=name,job=job:worker(run,name,job,remaining()))
+        score_rows(ARTIFICIAL_CASES,scored['scores']);checks['fresh_process_'+backend+'_scoring']=True
+    return checks
+
 def execute(config_path,output):
     run=Run(output);evaluation_started=False
     try:
@@ -224,7 +241,7 @@ def execute(config_path,output):
             seconds=deadline-time.perf_counter()
             if seconds<=0:raise TimeoutError('Experiment wall budget exhausted')
             return seconds
-        run.stage('smoke',lambda:worker(run,'smoke',{'mode':'smoke','device':config['device'],'seed':config['training']['seed']},remaining()))
+        mechanism_smoke(run,config['device'],remaining)
         train_job={k:v for k,v in config['training'].items() if k!='max_seconds'}
         run.stage('train',lambda:worker(run,'train',{'mode':'train','device':config['device'],'cases':visible(parts['train']),**train_job},remaining()))
         run.stage('candidate-binding',lambda:bind_candidate(run))
@@ -261,8 +278,8 @@ def smoke(output,device):
     run=Run(output)
     try:
         run.stage('freeze',lambda:freeze(run,[]))
-        record=run.stage('smoke',lambda:worker(run,'smoke',{'mode':'smoke','device':device},300))
-        return run.finish('engineering_smoke_passed',checks=record['checks'],candidate_eligible=False,
+        checks=mechanism_smoke(run,device,lambda:max(.001,300-(time.perf_counter()-run.started)))
+        return run.finish('engineering_smoke_passed',checks=checks,candidate_eligible=False,
                           scope='One artificial optimizer step/save/reload mechanism check. No real corpus, benchmark accuracy or promotion.')
     except Exception as exc:return run.finish('failed',error=type(exc).__name__,reason=str(exc),candidate_eligible=False)
 
