@@ -135,7 +135,8 @@ def guard(stage):
 
 
 def deadline():
-    used = sum(read(p).get('stage_wall_seconds', 0.) for p in ROOT.glob('*.json'))
+    records = [read(p) for p in ROOT.glob('*.json')]
+    used = sum(r.get('stage_wall_seconds', 0.) for r in records if isinstance(r, dict))
     return time.perf_counter()+max(0., 3600-used)
 
 
