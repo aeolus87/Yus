@@ -1,0 +1,142 @@
+{
+  "spec": {
+    "backends": [
+      "minilm",
+      "nli"
+    ],
+    "candidate": "MoritzLaurer/xtremedistil-l6-h256-zeroshot-v1.1-all-33",
+    "revision": "c07f66d9cbf781191bee66edfe8ad7856f045781",
+    "template": "The user is requesting this action: {option text}.",
+    "score": "entailment_logit_0_minus_not_entailment_logit_1",
+    "device": "mps",
+    "dtype": "float32",
+    "calibration": "sorted ALL supported top scores, index n-ceil(.95*n); >= accepts, margin<=1e-7 abstains",
+    "development_gates": {
+      "forced": 18,
+      "useful": 17,
+      "wrong": 1,
+      "none": 1
+    },
+    "confirmation_gates": {
+      "forced": 180,
+      "useful": 170,
+      "wrong": 10,
+      "none": 5
+    },
+    "resource_gates": {
+      "p95_ms": 20.0,
+      "weight_bytes": 100000000,
+      "rss_bytes": 1000000000
+    },
+    "wall_budget_seconds": 3600,
+    "changed_option_timing": "all supported cases, cache cleared",
+    "fixtures": "reverse/rename every scored case; changed text vs cleared cache on first development case",
+    "no_training": true,
+    "no_rescue": true,
+    "confirmation_requires_eligible_calibration": true
+  },
+  "source": {
+    "data": {
+      "benchmarks/challenges/runtime-options-v1-development.json": "660393a0c9bc94677e9c05ab8f706d1a2deb65626cfb3614f1db2bcbfb0c034d",
+      "benchmarks/challenges/runtime-options-v1-acceptance.json": "f1cc8133780722734e6bce1b148578e779dfe7e5e87ab368975fbeb209bf7b68",
+      "benchmarks/challenges/tiny-nli-v1-confirmation.json": "b0063dd7183e96e1b4022cd0c75314f41f20d072d62933d5b42508fd8abb02d5"
+    },
+    "review_files": {
+      "blind-cases.json": "4a20119ad1618f898bf64eee2b72758591d8acd2001f5ac65ecefc254628d696",
+      "blind-mapping.json": "f9e85f4eaadf643112160c91fb7ef8639df25f6e65cfc4c3e95a8424733c7fb4",
+      "blind-review.json": "006b79370d801a0fb3be9160d636e101641f1aa028b987649f0ca680f6b25b8f",
+      "review-sealed.json": "5781e73e10299581bab54e9ae72c9cf580c0cbb564f3c61c64f6d097a010b51e"
+    }
+  },
+  "tokens": {
+    "minilm": "8c1c40ec3ae498f0b970fae37c13a6034d31d1cd208373187f3976c288d06857",
+    "nli": "f03698dd46c8f4d1f443be5328fe0abead0f2cb471da1ada67d6dd759bcc437c"
+  },
+  "assets": {
+    "minilm": {
+      "1_Pooling/config.json": {
+        "sha256": "4be450dde3b0273bb9787637cfbd28fe04a7ba6ab9d36ac48e92b11e350ffc23",
+        "bytes": 190
+      },
+      "README.md": {
+        "sha256": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+        "bytes": 10502
+      },
+      "config.json": {
+        "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+        "bytes": 612
+      },
+      "config_sentence_transformers.json": {
+        "sha256": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+        "bytes": 116
+      },
+      "model.safetensors": {
+        "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+        "bytes": 90868376
+      },
+      "modules.json": {
+        "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+        "bytes": 349
+      },
+      "sentence_bert_config.json": {
+        "sha256": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+        "bytes": 53
+      },
+      "special_tokens_map.json": {
+        "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+        "bytes": 112
+      },
+      "tokenizer.json": {
+        "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+        "bytes": 466247
+      },
+      "tokenizer_config.json": {
+        "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+        "bytes": 350
+      },
+      "vocab.txt": {
+        "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "bytes": 231508
+      }
+    },
+    "nli": {
+      "README.md": {
+        "sha256": "da52e0980b9eb3a6976e8c06b93d4e637a6daafe7a5c9a4848275352c562f86b",
+        "bytes": 2928
+      },
+      "config.json": {
+        "sha256": "7056598267ea0cf462d3b35c5f42c1f0be2bcb06f5e301a1861d7d6f957ca228",
+        "bytes": 882
+      },
+      "model.safetensors": {
+        "sha256": "bf2d83426aa6487f5cc3dc5c71d1566f33a65d883ebdb80fcb4e477c09ff0150",
+        "bytes": 25513196
+      },
+      "special_tokens_map.json": {
+        "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+        "bytes": 125
+      },
+      "tokenizer.json": {
+        "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+        "bytes": 711396
+      },
+      "tokenizer_config.json": {
+        "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3",
+        "bytes": 366
+      },
+      "vocab.txt": {
+        "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+        "bytes": 231508
+      }
+    }
+  },
+  "code": "df4d0214aa89e037642007d10ce167fd9c36e63eecb817cfe23843fd52efecfd",
+  "brief": "854f5f15781312046676b13a6ecd8f83397c8d740affa3580661fc7921d0d062",
+  "packages": {
+    "numpy": "2.5.4",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "sentence-transformers": "5.7.0",
+    "scikit-learn": "1.9.1"
+  }
+}
