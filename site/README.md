@@ -99,3 +99,9 @@ replace the key file with a fresh random key and restart the dashboard server.
 Review endpoints never edit the source dataset, alter qualification or train.
 Only the owner should save here; automated checks use separate temporary DBs,
 so test annotations never become apparent human review on the real 33 examples.
+
+On phones, review uses a single-column card and a native example dropdown. The
+long desktop list stays hidden, grid children can shrink to the viewport width,
+and Save/Unsure/Next stay in a bottom bar with safe-area padding. Feedback appears
+above that bar. Moving between examples scrolls to the new request. CSS/JS asset
+versions in the review page force mobile browsers to fetch the layout update.

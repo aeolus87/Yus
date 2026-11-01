@@ -25,5 +25,33 @@
       "HTTP errors retain correct numeric log formatting"
     ],
     "phone_size_check": "390 x 844 browser viewport; not a physical iPhone test"
+  },
+  "responsive_layout_fix": {
+    "width_checks": [
+      {
+        "viewport": 320,
+        "page_width": 320
+      },
+      {
+        "viewport": 390,
+        "page_width": 390
+      },
+      {
+        "viewport": 430,
+        "page_width": 430
+      },
+      {
+        "viewport": 1280,
+        "page_width": 1280
+      }
+    ],
+    "phone_controls": "Native example picker, 48px bottom-bar buttons, visible feedback above controls",
+    "browser_checks": [
+      "Changing picker loads the selected request",
+      "Next loads the following request and scrolls it into view",
+      "Empty save shows feedback above the action bar; creates no review"
+    ],
+    "real_owner_annotations_created_by_agent": 0,
+    "limitation": "Browser viewport verification, not physical iPhone Safari automation"
   }
 }
