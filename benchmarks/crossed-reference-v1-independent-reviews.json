@@ -1,0 +1,52 @@
+{
+  "scope": "SeparateAIcontexts onsharedhost; nohumanlabels/securityisolation/independenttrainingreplication",
+  "freeze_commit": "7c040f8",
+  "freeze_sha256": "61e8f10ae8a352982a1c957457e95be159a02db7eba11546d71d4b4b62a698c4",
+  "public_summary_sha256": "92ea2ba48ff531c52f97cb50a313ef20e8f252e7d00af970d2c1dcdf6d3460ad",
+  "score_export_sha256": "9158f2d8ce989d2f5667f50805d4b60e1f9bf386c0b1895271aebcf2a72a2967",
+  "prescore_researcher": {
+    "verdict": "completefixedcrossing",
+    "allcells_withoutbankselection": true,
+    "retrospective_limits": true
+  },
+  "prescore_verifier": {
+    "verdict": "forwardgoafterfreezecommit",
+    "canonicaltokens_and_source_weights_V2seal_valid": true,
+    "diagonal_plans_exact_V2": true,
+    "maximum_tokens": 52,
+    "paired_query_identity_only_for_banks": true,
+    "persistent_guard_and_replay_rules": true
+  },
+  "postscore_verifier": {
+    "verdict": "correctnesspass",
+    "independent_direct_canonical_directionals": 5184,
+    "pair_means": 2592,
+    "maximum_absolute_replay_error": 0.0,
+    "experiment_forward_helper_reused": false,
+    "all6diagonal_means_and_both_orders_exact_V2": true,
+    "all_classmeans_argmax_ties_margins_groups_acceptances_exact": true,
+    "all6paired_bank_transitions_and_perclass_deltas_exact": true,
+    "all_model_and_perclass_contrasts_exact": true,
+    "all_budgets_and_weights_valid": true,
+    "no_failure_markers": true
+  },
+  "postscore_researcher": {
+    "repair_aggregate_gain_allcells": true,
+    "creation_regression_visible": true,
+    "no_universal_bank_winner": true,
+    "no_crossmodel_margin_utility_claim": true,
+    "next_proposal": "blindednaturalpair targetandcoveragereadinessaudit, notexecuted"
+  },
+  "software_tests_passed": 84,
+  "no_training_bankselection_recalibration_or_promotion": true,
+  "prior_teacher_and_repair_v2_screens": "failedunchanged",
+  "protected_final_untouched": true,
+  "final_artifact_verifier": {
+    "verdict": "go",
+    "public_summary_exact_local": true,
+    "all24arrays_exact": true,
+    "metadata_rows_exact": 864,
+    "report_allcells_regression_transitions_margins_timing_consistent": true,
+    "no_additional_model_work": true
+  }
+}
