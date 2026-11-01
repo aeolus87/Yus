@@ -1,0 +1,1046 @@
+{
+  "freeze_sha256": "288c57db5847bdb3a96b5381e884a45a0945ca0bb950778866811f09c5263220",
+  "arrays_sha256": "970fc7ea1abe9a1bcf17894e4ebb3e1bdbd811594ef8a3aa0cb2d027942724e9",
+  "original_cells_replayed": 45,
+  "maximum_replay_error": 0.0,
+  "forward_seconds": 3.46915962791536,
+  "queries": [
+    {
+      "anchor_id": "mtop-en-train-02379",
+      "anchor_text_sha256": "d4bd8f997ce028dc493c79befc4a36c1f8378b61a2fa9888f6a888fb4e29cd19",
+      "original_positive_reference_id": "mtop-en-train-11528",
+      "original_positive_score": 4.756113529205322,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.5833333333333334,
+      "same_root_n": 18,
+      "same_root_accepted": 18,
+      "other_root_n": 187,
+      "other_root_accepted": 29,
+      "same_root_minimum": -1.9407966174185276,
+      "same_root_median": 4.31447046995163,
+      "same_root_maximum": 7.687045097351074,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": false,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-03116",
+      "highest_other_reference_id": "mtop-en-train-06817",
+      "top1_reference_id": "mtop-en-train-03116",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 17,
+          "minimum": -9.569977760314941,
+          "median": -4.453621864318848,
+          "maximum": 0.40123486518859863
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.505489349365234,
+          "median": -8.967928290367126,
+          "maximum": -3.721188962459564
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 7,
+          "minimum": -6.749159812927246,
+          "median": -4.591131150722504,
+          "maximum": -1.2695956230163574
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.123491764068604,
+          "median": -7.253045558929443,
+          "maximum": -4.517165660858154
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 18,
+          "minimum": -1.9407966174185276,
+          "median": 4.31447046995163,
+          "maximum": 7.687045097351074
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 5,
+          "minimum": -8.668226718902588,
+          "median": -6.4957356452941895,
+          "maximum": 1.9004547595977783
+        }
+      },
+      "directional_absolute_gap_median": 2.3736109733581543,
+      "directional_cutoff_disagreements": 57
+    },
+    {
+      "anchor_id": "mtop-en-train-00265",
+      "anchor_text_sha256": "3f735f24bfd7d0a1af235d62a933ff6fa9d0b49d3bfe1f59dcbacd29fa29ba87",
+      "original_positive_reference_id": "mtop-en-train-12462",
+      "original_positive_score": -3.770162343978882,
+      "original_positive_accepted": false,
+      "original_positive_same_root_midrank_percentile": 0.08333333333333333,
+      "same_root_n": 18,
+      "same_root_accepted": 16,
+      "other_root_n": 187,
+      "other_root_accepted": 28,
+      "same_root_minimum": -4.849597454071045,
+      "same_root_median": 3.297720193862915,
+      "same_root_maximum": 6.703086853027344,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": true,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-06073",
+      "highest_other_reference_id": "mtop-en-train-14540",
+      "top1_reference_id": "mtop-en-train-06073",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -10.138185501098633,
+          "median": -7.7010979652404785,
+          "maximum": -4.485472083091736
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.958834171295166,
+          "median": -9.651486873626709,
+          "maximum": -6.702125072479248
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 27,
+          "minimum": -3.019389033317566,
+          "median": -1.244328260421753,
+          "maximum": 1.8428926765918732
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -10.215598583221436,
+          "median": -9.164563179016113,
+          "maximum": -6.839752197265625
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 16,
+          "minimum": -4.849597454071045,
+          "median": 3.297720193862915,
+          "maximum": 6.703086853027344
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 1,
+          "minimum": -9.674114227294922,
+          "median": -8.52180552482605,
+          "maximum": -3.5982367992401123
+        }
+      },
+      "directional_absolute_gap_median": 0.9802281856536865,
+      "directional_cutoff_disagreements": 6
+    },
+    {
+      "anchor_id": "mtop-en-train-09700",
+      "anchor_text_sha256": "6cf47071713b3ae636a3d9b1e7e4faf009253829c6f7554fdf95caf9b37a6441",
+      "original_positive_reference_id": "mtop-en-train-03116",
+      "original_positive_score": 4.365686058998108,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.6944444444444444,
+      "same_root_n": 18,
+      "same_root_accepted": 18,
+      "other_root_n": 187,
+      "other_root_accepted": 42,
+      "same_root_minimum": -3.616408348083496,
+      "same_root_median": 0.9075490767136216,
+      "same_root_maximum": 7.630026817321777,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": false,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-03340",
+      "highest_other_reference_id": "mtop-en-train-06817",
+      "top1_reference_id": "mtop-en-train-03340",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 13,
+          "minimum": -9.562321662902832,
+          "median": -4.612763464450836,
+          "maximum": 0.4151930809020996
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 2,
+          "minimum": -9.435432434082031,
+          "median": -8.687115669250488,
+          "maximum": 2.2060511112213135
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 15,
+          "minimum": -7.077853441238403,
+          "median": -2.616947054862976,
+          "maximum": 0.7927356958389282
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 5,
+          "minimum": -9.086910247802734,
+          "median": -6.8280123472213745,
+          "maximum": -1.2998565062880516
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 18,
+          "minimum": -3.616408348083496,
+          "median": 0.9075490767136216,
+          "maximum": 7.630026817321777
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 7,
+          "minimum": -8.623790502548218,
+          "median": -5.730148792266846,
+          "maximum": 5.809494733810425
+        }
+      },
+      "directional_absolute_gap_median": 1.698054313659668,
+      "directional_cutoff_disagreements": 33
+    },
+    {
+      "anchor_id": "mtop-en-train-03038",
+      "anchor_text_sha256": "acc13dc49dd761d1ffd94ced7843bf495463be9bad07d46afc87ff72cfd4c7f8",
+      "original_positive_reference_id": "mtop-en-train-12767",
+      "original_positive_score": -4.343484401702881,
+      "original_positive_accepted": false,
+      "original_positive_same_root_midrank_percentile": 0.08333333333333333,
+      "same_root_n": 18,
+      "same_root_accepted": 16,
+      "other_root_n": 187,
+      "other_root_accepted": 65,
+      "same_root_minimum": -4.555042743682861,
+      "same_root_median": 1.1958892345428467,
+      "same_root_maximum": 5.663342714309692,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": true,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-02757",
+      "highest_other_reference_id": "mtop-en-train-15466",
+      "top1_reference_id": "mtop-en-train-02757",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 27,
+          "minimum": -8.689244747161865,
+          "median": -2.899105727672577,
+          "maximum": 2.6883704662323
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 2,
+          "minimum": -9.065642833709717,
+          "median": -7.429448962211609,
+          "maximum": 0.6079620122909546
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 19,
+          "minimum": -6.351840257644653,
+          "median": -2.531701922416687,
+          "maximum": 2.617037296295166
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 7,
+          "minimum": -7.320612907409668,
+          "median": -4.893620610237122,
+          "maximum": -2.226256549358368
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 16,
+          "minimum": -4.555042743682861,
+          "median": 1.1958892345428467,
+          "maximum": 5.663342714309692
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 10,
+          "minimum": -8.27838945388794,
+          "median": -5.448996961116791,
+          "maximum": 0.8491290807723999
+        }
+      },
+      "directional_absolute_gap_median": 1.631662368774414,
+      "directional_cutoff_disagreements": 52
+    },
+    {
+      "anchor_id": "mtop-en-train-10863",
+      "anchor_text_sha256": "4dadade60dca0b9f9c47ed06211e5de13fb57ea7eef5eeae4a9e5ec718e2383f",
+      "original_positive_reference_id": "mtop-en-train-04057",
+      "original_positive_score": 2.3037290573120117,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.25,
+      "same_root_n": 18,
+      "same_root_accepted": 18,
+      "other_root_n": 187,
+      "other_root_accepted": 35,
+      "same_root_minimum": -3.35401451587677,
+      "same_root_median": 5.668841242790222,
+      "same_root_maximum": 8.874479293823242,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": false,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-04699",
+      "highest_other_reference_id": "mtop-en-train-06136",
+      "top1_reference_id": "mtop-en-train-04699",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 5,
+          "minimum": -10.127967357635498,
+          "median": -6.039606213569641,
+          "maximum": -2.303988039493561
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.769211769104004,
+          "median": -9.333287000656128,
+          "maximum": -4.742460012435913
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 27,
+          "minimum": -3.267180949449539,
+          "median": -0.36067724227905273,
+          "maximum": 2.183145225048065
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.83780574798584,
+          "median": -8.427643418312073,
+          "maximum": -4.181311249732971
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 18,
+          "minimum": -3.35401451587677,
+          "median": 5.668841242790222,
+          "maximum": 8.874479293823242
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 3,
+          "minimum": -9.142492771148682,
+          "median": -7.114430546760559,
+          "maximum": 0.07032157480716705
+        }
+      },
+      "directional_absolute_gap_median": 1.0040125846862793,
+      "directional_cutoff_disagreements": 24
+    },
+    {
+      "anchor_id": "mtop-en-train-11853",
+      "anchor_text_sha256": "d925428dbe1448c37d45279382e8469ad8d33ab448e49bfd67765fedb5c53e85",
+      "original_positive_reference_id": "mtop-en-train-02898",
+      "original_positive_score": 4.659996509552002,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.5833333333333334,
+      "same_root_n": 18,
+      "same_root_accepted": 18,
+      "other_root_n": 187,
+      "other_root_accepted": 28,
+      "same_root_minimum": -2.1356292963027954,
+      "same_root_median": 3.837696671485901,
+      "same_root_maximum": 8.273048400878906,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": false,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-06073",
+      "highest_other_reference_id": "mtop-en-train-03376",
+      "top1_reference_id": "mtop-en-train-06073",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 3,
+          "minimum": -10.038893699645996,
+          "median": -6.7442052364349365,
+          "maximum": -2.797964870929718
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.73002290725708,
+          "median": -8.737823843955994,
+          "maximum": -4.378059804439545
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 22,
+          "minimum": -4.800069808959961,
+          "median": -2.9332302808761597,
+          "maximum": 0.2504919767379761
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.647511959075928,
+          "median": -8.80436360836029,
+          "maximum": -5.480969190597534
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 18,
+          "minimum": -2.1356292963027954,
+          "median": 3.837696671485901,
+          "maximum": 8.273048400878906
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 3,
+          "minimum": -9.365091323852539,
+          "median": -8.001500606536865,
+          "maximum": -1.617418259382248
+        }
+      },
+      "directional_absolute_gap_median": 2.675692558288574,
+      "directional_cutoff_disagreements": 27
+    },
+    {
+      "anchor_id": "mtop-en-train-02975",
+      "anchor_text_sha256": "12ada9a675fbc89f83e8ff8e378ebddbd5eac232d288d1bd356110a79e38fa32",
+      "original_positive_reference_id": "mtop-en-train-04306",
+      "original_positive_score": 1.7119405567646027,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.4166666666666667,
+      "same_root_n": 18,
+      "same_root_accepted": 17,
+      "other_root_n": 187,
+      "other_root_accepted": 44,
+      "same_root_minimum": -3.8282928466796875,
+      "same_root_median": 2.050698754377663,
+      "same_root_maximum": 7.548616170883179,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": true,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-10991",
+      "highest_other_reference_id": "mtop-en-train-14419",
+      "top1_reference_id": "mtop-en-train-10991",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 19,
+          "minimum": -9.564082145690918,
+          "median": -3.8532868027687073,
+          "maximum": 3.252695083618164
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 2,
+          "minimum": -9.972224712371826,
+          "median": -7.230337738990784,
+          "maximum": -0.45214641094207764
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 16,
+          "minimum": -6.02900505065918,
+          "median": -2.858978271484375,
+          "maximum": 0.30632615089416504
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 6,
+          "minimum": -9.697765350341797,
+          "median": -7.791753053665161,
+          "maximum": 0.6077738460153341
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 17,
+          "minimum": -3.8282928466796875,
+          "median": 2.050698754377663,
+          "maximum": 7.548616170883179
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 1,
+          "minimum": -9.690452098846436,
+          "median": -7.95313286781311,
+          "maximum": -2.9774937629699707
+        }
+      },
+      "directional_absolute_gap_median": 3.129794120788574,
+      "directional_cutoff_disagreements": 57
+    },
+    {
+      "anchor_id": "mtop-en-train-05168",
+      "anchor_text_sha256": "62783989652363c84a975e03d0916dd8799e43954ce9feff10e486e82931d5a7",
+      "original_positive_reference_id": "mtop-en-train-02898",
+      "original_positive_score": 4.482984185218811,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.8055555555555556,
+      "same_root_n": 18,
+      "same_root_accepted": 18,
+      "other_root_n": 187,
+      "other_root_accepted": 10,
+      "same_root_minimum": -3.328000545501709,
+      "same_root_median": 0.19583182036876678,
+      "same_root_maximum": 5.847152948379517,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": false,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-10991",
+      "highest_other_reference_id": "mtop-en-train-06397",
+      "top1_reference_id": "mtop-en-train-10991",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 1,
+          "minimum": -9.856308460235596,
+          "median": -7.485124468803406,
+          "maximum": -3.1407848596572876
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.888059139251709,
+          "median": -9.523823499679565,
+          "maximum": -6.8119261264801025
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 4,
+          "minimum": -7.226852893829346,
+          "median": -5.0966717004776,
+          "maximum": -2.475940376520157
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 1,
+          "minimum": -9.737034797668457,
+          "median": -8.277449607849121,
+          "maximum": 2.0876558423042297
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 18,
+          "minimum": -3.328000545501709,
+          "median": 0.19583182036876678,
+          "maximum": 5.847152948379517
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 4,
+          "minimum": -9.571304321289062,
+          "median": -8.09861707687378,
+          "maximum": -0.31933581829071045
+        }
+      },
+      "directional_absolute_gap_median": 1.6436595916748047,
+      "directional_cutoff_disagreements": 22
+    },
+    {
+      "anchor_id": "mtop-en-eval-00911",
+      "anchor_text_sha256": "40800fad35fd2c5ba92bd43e73e2bbf69a7a588aa1b5468d0abb9f9e46942377",
+      "original_positive_reference_id": "mtop-en-train-10991",
+      "original_positive_score": -1.679801344871521,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.08333333333333333,
+      "same_root_n": 18,
+      "same_root_accepted": 18,
+      "other_root_n": 187,
+      "other_root_accepted": 23,
+      "same_root_minimum": -2.599908232688904,
+      "same_root_median": 1.2513231039047241,
+      "same_root_maximum": 6.50615119934082,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": false,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-04057",
+      "highest_other_reference_id": "mtop-en-train-06817",
+      "top1_reference_id": "mtop-en-train-04057",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 6,
+          "minimum": -9.725531578063965,
+          "median": -5.759693264961243,
+          "maximum": -2.2409638166427612
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 1,
+          "minimum": -9.511390209197998,
+          "median": -9.137271165847778,
+          "maximum": -3.514598846435547
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 8,
+          "minimum": -6.685164928436279,
+          "median": -4.233786046504974,
+          "maximum": 0.25901126861572266
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.164622783660889,
+          "median": -7.621311545372009,
+          "maximum": -5.25612998008728
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 18,
+          "minimum": -2.599908232688904,
+          "median": 1.2513231039047241,
+          "maximum": 6.50615119934082
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 8,
+          "minimum": -8.377935409545898,
+          "median": -6.55536675453186,
+          "maximum": 3.5185225009918213
+        }
+      },
+      "directional_absolute_gap_median": 1.300145149230957,
+      "directional_cutoff_disagreements": 48
+    },
+    {
+      "anchor_id": "mtop-en-train-14761",
+      "anchor_text_sha256": "25639afafb022bd6263b2ce65c99feb67cda21f0e15dfba1a2e0b73e9176d20b",
+      "original_positive_reference_id": "mtop-en-train-10991",
+      "original_positive_score": 5.600858449935913,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.8611111111111112,
+      "same_root_n": 18,
+      "same_root_accepted": 14,
+      "other_root_n": 187,
+      "other_root_accepted": 2,
+      "same_root_minimum": -4.653765678405762,
+      "same_root_median": -1.630533643066883,
+      "same_root_maximum": 8.277068138122559,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": true,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-13293",
+      "highest_other_reference_id": "mtop-en-train-06817",
+      "top1_reference_id": "mtop-en-train-13293",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -10.337852478027344,
+          "median": -8.84962260723114,
+          "maximum": -6.125944137573242
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -10.292503356933594,
+          "median": -10.008780479431152,
+          "maximum": -6.8542070388793945
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 1,
+          "minimum": -8.088571548461914,
+          "median": -5.819825172424316,
+          "maximum": -3.2323288917541504
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -10.118851661682129,
+          "median": -9.210892677307129,
+          "maximum": -6.984513521194458
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 14,
+          "minimum": -4.653765678405762,
+          "median": -1.630533643066883,
+          "maximum": 8.277068138122559
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 1,
+          "minimum": -9.80822229385376,
+          "median": -9.00342869758606,
+          "maximum": 2.35075181722641
+        }
+      },
+      "directional_absolute_gap_median": 1.6148099899291992,
+      "directional_cutoff_disagreements": 13
+    },
+    {
+      "anchor_id": "mtop-en-train-05448",
+      "anchor_text_sha256": "247ad245016f221595c938d6d5221f15ababfb70292bfb27243f2c9938027a70",
+      "original_positive_reference_id": "mtop-en-train-03340",
+      "original_positive_score": 4.760852575302124,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.4722222222222222,
+      "same_root_n": 18,
+      "same_root_accepted": 18,
+      "other_root_n": 187,
+      "other_root_accepted": 33,
+      "same_root_minimum": -0.6923288106918335,
+      "same_root_median": 5.185030817985535,
+      "same_root_maximum": 8.914790630340576,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": false,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-04092",
+      "highest_other_reference_id": "mtop-en-train-06136",
+      "top1_reference_id": "mtop-en-train-04092",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 12,
+          "minimum": -10.322032928466797,
+          "median": -4.862250089645386,
+          "maximum": -0.3339991569519043
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.955504417419434,
+          "median": -9.40695309638977,
+          "maximum": -3.9240111112594604
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 17,
+          "minimum": -5.3596097230911255,
+          "median": -2.9473648071289062,
+          "maximum": 0.6216508746147156
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.884230613708496,
+          "median": -8.42441439628601,
+          "maximum": -4.101121187210083
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 18,
+          "minimum": -0.6923288106918335,
+          "median": 5.185030817985535,
+          "maximum": 8.914790630340576
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 4,
+          "minimum": -9.194337844848633,
+          "median": -7.280349135398865,
+          "maximum": -0.6479971408843994
+        }
+      },
+      "directional_absolute_gap_median": 1.1217327117919922,
+      "directional_cutoff_disagreements": 40
+    },
+    {
+      "anchor_id": "mtop-en-train-06049",
+      "anchor_text_sha256": "23a7621302ff474691764cc958137f474dfd2211df100a1cb57529049ece3137",
+      "original_positive_reference_id": "mtop-en-train-13293",
+      "original_positive_score": -0.3158668056130409,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.08333333333333333,
+      "same_root_n": 18,
+      "same_root_accepted": 18,
+      "other_root_n": 187,
+      "other_root_accepted": 37,
+      "same_root_minimum": -0.6838679313659668,
+      "same_root_median": 5.200353801250458,
+      "same_root_maximum": 9.095776557922363,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": false,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-06073",
+      "highest_other_reference_id": "mtop-en-train-06136",
+      "top1_reference_id": "mtop-en-train-06073",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 8,
+          "minimum": -10.17831802368164,
+          "median": -5.443710446357727,
+          "maximum": -1.6208235323429108
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.902836322784424,
+          "median": -9.278906345367432,
+          "maximum": -4.467895746231079
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 26,
+          "minimum": -3.7589755058288574,
+          "median": -2.1356246173381805,
+          "maximum": -0.027578532695770264
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.780217170715332,
+          "median": -8.182561993598938,
+          "maximum": -3.9608377814292908
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 18,
+          "minimum": -0.6838679313659668,
+          "median": 5.200353801250458,
+          "maximum": 9.095776557922363
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 3,
+          "minimum": -9.126523971557617,
+          "median": -7.172600626945496,
+          "maximum": -0.26525741815567017
+        }
+      },
+      "directional_absolute_gap_median": 1.1473588943481445,
+      "directional_cutoff_disagreements": 38
+    },
+    {
+      "anchor_id": "mtop-en-train-10489",
+      "anchor_text_sha256": "5769091ccc6910d5cea2262828d270d216b50b175b4f636889a86cef5914b78a",
+      "original_positive_reference_id": "mtop-en-train-04092",
+      "original_positive_score": 5.173106074333191,
+      "original_positive_accepted": true,
+      "original_positive_same_root_midrank_percentile": 0.75,
+      "same_root_n": 18,
+      "same_root_accepted": 18,
+      "other_root_n": 187,
+      "other_root_accepted": 31,
+      "same_root_minimum": -3.1739102602005005,
+      "same_root_median": 4.000109016895294,
+      "same_root_maximum": 8.269476413726807,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": false,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-04699",
+      "highest_other_reference_id": "mtop-en-train-03376",
+      "top1_reference_id": "mtop-en-train-04699",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 1,
+          "minimum": -10.299987316131592,
+          "median": -7.278978586196899,
+          "maximum": -1.0230984091758728
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -10.014984607696533,
+          "median": -9.425239324569702,
+          "maximum": -5.410276293754578
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 27,
+          "minimum": -2.745482563972473,
+          "median": -0.20557120442390442,
+          "maximum": 2.9500646591186523
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -9.724653720855713,
+          "median": -8.437718987464905,
+          "maximum": -3.7928062677383423
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 18,
+          "minimum": -3.1739102602005005,
+          "median": 4.000109016895294,
+          "maximum": 8.269476413726807
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 3,
+          "minimum": -9.138945579528809,
+          "median": -7.5545618534088135,
+          "maximum": 0.647956371307373
+        }
+      },
+      "directional_absolute_gap_median": 2.0593342781066895,
+      "directional_cutoff_disagreements": 11
+    },
+    {
+      "anchor_id": "mtop-en-train-14051",
+      "anchor_text_sha256": "907339167bb71e41193d7b5ec4e4a42c48e990f9ea8143f920e6ba02c5332921",
+      "original_positive_reference_id": "mtop-en-train-10248",
+      "original_positive_score": -4.21327269077301,
+      "original_positive_accepted": false,
+      "original_positive_same_root_midrank_percentile": 0.8611111111111112,
+      "same_root_n": 18,
+      "same_root_accepted": 2,
+      "other_root_n": 187,
+      "other_root_accepted": 44,
+      "same_root_minimum": -8.881849527359009,
+      "same_root_median": -6.3758556842803955,
+      "same_root_maximum": -2.1251506209373474,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": true,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-12462",
+      "highest_other_reference_id": "mtop-en-train-14433",
+      "top1_reference_id": "mtop-en-train-14433",
+      "top1_root": "IN:CREATE_TIMER",
+      "top1_same_root": false,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 2,
+          "minimum": -9.7478666305542,
+          "median": -8.517253398895264,
+          "maximum": -2.4518543779850006
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 39,
+          "minimum": -5.522916078567505,
+          "median": 6.3782923221588135,
+          "maximum": 7.70535135269165
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 0,
+          "minimum": -9.282744407653809,
+          "median": -7.980923652648926,
+          "maximum": -6.963068842887878
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 1,
+          "minimum": -9.686359405517578,
+          "median": -8.441381931304932,
+          "maximum": -2.616716146469116
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 2,
+          "minimum": -8.881849527359009,
+          "median": -6.3758556842803955,
+          "maximum": -2.1251506209373474
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 2,
+          "minimum": -10.141339302062988,
+          "median": -8.770428657531738,
+          "maximum": -1.8055351972579956
+        }
+      },
+      "directional_absolute_gap_median": 1.8502874374389648,
+      "directional_cutoff_disagreements": 17
+    },
+    {
+      "anchor_id": "mtop-en-eval-00632",
+      "anchor_text_sha256": "45906852f02a5608a109a7f40b4990a457f860d26a049ec63c8581e3b7ec42f4",
+      "original_positive_reference_id": "mtop-en-train-12462",
+      "original_positive_score": -6.942878246307373,
+      "original_positive_accepted": false,
+      "original_positive_same_root_midrank_percentile": 0.027777777777777776,
+      "same_root_n": 18,
+      "same_root_accepted": 16,
+      "other_root_n": 187,
+      "other_root_accepted": 36,
+      "same_root_minimum": -6.942878246307373,
+      "same_root_median": 3.407214879989624,
+      "same_root_maximum": 8.9813871383667,
+      "row_wide_same_root_failure": false,
+      "reference_sensitive": true,
+      "gold_assisted_best_same_reference_id": "mtop-en-train-02898",
+      "highest_other_reference_id": "mtop-en-train-03376",
+      "top1_reference_id": "mtop-en-train-02898",
+      "top1_root": "IN:GET_TRACK_INFO_MUSIC",
+      "top1_same_root": true,
+      "per_reference_root": {
+        "IN:CREATE_REMINDER": {
+          "n": 40,
+          "accepted": 11,
+          "minimum": -10.470639705657959,
+          "median": -5.9154744148254395,
+          "maximum": 1.1508788466453552
+        },
+        "IN:CREATE_TIMER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -10.258044719696045,
+          "median": -9.770816564559937,
+          "maximum": -6.177464246749878
+        },
+        "IN:GET_EMPLOYER": {
+          "n": 27,
+          "accepted": 24,
+          "minimum": -6.140765190124512,
+          "median": -1.8351986408233643,
+          "maximum": 3.3728835582733154
+        },
+        "IN:GET_REMINDER": {
+          "n": 40,
+          "accepted": 0,
+          "minimum": -10.333391189575195,
+          "median": -9.262410163879395,
+          "maximum": -5.410244464874268
+        },
+        "IN:GET_TRACK_INFO_MUSIC": {
+          "n": 18,
+          "accepted": 16,
+          "minimum": -6.942878246307373,
+          "median": 3.407214879989624,
+          "maximum": 8.9813871383667
+        },
+        "IN:GET_WEATHER": {
+          "n": 40,
+          "accepted": 1,
+          "minimum": -9.624459743499756,
+          "median": -8.324287056922913,
+          "maximum": -3.094146301969886
+        }
+      },
+      "directional_absolute_gap_median": 1.9992649555206299,
+      "directional_cutoff_disagreements": 40
+    }
+  ],
+  "same_root_pairs": 270,
+  "other_root_pairs": 2805,
+  "same_root_accepted": 243,
+  "other_root_accepted": 487,
+  "original_rejected_n": 4,
+  "original_rejected_with_accepted_same_reference": 4,
+  "original_rejected_row_wide": 0,
+  "reference_sensitive_queries": 6,
+  "queries_with_any_other_root_accepted": 15,
+  "top1_same_root_queries": 14,
+  "scope": "one fixed15query/205reference grid, retrospective fitting-only diagnostic, no independent pair inference",
+  "gold_assisted_coverage_not_a_fix": true,
+  "no_requalification": true,
+  "no_training": true,
+  "no_threshold_change": true,
+  "no_final_access": true,
+  "no_promotion": true
+}

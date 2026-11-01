@@ -1,0 +1,78 @@
+{
+  "scope": "Separate conversational contexts on same host; no teacher retraining or human semantic validation",
+  "freeze_commit": "d71ceaa",
+  "freeze_sha256": "288c57db5847bdb3a96b5381e884a45a0945ca0bb950778866811f09c5263220",
+  "summary_sha256": "8f174a3815b80490fe499ae20013af7a1d52eba062dccb4225c473b0c625ebb2",
+  "grid_export_sha256": "021458e22ceb364d73f2b105e353d3044bf3f923b329f6051f31f0781c0c28d4",
+  "saved_diagnosis": {
+    "researcher": "Inspected all47music rows and existing pair scores; cross-facet mismatch not a sufficient explanation",
+    "verifier": "Independently recomputed15test/14calibration positives, original order sensitivity, references and accepted negatives",
+    "new_model_inference": false,
+    "broad_paper_search": false
+  },
+  "pre_forward_researcher": {
+    "verdict": "go",
+    "checks": [
+      "complete fixed grid",
+      "both negative cost visibility and same-root coverage",
+      "unchanged model/threshold",
+      "oracle limits/no facet bins/no requalification"
+    ]
+  },
+  "pre_forward_verifier": {
+    "verdict": "go",
+    "source_queries": 15,
+    "references": 205,
+    "original_cells": 45,
+    "checks": [
+      "source and parent hashes",
+      "token generation and ordering",
+      "tie/midrank conventions",
+      "budget/no retry",
+      "original-cell replay before interpretation"
+    ]
+  },
+  "post_forward_verifier": {
+    "verdict": "pass",
+    "directional_logits_independently_replayed": 6150,
+    "mean_scores_replayed": 3075,
+    "method": "canonical raw-pair tokenizer and direct strict-loaded model on same MPS, not experiment forward helper",
+    "maximum_absolute_error": 0.0,
+    "original_cells_exact": 45,
+    "query_summaries": 15,
+    "reference_root_summaries": 90,
+    "checks": [
+      "all source/hash bindings",
+      "original-cell both-order and mean replay",
+      "accepted counts and distributions",
+      "ranks/ties/top1",
+      "directional gaps and cutoff disagreements"
+    ],
+    "mismatches": 0,
+    "no_retraining_retuning_or_protected_access": true
+  },
+  "post_forward_researcher": {
+    "verdict": "reference dependence for three, broader duration confusion for one; no repair",
+    "future_proposal_only": "operation-versus-topic contrast audit with target rubric fixed before scoring"
+  },
+  "software_tests_passed": 67,
+  "parent_qualification_unchanged": "failed",
+  "no_training": true,
+  "no_threshold_change": true,
+  "no_promotion": true,
+  "protected_final_untouched": true,
+  "final_artifact_review": {
+    "verdict": "exports and numerical report pass",
+    "public_summary_and_saved_diagnosis_equal_local": true,
+    "means_checked": 3075,
+    "directional_logits_checked": 6150,
+    "query_reference_metadata_records_checked": 220,
+    "original_cell_mappings_checked": 45,
+    "mismatches": 0,
+    "wording_corrections_applied": [
+      "source/metric audit distinguished from full semantic inspection",
+      "historically used earlier partitions described as not accessed by this diagnostic"
+    ],
+    "no_further_forward": true
+  }
+}
