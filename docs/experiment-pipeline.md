@@ -150,3 +150,66 @@ weight bytes, within the size limit, but failed quality and noncached latency.
 The 150 research evaluation cases were not scored, the protected confirmation
 was not opened and the default model was not promoted or replaced. The cause
 of the regression is unestablished. Frozen summary: `research/applicability-v2/experiment-result.json`.
+
+## Investigating the v2 regression
+
+Evidence is in `research/applicability-v2-investigation/`, including preregistered
+plans, all outcomes, primary-source research, independent verification and the
+original worker source. The targeted diagnostic used saved train/calibration/
+development jobs only. The 150-case evaluation split was never scored.
+
+A matched weight/input-format diagnostic gave development forced ranking:
+original/raw 58/61, original/prefixed 59/61, failed/raw 47/61 and failed/prefixed
+34/61. Affine scoring was controlled separately from input prefixes. Original
+and failed calibration/development scores reproduced the saved trial exactly.
+This falsifies a prefix-only explanation and demonstrates a weight/format
+interaction; it does not by itself identify one mechanism.
+
+The head used `score = softplus(raw_scale) * cosine + bias`. Its scale moved only
+from 1.3133 to 1.3164 and bias to -0.00233, restricting sigmoid probabilities to
+roughly 0.211–0.788 even at cosine extremes. This creates pressure for extreme
+geometry. It is not a proof that BCE generally fails, and positive scale/bias
+cannot repair frozen rankings or create information for a retention cutoff.
+
+Fitting those two scalar parameters on original prefixed TRAIN features only,
+under the exact same case-weighted objective, converged to scale 11.07145 and
+bias -4.72973. Loss fell from 0.70804 to 0.41549 without changing embeddings.
+A single fresh 200-step control then changed only this initialization. It reached
+59/61 development ranking, 55/61 correct accepted answers and 9/19 unsupported
+acceptances. That matches the original PREFIXED ranking rather than proving an
+independent ranking gain. It still fails the unsupported-acceptance target.
+
+The first batch guard stopped after training because its naive Random(87)
+reference omitted RNG consumption during library/model/AdamW initialization.
+The exact initialization-aware reference matched all 200 saved control batches.
+The failed guard, verifier decision and timestamped amendment were preserved;
+only the unchanged saved checkpoint was scored afterwards. No retraining or
+parameter change occurred. Historical dropout masks were not logged, so exact
+historical mask identity cannot be independently established.
+
+Exported feature arrays independently confirmed the geometry change: failed
+prefixed development-query mean off-diagonal cosine 0.8033 became 0.0862 in
+the conditioned control; query/action centroid cosine changed from -0.9335
+to +0.5291. These observations support conditioning-related feature distortion
+in this run, not a universal shortcut theorem. Training still fit its known
+families much better than heldout families.
+
+A separate engineering issue inflated latency: the experimental worker encoded
+uncached actions serially, while the existing default Router already batches.
+Fresh serial/batched/batched/serial tests on the same 80 cases gave first-pass
+p95 34.13/15.28/13.93/25.73 ms. All decisions matched; maximum score difference
+was 1.35e-7. This supports restoring batching in the worker, not claiming a new
+speedup to the already-batched default API. Timing remains hardware/sample-specific.
+
+The remaining target is refusal compatibility. On inspected development data,
+a global score cutoff could not meet the useful-answer and false-acceptance
+floors simultaneously. Any new small rejection head must be trained separately
+without disturbing the proven picker, calibrated independently, and tested
+under a newly frozen recipe. It is not yet an implemented/qualified accuracy fix.
+
+Relevant primary evidence includes [SigLIP](https://arxiv.org/abs/2303.15343),
+[feature distortion under fine-tuning](https://arxiv.org/abs/2202.10054),
+[L2-SP preservation](https://proceedings.mlr.press/v80/li18a.html), and
+[SelectiveNet](https://proceedings.mlr.press/v97/geifman19a.html). Their experiments
+are not Yus benchmarks. The source-by-source research record states which
+recommendations are direct observations, mathematical facts or transfer hypotheses.

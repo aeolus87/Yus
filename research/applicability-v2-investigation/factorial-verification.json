@@ -1,0 +1,155 @@
+{
+  "status": "verified_with_geometry_limit",
+  "bound_files_sha256": {
+    "benchmarks/runs/investigation-v1/factorial-01/factorial.json": "f4163181d7ec2cad62f76a95db7cef522f24911bb27c86f0e6de45cc8d058392",
+    "benchmarks/runs/investigation-v1/factorial-01/scores.json": "01197a5c67e4d0efeb92e4eb3a6af016b5e6435cb60f1885d95e7ee100790d2b",
+    "src/yus/failure_diagnostic.py": "c32ea4e01b7945225ab8fb9838fb0abaaf5888a549fc7a02bb806e3369c9f8ef",
+    "research/applicability-v2-investigation/diagnostic-plan.json": "d39edabc355dddc4d1df606176a3853dc957003d99f6b53fc2f93a862d1cca1a",
+    "benchmarks/runs/pipeline-v2/applicability-bce-01/train.job.json": "a728b5ade7a5f74add9bb96287231e499490b0ea5d7f42827fff57d30128e3d0",
+    "benchmarks/runs/pipeline-v2/applicability-bce-01/calibration-baseline.job.json": "8b815346a96ccb0d735db1f551e2f33b34988643d386f44c359d664c176c2ff1",
+    "benchmarks/runs/pipeline-v2/applicability-bce-01/development-baseline.job.json": "75778ea4631b332e42a45f66c98517b2063418ed9755bd05e398e14efeb1c0e2",
+    "benchmarks/runs/pipeline-v2/applicability-bce-01/candidate-binding.json": "14dd6ddb713d33d89b08719c110273ba05ba7b001264e7d12dc36bf29154090c"
+  },
+  "checks": {
+    "score_coverage_and_affine_arithmetic": true,
+    "independent_threshold_metrics_distribution_statistics": true,
+    "historical_replay_exact": true,
+    "prefix_and_common_head_separated_in_code": true,
+    "geometry_algebraic_consistency": true,
+    "no_evaluation_split_in_diagnostic_code": true
+  },
+  "reproduced_metrics": {
+    "original_raw": {
+      "train": {
+        "supported": 104,
+        "none": 37,
+        "forced_correct": 95,
+        "correct_accepted": 92,
+        "wrong_supported_accepted": 5,
+        "unsupported_accepted": 21,
+        "supported_abstained": 7
+      },
+      "calibration": {
+        "supported": 72,
+        "none": 27,
+        "forced_correct": 67,
+        "correct_accepted": 66,
+        "wrong_supported_accepted": 3,
+        "unsupported_accepted": 15,
+        "supported_abstained": 3
+      },
+      "development": {
+        "supported": 61,
+        "none": 19,
+        "forced_correct": 58,
+        "correct_accepted": 52,
+        "wrong_supported_accepted": 2,
+        "unsupported_accepted": 10,
+        "supported_abstained": 7
+      }
+    },
+    "original_prefixed": {
+      "train": {
+        "supported": 104,
+        "none": 37,
+        "forced_correct": 97,
+        "correct_accepted": 93,
+        "wrong_supported_accepted": 6,
+        "unsupported_accepted": 20,
+        "supported_abstained": 5
+      },
+      "calibration": {
+        "supported": 72,
+        "none": 27,
+        "forced_correct": 66,
+        "correct_accepted": 64,
+        "wrong_supported_accepted": 5,
+        "unsupported_accepted": 15,
+        "supported_abstained": 3
+      },
+      "development": {
+        "supported": 61,
+        "none": 19,
+        "forced_correct": 59,
+        "correct_accepted": 53,
+        "wrong_supported_accepted": 2,
+        "unsupported_accepted": 11,
+        "supported_abstained": 6
+      }
+    },
+    "trained_raw": {
+      "train": {
+        "supported": 104,
+        "none": 37,
+        "forced_correct": 101,
+        "correct_accepted": 100,
+        "wrong_supported_accepted": 3,
+        "unsupported_accepted": 23,
+        "supported_abstained": 1
+      },
+      "calibration": {
+        "supported": 72,
+        "none": 27,
+        "forced_correct": 53,
+        "correct_accepted": 50,
+        "wrong_supported_accepted": 19,
+        "unsupported_accepted": 26,
+        "supported_abstained": 3
+      },
+      "development": {
+        "supported": 61,
+        "none": 19,
+        "forced_correct": 47,
+        "correct_accepted": 46,
+        "wrong_supported_accepted": 13,
+        "unsupported_accepted": 18,
+        "supported_abstained": 2
+      }
+    },
+    "trained_prefixed": {
+      "train": {
+        "supported": 104,
+        "none": 37,
+        "forced_correct": 101,
+        "correct_accepted": 101,
+        "wrong_supported_accepted": 3,
+        "unsupported_accepted": 15,
+        "supported_abstained": 0
+      },
+      "calibration": {
+        "supported": 72,
+        "none": 27,
+        "forced_correct": 35,
+        "correct_accepted": 32,
+        "wrong_supported_accepted": 37,
+        "unsupported_accepted": 27,
+        "supported_abstained": 3
+      },
+      "development": {
+        "supported": 61,
+        "none": 19,
+        "forced_correct": 34,
+        "correct_accepted": 34,
+        "wrong_supported_accepted": 27,
+        "unsupported_accepted": 17,
+        "supported_abstained": 0
+      }
+    }
+  },
+  "historical_replay": {
+    "original_raw": {
+      "calibration": 0.0,
+      "development": 0.0
+    },
+    "trained_prefixed": {
+      "calibration": 0.0,
+      "development": 0.0
+    }
+  },
+  "limits": [
+    "No model inference or feature-vector replay. Geometry centroid/offdiagonal identities checked, but vectors were not exported, so geometry measurements cannot be independently reconstructed from pair scores.",
+    "Weight-update norms are recorded diagnostic evidence, not independently recomputed from weight tensors in this pass.",
+    "Two-by-two observed effects localize sensitivity to weights and format; they do not prove causal role-shortcut learning versus other destructive adaptation."
+  ],
+  "recommendation": "Before any new training, compute split/source-stratified margin and train-to-development gap from these same saved arrays; retain original raw as counterfactual control. One prospective training comparison should hold prefixes/data/steps fixed and compare the failed objective against a ranking-preserving objective with original-geometry retention, using a fixed schedule and no development setting search. Do not assume raising scalar learning rate alone fixes ranking; positive affine heads cannot do so."
+}

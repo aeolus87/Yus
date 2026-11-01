@@ -1,0 +1,7 @@
+{
+  "original_worker_sha256": "8d486d83c89d662bea3015e53057abd0fb449f421b796756c9c8032e813c712b",
+  "archived_source": "research/applicability-v2-investigation/experiment-worker-before-batching.py",
+  "reason": "Preserve exact worker used by failed trial, factorial, conditioning control and ABBA speed tests before restoring batching. Existing default runtime.Router already batches.",
+  "old_controls": "conditioning_control.py contains the preserved initial failed naive batch guard; see immutable guard failure, amendment and saved-checkpoint score recovery. No training retry occurred.",
+  "replay_policy": "Historical original-run check_freeze must reject changed current source. Use the matching archived Git/source version to replay; do not rewrite old freeze files or results."
+}

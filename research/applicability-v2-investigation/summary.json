@@ -1,0 +1,49 @@
+{
+  "status": "investigation_verified_no_model_promoted",
+  "source_trial": "applicability-bce-01",
+  "findings": [
+    {
+      "claim": "Prefixes alone do not explain the ranking regression",
+      "evidence": {
+        "original_raw": 58,
+        "original_prefixed": 59,
+        "failed_raw": 47,
+        "failed_prefixed": 34,
+        "supported_development_cases": 61
+      }
+    },
+    {
+      "claim": "Training-only scalar initialization control prevents the severe observed regression in one retrospective run",
+      "evidence": {
+        "conditioned_prefixed_forced": 59,
+        "prefix_matched_original_forced": 59,
+        "correct_accepted": 55,
+        "unsupported_accepted": 9,
+        "unsupported_cases": 19
+      },
+      "limits": "No independent improvement established; scale/intercept and historical dropout effects are not separately identified."
+    },
+    {
+      "claim": "Worker serial option encoding caused a measurable latency regression relative to batching already used in the default runtime",
+      "evidence": {
+        "serial_first_p95_ms": [
+          34.12873157358263,
+          25.727631905465387
+        ],
+        "batched_first_p95_ms": [
+          15.27658922714181,
+          13.927970468648708
+        ],
+        "maximum_score_difference": 1.341104507446289e-07,
+        "all80decisions_identical": true
+      },
+      "limits": "Two fresh runs per mode on inspected cases; not a universal latency guarantee."
+    }
+  ],
+  "model_parameters": 22713218,
+  "serialized_bytes": 90865944,
+  "default_model_changed": false,
+  "research_evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "next_target": "Preserve the reliable picker and separately test a small explicit rejection signal; a global positive affine cosine head with retention calibration cannot create new ranking or acceptance information."
+}

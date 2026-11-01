@@ -1,0 +1,329 @@
+{
+  "title": "Follow-up: conditioning prevents role polarization; rejection needs a distinct learned target",
+  "date": "2026-11-02",
+  "status": "Research-only update; initial research.json unchanged; no promotion or new model work",
+  "scope": {
+    "read": "Saved factorial/geometry/conditioning/batching summaries only, plus primary papers/official docs.",
+    "not_done": [
+      "No training or model forward",
+      "No feature encoding",
+      "No protected confirmation or reserved research evaluation access",
+      "No worker/config/data changes"
+    ],
+    "role": "Independent interpretation, not an independent rerun of geometry or efficacy. Features remain available to verifier."
+  },
+  "actual_followup": {
+    "factorial_development": {
+      "original_raw": {
+        "supported": 61,
+        "none": 19,
+        "forced_correct": 58,
+        "correct_accepted": 52,
+        "wrong_supported_accepted": 2,
+        "unsupported_accepted": 10,
+        "supported_abstained": 7
+      },
+      "original_prefixed": {
+        "supported": 61,
+        "none": 19,
+        "forced_correct": 59,
+        "correct_accepted": 53,
+        "wrong_supported_accepted": 2,
+        "unsupported_accepted": 11,
+        "supported_abstained": 6
+      },
+      "trained_raw": {
+        "supported": 61,
+        "none": 19,
+        "forced_correct": 47,
+        "correct_accepted": 46,
+        "wrong_supported_accepted": 13,
+        "unsupported_accepted": 18,
+        "supported_abstained": 2
+      },
+      "trained_prefixed": {
+        "supported": 61,
+        "none": 19,
+        "forced_correct": 34,
+        "correct_accepted": 34,
+        "wrong_supported_accepted": 27,
+        "unsupported_accepted": 17,
+        "supported_abstained": 0
+      }
+    },
+    "prefix_conclusion": "Original raw58/61 versus original prefixed59/61 does NOT support prefixes being harmful on their own. Trained raw47/61 and trained prefixed34/61 establish regression from learned weights and a stronger prefix/weight interaction. This is not a causal decomposition into independent additive effects; training used prefixes.",
+    "replay": "Root reports exact historical calibration/development replay, maximum score error0. All follow-up findings are retrospective, not fresh confirmation.",
+    "conditioning": {
+      "initial_head": {
+        "scale": 11.071453886449465,
+        "bias": -4.729728089750457
+      },
+      "final_head": {
+        "scale": 11.072654724121094,
+        "bias": -4.729182243347168
+      },
+      "train": {
+        "supported": 104,
+        "none": 37,
+        "forced_correct": 104,
+        "correct_accepted": 104,
+        "wrong_supported_accepted": 0,
+        "unsupported_accepted": 0,
+        "supported_abstained": 0
+      },
+      "calibration": {
+        "supported": 72,
+        "none": 27,
+        "forced_correct": 66,
+        "correct_accepted": 65,
+        "wrong_supported_accepted": 4,
+        "unsupported_accepted": 15,
+        "supported_abstained": 3
+      },
+      "development": {
+        "supported": 61,
+        "none": 19,
+        "forced_correct": 59,
+        "correct_accepted": 55,
+        "wrong_supported_accepted": 2,
+        "unsupported_accepted": 9,
+        "supported_abstained": 4
+      },
+      "changed": "Only initial scalar parameters, fitted on training only",
+      "limits": "One retrospective intervention. Historical per-step batch/dropout states were not logged; initialization-aware reference is reconstructed. Scale versus intercept effects are not separated.",
+      "guard_caveat": {
+        "original_guard_passed": false,
+        "guard_validation_amended_without_retraining": true,
+        "initialization_aware_reference_matches": true
+      }
+    },
+    "conditioning_conclusion": "Changing fitted initial scale/bias while preserving the200stepobjective/seed/batchrecipe restores development ranking59/61 and useful55/61, with9/19none accepted. Same-prefix original is59/61,useful53/61,none11/19; raw original58/61,useful52/61,none10/19. Thus conditioning prevents this destructive failure and gives small descriptive operating-point differences; it is not an independent forced-accuracy gain over the matched original, a full refusal solution, or evidence to promote. Scale and bias initialization effects were not separated. Do not attribute this result to faster headLR: saved conditioning.json says ONLY initial scalar parameters changed.",
+    "geometry": {
+      "original": {
+        "queries": {
+          "vectors": 80,
+          "centroid_norm": 0.4200010597705841,
+          "mean_off_diagonal_cosine": 0.16597560048103333
+        },
+        "unique_actions": {
+          "vectors": 64,
+          "centroid_norm": 0.5500421524047852,
+          "mean_off_diagonal_cosine": 0.29147568345069885
+        },
+        "centroid_cross_role_cosine": 0.5044154524803162,
+        "mean_cross_role_cosine": 0.1165291965007782
+      },
+      "failed": {
+        "queries": {
+          "vectors": 80,
+          "centroid_norm": 0.8976407051086426,
+          "mean_off_diagonal_cosine": 0.8032999634742737
+        },
+        "unique_actions": {
+          "vectors": 64,
+          "centroid_norm": 0.6324723362922668,
+          "mean_off_diagonal_cosine": 0.39049777388572693
+        },
+        "centroid_cross_role_cosine": -0.933464527130127,
+        "mean_cross_role_cosine": -0.5299585461616516
+      },
+      "conditioned": {
+        "queries": {
+          "vectors": 80,
+          "centroid_norm": 0.31243395805358887,
+          "mean_off_diagonal_cosine": 0.08619236946105957
+        },
+        "unique_actions": {
+          "vectors": 64,
+          "centroid_norm": 0.334081768989563,
+          "mean_off_diagonal_cosine": 0.09750920534133911
+        },
+        "centroid_cross_role_cosine": 0.5290920734405518,
+        "mean_cross_role_cosine": 0.055225834250450134
+      }
+    },
+    "geometry_conclusion": "Failed prefixed query off-diagonal cosine.8033 and cross-role centroid cosine−.9335, versus original.1660/+.5044, now directly support role polarization and strong within-query concentration. Conditioned.0862/+.5291 reverses those summaries. These are measurable pathologies, not proof that all vectors became constant or all semantic information vanished. High fitting rank and nonzero held distinctions refute a literal constant-vector account. Conditioning changes training gradients, so initialization can alter final ranking even though applying a positive scalar AFTER fixed embeddings cannot.",
+    "batching": {
+      "entries": [
+        {
+          "mode": "serial",
+          "order": 0,
+          "score_max_abs_error": 0.0,
+          "decisions_match": true,
+          "metrics": {
+            "supported": 61,
+            "none": 19,
+            "forced_correct": 58,
+            "correct_accepted": 52,
+            "wrong_supported_accepted": 2,
+            "unsupported_accepted": 10,
+            "supported_abstained": 7
+          },
+          "total_parameters": 22713216,
+          "rss_bytes": 543965184,
+          "p95_ms": {
+            "first_pass": 34.12873157358263,
+            "cached": 7.566496150684541,
+            "changed_options": 30.428174397093244
+          }
+        },
+        {
+          "mode": "batched",
+          "order": 1,
+          "score_max_abs_error": 1.341104507446289e-07,
+          "decisions_match": true,
+          "metrics": {
+            "supported": 61,
+            "none": 19,
+            "forced_correct": 58,
+            "correct_accepted": 52,
+            "wrong_supported_accepted": 2,
+            "unsupported_accepted": 10,
+            "supported_abstained": 7
+          },
+          "total_parameters": 22713216,
+          "rss_bytes": 469434368,
+          "p95_ms": {
+            "first_pass": 15.27658922714181,
+            "cached": 6.172597891418263,
+            "changed_options": 14.063242025440557
+          }
+        },
+        {
+          "mode": "batched",
+          "order": 2,
+          "score_max_abs_error": 1.341104507446289e-07,
+          "decisions_match": true,
+          "metrics": {
+            "supported": 61,
+            "none": 19,
+            "forced_correct": 58,
+            "correct_accepted": 52,
+            "wrong_supported_accepted": 2,
+            "unsupported_accepted": 10,
+            "supported_abstained": 7
+          },
+          "total_parameters": 22713216,
+          "rss_bytes": 601849856,
+          "p95_ms": {
+            "first_pass": 13.927970468648708,
+            "cached": 6.644637210411017,
+            "changed_options": 13.371179508976638
+          }
+        },
+        {
+          "mode": "serial",
+          "order": 3,
+          "score_max_abs_error": 0.0,
+          "decisions_match": true,
+          "metrics": {
+            "supported": 61,
+            "none": 19,
+            "forced_correct": 58,
+            "correct_accepted": 52,
+            "wrong_supported_accepted": 2,
+            "unsupported_accepted": 10,
+            "supported_abstained": 7
+          },
+          "total_parameters": 22713216,
+          "rss_bytes": 593379328,
+          "p95_ms": {
+            "first_pass": 25.727631905465387,
+            "cached": 6.0814086376922205,
+            "changed_options": 25.615293171722442
+          }
+        }
+      ],
+      "all_equivalence_checks_pass": true
+    },
+    "batching_conclusion": "ABBA serial/batched prototype retains decisions and has score maximum error1.34e-7. Batched first-passp95~13.9–15.3ms versus serial~25.7–34.1ms is an engineering correction to worker preparation, not a new learned model method. Actual runtime.Router already batches. Do not market this as an architecture/model speed gain or claim all later memory/workloads are equivalent.",
+    "scalar_feasibility": "Root inspected-development oracle: zero none acceptance allows at most4/61 useful supported requests with original raw top-cosine cutoff. With19none examples, a literal<=5%empirical rate permits floor(.05*19)=0acceptances, not1/19. This is a retrospective separability bound on that score/cohort, not a future confidence guarantee or proof every new score is inadequate."
+  },
+  "what_is_now_established_vs_not": {
+    "established": [
+      "Original prefixes alone do not explain the ranking failure on these cases.",
+      "Replacing the two initial scalar parameters avoided the severe regression under the reconstructed matched recipe; historical RNG/dropout-state and guard-amendment limitations prevent an unrestricted causal claim.",
+      "The failed run has measured role-polarized and highly concentrated query geometry.",
+      "Conditioned BCE retains useful ranking but does not meet strict none-acceptance compatibility.",
+      "A scalar transformation/cutoff on the original raw cosine cannot reach the joint inspected-development target.",
+      "Worker serial action preparation inflated one measured latency path; batching can correct it without changing decisions."
+    ],
+    "not_established": [
+      "The best universal initial scale, bias, optimizer or objective.",
+      "A general benefit from the conditioned checkpoint over the prefix-matched original.",
+      "Literal all-vector collapse or a complete causal account of forgetting.",
+      "No cost to preserving representations while learning harder applicability.",
+      "Any reliable population refusal rate from19none examples.",
+      "A trained model superior to competitors or production-ready support routing."
+    ]
+  },
+  "primary_sources": [
+    {
+      "id": "selectivenet",
+      "url": "https://proceedings.mlr.press/v97/geifman19a.html",
+      "date": "2019",
+      "supports": "Prediction and rejection can be optimized as distinct outputs under a coverage-constrained selective risk, rather than thresholding an arbitrary pretrained confidence score.",
+      "does_not_support": "Its end-to-end classification/regression experiments are not a frozen MiniLM action-support result or a guarantee against omitted valid actions. Our proposed frozen head is an adaptation of the separation principle, not a SelectiveNet reproduction."
+    },
+    {
+      "id": "confidence",
+      "url": "https://arxiv.org/abs/1802.04865",
+      "date": "2018",
+      "supports": "A learned confidence branch can use information beyond the class-output distribution; paper studies OOD detection and confidence learning.",
+      "does_not_support": "Vision confidence/hint training and OOD benchmarks differ from our explicit request+offered-operation coverage. In-distribution mistakes are not automatically representative of unsupported actions."
+    },
+    {
+      "id": "setfit_docs",
+      "url": "https://huggingface.co/docs/setfit/reference/trainer",
+      "date": "Accessed2026-11-02",
+      "supports": "Official API distinguishes body and head training, end_to_end=False by default, bodyLR~2e-5/1e-5 and differentiable headLR1e-2. This confirms that identical tiny learning rates are not a required practice.",
+      "does_not_support": "Those defaults do not prove our optimal learning rates, and SetFit fixed-label heads are not general runtime-option acceptance models."
+    }
+  ],
+  "ranked_next_experiments": [
+    {
+      "rank": 1,
+      "name": "Frozen original encoder plus one explicit semantic acceptance head; ranking unchanged",
+      "why_first": "Ranking is already58/61raw or59/61prefix-matched, while rawtopscorecannotseparaterejection. Freeze current ORIGINAL raw encoder and existing cosine argmax so no new encoder forgetting, role-polarization, prefix adoption or ranking change is introduced. Learn only whether that selected offered action is actually valid for this request.",
+      "target": "One target/case: t_i=1 iff the fixed original-cosine winning option ID belongs to valid_option_ids; otherwise0. None cases and supported-but-wrong winners are negative. Cases with multiple valid options label the actual selected winner; no assumption of exactly one valid option.",
+      "fixed_candidate_proposal": {
+        "features": "For normalized frozen query u and selected action v*: concatenate abs(u−v*)[384],u*v*[384],top cosine[1],top-minus-second cosine[1],total770. These contain semantic coordinate information beyond a monotone scalar cutoff. Do not add raw request text, option IDs or operation labels.",
+        "head": "Single L2-regularized logistic regressor, fixedC1 and fixedsolverconvergencecriterion; standardize features using FITTING data only. Fold standardization into final affine weights so serving stores771scalars includingbias=3,084float32bytes. This is a proposed recipe, not source-proven optimalC.",
+        "objective": "Case-mean binary CE(t_i,sigmoid(w^T phi_i+b)); no per-optionclassimbalanceweights or automaticpos_weight. Fit only original141TRAIN cases and their explicit labels. No teacher pseudo-labels.",
+        "baseline": "Same frozen encoder/argmax and original scalar support score, with its own prospectively specified calibration under the same risk objective. Current original public profile remains a separate historical view.",
+        "calibration": "Use independent calibration partition only AFTER head fit. Prospectively maximize useful supported coverage subject to <=5%noneacceptance and <=5%wrong-supportedacceptance, using finite score order statistics with fixedties and denominator conventions. Any search is confined to this one declared calibration objective, not a choice of feature/model recipes. If no calibrated point reaches85%useful, close this candidate before reserved evaluation.",
+        "evaluation": "Inspected development is retrospective diagnostic only. Open reserved research evaluation only if all predeclared train/calibration/resource eligibility conditions pass and model+threshold are sealed. Keep protected confirmation untouched unless separately authorized. Report raw integer counts and uncertainty; do not claim riskcontrol from smallcalibrationnonecounts."
+      },
+      "cost": "No new encoder forward for acceptance beyond existing request+cachedactions; two384dimvectorops and771parameterdotproduct. About3KBnewfloat32weights once standardizedcoefficientsfolded. Full cached and changed-option handler timings/memory still require paired measurement after batchedpreparationfix.",
+      "limitations": [
+        "141cases versus770features is a high-dimensional low-data fit; regularization may underfit or overfit. Do not sweepCuntildevelopmentpasses.",
+        "The earlier769parameterfrozenpairprobe failed on different broad-root-equality targets. This is NOT an untested frozen-head family or a guaranteed cure; the distinction is explicit selected-action correctness with genuine none examples and a preserved ranker.",
+        "If the encoder does not retain the operation relation in these coordinates, a head cannot reconstruct it. A failure does not prove the relation absent: a linear readout is restricted.",
+        "With near-perfectfittingheadsignals, require grouped/source-family calibrationseparation and disclose repeated/descriptiveactionphrasing.",
+        "Fixedargmax preserves forcedranking exactly, but selecting fewer/wrongcases can still fail usefulcoverage. No theorem forces better acceptance."
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Conditioned BCE plus anchored within-case multipositive ranking",
+      "why_second": "Can change representation to encode missing applicability distinctions, but reintroduces jointoptimization and forgetting. Conditioning has stabilized onepath; the remaining refusal problem may require information alreadypresent rather than anotherbodyupdate.",
+      "objective": "For P nonempty, add an explicitly chosen multipositive within-supplied-options rank loss; retain separate none/BCE supervision when P empty. Add a training-only originalgeometry/rankinganchor if preservation is required. Set-likelihood and mean-positivecrossentropy have different any-valid/all-validbehavior; choose one beforefreeze.",
+      "cost": "Potentiallysamecachedbi-encodergraph+2scalarsatserving; anchor andextraobjectivetrainingonly. Moregradient,temperature,lossweight andpreservationdecisions than a frozenhead.",
+      "limitations": "No guarantee that anchored geometry permits improved none separation. Anchoring too strongly freezes originalmistakes; too weakly canrecreaterolepolarization. In-batchpositivesmustnotbecomefalsenegatives. Priorhybrid/SupCon/projectorpanels remainmixed evidence."
+    }
+  ],
+  "one_recommendation": "Choose the frozen ORIGINAL raw encoder acceptance-head experiment first, with exactly one regularizedhead and unchangedcosineargmax. It tests whether usable support information is already present without risking the restored ranking. Do not simultaneously fine-tuneencoder, addLoRA, centertokens, changeprefixes or selectscorefusions. A separate preflight must freezefeatures/head/calibration/gates beforefitting; research does not authorize execution.",
+  "centering_caveat": "Train-only role-mean centering can be a mechanistic diagnostic of the common rolecomponent. It changescosine/ranking/rejection jointly, needs independentcalibration and canremoveusefulsemanticdirection. Whitening/anisotropy literature does not make it a validatedfinalfix. No centering tested orrecommendedasautomaticnextcandidate here.",
+  "next_stop_rules": [
+    "Use literalinteger5%budgets: with19none,zeroacceptances; with27calibrationnone,atmostone. Do not round upward to manufacturefeasibility.",
+    "No head/feature/thresholdmenu, repeateddevelopmenttuning, automaticanchoredfallback orprotectedfinalaccess.",
+    "If the calibratedfrozenhead cannot satisfyusefulandnonejointly, reportfailureofthatreadout andstop; it doesnotautomaticallyproveencoderretrainingwillwork.",
+    "Retain currentmodel/profile; conditionedcontrol remainsretrospectiveevidence, not a productionupgrade."
+  ],
+  "source_hashes": {
+    "benchmarks/runs/investigation-v1/factorial-01/factorial.json": "f4163181d7ec2cad62f76a95db7cef522f24911bb27c86f0e6de45cc8d058392",
+    "benchmarks/runs/investigation-v1/geometry-01/geometry.json": "62d30920a048aa5ef082424183c8ba5897448f161c2582fcba2383068ae5109d",
+    "benchmarks/runs/investigation-v1/conditioning-01/conditioning.json": "5e831a085b979578c4702d81b520028d14dba4cec4039be71afddb7afe439c18",
+    "benchmarks/runs/investigation-v1/batching-01/batching.json": "aa2a88ae26f2974d0a39c09c75b847d3417b271c1ee7b07c3dbd1020f2e66046"
+  }
+}

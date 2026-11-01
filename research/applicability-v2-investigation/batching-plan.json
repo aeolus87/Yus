@@ -1,0 +1,9 @@
+{
+  "purpose": "Test a separate inference bottleneck without changing weights, input text, cosine/head policy or cutoff.",
+  "observed_implementation": "Encoder.prepare currently forwards each uncached action separately. Changed menus can therefore require up to8 action forwards plus1 query forward.",
+  "intervention": "Protect current cached actions from LRU eviction, gather unique missing action texts, encode missing actions in one batch, then restore current menu LRU order. Same validation, role strings, normalized embeddings and current-ID mapping.",
+  "fixed_comparison": "Fresh processes in serial, batched, batched, serial order. Original encoder on the SAME80 development cases and fixed historical baseline cutoff. No training runs concurrently. p95s are descriptive on this inspected set, not guarantees.",
+  "equivalence_gate": "Every ID/option score must match saved baseline within1e-4; all development decision metrics must match exactly. Preserve any discrepancy rather than retuning cutoff.",
+  "resource_gate": "Retain22,713,216 encoder parameters and unchanged weights; record RSS and first/cached/changed-handler p95 independently.",
+  "scope": "Prototype only; no production worker edit, final evaluation or model promotion."
+}

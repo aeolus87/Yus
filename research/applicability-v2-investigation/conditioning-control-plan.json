@@ -1,0 +1,9 @@
+{
+  "purpose": "Single mechanistic intervention: training-only scalar-head initialization before an otherwise unchanged encoder replay.",
+  "entry_gate": "headfit.json must pass its preregistered training-only finite-convergence checks; no heldout metric selects its parameters.",
+  "changed": ["Initial raw_scale and bias copied from the finite train-only head fit"],
+  "unchanged": ["Original pinned MiniLM encoder weights", "141 training cases and option IDs", "role-prefixed input format", "case-balanced BCE", "seed87", "200steps", "batch8cases", "AdamW2e-5 for encoder and head", "weight_decay0.01", "fixed final-step checkpoint", "separate unchanged calibration rule"],
+  "batch_control": "Record the exact per-step case IDs and require equality to Random(87).sample on the original ordered case list for 200 steps. Preserve failure on mismatch; do not retry.",
+  "scope": "Original training/calibration/development splits only. No research evaluation or protected confirmation. Never promote from this retrospective diagnostic.",
+  "interpretation": ["Improvement would show that initial conditioning mattered for this run; it would not isolate scale versus intercept or establish generality.", "No improvement would rule out this finite conditioning-only control as a sufficient repair, not every sigmoid objective.", "Historical dropout states were not logged, so exact identity of its original per-step stochastic masks cannot be independently established; use the same original initialization and seed path and log new RNG digests."]
+}

@@ -1,0 +1,10 @@
+{
+  "purpose": "Diagnose the corpus-v2 regression, not select or confirm a production model.",
+  "factorial": {"weights": ["original", "trained-200-step"], "input_format": ["raw", "request/action-prefixed"]},
+  "score_control": "Compute raw normalized cosines separately from affine scoring. Apply the SAME fixed learned candidate scale/bias to every factorial cell for the primary comparison; also preserve raw cosines and matched historical affine replay checks.",
+  "allowed_inputs": ["train.job.json", "calibration-baseline.job.json", "development-baseline.job.json", "train-artifacts", "candidate-binding.json", "freeze.json"],
+  "forbidden_inputs": ["evaluation cases/jobs/scores", "protected confirmation"],
+  "threshold": "Each factorial cell receives its own cutoff from calibration only using the unchanged 95% supported-top retention rule. Development threshold feasibility curves, if computed, are descriptive only and cannot set a deployable cutoff.",
+  "diagnostics": ["full valid-set metrics by split and source", "within-case best-valid minus best-invalid margins", "positive/negative cosine distributions", "role-wise centroid norms and cross-role cosine", "within-role off-diagonal similarity", "parameter update magnitude", "class/loss mass and scalar-head movement", "exact baseline and trained-score replay tolerances"],
+  "interpretation": ["Prefixes-only failure implicates input-format change; trained-raw failure implicates weight adaptation too.", "No scalar cutoff or positive affine head can recover wrong forced rankings, except numerical fixed tie-margin differences.", "Low training loss with preserved training ranking but poor heldout ranking supports overfit/destructive adaptation; geometry collapse must be measured, not presumed.", "Development is already inspected; no new independent accuracy claim or automatic promotion follows."]
+}

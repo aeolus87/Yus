@@ -1,0 +1,341 @@
+{
+  "title": "Applicability BCE regression: bounded-logit pressure, training generalization, and confounded role inputs",
+  "date": "2026-11-02",
+  "status": "Research only; failed candidate remains rejected",
+  "scope": {
+    "allowed_read": [
+      "src/yus/experiment_worker.py",
+      "research/applicability-v2/experiment-result.json",
+      "training job/report and config metadata for applicability-bce-01"
+    ],
+    "not_done": [
+      "No model inference or training",
+      "No evaluation split or protected confirmation opened",
+      "No worker/config/frozen artifact edits",
+      "No new weights downloaded"
+    ],
+    "artifact_policy": "Only this research.json written. Suggestions are not executed fixes or guarantees."
+  },
+  "observed": {
+    "development": {
+      "baseline": {
+        "forced": 58,
+        "supported": 61,
+        "unsupported_accepted": 10,
+        "none": 19
+      },
+      "candidate": {
+        "forced": 34,
+        "supported": 61,
+        "unsupported_accepted": 17,
+        "none": 19,
+        "wrong_supported_accepted": 27,
+        "supported_abstained": 0
+      }
+    },
+    "recipe": "Shared frozen-pretrained MiniLM initialized for full adaptation; all encoder tensors and two global scalars use AdamW2e-5,200steps,batch8cases. Candidate alone uses request:/action: prefixes. L2-normalized mean-pooled cosine feeds softplus(raw_scale)*cos+bias. Equal mass/case; mixed cases split half mass positive/negative; none cases put full mass on negatives.",
+    "initial_effective_scale": 1.3132616875182228,
+    "final_scale": 1.3164221048355103,
+    "final_bias": -0.002332558622583747,
+    "loss_trace": {
+      "first": 0.7325429916381836,
+      "last": 0.3845851421356201,
+      "minimum": 0.25668060779571533,
+      "warning": "Different random minibatches; endpoints are not a fixed-probe learning curve."
+    },
+    "training_only_saved_score_analysis": {
+      "cases": 141,
+      "mixed": 104,
+      "none": 37,
+      "all_positive": 0,
+      "valid_pairs": {
+        "n": 111,
+        "mean": 0.7883460657078482,
+        "population_sd": 0.43091494582793133,
+        "min": -0.8728951913187433,
+        "max": 0.9951668634820169,
+        "fraction_abs_cosine_gt_0_95": 0.4954954954954955
+      },
+      "invalid_pairs": {
+        "n": 276,
+        "mean": -0.7570669678509542,
+        "population_sd": 0.37207795538118976,
+        "min": -0.9887756504243681,
+        "max": 0.9921877679523717,
+        "fraction_abs_cosine_gt_0_95": 0.2210144927536232
+      },
+      "supported_top1_valid": 101,
+      "supported_n": 104,
+      "none_with_any_nonnegative_logit": 4,
+      "none_n": 37,
+      "warning": "None count at native logit0 is descriptive, not a new chosen gate. These are fitting results, not development/evaluation estimates."
+    }
+  },
+  "mathematical_findings": [
+    {
+      "name": "Constrained confidence and incentive to spend geometry",
+      "evidence_level": "Exact algebra for this code and recorded scalars",
+      "equations": [
+        "z=s*c+b, c in[-1,1], s=softplus(a)>0",
+        "z in[b-s,b+s]",
+        "d BCE(z,y)/dz = sigmoid(z)-y",
+        "d z/d h = s/||h|| * (v-c*u), for u=h/||h||, ||v||=1"
+      ],
+      "numbers": {
+        "logit_min": -1.318754663458094,
+        "logit_max": 1.3140895462129265,
+        "sigmoid_min": 0.21102555964128866,
+        "sigmoid_max": 0.7881966803004129,
+        "best_positive_pair_BCE_floor": 0.23800762597786648,
+        "best_negative_pair_BCE_floor": 0.23702135364361346
+      },
+      "explanation": "With finalscale1.316 and near-zero bias, even perfect c=±1 cannot produce probability below.211 or above.788. Confidence.95 requires |logit|≈2.944. Lowering BCE therefore rewards pushing valid cosines toward+1 and invalid cosines toward−1; normalized-vector gradients vanish at exact alignment/antialignment. This is pressure toward extreme geometry, NOT proof all embeddings collapsed. The scale is trainable, so the range is observed-run-specific, not a fundamental model bound."
+    },
+    {
+      "name": "Two scalar parameters barely adapted",
+      "evidence_level": "Recorded direct observation; optimization-cause hypothesis",
+      "explanation": "Scale moved about+.00316 and bias−.00233. The encoder had millions of adjustable coordinates while scalar updates stayed tiny at the same2e-5 LR. It is plausible the encoder absorbed a calibration burden through geometry. Adam does not supply a universal total-update bound of steps×LR; do not state that as proof. Per-group gradient/update logs were not saved."
+    },
+    {
+      "name": "Case weighting changes the effective prior",
+      "evidence_level": "Exact expected loss weighting from141trainingcases",
+      "equations": [
+        "effective positive mass pi=(104*.5+37*0)/141=52/141≈.36879",
+        "best constant logit=log(pi/(1-pi))≈−.53739"
+      ],
+      "explanation": "The batch is not globally balanced at.5 even though mixed cases are balanced internally. This is deliberate case weighting, not automatically a bug. Under a frozen near-positive cosine space, b=0 is not a calibrated intercept. A prior-only intercept is insufficient when scores vary; fit scale/intercept on fitting scores rather than copying a vision-model bias."
+    },
+    {
+      "name": "Positive affine scalars cannot repair ranking",
+      "evidence_level": "Exact invariant",
+      "equations": [
+        "argmax_j(s*c_j+b)=argmax_j c_j for s>0"
+      ],
+      "explanation": "Head-only positive scale/bias preserves forced ranks, per-case order and cross-pair ROC ordering. A supported-top-score quantile cutoff also maps monotonically, apart from ties/numerical tolerance. Thus scalar-only calibration is an optimization/control baseline, not a new accuracy method or a way to recover the24lost development ranks. The rank regression must involve changed embeddings, changed prefixes, or implementation/numerical effects; scalar magnitude alone cannot cause it."
+    }
+  ],
+  "causal_hypotheses": [
+    {
+      "hypothesis": "Narrow fitting generalization loss / loss-target mismatch",
+      "support": "Saved fitting rank101/104 versus development34/61, strong valid/invalid training separation, falling minibatch loss. Full-encoder adaptation on141cases can memorize relations while losing broad similarity.",
+      "not_proven": "Not a clean train/dev estimate of identical difficulty; no matched prefix-only baseline. Not enough to attribute a unique cause to overfitting or demonstrate literal catastrophic forgetting of all old tasks."
+    },
+    {
+      "hypothesis": "Role-prefix shortcut or role-subspace separation",
+      "support": "Both roles share encoder weights but receive different special ordinary text prefixes introduced only in candidate. A role-sensitive representation can reduce many negative logits via common request/action components.",
+      "not_proven": "A single constant role-only embedding cannot achieve101/104ranking; labels require content variation. Positive training pairs resist universal antipodal separation. Need within-role covariance/rank, cross-role centroids and prefix-matched controls before claiming collapse. Prefixes may legitimately support directionality when trained well."
+    },
+    {
+      "hypothesis": "Insufficient representation preservation",
+      "support": "No anchor, replay of pretrained geometry, or explicit ranking objective; ordinary AdamW decay penalizes weight size, not displacement from initial weights.",
+      "not_proven": "No one anchor weight or LoRA recipe is guaranteed; originalbaseline itself accepts10/19none. Exact preservation of its mistakes would obstruct improvement."
+    },
+    {
+      "hypothesis": "BCE itself is wrong",
+      "support": "NOT supported as a blanket claim. SigLIP and official cross-encoder BCE are contrary evidence.",
+      "not_proven": "A properly conditioned sigmoid embedding loss may work; this run changes weighting, prefixes, scale dynamics and encoder simultaneously."
+    }
+  ],
+  "ranked_minimal_interventions": [
+    {
+      "rank": 1,
+      "change": "Separate scalar conditioning from encoder adaptation, with matched input roles",
+      "strength": "Strongest direct algebra/observed-run motivation; improvement remains untested",
+      "proposal": "On FITTING data only, characterize frozen pretrained cosine under raw/raw and exactly request:/action: roles before any update. Fit the two scalar parameters to convergence with a positive scale constraint, retaining exact case weights; log objective and positive/negative score ranges. For a future encoder run, warm-start this fitted head and use separately specified scalar/encoder optimizer groups, rather than assuming200tinyheadsteps suffice. Compare to a same-prefix frozen reference.",
+      "concrete_candidate_numbers_if_authorized": "Illustrative, not paper-proven: headLR1e-2 and encoderLR2e-6, fixed200encoderupdates, no decay on the two scalars. Alternatively an explicit train-only bounded convex solve in(s,b) avoids guessing headstepcount. Choose one before a new freeze, not a sweep.",
+      "limits": "This changes calibration geometry incentives but cannot by itself invent new rank information. Positive scale/intercept fitted in1D may still expose fundamentally overlapping valid/invalid distributions. Do not copy SigLIP−10bias or declare larger scale always better.",
+      "serving_cost": "Same22.7Mencoder+2scalars,8bytes; same dot product/cache architecture. Offline scalar fit negligible relative to encoder work; real latency still measured."
+    },
+    {
+      "rank": 2,
+      "change": "Preserve useful representation while learning applicability",
+      "strength": "Established preservation mechanisms in other settings; local hypothesis",
+      "equations": [
+        "L = L_app + lambda*mean((cos_theta(q,a)-stopgrad(cos_0(q,a)))^2)",
+        "Alternative L2-SP: L_app + lambda*||theta-theta0||^2"
+      ],
+      "proposal": "Use only fitting inputs for a frozen original-model anchor, with deliberate room to change reviewed hard applicability distinctions. Log rank agreement and drift on a fixed train-only probe. A rank/feature anchor is supervision for retention, not a claim the oldmodel is correct.",
+      "limits": "Lambda must be prospectively chosen; cannot tune against inspected development until successful. A new copy is training-only; inference removes it. Weight-distance regularization and logitdistillation are different hypotheses, not free interchangeable fixes.",
+      "serving_cost": "No additional serving parameters or forward; training-time anchor features/cosines can be cached. Frozen teacher costs offline only."
+    },
+    {
+      "rank": 3,
+      "change": "Add explicit within-case multipositive ranking, retain separate none supervision",
+      "strength": "Strong task-alignment argument plus contrastive prior art; untested local hybrid",
+      "equations": [
+        "For P_i nonempty: L_rank_i=−(1/|P_i|)*sum_{p in P_i}log(exp(s*c_ip)/sum_{j in C_i}exp(s*c_ij))",
+        "Alternative set likelihood: −log(sum_{p in P_i}exp(s*c_ip)/sum_{j in C_i}exp(s*c_ij))"
+      ],
+      "proposal": "The average-positive formulation encourages every valid option; set likelihood only requires probability mass on some valid option, so it can neglect other valid alternatives. Choose based on declared any-valid versus all-valid target. Keep none cases in an explicit binary or learned-none objective because rank loss is undefined when P is empty.",
+      "limits": "A ranking softmax alone cannot learn absent actions. Do not label all other batch options as negative: multiple requests may share valid action descriptions. Use reviewed within-case labels and mask unknown cross-case relations. Avoid naïve SupCon grouping by broad root, which is not this relation. Prior Yus contrastive failures remain relevant; this is not a full fresh family.",
+      "serving_cost": "No serving expansion with cached bi-encoder and2scalars; extra objective cost offline. Learned set-aware none head would be a distinct small serving module and must be counted."
+    },
+    {
+      "rank": 4,
+      "change": "Constrain updates via merged low-rank adaptation or selective unfreezing",
+      "strength": "Prior-art efficiency/retention evidence, weaker specific causal fit than conditioning",
+      "proposal": "A later fixed LoRA/upper-layer-only alternative may prevent destructive broad updates, after objective conditioning is corrected. For6layers with384wide query/value matrices and rank8, LoRA adds6*2*8*(384+384)=73,728trainableparameters during training; merged inference can retain original dense shapes.",
+      "limits": "LoRA does not fix bounded-logit loss or false-negative labels. Lower rank can learn less as well as forget less; no guarantee of better accuracy. Unmerged adapters add work and separate artifact bytes.",
+      "serving_cost": "Merged dense graph has same encoder parameter shapes/runtime class; numerical performance must be checked. Training optimizer state can shrink."
+    },
+    {
+      "rank": 5,
+      "change": "Train a joint request/action reranker or distill from a validated conditional teacher",
+      "strength": "Relevant architecture, largest runtime departure and already mixed local evidence",
+      "proposal": "Joint token interaction may distinguish operation/object conditions that pooled cosine cannot. Use a single pretrained conditional model only after a fixed task-matched qualification; do not treat original MS MARCO relevance or failed TinyNLI as validated truth.",
+      "limits": "Our MS MARCO teacher, repaired teacher and TinyNLI remain unqualified. A cross-encoder generally needsKpairencodings and loses static option-vector reuse; sameparametercount is not samespeed. Distillation without useful teacher signal can amplify errors.",
+      "serving_cost": "Potentially similar weight count butKdependent compute; greater local latency risk. Training-only teacher can be discarded, but transfer success not established."
+    }
+  ],
+  "recommended_next_diagnostics_not_executed": [
+    {
+      "priority": 1,
+      "kind": "Training-only matched-input conditioning audit, not protected evaluation",
+      "measure": [
+        "Frozen original encoder raw/raw versus exactcandidateprefixroles on the same fittingcases",
+        "Positive/negative cosine distributions and native head attainablelogitrange",
+        "Scalar-fit objective/gradientnorm/update sizes versus encoder gradient/update sizes",
+        "Fixed training-probe rank and loss before/after each chosen checkpoint"
+      ],
+      "decision": "If the prefix alone degrades the fittingprobe, do not attribute loss entirely to optimizer. If well-fittedhead removes extremegeometrypressure yet rank still regresses, conditioning is insufficient and retention/rankobjective becomes stronger candidate."
+    },
+    {
+      "priority": 2,
+      "kind": "Representation diagnostic only if permitted in a later frozen run",
+      "measure": [
+        "Within-role pairwise cosine, centered embedding covariance/effective rank and centroidnorms",
+        "Cross-role centroid distance and action identity variance",
+        "Original-versus-adapted rank agreement and per-case valid-vs-invalid gap",
+        "Repeating exactcontent with differentroleprefixes as a declared counterfactual"
+      ],
+      "decision": "Collapse requires lowcontentvariation/effective rank evidence; signed endpoints in pair scores alone do not prove it. Do not tune a newmodel from protected or reserved evaluation responses."
+    },
+    {
+      "priority": 3,
+      "kind": "Single bounded mechanistic model comparison, only after authorization/freeze",
+      "design": "Prefer one conditioning-corrected BCE continuation against the exactsame-prefix originalfrozen reference, retaining original data/labels/budget and logginghead/encoderdynamics; preserve failedrun. Do not simultaneously addLoRA+rankloss+anchor+prefixchange, because a bundle may improve without explainingwhichfix mattered.",
+      "stop": "Rankingpreservation and applicability jointdevelopment/resourcegates remainbinding; no promotionoropeningreserved evaluation afterfailure. A subsequent newloss study requires separatefixedprotocol, not automaticfallback."
+    }
+  ],
+  "sources": [
+    {
+      "id": "siglip",
+      "type": "primary_paper_and_official_code",
+      "urls": [
+        "https://arxiv.org/abs/2303.15343v4",
+        "https://github.com/google-research/big_vision/blob/main/big_vision/configs/proj/image_text/siglip_lit_coco.py"
+      ],
+      "claim": "Pairwise sigmoid objectives can train useful normalized encoders; official small COCO config initializes temperature10 and bias−2.71. This disproves a blanket BCE-is-invalid diagnosis, not our particular conditioning failure.",
+      "limit": "Vision-language, different weighting/prior/scale/data; do NOT copy its bias or large-batch recipe into this task."
+    },
+    {
+      "id": "clip",
+      "type": "official_implementation",
+      "urls": [
+        "https://github.com/openai/CLIP/blob/main/clip/model.py"
+      ],
+      "claim": "Normalized cosine logits use a learnable exponential scale initialized log(1/.07), giving effective14.2857, rather than near1.",
+      "limit": "Contrastive image/text training; its temperature is evidence that scale matters, not a proven optimal value for this BCE task."
+    },
+    {
+      "id": "sbert_losses",
+      "type": "official_documentation",
+      "urls": [
+        "https://www.sbert.net/docs/package_reference/sentence_transformer/losses.html"
+      ],
+      "claim": "MultipleNegativesRankingLoss and CoSENT document scale20; CoSENT ranks pair similarities. Cosine-gradient saturation is explicitly discussed for AnglE. Loss choice depends on labels/task.",
+      "limit": "Do not blindly import in-batch negatives where action descriptions can be valid for multiple requests; official defaults are not a validated fix."
+    },
+    {
+      "id": "cross_encoder_bce",
+      "type": "official_documentation",
+      "urls": [
+        "https://sbert.net/docs/package_reference/cross_encoder/losses.html#binarycrossentropyloss"
+      ],
+      "claim": "Cross-encoder BCE predicts an unbounded one-logit output and is used for strong MS MARCO rerankers. BCE itself is not intrinsically incompatible with ranking.",
+      "limit": "Joint token interaction, inference work per option and relevance semantics differ from this normalized bi-encoder."
+    },
+    {
+      "id": "supcon",
+      "type": "primary_paper",
+      "urls": [
+        "https://arxiv.org/abs/2004.11362v5"
+      ],
+      "claim": "Supervised contrastive learning supports multiple same-label positives rather than treating every other example as a negative.",
+      "limit": "Vision class equality; applicability is a request-option relation with multiple valid actions, not automatically a transitive class partition. Prior Yus SupCon/hybrid recipes already gave mixed outcomes."
+    },
+    {
+      "id": "simcse",
+      "type": "primary_text_paper_and_author_code",
+      "urls": [
+        "https://aclanthology.org/2021.emnlp-main.552/",
+        "https://github.com/princeton-nlp/SimCSE"
+      ],
+      "claim": "Contrastive sentence training uses dropout views and NLI positives/hard negatives; analyzes anisotropy and uniformity. Its reported collapse when dropout is removed is specific to that objective.",
+      "limit": "STS evidence, not proof that this BCE model collapsed. Our worker retains training dropout, so do not transplant the no-dropout explanation."
+    },
+    {
+      "id": "alignment_uniformity",
+      "type": "primary_paper",
+      "urls": [
+        "https://proceedings.mlr.press/v119/wang20k.html"
+      ],
+      "claim": "Alignment and uniformity on normalized embeddings give measurable representation diagnostics beyond training loss.",
+      "limit": "Metrics correlate with downstream behavior in studied tasks, not universal OOD guarantees or a causal diagnosis from scalar scores."
+    },
+    {
+      "id": "e5",
+      "type": "author_card_and_primary_paper",
+      "urls": [
+        "https://huggingface.co/intfloat/e5-small-v2",
+        "https://arxiv.org/abs/2212.03533v2"
+      ],
+      "claim": "Role prefixes are part of E5’s actual training/input contract; asymmetric shared-encoder prompting can be legitimate.",
+      "limit": "Adding new request/action prefixes to a different pretrained MiniLM is a new treatment. E5 performance does not show those tokens are beneficial here."
+    },
+    {
+      "id": "ulmfit",
+      "type": "primary_text_paper",
+      "urls": [
+        "https://aclanthology.org/P18-1031/"
+      ],
+      "claim": "Discriminative fine-tuning and staged adaptation motivate different update schedules for pretrained representation and new parameters.",
+      "limit": "LSTM language-model/classification setting, not evidence for a particular1e-2 head LR on MiniLM."
+    },
+    {
+      "id": "l2sp",
+      "type": "primary_paper",
+      "urls": [
+        "https://proceedings.mlr.press/v80/li18a.html"
+      ],
+      "claim": "L2-SP penalizes distance from pretrained weights, unlike ordinary zero-centered weight decay.",
+      "limit": "Vision transfer; coefficient choice and useful semantic retention remain untested here."
+    },
+    {
+      "id": "lwf",
+      "type": "primary_paper",
+      "urls": [
+        "https://arxiv.org/abs/1606.09282v3"
+      ],
+      "claim": "A frozen old model can supply preservation targets on available new-task inputs during adaptation.",
+      "limit": "Vision task distillation; retaining erroneous baseline support boundaries can prevent desired improvements. The original model is an anchor, not gold."
+    },
+    {
+      "id": "lora",
+      "type": "primary_paper_and_author_implementation",
+      "urls": [
+        "https://arxiv.org/abs/2106.09685",
+        "https://github.com/microsoft/LoRA"
+      ],
+      "claim": "Low-rank deltas constrain trainable updates and can be merged into dense weights without an extra inference branch.",
+      "limit": "Not inherently a forgetting cure or objective fix. A separate paper finds a learning/retention tradeoff: https://arxiv.org/abs/2405.09673 . Evidence there is large-model programming/mathematics, not our MiniLM task."
+    }
+  ],
+  "bottom_line": "The run establishes severe ranking/generalization regression, a near-fixed low-scale logit bottleneck, and a prefix/training confound. These make destructive geometry adaptation plausible; they do not prove a unique cause or literal collapse. Correct and isolate conditioning before testing representation-preserving or ranking objectives; no fix has demonstrated benefit yet.",
+  "source_hashes": {
+    "src/yus/experiment_worker.py": "8d486d83c89d662bea3015e53057abd0fb449f421b796756c9c8032e813c712b",
+    "research/applicability-v2/experiment-result.json": "a074f222a65c745d158fc53b5720d596b70eb34c997f8f97e224d741f4517e7c",
+    "benchmarks/runs/pipeline-v2/applicability-bce-01/train.worker.json": "1d4630d920bb24715b428e34cf54e25f3c80c20a9f8c60f2d6b3b448756a46b3",
+    "benchmarks/runs/pipeline-v2/applicability-bce-01/train.job.json": "a728b5ade7a5f74add9bb96287231e499490b0ea5d7f42827fff57d30128e3d0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "purpose": "Training-only scalar-conditioning diagnostic; not an accuracy fix on frozen embeddings.",
+  "features": "Original encoder, role-prefixed TRAIN cosines from the frozen factorial run only.",
+  "objective": "Exact original case-balanced BCE: equal case mass; within mixed cases half mass positives/half negatives; no-match cases all negative mass.",
+  "optimizer": {"name":"LBFGS","dtype":"float64","device":"cpu","initial_raw_scale":1.0,"initial_bias":0.0,"lr":1.0,"max_iter":200,"tolerance_grad":1e-9,"tolerance_change":1e-12,"line_search_fn":"strong_wolfe"},
+  "scale": "softplus(raw_scale), strictly positive",
+  "stop_instead_of_retune": "Stop if nonfinite, scale>100, absolute bias>100, gradient infinity norm>1e-6 after fitting, or fitted loss exceeds the constant-prior optimum. No development-selected settings or retries.",
+  "references": ["Historical initial head loss on original prefixed frozen features","Constant intercept at exact effective positive loss mass","Finite positive-scale fit"],
+  "possible_next_control": "Only if the training-only head fit converges, prospectively freeze one fresh-encoder 200-step replay differing ONLY in scalar initialization. Same original objective, role prefixes, AdamW learning rates, seed, step count and per-step cases; no new regularizer or loss. Development remains retrospective, not confirmation."
+}

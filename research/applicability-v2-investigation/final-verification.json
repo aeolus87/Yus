@@ -1,0 +1,139 @@
+{
+  "status": "verified",
+  "checks": {
+    "conditioning_calibration_and_all_metrics_independently_recomputed": true,
+    "unchanged_checkpoint_amendment_hashes_valid": true,
+    "exported_geometry_float64_recomputed": true,
+    "batching_all_scores_decisions_and_latency_quantiles_recomputed": true
+  },
+  "conditioning_metrics": {
+    "train": {
+      "supported": 104,
+      "none": 37,
+      "forced_correct": 104,
+      "correct_accepted": 104,
+      "wrong_supported_accepted": 0,
+      "unsupported_accepted": 0,
+      "supported_abstained": 0
+    },
+    "calibration": {
+      "supported": 72,
+      "none": 27,
+      "forced_correct": 66,
+      "correct_accepted": 65,
+      "wrong_supported_accepted": 4,
+      "unsupported_accepted": 15,
+      "supported_abstained": 3
+    },
+    "development": {
+      "supported": 61,
+      "none": 19,
+      "forced_correct": 59,
+      "correct_accepted": 55,
+      "wrong_supported_accepted": 2,
+      "unsupported_accepted": 9,
+      "supported_abstained": 4
+    }
+  },
+  "geometry": {
+    "original": {
+      "train": {
+        "query_offdiag": 0.2117665857076645,
+        "crossrole_cos": 0.3882705173283297
+      },
+      "development": {
+        "query_offdiag": 0.16597560048103333,
+        "crossrole_cos": 0.5044154410117677
+      }
+    },
+    "failed": {
+      "train": {
+        "query_offdiag": 0.793894350528717,
+        "crossrole_cos": -0.9791730272727291
+      },
+      "development": {
+        "query_offdiag": 0.8032999634742737,
+        "crossrole_cos": -0.9334645635711041
+      }
+    },
+    "conditioned": {
+      "train": {
+        "query_offdiag": 0.12886445224285126,
+        "crossrole_cos": 0.2978430707100543
+      },
+      "development": {
+        "query_offdiag": 0.08619236946105957,
+        "crossrole_cos": 0.5290921446307298
+      }
+    }
+  },
+  "batching": [
+    {
+      "order": 0,
+      "mode": "serial",
+      "p95_ms": {
+        "first_pass": 34.12873157358263,
+        "cached": 7.566496150684541,
+        "changed_options": 30.428174397093244
+      },
+      "score_maxabs": 0.0
+    },
+    {
+      "order": 1,
+      "mode": "batched",
+      "p95_ms": {
+        "first_pass": 15.27658922714181,
+        "cached": 6.172597891418263,
+        "changed_options": 14.063242025440557
+      },
+      "score_maxabs": 1.341104507446289e-07
+    },
+    {
+      "order": 2,
+      "mode": "batched",
+      "p95_ms": {
+        "first_pass": 13.927970468648708,
+        "cached": 6.644637210411017,
+        "changed_options": 13.371179508976638
+      },
+      "score_maxabs": 1.341104507446289e-07
+    },
+    {
+      "order": 3,
+      "mode": "serial",
+      "p95_ms": {
+        "first_pass": 25.727631905465387,
+        "cached": 6.0814086376922205,
+        "changed_options": 25.615293171722442
+      },
+      "score_maxabs": 0.0
+    }
+  ],
+  "bound_files_sha256": {
+    "benchmarks/runs/investigation-v1/conditioning-01/conditioning.json": "5e831a085b979578c4702d81b520028d14dba4cec4039be71afddb7afe439c18",
+    "benchmarks/runs/investigation-v1/conditioning-01/guard-failure.json": "bfea7880b21b7a095d6a98137bb731fc661d14df8331dbc6d3e61b29b77cf392",
+    "research/applicability-v2-investigation/conditioning-guard-amendment.json": "31c1e654a3463dcd8726a51545acc6159f1d190b9d2ec60c176c40dcd5e566fd",
+    "research/applicability-v2-investigation/headfit-verification.json": "01ae595f27c16b030f312493c8b10c41bdd08950cd8fc7e438b2ac059868f87a",
+    "benchmarks/runs/investigation-v1/geometry-01/geometry.json": "62d30920a048aa5ef082424183c8ba5897448f161c2582fcba2383068ae5109d",
+    "benchmarks/runs/investigation-v1/geometry-01/features.npz": "aacbbe93f0f6ccba75bc58e5256f505d412e942877d07fe9949b2739ee3efd72",
+    "benchmarks/runs/investigation-v1/batching-01/batching.json": "aa2a88ae26f2974d0a39c09c75b847d3417b271c1ee7b07c3dbd1020f2e66046",
+    "src/yus/conditioning_score_recovery.py": "1fcb7921f60eaf6766183c6a1dabd9cd1d0ff990f51585d9393015093987d7eb",
+    "src/yus/batching_diagnostic.py": "bf5a9ffca3adcebce996f606597811c0cf87d1d0505679326d21ac34d4a6c889",
+    "src/yus/geometry_probe.py": "e46af2abc56f85f52f36a5373f8bea80d7957299d1372854bb1dc8ba5d0f66c0",
+    "benchmarks/runs/investigation-v1/batching-01/1-batched.worker.json": "9b4a14f7497ad0995ead8dfadf0233b149b459cf8263e091041261e81f46c741",
+    "benchmarks/runs/investigation-v1/batching-01/2-batched.worker.json": "b9261d995ed3d70fe7176f796ebfff7a6ae531d35eab142226e5a12aa4d55185",
+    "benchmarks/runs/investigation-v1/batching-01/0-serial.worker.json": "7797d1a25a0b3bfeb65338a9e8face83f0d9251b756a3cd8d79a97da90064eac",
+    "benchmarks/runs/investigation-v1/batching-01/3-serial.worker.json": "2b066eb3b3bb53ac3fb51dedb28b7cc42ef32c47f531de50874fffcfba9237e9",
+    "benchmarks/runs/investigation-v1/conditioning-01/train.worker.json": "9bfef98fc9a5f26edac96f761632ffd6a4472ab08b88af10ac03d5574395b4b9",
+    "benchmarks/runs/investigation-v1/conditioning-01/calibration.worker.json": "b77449306b7d7d1ae0e1b511bb3bf9f56328edd87354353785251769d7a858e4",
+    "benchmarks/runs/investigation-v1/conditioning-01/development.worker.json": "15c5f1ddadb3111ed31bded2b8be7b42f5e0d4d9684dca7959dffe9f113b0494"
+  },
+  "limits": [
+    "No independent model forward, retraining or timing rerun. Geometry reconstruction verifies exported arrays and labels by positional construction, not model provenance independently.",
+    "Conditioned ranking59/61 equals prefix-matched original59/61; no evidence of ranking improvement over that control. Still9/19 unsupported accepted.",
+    "One reconstructed-seed intervention cannot isolate scale versus intercept; original stochastic trajectory unlogged.",
+    "ABBA has two runs per method on shared host; speed observations do not certify production distribution or quality. Default runtime already batches.",
+    "No research evaluation or protected confirmation was read/scored by this audit."
+  ],
+  "next_fix_recommendation": "After committing all original frozen artifacts/code, restore experimental worker option preparation to batched misses with hit protection and bounded LRU, matching existing default Router. Preserve old worker for exact frozen replay. Run portable cache/equivalence tests; do not present it as a new model/quality improvement. Keep conditioned checkpoint diagnostic only; freeze any future training recipe before using untouched evaluation."
+}

@@ -1,0 +1,21 @@
+{
+  "created_utc": "2026-11-01T23:42:19.630731+00:00",
+  "purpose": "Correct a validation-reference omission, not repeat or alter training. Permit scoring the existing unchanged checkpoint only.",
+  "initial_guard_passed": false,
+  "reason": "The naive reference omitted RNG consumption during original Encoder/library/AdamW initialization. The actual original initialization-aware reference matches all200 saved step batches.",
+  "matching_steps": 200,
+  "total_steps": 200,
+  "retraining_permitted": false,
+  "checkpoint_files_sha256": {
+    "train-artifacts/weights.safetensors": "f87f49b42064e71422b1d5c891fd19bf32a4cb806e05174037ba6b7270b27b14",
+    "train-artifacts/manifest.json": "29189d4c4153b0d513f45d029a0a5adfabb475d747a7c02c5859ed586e6432aa",
+    "train.worker.json": "9bfef98fc9a5f26edac96f761632ffd6a4472ab08b88af10ac03d5574395b4b9",
+    "batch-trace.json": "fa424e2226f313275017876c509fd2c7d5cf438ff878c625f68ca48eef5a9192"
+  },
+  "original_plan_sha256": "1ead0a9a1b94f405dc9912957d3afb2b89096007b3d64a3d21a22638c2b50ecd",
+  "failure_record_sha256": "bfea7880b21b7a095d6a98137bb731fc661d14df8331dbc6d3e61b29b77cf392",
+  "reference_verification_sha256": "ab55f99cbc831142ee2218fe8a6e1b6afc415692e1e292ab8c367d0aee686639",
+  "verifier_sha256": "01ae595f27c16b030f312493c8b10c41bdd08950cd8fc7e438b2ac059868f87a",
+  "allowed_next_step": "Fresh calibration/development scoring only; no evaluation or promotion",
+  "limits": "Cannot independently prove historical dropout-mask identity because original masks were not logged."
+}

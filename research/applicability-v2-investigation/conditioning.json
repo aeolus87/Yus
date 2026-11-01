@@ -1,0 +1,67 @@
+{
+  "type": "retrospective_conditioning_diagnostic_not_confirmation",
+  "changed": "Only initial scalar parameters, fitted on training only",
+  "original_guard_passed": false,
+  "guard_validation_amended_without_retraining": true,
+  "amendment_sha256": "31c1e654a3463dcd8726a51545acc6159f1d190b9d2ec60c176c40dcd5e566fd",
+  "training_code_sha256": "883295a1629ee6b4b4af5b41952c8b98a8376eba779c6763e61ddf49d0b69a35",
+  "score_recovery_code_sha256": "1fcb7921f60eaf6766183c6a1dabd9cd1d0ff990f51585d9393015093987d7eb",
+  "initialization_aware_batch_reference_matches": true,
+  "cut": -1.8215594291687012,
+  "calibration": {
+    "supported": 72,
+    "none": 27,
+    "forced_correct": 66,
+    "correct_accepted": 65,
+    "wrong_supported_accepted": 4,
+    "unsupported_accepted": 15,
+    "supported_abstained": 3
+  },
+  "development": {
+    "supported": 61,
+    "none": 19,
+    "forced_correct": 59,
+    "correct_accepted": 55,
+    "wrong_supported_accepted": 2,
+    "unsupported_accepted": 9,
+    "supported_abstained": 4
+  },
+  "train": {
+    "supported": 104,
+    "none": 37,
+    "forced_correct": 104,
+    "correct_accepted": 104,
+    "wrong_supported_accepted": 0,
+    "unsupported_accepted": 0,
+    "supported_abstained": 0
+  },
+  "development_gates": {
+    "forced": true,
+    "useful": true,
+    "unsupported": false,
+    "wrong_supported": true,
+    "first_pass_latency": false,
+    "cached_latency": true,
+    "changed_options_latency": false,
+    "weights": true,
+    "rss": true,
+    "no_supported_ranking_regression": true,
+    "no_useful_coverage_regression": true,
+    "no_supported_wrong_acceptance_regression": true,
+    "unsupported_acceptance_improved": true
+  },
+  "initial_head": {
+    "scale": 11.071453886449465,
+    "bias": -4.729728089750457
+  },
+  "final_head": {
+    "scale": 11.072654724121094,
+    "bias": -4.729182243347168
+  },
+  "total_parameters": 22713218,
+  "serialized_weights_bytes": 90865944,
+  "research_evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "promoted": false,
+  "limits": "One retrospective intervention. Historical per-step batch/dropout states were not logged; initialization-aware reference is reconstructed. Scale versus intercept effects are not separated."
+}

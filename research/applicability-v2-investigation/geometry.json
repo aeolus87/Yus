@@ -1,0 +1,101 @@
+{
+  "scope": "Geometry only, original/failed/conditioned weights with same role prefixes; no evaluation cases.",
+  "geometry": {
+    "original": {
+      "train": {
+        "queries": {
+          "vectors": 141,
+          "centroid_norm": 0.4662155210971832,
+          "mean_off_diagonal_cosine": 0.2117665857076645
+        },
+        "unique_actions": {
+          "vectors": 211,
+          "centroid_norm": 0.4864705502986908,
+          "mean_off_diagonal_cosine": 0.23301860690116882
+        },
+        "centroid_cross_role_cosine": 0.3882704973220825,
+        "mean_cross_role_cosine": 0.08805979043245316
+      },
+      "development": {
+        "queries": {
+          "vectors": 80,
+          "centroid_norm": 0.4200010597705841,
+          "mean_off_diagonal_cosine": 0.16597560048103333
+        },
+        "unique_actions": {
+          "vectors": 64,
+          "centroid_norm": 0.5500421524047852,
+          "mean_off_diagonal_cosine": 0.29147568345069885
+        },
+        "centroid_cross_role_cosine": 0.5044154524803162,
+        "mean_cross_role_cosine": 0.1165291965007782
+      }
+    },
+    "failed": {
+      "train": {
+        "queries": {
+          "vectors": 141,
+          "centroid_norm": 0.891827404499054,
+          "mean_off_diagonal_cosine": 0.793894350528717
+        },
+        "unique_actions": {
+          "vectors": 211,
+          "centroid_norm": 0.6352064609527588,
+          "mean_off_diagonal_cosine": 0.40064671635627747
+        },
+        "centroid_cross_role_cosine": -0.979172945022583,
+        "mean_cross_role_cosine": -0.5546962022781372
+      },
+      "development": {
+        "queries": {
+          "vectors": 80,
+          "centroid_norm": 0.8976407051086426,
+          "mean_off_diagonal_cosine": 0.8032999634742737
+        },
+        "unique_actions": {
+          "vectors": 64,
+          "centroid_norm": 0.6324723362922668,
+          "mean_off_diagonal_cosine": 0.39049777388572693
+        },
+        "centroid_cross_role_cosine": -0.933464527130127,
+        "mean_cross_role_cosine": -0.5299585461616516
+      }
+    },
+    "conditioned": {
+      "train": {
+        "queries": {
+          "vectors": 141,
+          "centroid_norm": 0.3674815893173218,
+          "mean_off_diagonal_cosine": 0.12886445224285126
+        },
+        "unique_actions": {
+          "vectors": 211,
+          "centroid_norm": 0.2210323065519333,
+          "mean_off_diagonal_cosine": 0.04432602599263191
+        },
+        "centroid_cross_role_cosine": 0.2978430390357971,
+        "mean_cross_role_cosine": 0.02419239468872547
+      },
+      "development": {
+        "queries": {
+          "vectors": 80,
+          "centroid_norm": 0.31243395805358887,
+          "mean_off_diagonal_cosine": 0.08619236946105957
+        },
+        "unique_actions": {
+          "vectors": 64,
+          "centroid_norm": 0.334081768989563,
+          "mean_off_diagonal_cosine": 0.09750920534133911
+        },
+        "centroid_cross_role_cosine": 0.5290920734405518,
+        "mean_cross_role_cosine": 0.055225834250450134
+      }
+    }
+  },
+  "features_sha256": "aacbbe93f0f6ccba75bc58e5256f505d412e942877d07fe9949b2739ee3efd72",
+  "code_sha256": "e46af2abc56f85f52f36a5373f8bea80d7957299d1372854bb1dc8ba5d0f66c0",
+  "conditioned_checkpoint_sha256": "f87f49b42064e71422b1d5c891fd19bf32a4cb806e05174037ba6b7270b27b14",
+  "failed_checkpoint_sha256": "a237cd60b1aa4d9985f02f98ff4fd62a9f5aaab4a0c5cf7f50cd680bc8c23567",
+  "protected_confirmation_opened": false,
+  "research_evaluation_scored": false
+}
