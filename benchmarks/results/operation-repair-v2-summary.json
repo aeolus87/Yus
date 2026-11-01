@@ -1,0 +1,3280 @@
+{
+  "freeze": "84acf61144224fd1be59a37006dbe2f4e938c4782dede0aa948c7b6792a6bf73",
+  "training": "eb3e48dcfbaf219b8457abfa6db2a170e48b119fd05f2ecae091346bdfce5920",
+  "scores_sha256": "f7ae77cbfda7a356247bf327681ed4b3f35d0fa11e3c7eb5306c57916b5b7fcd",
+  "records": {
+    "parent": {
+      "parameters": 22713601,
+      "bytes": 90866380,
+      "weights_sha256": "4d5aeed4efbb55fbf75aa5060c72e8a8b5fae3d7328452bc3b9c4476775bbd06",
+      "forward_seconds": {
+        "new_eval": 0.3861819980375003,
+        "broad_eval": 0.4344719590153545,
+        "historical_eval": 0.281148919952102,
+        "old_positive_calibration": 0.16717316798167303
+      },
+      "new": {
+        "correct": 33,
+        "n": 36,
+        "per_class": {
+          "music_duration": 12,
+          "timer_remaining": 9,
+          "timer_create": 12
+        },
+        "groups": {
+          "family": {
+            "eval-f1": {
+              "n": 9,
+              "correct": 6
+            },
+            "eval-f2": {
+              "n": 9,
+              "correct": 9
+            },
+            "eval-f3": {
+              "n": 9,
+              "correct": 9
+            },
+            "eval-f4": {
+              "n": 9,
+              "correct": 9
+            }
+          },
+          "background": {
+            "active_context": {
+              "n": 12,
+              "correct": 11
+            },
+            "calendar": {
+              "n": 12,
+              "correct": 11
+            },
+            "note": {
+              "n": 12,
+              "correct": 11
+            }
+          },
+          "speech_form": {
+            "imperative": {
+              "n": 18,
+              "correct": 18
+            },
+            "question": {
+              "n": 18,
+              "correct": 15
+            }
+          }
+        },
+        "rows": [
+          {
+            "id": "eval-f1-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.521693378686905,
+              -1.2740458250045776,
+              -4.381223261356354
+            ],
+            "target_margin": 5.7957392036914825
+          },
+          {
+            "id": "eval-f1-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.8196081072092056,
+              1.6362108886241913,
+              -0.3880521059036255
+            ],
+            "target_margin": -1.1833972185850143
+          },
+          {
+            "id": "eval-f1-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              0.9220036119222641,
+              1.3815387859940529,
+              4.106826715171337
+            ],
+            "target_margin": 2.7252879291772842
+          },
+          {
+            "id": "eval-f1-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              1.425107181072235,
+              -2.4575093388557434,
+              -3.128812700510025
+            ],
+            "target_margin": 3.8826165199279785
+          },
+          {
+            "id": "eval-f1-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_create",
+            "class_scores": [
+              -0.12217259407043457,
+              0.1342238187789917,
+              0.1345839574933052
+            ],
+            "target_margin": -0.0003601387143135071
+          },
+          {
+            "id": "eval-f1-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -1.7638421952724457,
+              0.9200214147567749,
+              4.28817355632782
+            ],
+            "target_margin": 3.368152141571045
+          },
+          {
+            "id": "eval-f1-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              5.335823833942413,
+              3.1001134030520916,
+              1.8939109221100807
+            ],
+            "target_margin": 2.2357104308903217
+          },
+          {
+            "id": "eval-f1-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "music_duration",
+            "class_scores": [
+              3.3847105987370014,
+              2.088913146406412,
+              1.2906101532280445
+            ],
+            "target_margin": -1.2957974523305893
+          },
+          {
+            "id": "eval-f1-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              2.551069974899292,
+              2.743993878364563,
+              5.072608113288879
+            ],
+            "target_margin": 2.3286142349243164
+          },
+          {
+            "id": "eval-f2-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              5.754881709814072,
+              2.0477213794365525,
+              -1.9928444623947144
+            ],
+            "target_margin": 3.707160330377519
+          },
+          {
+            "id": "eval-f2-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.363925457000732,
+              6.050313651561737,
+              0.21709538996219635
+            ],
+            "target_margin": 1.6863881945610046
+          },
+          {
+            "id": "eval-f2-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              1.1610785350203514,
+              2.597038798034191,
+              3.671713709831238
+            ],
+            "target_margin": 1.0746749117970467
+          },
+          {
+            "id": "eval-f2-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.565630733966827,
+              1.7408662736415863,
+              -1.1703880727291107
+            ],
+            "target_margin": 2.824764460325241
+          },
+          {
+            "id": "eval-f2-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              0.5025139087811112,
+              5.268129944801331,
+              0.917020209133625
+            ],
+            "target_margin": 4.3511097356677055
+          },
+          {
+            "id": "eval-f2-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -1.9434975162148476,
+              1.2877131402492523,
+              4.262898743152618
+            ],
+            "target_margin": 2.975185602903366
+          },
+          {
+            "id": "eval-f2-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              5.842667400836945,
+              5.156752943992615,
+              2.6729823499917984
+            ],
+            "target_margin": 0.6859144568443298
+          },
+          {
+            "id": "eval-f2-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.646013259887695,
+              6.2687419056892395,
+              1.9490402564406395
+            ],
+            "target_margin": 1.6227286458015442
+          },
+          {
+            "id": "eval-f2-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              2.820175312459469,
+              3.51137375831604,
+              4.7548328042030334
+            ],
+            "target_margin": 1.2434590458869934
+          },
+          {
+            "id": "eval-f3-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.274200260639191,
+              -0.8238790519535542,
+              -2.0787899792194366
+            ],
+            "target_margin": 5.098079312592745
+          },
+          {
+            "id": "eval-f3-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.1041295528411865,
+              4.928820639848709,
+              -1.0472119748592377
+            ],
+            "target_margin": 2.8246910870075226
+          },
+          {
+            "id": "eval-f3-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              2.038032442331314,
+              3.4017232060432434,
+              5.288385808467865
+            ],
+            "target_margin": 1.8866626024246216
+          },
+          {
+            "id": "eval-f3-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              1.4955001920461655,
+              -2.049355462193489,
+              -2.7094223499298096
+            ],
+            "target_margin": 3.5448556542396545
+          },
+          {
+            "id": "eval-f3-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -0.6145513355731964,
+              3.08564692735672,
+              0.21488233655691147
+            ],
+            "target_margin": 2.8707645907998085
+          },
+          {
+            "id": "eval-f3-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -0.6115859299898148,
+              2.4902454763650894,
+              5.385131418704987
+            ],
+            "target_margin": 2.894885942339897
+          },
+          {
+            "id": "eval-f3-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.633494466543198,
+              2.7806592285633087,
+              2.407824907451868
+            ],
+            "target_margin": 1.852835237979889
+          },
+          {
+            "id": "eval-f3-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.6776657700538635,
+              4.917271815240383,
+              1.174009382724762
+            ],
+            "target_margin": 2.2396060451865196
+          },
+          {
+            "id": "eval-f3-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              3.204995319247246,
+              3.789628744125366,
+              5.530008554458618
+            ],
+            "target_margin": 1.740379810333252
+          },
+          {
+            "id": "eval-f4-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              1.6477651000022888,
+              -2.75245700776577,
+              -4.69029176235199
+            ],
+            "target_margin": 4.400222107768059
+          },
+          {
+            "id": "eval-f4-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.4937334656715393,
+              3.2659983783960342,
+              -1.244659960269928
+            ],
+            "target_margin": 0.7722649127244949
+          },
+          {
+            "id": "eval-f4-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              0.4665415585041046,
+              -1.2891883961856365,
+              3.1413464844226837
+            ],
+            "target_margin": 2.674804925918579
+          },
+          {
+            "id": "eval-f4-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              0.09679892659187317,
+              -3.002123475074768,
+              -3.6534676551818848
+            ],
+            "target_margin": 3.0989224016666412
+          },
+          {
+            "id": "eval-f4-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -0.33162131905555725,
+              2.642494648694992,
+              0.3948487341403961
+            ],
+            "target_margin": 2.247645914554596
+          },
+          {
+            "id": "eval-f4-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -2.296582031995058,
+              -2.2233198918402195,
+              2.7764323949813843
+            ],
+            "target_margin": 4.999752286821604
+          },
+          {
+            "id": "eval-f4-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              3.492645931430161,
+              2.7417140901088715,
+              2.077693909406662
+            ],
+            "target_margin": 0.7509318413212895
+          },
+          {
+            "id": "eval-f4-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.8345890194177628,
+              4.030138611793518,
+              1.3132512271404266
+            ],
+            "target_margin": 1.1955495923757553
+          },
+          {
+            "id": "eval-f4-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              1.8568852134048939,
+              1.7995540723204613,
+              4.635761797428131
+            ],
+            "target_margin": 2.7788765840232372
+          }
+        ],
+        "same_pairs_accepted": 72,
+        "different_pairs_accepted": 136
+      },
+      "broad": {
+        "random": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9722222222222222,
+                "negative_acceptance": 0.23333333333333334,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:CREATE_TIMER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9922222222222222,
+                "negative_acceptance": 0.2,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_EMPLOYER",
+              "anchors": 22,
+              "model": {
+                "auc": 1.0,
+                "negative_acceptance": 0.09090909090909091,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9944444444444445,
+                "negative_acceptance": 0.1,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_TRACK_INFO_MUSIC",
+              "anchors": 15,
+              "model": {
+                "auc": 0.9422222222222222,
+                "negative_acceptance": 0.2,
+                "positive_acceptance": 0.7333333333333333
+              }
+            },
+            {
+              "label": "IN:GET_WEATHER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9622222222222222,
+                "negative_acceptance": 0.03333333333333333,
+                "positive_acceptance": 0.8666666666666667
+              }
+            }
+          ],
+          "macro": {
+            "auc": 0.9772222222222222,
+            "negative_acceptance": 0.14292929292929293,
+            "positive_acceptance": 0.9333333333333332
+          }
+        },
+        "hard": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.7444444444444445,
+                "negative_acceptance": 0.7666666666666667,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:CREATE_TIMER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.99,
+                "negative_acceptance": 0.36666666666666664,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_EMPLOYER",
+              "anchors": 22,
+              "model": {
+                "auc": 0.9917355371900827,
+                "negative_acceptance": 0.5,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.74,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_TRACK_INFO_MUSIC",
+              "anchors": 15,
+              "model": {
+                "auc": 0.7511111111111111,
+                "negative_acceptance": 0.5333333333333333,
+                "positive_acceptance": 0.7333333333333333
+              }
+            },
+            {
+              "label": "IN:GET_WEATHER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9111111111111111,
+                "negative_acceptance": 0.2,
+                "positive_acceptance": 0.8666666666666667
+              }
+            }
+          ],
+          "macro": {
+            "auc": 0.8547337006427916,
+            "negative_acceptance": 0.5611111111111111,
+            "positive_acceptance": 0.9333333333333332
+          }
+        }
+      },
+      "historical": {
+        "correct": 26,
+        "n": 36,
+        "per_class": {
+          "music_duration": 2,
+          "timer_remaining": 12,
+          "timer_create": 12
+        },
+        "groups": {
+          "family": {
+            "imperative-0-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "imperative-0-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "imperative-1-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "imperative-1-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "imperative-2-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "imperative-2-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-0-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-0-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-1-context": {
+              "n": 3,
+              "correct": 3
+            },
+            "question-1-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-2-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-2-plain": {
+              "n": 3,
+              "correct": 3
+            }
+          },
+          "speech_form": {
+            "imperative": {
+              "n": 18,
+              "correct": 12
+            },
+            "question": {
+              "n": 18,
+              "correct": 14
+            }
+          }
+        },
+        "rows": [
+          {
+            "id": "question-0-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              3.973788559436798,
+              5.219228029251099,
+              4.349793436937034
+            ],
+            "target_margin": -1.2454394698143005
+          },
+          {
+            "id": "question-0-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              1.0427784994244576,
+              6.155023157596588,
+              3.718317210674286
+            ],
+            "target_margin": 2.4367059469223022
+          },
+          {
+            "id": "question-0-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              2.0389052033424377,
+              4.649679958820343,
+              7.7540271282196045
+            ],
+            "target_margin": 3.1043471693992615
+          },
+          {
+            "id": "question-0-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              5.219644784927368,
+              5.684650003910065,
+              4.685916259884834
+            ],
+            "target_margin": -0.46500521898269653
+          },
+          {
+            "id": "question-0-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              3.899407982826233,
+              6.343229413032532,
+              3.845270276069641
+            ],
+            "target_margin": 2.443821430206299
+          },
+          {
+            "id": "question-0-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.484313786029816,
+              5.798588752746582,
+              7.194668650627136
+            ],
+            "target_margin": 1.3960798978805542
+          },
+          {
+            "id": "question-1-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              2.536026209592819,
+              0.5799188762903214,
+              3.0700654089450836
+            ],
+            "target_margin": -0.5340391993522644
+          },
+          {
+            "id": "question-1-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.6546990871429443,
+              5.648455739021301,
+              4.520008355379105
+            ],
+            "target_margin": 1.1284473836421967
+          },
+          {
+            "id": "question-1-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              0.9228349924087524,
+              -0.43513596057891846,
+              7.564342021942139
+            ],
+            "target_margin": 6.641507029533386
+          },
+          {
+            "id": "question-1-context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.682973861694336,
+              4.549785375595093,
+              4.376827538013458
+            ],
+            "target_margin": 0.13318848609924316
+          },
+          {
+            "id": "question-1-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.7777857184410095,
+              6.362206339836121,
+              4.95696747303009
+            ],
+            "target_margin": 1.4052388668060303
+          },
+          {
+            "id": "question-1-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.983352959156036,
+              5.086438238620758,
+              7.864206671714783
+            ],
+            "target_margin": 2.7777684330940247
+          },
+          {
+            "id": "question-2-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.156698167324066,
+              3.355211615562439,
+              2.6144255129620433
+            ],
+            "target_margin": 0.8014865517616272
+          },
+          {
+            "id": "question-2-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.743053212761879,
+              6.734026074409485,
+              3.8956688717007637
+            ],
+            "target_margin": 2.838357202708721
+          },
+          {
+            "id": "question-2-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              1.3267079591751099,
+              4.044096410274506,
+              8.34404730796814
+            ],
+            "target_margin": 4.299950897693634
+          },
+          {
+            "id": "question-2-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              5.2628825306892395,
+              5.822791218757629,
+              5.18489870429039
+            ],
+            "target_margin": -0.5599086880683899
+          },
+          {
+            "id": "question-2-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              5.008189618587494,
+              6.675658226013184,
+              4.4310480654239655
+            ],
+            "target_margin": 1.6674686074256897
+          },
+          {
+            "id": "question-2-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              3.80071884393692,
+              5.359732925891876,
+              7.586622357368469
+            ],
+            "target_margin": 2.226889431476593
+          },
+          {
+            "id": "imperative-0-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.309474766254425,
+              5.601721167564392,
+              4.197245709598064
+            ],
+            "target_margin": -1.292246401309967
+          },
+          {
+            "id": "imperative-0-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.3555198907852173,
+              7.3440940380096436,
+              4.177746385335922
+            ],
+            "target_margin": 3.1663476526737213
+          },
+          {
+            "id": "imperative-0-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              2.5436702370643616,
+              4.489316761493683,
+              7.549512028694153
+            ],
+            "target_margin": 3.06019526720047
+          },
+          {
+            "id": "imperative-0-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              5.493672788143158,
+              5.969654560089111,
+              5.284916400909424
+            ],
+            "target_margin": -0.47598177194595337
+          },
+          {
+            "id": "imperative-0-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.898442089557648,
+              6.9559080600738525,
+              4.639055460691452
+            ],
+            "target_margin": 2.057465970516205
+          },
+          {
+            "id": "imperative-0-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.76398241519928,
+              5.9308037757873535,
+              7.1302748918533325
+            ],
+            "target_margin": 1.199471116065979
+          },
+          {
+            "id": "imperative-1-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              1.6711537837982178,
+              -0.15258511528372765,
+              2.6847710609436035
+            ],
+            "target_margin": -1.0136172771453857
+          },
+          {
+            "id": "imperative-1-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              1.3131406046450138,
+              4.573251724243164,
+              4.4590469896793365
+            ],
+            "target_margin": 0.11420473456382751
+          },
+          {
+            "id": "imperative-1-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              0.4332065060734749,
+              -1.5732779204845428,
+              7.443501234054565
+            ],
+            "target_margin": 7.0102947279810905
+          },
+          {
+            "id": "imperative-1-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.707135856151581,
+              4.697397351264954,
+              5.020623669028282
+            ],
+            "target_margin": -0.31348781287670135
+          },
+          {
+            "id": "imperative-1-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.522619664669037,
+              6.304141521453857,
+              5.585122108459473
+            ],
+            "target_margin": 0.7190194129943848
+          },
+          {
+            "id": "imperative-1-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.778649389743805,
+              4.701507866382599,
+              7.937353610992432
+            ],
+            "target_margin": 3.1587042212486267
+          },
+          {
+            "id": "imperative-2-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              3.3310818821191788,
+              2.231262981891632,
+              4.693685412406921
+            ],
+            "target_margin": -1.3626035302877426
+          },
+          {
+            "id": "imperative-2-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.1203177347779274,
+              6.451105713844299,
+              6.181524574756622
+            ],
+            "target_margin": 0.269581139087677
+          },
+          {
+            "id": "imperative-2-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              0.9670304656028748,
+              2.953081339597702,
+              7.757198214530945
+            ],
+            "target_margin": 4.804116874933243
+          },
+          {
+            "id": "imperative-2-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.572381913661957,
+              5.358537197113037,
+              5.700851142406464
+            ],
+            "target_margin": -1.1284692287445068
+          },
+          {
+            "id": "imperative-2-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.517836511135101,
+              6.610008478164673,
+              5.624766051769257
+            ],
+            "target_margin": 0.9852424263954163
+          },
+          {
+            "id": "imperative-2-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              3.8917922973632812,
+              5.020437061786652,
+              7.131819009780884
+            ],
+            "target_margin": 2.111381947994232
+          }
+        ],
+        "same_pairs_accepted": 72,
+        "different_pairs_accepted": 144
+      },
+      "old_positive_calibration": {
+        "n": 154,
+        "accepted": 147,
+        "median_score": 5.9481412172317505,
+        "no_recalibration": true
+      },
+      "timing_repeats_seconds": [
+        0.29718716390198097,
+        0.31329854298383,
+        0.31560920903575607,
+        0.30338016801397316,
+        0.2996257090708241
+      ],
+      "timing_median_seconds": 0.30338016801397316,
+      "new_positive_losses_by_root": {
+        "IN:CREATE_REMINDER": 0,
+        "IN:CREATE_TIMER": 0,
+        "IN:GET_EMPLOYER": 0,
+        "IN:GET_REMINDER": 0,
+        "IN:GET_TRACK_INFO_MUSIC": 0,
+        "IN:GET_WEATHER": 0
+      }
+    },
+    "replay": {
+      "parameters": 22713601,
+      "bytes": 90866380,
+      "weights_sha256": "8a013d33280e0e798eb49270ca8b30dc9397f81a58151b4ebea797cdf76fb33d",
+      "forward_seconds": {
+        "new_eval": 0.29651512403506786,
+        "broad_eval": 0.5068190838792361,
+        "historical_eval": 0.29272974797640927,
+        "old_positive_calibration": 0.17059937401791103
+      },
+      "new": {
+        "correct": 33,
+        "n": 36,
+        "per_class": {
+          "music_duration": 12,
+          "timer_remaining": 9,
+          "timer_create": 12
+        },
+        "groups": {
+          "family": {
+            "eval-f1": {
+              "n": 9,
+              "correct": 6
+            },
+            "eval-f2": {
+              "n": 9,
+              "correct": 9
+            },
+            "eval-f3": {
+              "n": 9,
+              "correct": 9
+            },
+            "eval-f4": {
+              "n": 9,
+              "correct": 9
+            }
+          },
+          "background": {
+            "active_context": {
+              "n": 12,
+              "correct": 11
+            },
+            "calendar": {
+              "n": 12,
+              "correct": 11
+            },
+            "note": {
+              "n": 12,
+              "correct": 11
+            }
+          },
+          "speech_form": {
+            "imperative": {
+              "n": 18,
+              "correct": 18
+            },
+            "question": {
+              "n": 18,
+              "correct": 15
+            }
+          }
+        },
+        "rows": [
+          {
+            "id": "eval-f1-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.586481183767319,
+              -2.7606040239334106,
+              -6.007811069488525
+            ],
+            "target_margin": 7.347085207700729
+          },
+          {
+            "id": "eval-f1-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.0978129506111145,
+              0.6179468929767609,
+              -1.3346474170684814
+            ],
+            "target_margin": -1.4798660576343536
+          },
+          {
+            "id": "eval-f1-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -0.07485327124595642,
+              -0.10469500720500946,
+              3.702077589929104
+            ],
+            "target_margin": 3.7769308611750603
+          },
+          {
+            "id": "eval-f1-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              0.762186705134809,
+              -4.175305604934692,
+              -4.675412833690643
+            ],
+            "target_margin": 4.937492310069501
+          },
+          {
+            "id": "eval-f1-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_create",
+            "class_scores": [
+              -1.4223667904734612,
+              -0.8147349953651428,
+              -0.7417996451258659
+            ],
+            "target_margin": -0.07293535023927689
+          },
+          {
+            "id": "eval-f1-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -3.189525662455708,
+              -0.1856362223625183,
+              4.076396062970161
+            ],
+            "target_margin": 4.26203228533268
+          },
+          {
+            "id": "eval-f1-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              5.440577328205109,
+              2.5918030701577663,
+              1.3136355876922607
+            ],
+            "target_margin": 2.8487742580473423
+          },
+          {
+            "id": "eval-f1-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.9582055807113647,
+              1.3923149704933167,
+              0.6045649647712708
+            ],
+            "target_margin": -1.565890610218048
+          },
+          {
+            "id": "eval-f1-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              1.9958618935197592,
+              1.9153129495680332,
+              4.8661715388298035
+            ],
+            "target_margin": 2.8703096453100443
+          },
+          {
+            "id": "eval-f2-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              5.7482030391693115,
+              1.0720513872802258,
+              -3.534268617630005
+            ],
+            "target_margin": 4.676151651889086
+          },
+          {
+            "id": "eval-f2-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              3.9713740944862366,
+              5.940444841980934,
+              -0.847034078091383
+            ],
+            "target_margin": 1.9690707474946976
+          },
+          {
+            "id": "eval-f2-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -0.020832866430282593,
+              1.7521653920412064,
+              3.160490997135639
+            ],
+            "target_margin": 1.4083256050944328
+          },
+          {
+            "id": "eval-f2-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.296242889016867,
+              0.44706883653998375,
+              -2.672988496720791
+            ],
+            "target_margin": 3.849174052476883
+          },
+          {
+            "id": "eval-f2-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -0.6077547669410706,
+              5.093733966350555,
+              0.18764787912368774
+            ],
+            "target_margin": 4.906086087226868
+          },
+          {
+            "id": "eval-f2-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -3.7766810953617096,
+              0.29636824131011963,
+              4.006435990333557
+            ],
+            "target_margin": 3.7100677490234375
+          },
+          {
+            "id": "eval-f2-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              5.670174300670624,
+              4.928256094455719,
+              2.1987780779600143
+            ],
+            "target_margin": 0.7419182062149048
+          },
+          {
+            "id": "eval-f2-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.552456796169281,
+              6.328024923801422,
+              1.3712841868400574
+            ],
+            "target_margin": 1.7755681276321411
+          },
+          {
+            "id": "eval-f2-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              2.1631118282675743,
+              3.0200622640550137,
+              4.601090729236603
+            ],
+            "target_margin": 1.5810284651815891
+          },
+          {
+            "id": "eval-f3-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.23215389251709,
+              -2.367801308631897,
+              -3.4959916919469833
+            ],
+            "target_margin": 6.599955201148987
+          },
+          {
+            "id": "eval-f3-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              1.426066193729639,
+              4.6156840324401855,
+              -1.7866344451904297
+            ],
+            "target_margin": 3.1896178387105465
+          },
+          {
+            "id": "eval-f3-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              1.299924522638321,
+              2.8075377345085144,
+              4.881841659545898
+            ],
+            "target_margin": 2.074303925037384
+          },
+          {
+            "id": "eval-f3-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              0.9766026064753532,
+              -3.6668854653835297,
+              -4.232038199901581
+            ],
+            "target_margin": 4.643488071858883
+          },
+          {
+            "id": "eval-f3-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -1.813049040734768,
+              2.709157668054104,
+              -0.3409050852060318
+            ],
+            "target_margin": 3.0500627532601357
+          },
+          {
+            "id": "eval-f3-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -1.916133463382721,
+              1.984117016196251,
+              5.305070877075195
+            ],
+            "target_margin": 3.3209538608789444
+          },
+          {
+            "id": "eval-f3-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.647965878248215,
+              2.2741115987300873,
+              1.9291113764047623
+            ],
+            "target_margin": 2.3738542795181274
+          },
+          {
+            "id": "eval-f3-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.166553758084774,
+              4.599346235394478,
+              0.6096279472112656
+            ],
+            "target_margin": 2.432792477309704
+          },
+          {
+            "id": "eval-f3-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              2.784624993801117,
+              3.3038143068552017,
+              5.371084451675415
+            ],
+            "target_margin": 2.0672701448202133
+          },
+          {
+            "id": "eval-f4-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              1.1748645603656769,
+              -4.79474276304245,
+              -6.4457268714904785
+            ],
+            "target_margin": 5.969607323408127
+          },
+          {
+            "id": "eval-f4-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              1.7900504805147648,
+              2.5377694368362427,
+              -2.4948742389678955
+            ],
+            "target_margin": 0.7477189563214779
+          },
+          {
+            "id": "eval-f4-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -0.7780827700044028,
+              -3.277059316635132,
+              2.405416488647461
+            ],
+            "target_margin": 3.183499258651864
+          },
+          {
+            "id": "eval-f4-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              -0.8813872337341309,
+              -5.206700563430786,
+              -5.414833128452301
+            ],
+            "target_margin": 4.325313329696655
+          },
+          {
+            "id": "eval-f4-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -1.6334581077098846,
+              1.8537282440811396,
+              -0.4447580501437187
+            ],
+            "target_margin": 2.2984862942248583
+          },
+          {
+            "id": "eval-f4-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -4.090328544378281,
+              -4.154066115617752,
+              1.9670367240905762
+            ],
+            "target_margin": 6.057365268468857
+          },
+          {
+            "id": "eval-f4-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.9985286593437195,
+              1.7262106835842133,
+              1.405673025175929
+            ],
+            "target_margin": 1.2723179757595062
+          },
+          {
+            "id": "eval-f4-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.1916763186454773,
+              3.499858091585338,
+              0.5633127130568027
+            ],
+            "target_margin": 1.3081817729398608
+          },
+          {
+            "id": "eval-f4-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              1.1846692264080048,
+              0.9406177699565887,
+              4.481917560100555
+            ],
+            "target_margin": 3.2972483336925507
+          }
+        ],
+        "same_pairs_accepted": 71,
+        "different_pairs_accepted": 114
+      },
+      "broad": {
+        "random": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9633333333333334,
+                "negative_acceptance": 0.16666666666666666,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:CREATE_TIMER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9888888888888889,
+                "negative_acceptance": 0.1,
+                "positive_acceptance": 0.9333333333333333
+              }
+            },
+            {
+              "label": "IN:GET_EMPLOYER",
+              "anchors": 22,
+              "model": {
+                "auc": 1.0,
+                "negative_acceptance": 0.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9966666666666667,
+                "negative_acceptance": 0.06666666666666667,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_TRACK_INFO_MUSIC",
+              "anchors": 15,
+              "model": {
+                "auc": 0.9511111111111111,
+                "negative_acceptance": 0.0,
+                "positive_acceptance": 0.7333333333333333
+              }
+            },
+            {
+              "label": "IN:GET_WEATHER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9677777777777777,
+                "negative_acceptance": 0.0,
+                "positive_acceptance": 0.7666666666666667
+              }
+            }
+          ],
+          "macro": {
+            "auc": 0.977962962962963,
+            "negative_acceptance": 0.05555555555555555,
+            "positive_acceptance": 0.9055555555555556
+          }
+        },
+        "hard": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.7266666666666667,
+                "negative_acceptance": 0.7,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:CREATE_TIMER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9833333333333333,
+                "negative_acceptance": 0.13333333333333333,
+                "positive_acceptance": 0.9333333333333333
+              }
+            },
+            {
+              "label": "IN:GET_EMPLOYER",
+              "anchors": 22,
+              "model": {
+                "auc": 0.9855371900826446,
+                "negative_acceptance": 0.2727272727272727,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.76,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_TRACK_INFO_MUSIC",
+              "anchors": 15,
+              "model": {
+                "auc": 0.7555555555555555,
+                "negative_acceptance": 0.4666666666666667,
+                "positive_acceptance": 0.7333333333333333
+              }
+            },
+            {
+              "label": "IN:GET_WEATHER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9133333333333333,
+                "negative_acceptance": 0.13333333333333333,
+                "positive_acceptance": 0.7666666666666667
+              }
+            }
+          ],
+          "macro": {
+            "auc": 0.8540710131619221,
+            "negative_acceptance": 0.451010101010101,
+            "positive_acceptance": 0.9055555555555556
+          }
+        }
+      },
+      "historical": {
+        "correct": 25,
+        "n": 36,
+        "per_class": {
+          "music_duration": 2,
+          "timer_remaining": 11,
+          "timer_create": 12
+        },
+        "groups": {
+          "family": {
+            "imperative-0-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "imperative-0-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "imperative-1-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "imperative-1-plain": {
+              "n": 3,
+              "correct": 1
+            },
+            "imperative-2-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "imperative-2-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-0-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-0-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-1-context": {
+              "n": 3,
+              "correct": 3
+            },
+            "question-1-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-2-context": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-2-plain": {
+              "n": 3,
+              "correct": 3
+            }
+          },
+          "speech_form": {
+            "imperative": {
+              "n": 18,
+              "correct": 11
+            },
+            "question": {
+              "n": 18,
+              "correct": 14
+            }
+          }
+        },
+        "rows": [
+          {
+            "id": "question-0-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.180543601512909,
+              5.356851935386658,
+              4.423106946051121
+            ],
+            "target_margin": -1.1763083338737488
+          },
+          {
+            "id": "question-0-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              0.10164684057235718,
+              6.330235123634338,
+              3.525769531726837
+            ],
+            "target_margin": 2.804465591907501
+          },
+          {
+            "id": "question-0-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              0.7285872655920684,
+              4.326082035899162,
+              7.970726370811462
+            ],
+            "target_margin": 3.6446443349123
+          },
+          {
+            "id": "question-0-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              5.515216112136841,
+              5.926527917385101,
+              4.76730889081955
+            ],
+            "target_margin": -0.4113118052482605
+          },
+          {
+            "id": "question-0-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              3.8400522768497467,
+              6.5699684619903564,
+              3.7223692536354065
+            ],
+            "target_margin": 2.7299161851406097
+          },
+          {
+            "id": "question-0-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.271457254886627,
+              5.744047999382019,
+              7.3189377784729
+            ],
+            "target_margin": 1.5748897790908813
+          },
+          {
+            "id": "question-1-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              2.2116405814886093,
+              -0.5807028412818909,
+              2.708098590373993
+            ],
+            "target_margin": -0.4964580088853836
+          },
+          {
+            "id": "question-1-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              1.9805279560387135,
+              5.66657280921936,
+              4.506740868091583
+            ],
+            "target_margin": 1.159831941127777
+          },
+          {
+            "id": "question-1-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -0.7820637822151184,
+              -2.1466975957155228,
+              7.7681474685668945
+            ],
+            "target_margin": 8.550211250782013
+          },
+          {
+            "id": "question-1-context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.906587898731232,
+              4.5887318551540375,
+              4.365155100822449
+            ],
+            "target_margin": 0.3178560435771942
+          },
+          {
+            "id": "question-1-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.747688829898834,
+              6.48739755153656,
+              5.105107426643372
+            ],
+            "target_margin": 1.3822901248931885
+          },
+          {
+            "id": "question-1-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.967898428440094,
+              4.959325015544891,
+              8.19715166091919
+            ],
+            "target_margin": 3.2292532324790955
+          },
+          {
+            "id": "question-2-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.2217738181352615,
+              2.516955152153969,
+              2.0582793056964874
+            ],
+            "target_margin": 1.7048186659812927
+          },
+          {
+            "id": "question-2-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.069405645132065,
+              6.79990017414093,
+              3.7251984775066376
+            ],
+            "target_margin": 3.0747016966342926
+          },
+          {
+            "id": "question-2-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -0.3052379433065653,
+              3.5594427660107613,
+              8.60711932182312
+            ],
+            "target_margin": 5.047676555812359
+          },
+          {
+            "id": "question-2-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              5.248042941093445,
+              5.810114860534668,
+              5.145265594124794
+            ],
+            "target_margin": -0.5620719194412231
+          },
+          {
+            "id": "question-2-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              5.081179678440094,
+              6.79339599609375,
+              4.31087726354599
+            ],
+            "target_margin": 1.712216317653656
+          },
+          {
+            "id": "question-2-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              3.298543304204941,
+              5.133150815963745,
+              7.740484356880188
+            ],
+            "target_margin": 2.607333540916443
+          },
+          {
+            "id": "imperative-0-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.513203293085098,
+              5.546471297740936,
+              4.084790885448456
+            ],
+            "target_margin": -1.033268004655838
+          },
+          {
+            "id": "imperative-0-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              1.5916900876909494,
+              7.443145751953125,
+              3.9136452078819275
+            ],
+            "target_margin": 3.5295005440711975
+          },
+          {
+            "id": "imperative-0-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              1.4332996485754848,
+              4.081948533654213,
+              7.688370704650879
+            ],
+            "target_margin": 3.606422170996666
+          },
+          {
+            "id": "imperative-0-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              5.743928968906403,
+              6.080814599990845,
+              5.329022131860256
+            ],
+            "target_margin": -0.33688563108444214
+          },
+          {
+            "id": "imperative-0-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.965035557746887,
+              7.097154974937439,
+              4.51009076833725
+            ],
+            "target_margin": 2.1321194171905518
+          },
+          {
+            "id": "imperative-0-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.57721620798111,
+              5.933661103248596,
+              7.202520847320557
+            ],
+            "target_margin": 1.2688597440719604
+          },
+          {
+            "id": "imperative-1-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              0.9360529780387878,
+              -2.0405738055706024,
+              1.8627765476703644
+            ],
+            "target_margin": -0.9267235696315765
+          },
+          {
+            "id": "imperative-1-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_create",
+            "class_scores": [
+              -0.21164570748806,
+              3.9413760900497437,
+              4.027632117271423
+            ],
+            "target_margin": -0.08625602722167969
+          },
+          {
+            "id": "imperative-1-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -1.2854874357581139,
+              -3.384508788585663,
+              7.626462697982788
+            ],
+            "target_margin": 8.911950133740902
+          },
+          {
+            "id": "imperative-1-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.756222784519196,
+              4.488507807254791,
+              4.927927672863007
+            ],
+            "target_margin": -0.17170488834381104
+          },
+          {
+            "id": "imperative-1-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.251329839229584,
+              6.190374135971069,
+              5.647065699100494
+            ],
+            "target_margin": 0.543308436870575
+          },
+          {
+            "id": "imperative-1-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.666277170181274,
+              4.509206712245941,
+              8.27029824256897
+            ],
+            "target_margin": 3.6040210723876953
+          },
+          {
+            "id": "imperative-2-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              3.132260411977768,
+              1.0741388387978077,
+              4.153038248419762
+            ],
+            "target_margin": -1.0207778364419937
+          },
+          {
+            "id": "imperative-2-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              1.2131464704871178,
+              6.4839242696762085,
+              5.947080314159393
+            ],
+            "target_margin": 0.5368439555168152
+          },
+          {
+            "id": "imperative-2-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -0.7300716564059258,
+              2.102937936782837,
+              7.892217993736267
+            ],
+            "target_margin": 5.78928005695343
+          },
+          {
+            "id": "imperative-2-context-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_create",
+            "class_scores": [
+              4.501577079296112,
+              5.2696051597595215,
+              5.699573367834091
+            ],
+            "target_margin": -1.1979962885379791
+          },
+          {
+            "id": "imperative-2-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              4.275509238243103,
+              6.631239891052246,
+              5.459851801395416
+            ],
+            "target_margin": 1.1713880896568298
+          },
+          {
+            "id": "imperative-2-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              3.4154882431030273,
+              4.779283761978149,
+              7.1450716853141785
+            ],
+            "target_margin": 2.365787923336029
+          }
+        ],
+        "same_pairs_accepted": 72,
+        "different_pairs_accepted": 144
+      },
+      "old_positive_calibration": {
+        "n": 154,
+        "accepted": 145,
+        "median_score": 6.064811110496521,
+        "no_recalibration": true
+      },
+      "timing_repeats_seconds": [
+        0.30851837605587207,
+        0.29851062715169974,
+        0.3066137930727564,
+        0.3069338309287559,
+        0.31158503898768686
+      ],
+      "timing_median_seconds": 0.3069338309287559,
+      "new_positive_losses_by_root": {
+        "IN:CREATE_REMINDER": 0,
+        "IN:CREATE_TIMER": 2,
+        "IN:GET_EMPLOYER": 0,
+        "IN:GET_REMINDER": 0,
+        "IN:GET_TRACK_INFO_MUSIC": 0,
+        "IN:GET_WEATHER": 3
+      }
+    },
+    "repair": {
+      "parameters": 22713601,
+      "bytes": 90866380,
+      "weights_sha256": "e0aa00853be0863c63470ec93e21eee912ef489c25eb26053ef8b5927bc10484",
+      "forward_seconds": {
+        "new_eval": 0.31169445902924053,
+        "broad_eval": 0.47489258606219664,
+        "historical_eval": 0.30481358504039235,
+        "old_positive_calibration": 0.1701505410601385
+      },
+      "new": {
+        "correct": 35,
+        "n": 36,
+        "per_class": {
+          "music_duration": 12,
+          "timer_remaining": 11,
+          "timer_create": 12
+        },
+        "groups": {
+          "family": {
+            "eval-f1": {
+              "n": 9,
+              "correct": 8
+            },
+            "eval-f2": {
+              "n": 9,
+              "correct": 9
+            },
+            "eval-f3": {
+              "n": 9,
+              "correct": 9
+            },
+            "eval-f4": {
+              "n": 9,
+              "correct": 9
+            }
+          },
+          "background": {
+            "active_context": {
+              "n": 12,
+              "correct": 12
+            },
+            "calendar": {
+              "n": 12,
+              "correct": 12
+            },
+            "note": {
+              "n": 12,
+              "correct": 11
+            }
+          },
+          "speech_form": {
+            "imperative": {
+              "n": 18,
+              "correct": 18
+            },
+            "question": {
+              "n": 18,
+              "correct": 17
+            }
+          }
+        },
+        "rows": [
+          {
+            "id": "eval-f1-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.5744285881519318,
+              -5.643344461917877,
+              -8.53442108631134
+            ],
+            "target_margin": 8.217773050069809
+          },
+          {
+            "id": "eval-f1-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "music_duration",
+            "class_scores": [
+              -2.6577153019607067,
+              -3.1491167545318604,
+              -6.237573862075806
+            ],
+            "target_margin": -0.49140145257115364
+          },
+          {
+            "id": "eval-f1-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -5.238948464393616,
+              -4.574514590203762,
+              1.3959776163101196
+            ],
+            "target_margin": 5.970492206513882
+          },
+          {
+            "id": "eval-f1-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              0.09975039958953857,
+              -6.169750094413757,
+              -7.685736179351807
+            ],
+            "target_margin": 6.269500494003296
+          },
+          {
+            "id": "eval-f1-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -5.371429681777954,
+              -4.1216126680374146,
+              -6.291071176528931
+            ],
+            "target_margin": 1.2498170137405396
+          },
+          {
+            "id": "eval-f1-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -7.697658181190491,
+              -4.880422540009022,
+              1.0271812081336975
+            ],
+            "target_margin": 5.907603748142719
+          },
+          {
+            "id": "eval-f1-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              3.2617360949516296,
+              -1.4691714346408844,
+              -5.387508392333984
+            ],
+            "target_margin": 4.730907529592514
+          },
+          {
+            "id": "eval-f1-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -2.3175665140151978,
+              -2.074140176177025,
+              -5.173754870891571
+            ],
+            "target_margin": 0.2434263378381729
+          },
+          {
+            "id": "eval-f1-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -4.421716652810574,
+              -2.4372017979621887,
+              2.157802313566208
+            ],
+            "target_margin": 4.595004111528397
+          },
+          {
+            "id": "eval-f2-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              4.001794844865799,
+              -2.6160770058631897,
+              -7.231003165245056
+            ],
+            "target_margin": 6.617871850728989
+          },
+          {
+            "id": "eval-f2-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              0.9139914102852345,
+              5.314378000795841,
+              -4.050711214542389
+            ],
+            "target_margin": 4.400386590510607
+          },
+          {
+            "id": "eval-f2-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -4.865695297718048,
+              -2.299339219927788,
+              -0.052725695073604584
+            ],
+            "target_margin": 2.246613524854183
+          },
+          {
+            "id": "eval-f2-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              3.031802386045456,
+              -2.8178218230605125,
+              -6.65346896648407
+            ],
+            "target_margin": 5.8496242091059685
+          },
+          {
+            "id": "eval-f2-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -2.6208114326000214,
+              4.597590237855911,
+              -3.817033737897873
+            ],
+            "target_margin": 7.218401670455933
+          },
+          {
+            "id": "eval-f2-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -7.450019478797913,
+              -3.91902756690979,
+              0.22583426162600517
+            ],
+            "target_margin": 4.144861828535795
+          },
+          {
+            "id": "eval-f2-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              3.558095470070839,
+              1.1444263458251953,
+              -4.5342923402786255
+            ],
+            "target_margin": 2.4136691242456436
+          },
+          {
+            "id": "eval-f2-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              0.8467622995376587,
+              5.054669350385666,
+              -3.148784577846527
+            ],
+            "target_margin": 4.207907050848007
+          },
+          {
+            "id": "eval-f2-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -3.929568313062191,
+              -1.369654357433319,
+              1.1797575168311596
+            ],
+            "target_margin": 2.5494118742644787
+          },
+          {
+            "id": "eval-f3-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.0768292993307114,
+              -5.3315194845199585,
+              -7.1433199644088745
+            ],
+            "target_margin": 7.40834878385067
+          },
+          {
+            "id": "eval-f3-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -2.1570050716400146,
+              3.3262725099921227,
+              -5.944331109523773
+            ],
+            "target_margin": 5.483277581632137
+          },
+          {
+            "id": "eval-f3-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -3.585751473903656,
+              -0.3669578805565834,
+              2.9656450003385544
+            ],
+            "target_margin": 3.332602880895138
+          },
+          {
+            "id": "eval-f3-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              -0.420311126857996,
+              -5.84625768661499,
+              -7.041793465614319
+            ],
+            "target_margin": 5.425946559756994
+          },
+          {
+            "id": "eval-f3-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -5.2623149156570435,
+              1.4778908491134644,
+              -5.436031401157379
+            ],
+            "target_margin": 6.740205764770508
+          },
+          {
+            "id": "eval-f3-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -6.207089304924011,
+              -1.847331240773201,
+              2.5266808718442917
+            ],
+            "target_margin": 4.374012112617493
+          },
+          {
+            "id": "eval-f3-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.009806126356125,
+              -1.6444467902183533,
+              -4.3485413789749146
+            ],
+            "target_margin": 3.654252916574478
+          },
+          {
+            "id": "eval-f3-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -1.8582889810204506,
+              3.5625528395175934,
+              -4.606931090354919
+            ],
+            "target_margin": 5.420841820538044
+          },
+          {
+            "id": "eval-f3-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -2.7932765185832977,
+              -0.13885974884033203,
+              3.4653235971927643
+            ],
+            "target_margin": 3.6041833460330963
+          },
+          {
+            "id": "eval-f4-note-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              -0.9126580953598022,
+              -6.851245284080505,
+              -8.430204272270203
+            ],
+            "target_margin": 5.938587188720703
+          },
+          {
+            "id": "eval-f4-note-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -2.220686122775078,
+              0.4315953254699707,
+              -6.637737572193146
+            ],
+            "target_margin": 2.6522814482450485
+          },
+          {
+            "id": "eval-f4-note-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -4.506874591112137,
+              -6.388225674629211,
+              -0.19584205746650696
+            ],
+            "target_margin": 4.31103253364563
+          },
+          {
+            "id": "eval-f4-calendar-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              -2.0073581747710705,
+              -6.973157048225403,
+              -7.710939168930054
+            ],
+            "target_margin": 4.965798873454332
+          },
+          {
+            "id": "eval-f4-calendar-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -4.7813960313797,
+              -0.3417692482471466,
+              -5.972179532051086
+            ],
+            "target_margin": 4.439626783132553
+          },
+          {
+            "id": "eval-f4-calendar-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -7.199306488037109,
+              -7.123419761657715,
+              -0.7564111948013306
+            ],
+            "target_margin": 6.367008566856384
+          },
+          {
+            "id": "eval-f4-active_context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              -0.5596854835748672,
+              -3.206141382455826,
+              -5.581919074058533
+            ],
+            "target_margin": 2.6464558988809586
+          },
+          {
+            "id": "eval-f4-active_context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -1.9892404675483704,
+              0.8798675332218409,
+              -5.515668153762817
+            ],
+            "target_margin": 2.869108000770211
+          },
+          {
+            "id": "eval-f4-active_context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -4.383351854979992,
+              -4.175507128238678,
+              0.2537749782204628
+            ],
+            "target_margin": 4.429282106459141
+          }
+        ],
+        "same_pairs_accepted": 69,
+        "different_pairs_accepted": 45
+      },
+      "broad": {
+        "random": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9811111111111112,
+                "negative_acceptance": 0.13333333333333333,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:CREATE_TIMER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9877777777777778,
+                "negative_acceptance": 0.13333333333333333,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_EMPLOYER",
+              "anchors": 22,
+              "model": {
+                "auc": 1.0,
+                "negative_acceptance": 0.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9944444444444445,
+                "negative_acceptance": 0.06666666666666667,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_TRACK_INFO_MUSIC",
+              "anchors": 15,
+              "model": {
+                "auc": 0.96,
+                "negative_acceptance": 0.0,
+                "positive_acceptance": 0.7333333333333333
+              }
+            },
+            {
+              "label": "IN:GET_WEATHER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9677777777777777,
+                "negative_acceptance": 0.0,
+                "positive_acceptance": 0.7666666666666667
+              }
+            }
+          ],
+          "macro": {
+            "auc": 0.981851851851852,
+            "negative_acceptance": 0.05555555555555555,
+            "positive_acceptance": 0.9166666666666666
+          }
+        },
+        "hard": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.74,
+                "negative_acceptance": 0.7,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:CREATE_TIMER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9711111111111111,
+                "negative_acceptance": 0.4666666666666667,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_EMPLOYER",
+              "anchors": 22,
+              "model": {
+                "auc": 0.987603305785124,
+                "negative_acceptance": 0.3181818181818182,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_REMINDER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.7388888888888889,
+                "negative_acceptance": 0.9666666666666667,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_TRACK_INFO_MUSIC",
+              "anchors": 15,
+              "model": {
+                "auc": 0.7955555555555556,
+                "negative_acceptance": 0.3333333333333333,
+                "positive_acceptance": 0.7333333333333333
+              }
+            },
+            {
+              "label": "IN:GET_WEATHER",
+              "anchors": 30,
+              "model": {
+                "auc": 0.9133333333333333,
+                "negative_acceptance": 0.1,
+                "positive_acceptance": 0.7666666666666667
+              }
+            }
+          ],
+          "macro": {
+            "auc": 0.8577486991123355,
+            "negative_acceptance": 0.4808080808080808,
+            "positive_acceptance": 0.9166666666666666
+          }
+        }
+      },
+      "historical": {
+        "correct": 35,
+        "n": 36,
+        "per_class": {
+          "music_duration": 11,
+          "timer_remaining": 12,
+          "timer_create": 12
+        },
+        "groups": {
+          "family": {
+            "imperative-0-context": {
+              "n": 3,
+              "correct": 3
+            },
+            "imperative-0-plain": {
+              "n": 3,
+              "correct": 3
+            },
+            "imperative-1-context": {
+              "n": 3,
+              "correct": 3
+            },
+            "imperative-1-plain": {
+              "n": 3,
+              "correct": 3
+            },
+            "imperative-2-context": {
+              "n": 3,
+              "correct": 3
+            },
+            "imperative-2-plain": {
+              "n": 3,
+              "correct": 3
+            },
+            "question-0-context": {
+              "n": 3,
+              "correct": 3
+            },
+            "question-0-plain": {
+              "n": 3,
+              "correct": 2
+            },
+            "question-1-context": {
+              "n": 3,
+              "correct": 3
+            },
+            "question-1-plain": {
+              "n": 3,
+              "correct": 3
+            },
+            "question-2-context": {
+              "n": 3,
+              "correct": 3
+            },
+            "question-2-plain": {
+              "n": 3,
+              "correct": 3
+            }
+          },
+          "speech_form": {
+            "imperative": {
+              "n": 18,
+              "correct": 18
+            },
+            "question": {
+              "n": 18,
+              "correct": 17
+            }
+          }
+        },
+        "rows": [
+          {
+            "id": "question-0-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              2.236617986112833,
+              2.5114395320415497,
+              -5.911278069019318
+            ],
+            "target_margin": -0.27482154592871666
+          },
+          {
+            "id": "question-0-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -5.664244651794434,
+              5.303201377391815,
+              -6.392718434333801
+            ],
+            "target_margin": 10.967446029186249
+          },
+          {
+            "id": "question-0-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -7.867562294006348,
+              -5.653519630432129,
+              5.827645301818848
+            ],
+            "target_margin": 11.481164932250977
+          },
+          {
+            "id": "question-0-context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.4641705453395844,
+              1.8269131779670715,
+              -4.718245208263397
+            ],
+            "target_margin": 0.6372573673725128
+          },
+          {
+            "id": "question-0-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -2.1684716804884374,
+              4.6307572722435,
+              -5.8432698249816895
+            ],
+            "target_margin": 6.799228952731937
+          },
+          {
+            "id": "question-0-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -4.682579338550568,
+              -4.223092436790466,
+              4.7310938239097595
+            ],
+            "target_margin": 8.954186260700226
+          },
+          {
+            "id": "question-1-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              1.14507395029068,
+              -5.373934626579285,
+              -7.217561721801758
+            ],
+            "target_margin": 6.519008576869965
+          },
+          {
+            "id": "question-1-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -3.4740496277809143,
+              5.4184043407440186,
+              -5.7345728278160095
+            ],
+            "target_margin": 8.892453968524933
+          },
+          {
+            "id": "question-1-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -7.49296510219574,
+              -8.005735516548157,
+              6.131217658519745
+            ],
+            "target_margin": 13.624182760715485
+          },
+          {
+            "id": "question-1-context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              1.8493910431861877,
+              -2.406341999769211,
+              -4.968754529953003
+            ],
+            "target_margin": 4.255733042955399
+          },
+          {
+            "id": "question-1-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -0.9650734066963196,
+              5.251050591468811,
+              -5.041652619838715
+            ],
+            "target_margin": 6.216123998165131
+          },
+          {
+            "id": "question-1-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -3.5725525617599487,
+              -4.902067065238953,
+              5.905887603759766
+            ],
+            "target_margin": 9.478440165519714
+          },
+          {
+            "id": "question-2-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.7050480395555496,
+              -2.9939386937767267,
+              -7.115185618400574
+            ],
+            "target_margin": 5.698986733332276
+          },
+          {
+            "id": "question-2-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -4.554012835025787,
+              5.7867878675460815,
+              -6.622410178184509
+            ],
+            "target_margin": 10.340800702571869
+          },
+          {
+            "id": "question-2-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -8.4063880443573,
+              -6.394557476043701,
+              6.809519529342651
+            ],
+            "target_margin": 13.204077005386353
+          },
+          {
+            "id": "question-2-context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.6632079165428877,
+              -0.5131487250328064,
+              -4.758423149585724
+            ],
+            "target_margin": 3.176356641575694
+          },
+          {
+            "id": "question-2-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -1.0628201812505722,
+              4.726864576339722,
+              -5.448271870613098
+            ],
+            "target_margin": 5.789684757590294
+          },
+          {
+            "id": "question-2-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -5.335771262645721,
+              -4.933680355548859,
+              5.777519941329956
+            ],
+            "target_margin": 10.711200296878815
+          },
+          {
+            "id": "imperative-0-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.5832527577877045,
+              1.1614101869054139,
+              -5.514142096042633
+            ],
+            "target_margin": 1.4218425708822906
+          },
+          {
+            "id": "imperative-0-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -4.024274542927742,
+              6.014952540397644,
+              -6.053570806980133
+            ],
+            "target_margin": 10.039227083325386
+          },
+          {
+            "id": "imperative-0-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -7.541040420532227,
+              -5.931536316871643,
+              5.451253950595856
+            ],
+            "target_margin": 11.382790267467499
+          },
+          {
+            "id": "imperative-0-context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              2.9139814376831055,
+              0.7915090024471283,
+              -4.233140647411346
+            ],
+            "target_margin": 2.122472435235977
+          },
+          {
+            "id": "imperative-0-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -1.2579556703567505,
+              5.10293710231781,
+              -5.457116544246674
+            ],
+            "target_margin": 6.3608927726745605
+          },
+          {
+            "id": "imperative-0-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -4.20965975522995,
+              -4.202090919017792,
+              3.8877850882709026
+            ],
+            "target_margin": 8.089876007288694
+          },
+          {
+            "id": "imperative-1-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              0.6341779828071594,
+              -6.283969283103943,
+              -7.141995072364807
+            ],
+            "target_margin": 6.918147265911102
+          },
+          {
+            "id": "imperative-1-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -4.3395233154296875,
+              4.699097692966461,
+              -5.10660320520401
+            ],
+            "target_margin": 9.038621008396149
+          },
+          {
+            "id": "imperative-1-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -7.67539381980896,
+              -8.387736797332764,
+              6.352025032043457
+            ],
+            "target_margin": 14.027418851852417
+          },
+          {
+            "id": "imperative-1-context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              1.5599756762385368,
+              -3.0425904989242554,
+              -4.7697142362594604
+            ],
+            "target_margin": 4.602566175162792
+          },
+          {
+            "id": "imperative-1-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -1.6645330786705017,
+              4.952829480171204,
+              -4.512983441352844
+            ],
+            "target_margin": 6.617362558841705
+          },
+          {
+            "id": "imperative-1-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -3.894492208957672,
+              -5.182931542396545,
+              5.736611604690552
+            ],
+            "target_margin": 9.631103813648224
+          },
+          {
+            "id": "imperative-2-plain-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              1.6221525222063065,
+              -4.378039360046387,
+              -5.838695704936981
+            ],
+            "target_margin": 6.000191882252693
+          },
+          {
+            "id": "imperative-2-plain-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -5.221953749656677,
+              6.031125783920288,
+              -3.8504980243742466
+            ],
+            "target_margin": 9.881623808294535
+          },
+          {
+            "id": "imperative-2-plain-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -8.369616270065308,
+              -6.982373595237732,
+              5.761777102947235
+            ],
+            "target_margin": 12.744150698184967
+          },
+          {
+            "id": "imperative-2-context-music_duration",
+            "target": "music_duration",
+            "predicted": "music_duration",
+            "class_scores": [
+              1.4817975722253323,
+              -1.5461204946041107,
+              -3.817430317401886
+            ],
+            "target_margin": 3.027918066829443
+          },
+          {
+            "id": "imperative-2-context-timer_remaining",
+            "target": "timer_remaining",
+            "predicted": "timer_remaining",
+            "class_scores": [
+              -2.024251103401184,
+              4.945473611354828,
+              -4.315494015812874
+            ],
+            "target_margin": 6.969724714756012
+          },
+          {
+            "id": "imperative-2-context-timer_create",
+            "target": "timer_create",
+            "predicted": "timer_create",
+            "class_scores": [
+              -4.992514967918396,
+              -5.317159056663513,
+              4.377710193395615
+            ],
+            "target_margin": 9.37022516131401
+          }
+        ],
+        "same_pairs_accepted": 72,
+        "different_pairs_accepted": 44
+      },
+      "old_positive_calibration": {
+        "n": 154,
+        "accepted": 146,
+        "median_score": 4.718949735164642,
+        "no_recalibration": true
+      },
+      "timing_repeats_seconds": [
+        0.30834529202547856,
+        0.30554312508320436,
+        0.3063800420204643,
+        0.30214391599292867,
+        0.3084712940326426
+      ],
+      "timing_median_seconds": 0.3063800420204643,
+      "new_positive_losses_by_root": {
+        "IN:CREATE_REMINDER": 0,
+        "IN:CREATE_TIMER": 0,
+        "IN:GET_EMPLOYER": 0,
+        "IN:GET_REMINDER": 0,
+        "IN:GET_TRACK_INFO_MUSIC": 0,
+        "IN:GET_WEATHER": 3
+      }
+    }
+  },
+  "gates": {
+    "new_each_class": true,
+    "new_gain_parent": false,
+    "new_gain_replay": false,
+    "same_parameters_and_bytes": true,
+    "random_auc_preserved": true,
+    "random_negative_acceptance_preserved": true,
+    "random_positive_preserved": false,
+    "hard_auc_preserved": true,
+    "hard_negative_acceptance_preserved": true,
+    "hard_positive_preserved": false
+  },
+  "repair_screen_pass": false,
+  "parent_replay_max_absolute_error": 0.0,
+  "no_promotion": true,
+  "teacher_qualification": "failed, unchanged; this is a repair-feasibility screen",
+  "no_student_training": true,
+  "protected_final_untouched": true
+}
