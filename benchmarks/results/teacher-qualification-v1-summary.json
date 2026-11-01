@@ -1,0 +1,1131 @@
+{
+  "freeze_sha256": "6cf6d98bfe84d281625a600e15763466b26399764a896e1d785f1de17fd69d7e",
+  "training_sha256": "0ba0a26fefede04fc0c8500077ee22d430bd912ce28e6a46e94ad0403d6d615b",
+  "calibration_sha256": "10974de380a7b89d0ab9edaa2e215dce2fd236a6ec0ce7c47a44f81cd4e16737",
+  "test_scores_sha256": "6cc3e6d74ff8dc319e6068e46ada77da1d32d1b017b67a80371f72e7b4abf10f",
+  "folds": [
+    {
+      "fold": 0,
+      "strata": {
+        "random": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_ALARM",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9855555555555555,
+                "negative_acceptance": 0.3,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.98,
+                "negative_acceptance": 0.6666666666666666,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.98,
+                "negative_acceptance": 0.6666666666666666,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_AGE",
+              "anchors": 12,
+              "teacher": {
+                "auc": 1.0,
+                "negative_acceptance": 0.4166666666666667,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.9791666666666666,
+                "negative_acceptance": 0.75,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.9791666666666666,
+                "negative_acceptance": 0.75,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_STORIES_NEWS",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.8788888888888889,
+                "negative_acceptance": 0.7,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.79,
+                "negative_acceptance": 0.9,
+                "positive_acceptance": 0.9666666666666667
+              },
+              "control": {
+                "auc": 0.79,
+                "negative_acceptance": 0.9,
+                "positive_acceptance": 0.9666666666666667
+              }
+            },
+            {
+              "label": "IN:QUESTION_NEWS",
+              "anchors": 27,
+              "teacher": {
+                "auc": 0.7805212620027435,
+                "negative_acceptance": 0.7037037037037037,
+                "positive_acceptance": 0.8888888888888888
+              },
+              "cosine": {
+                "auc": 0.7352537722908093,
+                "negative_acceptance": 0.6666666666666666,
+                "positive_acceptance": 0.9259259259259259
+              },
+              "control": {
+                "auc": 0.7352537722908093,
+                "negative_acceptance": 0.6666666666666666,
+                "positive_acceptance": 0.9259259259259259
+              }
+            },
+            {
+              "label": "IN:SEND_MESSAGE",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.8533333333333334,
+                "negative_acceptance": 0.6666666666666666,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.6866666666666666,
+                "negative_acceptance": 0.7666666666666667,
+                "positive_acceptance": 0.9
+              },
+              "control": {
+                "auc": 0.6866666666666666,
+                "negative_acceptance": 0.7666666666666667,
+                "positive_acceptance": 0.9
+              }
+            },
+            {
+              "label": "IN:SET_UNAVAILABLE",
+              "anchors": 17,
+              "teacher": {
+                "auc": 0.7854671280276817,
+                "negative_acceptance": 0.5882352941176471,
+                "positive_acceptance": 0.9411764705882353
+              },
+              "cosine": {
+                "auc": 0.972318339100346,
+                "negative_acceptance": 0.8823529411764706,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.972318339100346,
+                "negative_acceptance": 0.8823529411764706,
+                "positive_acceptance": 1.0
+              }
+            }
+          ],
+          "macro": {
+            "teacher": {
+              "auc": 0.8806276946347005,
+              "negative_acceptance": 0.5625453885257806,
+              "positive_acceptance": 0.9716775599128541
+            },
+            "cosine": {
+              "auc": 0.8572342407874146,
+              "negative_acceptance": 0.7720588235294117,
+              "positive_acceptance": 0.9654320987654321
+            },
+            "control": {
+              "auc": 0.8572342407874146,
+              "negative_acceptance": 0.7720588235294117,
+              "positive_acceptance": 0.9654320987654321
+            }
+          },
+          "effects": {
+            "auc_gain_vs_cosine": 0.02339345384728586,
+            "negative_reduction_vs_cosine": 0.20951343500363107,
+            "auc_gain_vs_control": 0.02339345384728586,
+            "negative_reduction_vs_control": 0.20951343500363107
+          },
+          "every_effect_positive": true,
+          "positive_protection": {
+            "IN:CREATE_ALARM": true,
+            "IN:GET_AGE": true,
+            "IN:GET_STORIES_NEWS": true,
+            "IN:QUESTION_NEWS": true,
+            "IN:SEND_MESSAGE": true,
+            "IN:SET_UNAVAILABLE": true
+          }
+        },
+        "hard": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_ALARM",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9722222222222222,
+                "negative_acceptance": 0.7,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.9066666666666666,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.9066666666666666,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_AGE",
+              "anchors": 12,
+              "teacher": {
+                "auc": 1.0,
+                "negative_acceptance": 0.9166666666666666,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.6527777777777778,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.6527777777777778,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_STORIES_NEWS",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.7755555555555556,
+                "negative_acceptance": 0.9666666666666667,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.37777777777777777,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9666666666666667
+              },
+              "control": {
+                "auc": 0.37777777777777777,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9666666666666667
+              }
+            },
+            {
+              "label": "IN:QUESTION_NEWS",
+              "anchors": 27,
+              "teacher": {
+                "auc": 0.438957475994513,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.8888888888888888
+              },
+              "cosine": {
+                "auc": 0.2112482853223594,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9259259259259259
+              },
+              "control": {
+                "auc": 0.2112482853223594,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9259259259259259
+              }
+            },
+            {
+              "label": "IN:SEND_MESSAGE",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.7233333333333334,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.19111111111111112,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9
+              },
+              "control": {
+                "auc": 0.19111111111111112,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9
+              }
+            },
+            {
+              "label": "IN:SET_UNAVAILABLE",
+              "anchors": 17,
+              "teacher": {
+                "auc": 0.7301038062283737,
+                "negative_acceptance": 0.8823529411764706,
+                "positive_acceptance": 0.9411764705882353
+              },
+              "cosine": {
+                "auc": 0.4186851211072664,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.4186851211072664,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              }
+            }
+          ],
+          "macro": {
+            "teacher": {
+              "auc": 0.7733620655556663,
+              "negative_acceptance": 0.9109477124183009,
+              "positive_acceptance": 0.9716775599128541
+            },
+            "cosine": {
+              "auc": 0.4597111232938265,
+              "negative_acceptance": 1.0,
+              "positive_acceptance": 0.9654320987654321
+            },
+            "control": {
+              "auc": 0.4597111232938265,
+              "negative_acceptance": 1.0,
+              "positive_acceptance": 0.9654320987654321
+            }
+          },
+          "effects": {
+            "auc_gain_vs_cosine": 0.3136509422618398,
+            "negative_reduction_vs_cosine": 0.08905228758169914,
+            "auc_gain_vs_control": 0.3136509422618398,
+            "negative_reduction_vs_control": 0.08905228758169914
+          },
+          "every_effect_positive": true,
+          "positive_protection": {
+            "IN:CREATE_ALARM": true,
+            "IN:GET_AGE": true,
+            "IN:GET_STORIES_NEWS": true,
+            "IN:QUESTION_NEWS": true,
+            "IN:SEND_MESSAGE": true,
+            "IN:SET_UNAVAILABLE": true
+          }
+        }
+      },
+      "test_anchors": 146,
+      "order_gap": {
+        "median_absolute": 1.313899040222168,
+        "maximum_absolute": 10.295227527618408
+      }
+    },
+    {
+      "fold": 1,
+      "strata": {
+        "random": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_REMINDER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9722222222222222,
+                "negative_acceptance": 0.23333333333333334,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.7022222222222222,
+                "negative_acceptance": 0.5666666666666667,
+                "positive_acceptance": 0.9
+              },
+              "control": {
+                "auc": 0.7022222222222222,
+                "negative_acceptance": 0.5666666666666667,
+                "positive_acceptance": 0.9
+              }
+            },
+            {
+              "label": "IN:CREATE_TIMER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9922222222222222,
+                "negative_acceptance": 0.2,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.9455555555555556,
+                "negative_acceptance": 0.5,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.9455555555555556,
+                "negative_acceptance": 0.5,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_EMPLOYER",
+              "anchors": 22,
+              "teacher": {
+                "auc": 1.0,
+                "negative_acceptance": 0.09090909090909091,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.8657024793388429,
+                "negative_acceptance": 0.36363636363636365,
+                "positive_acceptance": 0.8181818181818182
+              },
+              "control": {
+                "auc": 0.8657024793388429,
+                "negative_acceptance": 0.36363636363636365,
+                "positive_acceptance": 0.8181818181818182
+              }
+            },
+            {
+              "label": "IN:GET_REMINDER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9944444444444445,
+                "negative_acceptance": 0.1,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.9522222222222222,
+                "negative_acceptance": 0.7,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.9522222222222222,
+                "negative_acceptance": 0.7,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_TRACK_INFO_MUSIC",
+              "anchors": 15,
+              "teacher": {
+                "auc": 0.9422222222222222,
+                "negative_acceptance": 0.2,
+                "positive_acceptance": 0.7333333333333333
+              },
+              "cosine": {
+                "auc": 0.96,
+                "negative_acceptance": 0.4666666666666667,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.96,
+                "negative_acceptance": 0.4666666666666667,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_WEATHER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9622222222222222,
+                "negative_acceptance": 0.03333333333333333,
+                "positive_acceptance": 0.8666666666666667
+              },
+              "cosine": {
+                "auc": 0.8977777777777778,
+                "negative_acceptance": 0.4666666666666667,
+                "positive_acceptance": 0.9333333333333333
+              },
+              "control": {
+                "auc": 0.8977777777777778,
+                "negative_acceptance": 0.4666666666666667,
+                "positive_acceptance": 0.9333333333333333
+              }
+            }
+          ],
+          "macro": {
+            "teacher": {
+              "auc": 0.9772222222222222,
+              "negative_acceptance": 0.14292929292929293,
+              "positive_acceptance": 0.9333333333333332
+            },
+            "cosine": {
+              "auc": 0.8872467095194368,
+              "negative_acceptance": 0.5106060606060606,
+              "positive_acceptance": 0.941919191919192
+            },
+            "control": {
+              "auc": 0.8872467095194368,
+              "negative_acceptance": 0.5106060606060606,
+              "positive_acceptance": 0.941919191919192
+            }
+          },
+          "effects": {
+            "auc_gain_vs_cosine": 0.08997551270278537,
+            "negative_reduction_vs_cosine": 0.3676767676767677,
+            "auc_gain_vs_control": 0.08997551270278537,
+            "negative_reduction_vs_control": 0.3676767676767677
+          },
+          "every_effect_positive": true,
+          "positive_protection": {
+            "IN:CREATE_REMINDER": true,
+            "IN:CREATE_TIMER": true,
+            "IN:GET_EMPLOYER": true,
+            "IN:GET_REMINDER": true,
+            "IN:GET_TRACK_INFO_MUSIC": false,
+            "IN:GET_WEATHER": true
+          }
+        },
+        "hard": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_REMINDER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.7444444444444445,
+                "negative_acceptance": 0.7666666666666667,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.08888888888888889,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9
+              },
+              "control": {
+                "auc": 0.08888888888888889,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9
+              }
+            },
+            {
+              "label": "IN:CREATE_TIMER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.99,
+                "negative_acceptance": 0.36666666666666664,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.67,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.67,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_EMPLOYER",
+              "anchors": 22,
+              "teacher": {
+                "auc": 0.9917355371900827,
+                "negative_acceptance": 0.5,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.3243801652892562,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.8181818181818182
+              },
+              "control": {
+                "auc": 0.3243801652892562,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.8181818181818182
+              }
+            },
+            {
+              "label": "IN:GET_REMINDER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.74,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.25555555555555554,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.25555555555555554,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_TRACK_INFO_MUSIC",
+              "anchors": 15,
+              "teacher": {
+                "auc": 0.7511111111111111,
+                "negative_acceptance": 0.5333333333333333,
+                "positive_acceptance": 0.7333333333333333
+              },
+              "cosine": {
+                "auc": 0.7733333333333333,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.7733333333333333,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:GET_WEATHER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9111111111111111,
+                "negative_acceptance": 0.2,
+                "positive_acceptance": 0.8666666666666667
+              },
+              "cosine": {
+                "auc": 0.6088888888888889,
+                "negative_acceptance": 0.9333333333333333,
+                "positive_acceptance": 0.9333333333333333
+              },
+              "control": {
+                "auc": 0.6088888888888889,
+                "negative_acceptance": 0.9333333333333333,
+                "positive_acceptance": 0.9333333333333333
+              }
+            }
+          ],
+          "macro": {
+            "teacher": {
+              "auc": 0.8547337006427916,
+              "negative_acceptance": 0.5611111111111111,
+              "positive_acceptance": 0.9333333333333332
+            },
+            "cosine": {
+              "auc": 0.45350780532598717,
+              "negative_acceptance": 0.9888888888888889,
+              "positive_acceptance": 0.941919191919192
+            },
+            "control": {
+              "auc": 0.45350780532598717,
+              "negative_acceptance": 0.9888888888888889,
+              "positive_acceptance": 0.941919191919192
+            }
+          },
+          "effects": {
+            "auc_gain_vs_cosine": 0.40122589531680447,
+            "negative_reduction_vs_cosine": 0.4277777777777778,
+            "auc_gain_vs_control": 0.40122589531680447,
+            "negative_reduction_vs_control": 0.4277777777777778
+          },
+          "every_effect_positive": true,
+          "positive_protection": {
+            "IN:CREATE_REMINDER": true,
+            "IN:CREATE_TIMER": true,
+            "IN:GET_EMPLOYER": true,
+            "IN:GET_REMINDER": true,
+            "IN:GET_TRACK_INFO_MUSIC": false,
+            "IN:GET_WEATHER": true
+          }
+        }
+      },
+      "test_anchors": 157,
+      "order_gap": {
+        "median_absolute": 1.3353462219238281,
+        "maximum_absolute": 9.197897911071777
+      }
+    },
+    {
+      "fold": 2,
+      "strata": {
+        "random": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_CALL",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9688888888888889,
+                "negative_acceptance": 0.13333333333333333,
+                "positive_acceptance": 0.9
+              },
+              "cosine": {
+                "auc": 0.8533333333333334,
+                "negative_acceptance": 0.5333333333333333,
+                "positive_acceptance": 0.9666666666666667
+              },
+              "control": {
+                "auc": 0.8533333333333334,
+                "negative_acceptance": 0.5333333333333333,
+                "positive_acceptance": 0.9666666666666667
+              }
+            },
+            {
+              "label": "IN:GET_LOCATION",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9877777777777778,
+                "negative_acceptance": 0.06666666666666667,
+                "positive_acceptance": 0.9666666666666667
+              },
+              "cosine": {
+                "auc": 0.8144444444444444,
+                "negative_acceptance": 0.23333333333333334,
+                "positive_acceptance": 0.7666666666666667
+              },
+              "control": {
+                "auc": 0.8144444444444444,
+                "negative_acceptance": 0.23333333333333334,
+                "positive_acceptance": 0.7666666666666667
+              }
+            },
+            {
+              "label": "IN:GET_RECIPES",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.99,
+                "negative_acceptance": 0.06666666666666667,
+                "positive_acceptance": 0.9333333333333333
+              },
+              "cosine": {
+                "auc": 0.9288888888888889,
+                "negative_acceptance": 0.06666666666666667,
+                "positive_acceptance": 0.9
+              },
+              "control": {
+                "auc": 0.9288888888888889,
+                "negative_acceptance": 0.06666666666666667,
+                "positive_acceptance": 0.9
+              }
+            },
+            {
+              "label": "IN:GET_TIMER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.99,
+                "negative_acceptance": 0.1,
+                "positive_acceptance": 0.9333333333333333
+              },
+              "cosine": {
+                "auc": 0.9688888888888889,
+                "negative_acceptance": 0.4,
+                "positive_acceptance": 0.9666666666666667
+              },
+              "control": {
+                "auc": 0.9688888888888889,
+                "negative_acceptance": 0.4,
+                "positive_acceptance": 0.9666666666666667
+              }
+            },
+            {
+              "label": "IN:SNOOZE_ALARM",
+              "anchors": 17,
+              "teacher": {
+                "auc": 0.9792387543252595,
+                "negative_acceptance": 0.29411764705882354,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.9965397923875432,
+                "negative_acceptance": 0.47058823529411764,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.9965397923875432,
+                "negative_acceptance": 0.47058823529411764,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:UPDATE_REMINDER_DATE_TIME",
+              "anchors": 28,
+              "teacher": {
+                "auc": 0.9910714285714286,
+                "negative_acceptance": 0.03571428571428571,
+                "positive_acceptance": 0.9642857142857143
+              },
+              "cosine": {
+                "auc": 0.875,
+                "negative_acceptance": 0.39285714285714285,
+                "positive_acceptance": 0.9642857142857143
+              },
+              "control": {
+                "auc": 0.875,
+                "negative_acceptance": 0.39285714285714285,
+                "positive_acceptance": 0.9642857142857143
+              }
+            }
+          ],
+          "macro": {
+            "teacher": {
+              "auc": 0.9844961415938925,
+              "negative_acceptance": 0.11608309990662934,
+              "positive_acceptance": 0.9496031746031747
+            },
+            "cosine": {
+              "auc": 0.9061825579905164,
+              "negative_acceptance": 0.3494631185807657,
+              "positive_acceptance": 0.9273809523809523
+            },
+            "control": {
+              "auc": 0.9061825579905164,
+              "negative_acceptance": 0.3494631185807657,
+              "positive_acceptance": 0.9273809523809523
+            }
+          },
+          "effects": {
+            "auc_gain_vs_cosine": 0.07831358360337615,
+            "negative_reduction_vs_cosine": 0.23338001867413632,
+            "auc_gain_vs_control": 0.07831358360337615,
+            "negative_reduction_vs_control": 0.23338001867413632
+          },
+          "every_effect_positive": true,
+          "positive_protection": {
+            "IN:CREATE_CALL": true,
+            "IN:GET_LOCATION": true,
+            "IN:GET_RECIPES": true,
+            "IN:GET_TIMER": true,
+            "IN:SNOOZE_ALARM": true,
+            "IN:UPDATE_REMINDER_DATE_TIME": true
+          }
+        },
+        "hard": {
+          "per_label": [
+            {
+              "label": "IN:CREATE_CALL",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.98,
+                "negative_acceptance": 0.16666666666666666,
+                "positive_acceptance": 0.9
+              },
+              "cosine": {
+                "auc": 0.37,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9666666666666667
+              },
+              "control": {
+                "auc": 0.37,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9666666666666667
+              }
+            },
+            {
+              "label": "IN:GET_LOCATION",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9333333333333333,
+                "negative_acceptance": 0.5333333333333333,
+                "positive_acceptance": 0.9666666666666667
+              },
+              "cosine": {
+                "auc": 0.31666666666666665,
+                "negative_acceptance": 0.9666666666666667,
+                "positive_acceptance": 0.7666666666666667
+              },
+              "control": {
+                "auc": 0.31666666666666665,
+                "negative_acceptance": 0.9666666666666667,
+                "positive_acceptance": 0.7666666666666667
+              }
+            },
+            {
+              "label": "IN:GET_RECIPES",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.9411111111111111,
+                "negative_acceptance": 0.3333333333333333,
+                "positive_acceptance": 0.9333333333333333
+              },
+              "cosine": {
+                "auc": 0.6111111111111112,
+                "negative_acceptance": 0.8333333333333334,
+                "positive_acceptance": 0.9
+              },
+              "control": {
+                "auc": 0.6111111111111112,
+                "negative_acceptance": 0.8333333333333334,
+                "positive_acceptance": 0.9
+              }
+            },
+            {
+              "label": "IN:GET_TIMER",
+              "anchors": 30,
+              "teacher": {
+                "auc": 0.8322222222222222,
+                "negative_acceptance": 0.6,
+                "positive_acceptance": 0.9333333333333333
+              },
+              "cosine": {
+                "auc": 0.6766666666666666,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9666666666666667
+              },
+              "control": {
+                "auc": 0.6766666666666666,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9666666666666667
+              }
+            },
+            {
+              "label": "IN:SNOOZE_ALARM",
+              "anchors": 17,
+              "teacher": {
+                "auc": 0.8166089965397924,
+                "negative_acceptance": 0.6470588235294118,
+                "positive_acceptance": 1.0
+              },
+              "cosine": {
+                "auc": 0.8996539792387543,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              },
+              "control": {
+                "auc": 0.8996539792387543,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 1.0
+              }
+            },
+            {
+              "label": "IN:UPDATE_REMINDER_DATE_TIME",
+              "anchors": 28,
+              "teacher": {
+                "auc": 0.9540816326530612,
+                "negative_acceptance": 0.10714285714285714,
+                "positive_acceptance": 0.9642857142857143
+              },
+              "cosine": {
+                "auc": 0.3482142857142857,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9642857142857143
+              },
+              "control": {
+                "auc": 0.3482142857142857,
+                "negative_acceptance": 1.0,
+                "positive_acceptance": 0.9642857142857143
+              }
+            }
+          ],
+          "macro": {
+            "teacher": {
+              "auc": 0.90955954930992,
+              "negative_acceptance": 0.397922502334267,
+              "positive_acceptance": 0.9496031746031747
+            },
+            "cosine": {
+              "auc": 0.5370521182329141,
+              "negative_acceptance": 0.9666666666666668,
+              "positive_acceptance": 0.9273809523809523
+            },
+            "control": {
+              "auc": 0.5370521182329141,
+              "negative_acceptance": 0.9666666666666668,
+              "positive_acceptance": 0.9273809523809523
+            }
+          },
+          "effects": {
+            "auc_gain_vs_cosine": 0.3725074310770059,
+            "negative_reduction_vs_cosine": 0.5687441643323998,
+            "auc_gain_vs_control": 0.3725074310770059,
+            "negative_reduction_vs_control": 0.5687441643323998
+          },
+          "every_effect_positive": true,
+          "positive_protection": {
+            "IN:CREATE_CALL": true,
+            "IN:GET_LOCATION": true,
+            "IN:GET_RECIPES": true,
+            "IN:GET_TIMER": true,
+            "IN:SNOOZE_ALARM": true,
+            "IN:UPDATE_REMINDER_DATE_TIME": true
+          }
+        }
+      },
+      "test_anchors": 165,
+      "order_gap": {
+        "median_absolute": 1.3370323181152344,
+        "maximum_absolute": 9.180538177490234
+      }
+    }
+  ],
+  "mean_effects": {
+    "random": {
+      "auc_gain_vs_cosine": 0.06389418338448245,
+      "negative_reduction_vs_cosine": 0.27019007378484505,
+      "auc_gain_vs_control": 0.06389418338448245,
+      "negative_reduction_vs_control": 0.27019007378484505
+    },
+    "hard": {
+      "auc_gain_vs_cosine": 0.36246142288521677,
+      "negative_reduction_vs_cosine": 0.36185807656395896,
+      "auc_gain_vs_control": 0.36246142288521677,
+      "negative_reduction_vs_control": 0.36185807656395896
+    }
+  },
+  "criteria": {
+    "random": {
+      "mean_effects_at_least_05": true,
+      "every_fold_favorable": true,
+      "every_root_positive_protected": false
+    },
+    "hard": {
+      "mean_effects_at_least_05": true,
+      "every_fold_favorable": true,
+      "every_root_positive_protected": false
+    }
+  },
+  "numeric_qualification_pass": false,
+  "semantic_review": {
+    "sample_n": 54,
+    "categories": {
+      "positive|same_action|same_action": 14,
+      "random|different_action|different_action": 17,
+      "hard|different_action|different_action": 9,
+      "positive|same_action|different_action": 1,
+      "hard|same_action|same_action": 1,
+      "hard|same_action|different_action": 1,
+      "positive|different_action|different_action": 2,
+      "hard|different_action|ambiguous": 1,
+      "hard|ambiguous|different_action": 1,
+      "hard|different_action|context_missing": 2,
+      "positive|ambiguous|ambiguous": 1,
+      "hard|context_missing|context_missing": 3,
+      "random|context_missing|context_missing": 1
+    },
+    "unresolved_or_root_action_discordance_ids": [
+      "8979b13d1895ac227a2f",
+      "66ff5ae856f9943a25ea",
+      "732eaa4df0dbc04bbc54",
+      "bff40c9b95efcd8e1472",
+      "41001f1210d60ef705bf",
+      "c633ad667a58b0bd9bc9",
+      "c9539252eab62b33e528",
+      "4448fee962bc08219b5d",
+      "c49cc337ea63b76230eb",
+      "43a288512124877499ef",
+      "dc23dd8ea13b8a3c4a6e",
+      "5fc330f20f494d798470",
+      "cb3d59fb1c6fda623f71",
+      "eb09093880ef603bac84"
+    ],
+    "operational_endorsement_blocked": true,
+    "human_validated": false,
+    "scope": "Provisional text-only AI judgment, not corpus relabeling, independent gold, or population error rate"
+  },
+  "student_experiment_endorsed": false,
+  "uncertainty": {
+    "random": {
+      "columns": [
+        "auc_gain_vs_cosine",
+        "negative_reduction_vs_cosine",
+        "auc_gain_vs_control",
+        "negative_reduction_vs_control"
+      ],
+      "anchor_cluster_95": [
+        [
+          0.04117812217493484,
+          0.2190580603734199,
+          0.04117812217493484,
+          0.2190580603734199
+        ],
+        [
+          0.08466137496841707,
+          0.32052255161323784,
+          0.08466137496841707,
+          0.32052255161323784
+        ]
+      ],
+      "label_mixture_sensitivity_95": [
+        [
+          0.019051760817697536,
+          0.2021141425144693,
+          0.019051760817697536,
+          0.2021141425144693
+        ],
+        [
+          0.10694784802588023,
+          0.3369496081260787,
+          0.10694784802588023,
+          0.3369496081260787
+        ]
+      ]
+    },
+    "hard": {
+      "columns": [
+        "auc_gain_vs_cosine",
+        "negative_reduction_vs_cosine",
+        "auc_gain_vs_control",
+        "negative_reduction_vs_control"
+      ],
+      "anchor_cluster_95": [
+        [
+          0.33059714087287234,
+          0.3255117703647115,
+          0.33059714087287234,
+          0.3255117703647115
+        ],
+        [
+          0.39366700025985557,
+          0.3981728878420055,
+          0.39366700025985557,
+          0.3981728878420055
+        ]
+      ],
+      "label_mixture_sensitivity_95": [
+        [
+          0.25690505314840967,
+          0.23643110021786498,
+          0.25690505314840967,
+          0.23643110021786498
+        ],
+        [
+          0.4632402837724063,
+          0.49783088235294115,
+          0.4632402837724063,
+          0.49783088235294115
+        ]
+      ]
+    }
+  },
+  "uncertainty_scope": "Conditional fixed weights/reference banks/pair mining; overlapping folds not independent seeds",
+  "calibration_sensitivity": {
+    "random": [
+      [
+        0.143461969524061,
+        -0.025656742494977722,
+        0.143461969524061,
+        -0.025656742494977722
+      ],
+      [
+        0.24872900338586618,
+        0.009826596182805292,
+        0.24872900338586618,
+        0.009826596182805292
+      ],
+      [
+        0.3583773405546281,
+        0.03886015264691738,
+        0.3583773405546281,
+        0.03886015264691738
+      ]
+    ],
+    "hard": [
+      [
+        0.28837395311660013,
+        -0.025656742494977722,
+        0.28837395311660013,
+        -0.025656742494977722
+      ],
+      [
+        0.3767912945200527,
+        0.009826596182805292,
+        0.3767912945200527,
+        0.009826596182805292
+      ],
+      [
+        0.4756387678528202,
+        0.03886015264691738,
+        0.4756387678528202,
+        0.03886015264691738
+      ]
+    ]
+  },
+  "calibration_sensitivity_columns": [
+    "negative_reduction_vs_cosine",
+    "positive_retention_difference_vs_cosine",
+    "negative_reduction_vs_control",
+    "positive_retention_difference_vs_control"
+  ],
+  "optimization_seconds": 71.73683506780071,
+  "forward_seconds": 3.017275079007959,
+  "no_student_training": true,
+  "no_promotion": true,
+  "no_final_access": true
+}

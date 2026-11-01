@@ -1,0 +1,98 @@
+{
+  "scope": "Separate contexts, same host/filesystem; fresh blind contexts via fork-none. No security-enforced isolation, independent teacher retraining or human semantic validation.",
+  "freeze_commit": "8a114f1",
+  "training_commit": "839d32f",
+  "calibration_commit": "40cdb2f",
+  "freeze_sha256": "6cf6d98bfe84d281625a600e15763466b26399764a896e1d785f1de17fd69d7e",
+  "training_sha256": "0ba0a26fefede04fc0c8500077ee22d430bd912ce28e6a46e94ad0403d6d615b",
+  "calibration_sha256": "10974de380a7b89d0ab9edaa2e215dce2fd236a6ec0ce7c47a44f81cd4e16737",
+  "summary_sha256": "7a18e6575af4c9bac12927406f7d2af67d196a647b276b9acea149a188798646",
+  "predictions_sha256": "5d3522f420756d1243214387f21a68a4df1752c0ac4914bce7be279e48eef2e0",
+  "prefit_researcher": {
+    "verdict": "go for one whole adapted recipe only",
+    "checks": [
+      "official pinned checkpoint/card task and license",
+      "expected root/label/negative-role sampling weights",
+      "both-order score cost",
+      "both strata and per-category protections",
+      "fixed budget/no fallback"
+    ]
+  },
+  "prefit_verifier": {
+    "verdict": "go",
+    "source_fitting_rows": 1539,
+    "token_arrays_reconstructed": true,
+    "blind_packet_and_mapping_reconstructed": true,
+    "requested_hardening": [
+      "source-bound token regeneration",
+      "rubric and fresh-review provenance binding",
+      "calibration source/order score replay",
+      "per-batch inference budget and stage failure markers"
+    ],
+    "all_addressed_before_freeze": true
+  },
+  "blind_reviews": {
+    "reviewers": [
+      "/root/teacher_blind_a",
+      "/root/teacher_blind_b"
+    ],
+    "fork_turns": "none",
+    "judgments_each": 54,
+    "both_completed_before_parent_read": true,
+    "sealed_before_fitting": true,
+    "role_limits": "packet and narrow rubric only; no reports, roots, mapping, scores or each other",
+    "union_flags": 14,
+    "human_validated": false,
+    "not_population_error_rate": true
+  },
+  "pretest_verifier": {
+    "verdict": "pass",
+    "finite_logged_updates": 1500,
+    "parameters_each": 22713601,
+    "scalar_controls_independently_refit": 3,
+    "control_coefficients_exact": true,
+    "calibration_directional_logits_replayed": 918,
+    "maximum_absolute_logit_error": 0.0,
+    "replay_method": "Canonical raw-pair tokenizer plus direct strict-loaded AutoModelForSequenceClassification on same MPS host, not experiment forward helper",
+    "calibration_thresholds_counts_exact": true,
+    "no_test_forward_in_pretest_audit": true
+  },
+  "posttest_verifier": {
+    "verdict": "audit pass, qualification fail",
+    "directional_logits_replayed": 2808,
+    "maximum_absolute_logit_error": 0.0,
+    "averaged_pair_scores_checked": 1404,
+    "root_stratum_metric_records": 36,
+    "anchor_resamples": 2000,
+    "label_resamples": 2000,
+    "calibration_resamples": 1000,
+    "resampling_tolerance": 1e-15,
+    "mismatches": 0,
+    "only_numeric_failure": "GET_TRACK_INFO_MUSIC11/15positives vs15/15controls; shared positives fail both strata protections",
+    "semantic_flags_separately_block_endorsement": true,
+    "no_further_fits_tuning_or_protected_final_access": true
+  },
+  "posttest_researcher": {
+    "verdict": "close without retuning or distillation",
+    "findings": [
+      "substantial held-root pair gains",
+      "positive protection failure",
+      "fold0 hard acceptance remains91.1percent",
+      "semantic target uncertainty",
+      "no cross-attention causal isolation or request-level accuracy/OOD/transfer claim"
+    ]
+  },
+  "software_tests_passed": 65,
+  "no_student_training": true,
+  "no_promotion": true,
+  "protected_final_untouched": true,
+  "final_artifact_review": {
+    "verdict": "go",
+    "public_summary_equals_local": true,
+    "source_bound_prediction_rows_verified": 1404,
+    "opaque_judgments_verified": 54,
+    "report_cost_quantity_scope_claims_verified": true,
+    "mismatches": 0,
+    "no_further_forward_or_fitting": true
+  }
+}

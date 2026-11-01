@@ -1,0 +1,745 @@
+{
+  "seal_sha256": "7153d168ac391f9226cdac7baacba66454d029a29d3f254f90824a683730003a",
+  "summary": {
+    "sample_n": 54,
+    "categories": {
+      "positive|same_action|same_action": 14,
+      "random|different_action|different_action": 17,
+      "hard|different_action|different_action": 9,
+      "positive|same_action|different_action": 1,
+      "hard|same_action|same_action": 1,
+      "hard|same_action|different_action": 1,
+      "positive|different_action|different_action": 2,
+      "hard|different_action|ambiguous": 1,
+      "hard|ambiguous|different_action": 1,
+      "hard|different_action|context_missing": 2,
+      "positive|ambiguous|ambiguous": 1,
+      "hard|context_missing|context_missing": 3,
+      "random|context_missing|context_missing": 1
+    },
+    "unresolved_or_root_action_discordance_ids": [
+      "8979b13d1895ac227a2f",
+      "66ff5ae856f9943a25ea",
+      "732eaa4df0dbc04bbc54",
+      "bff40c9b95efcd8e1472",
+      "41001f1210d60ef705bf",
+      "c633ad667a58b0bd9bc9",
+      "c9539252eab62b33e528",
+      "4448fee962bc08219b5d",
+      "c49cc337ea63b76230eb",
+      "43a288512124877499ef",
+      "dc23dd8ea13b8a3c4a6e",
+      "5fc330f20f494d798470",
+      "cb3d59fb1c6fda623f71",
+      "eb09093880ef603bac84"
+    ],
+    "operational_endorsement_blocked": true,
+    "human_validated": false,
+    "scope": "Provisional text-only AI judgment, not corpus relabeling, independent gold, or population error rate"
+  },
+  "judgments": [
+    {
+      "opaque_id": "442ccb9f7f151663a30c",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "34ab5a91bf0f983b2b96",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "e39b47cf9b67980d3550",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "da85867682c5f19635a0",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "0414badf118e6872aac5",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "fe57dc295abf5e3e0a92",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "8979b13d1895ac227a2f",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "medium"
+      }
+    },
+    {
+      "opaque_id": "37af5c05f399559a248b",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "66ff5ae856f9943a25ea",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "same_action",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "medium"
+      }
+    },
+    {
+      "opaque_id": "789bf1d33ec94f32ef5c",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "medium"
+      }
+    },
+    {
+      "opaque_id": "d54e5c2728d73d8c15a4",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "732eaa4df0dbc04bbc54",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "same_action",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "medium"
+      }
+    },
+    {
+      "opaque_id": "bff40c9b95efcd8e1472",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "edc3b5d6e9c792225b24",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "41001f1210d60ef705bf",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "ambiguous",
+        "confidence": "medium"
+      }
+    },
+    {
+      "opaque_id": "cff097e18bffc400b20b",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "44f2f3695b2fa6fa26fb",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "8dd67ab18c97e37a7c34",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "a47251e0b0bfbcf030bc",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "7763dc80dd2fef980507",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "695fbdb3044b3351c9a3",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "8b34f8656bb4ff309cab",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "586386bbe748c0b9ce7f",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "91469082a71e292e7ad0",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "3147af6464e7274d1b52",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "e3677f284e307fd277f0",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "c633ad667a58b0bd9bc9",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "ambiguous",
+        "confidence": "low"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "medium"
+      }
+    },
+    {
+      "opaque_id": "8a10bf76b220b77cd1d8",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "f68ec85348fd273a7fb5",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "00c8b893a34947c38834",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "c9539252eab62b33e528",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "8d1c46f4aeae5d84c95e",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "283215d55839cb4752b8",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "411ee733929a8d0a00f5",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "3e07bcfe11e8c6a1cacf",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "10e9ebc6971fc980e147",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "7361492c76094c35f687",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "bb9d2c0714fdb057947c",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "4448fee962bc08219b5d",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "context_missing",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "c49cc337ea63b76230eb",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "ambiguous",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "ambiguous",
+        "confidence": "medium"
+      }
+    },
+    {
+      "opaque_id": "a6f136c3389dd2c541f6",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "43a288512124877499ef",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "context_missing",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "ea92b3294c61cabdf588",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "87e78ea63b05a005c4b9",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "04f8da043011cd7554f9",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "a7aa2081cf7571f820bf",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "59dd1fdd0a0a09ad976f",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "dc23dd8ea13b8a3c4a6e",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "context_missing",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "context_missing",
+        "confidence": "medium"
+      }
+    },
+    {
+      "opaque_id": "3d8c5c7671ff6f1dd6cf",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "31a5a8aa38d8f4e3ecbe",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "different_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "different_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "5fc330f20f494d798470",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "context_missing",
+        "confidence": "low"
+      },
+      "b": {
+        "category": "context_missing",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "9af722806b03e4a14dfc",
+      "stratum": "positive",
+      "same_root": true,
+      "a": {
+        "category": "same_action",
+        "confidence": "high"
+      },
+      "b": {
+        "category": "same_action",
+        "confidence": "high"
+      }
+    },
+    {
+      "opaque_id": "cb3d59fb1c6fda623f71",
+      "stratum": "random",
+      "same_root": false,
+      "a": {
+        "category": "context_missing",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "context_missing",
+        "confidence": "medium"
+      }
+    },
+    {
+      "opaque_id": "eb09093880ef603bac84",
+      "stratum": "hard",
+      "same_root": false,
+      "a": {
+        "category": "context_missing",
+        "confidence": "medium"
+      },
+      "b": {
+        "category": "context_missing",
+        "confidence": "medium"
+      }
+    }
+  ],
+  "scope": "Provisional AI interpretation, not human validation or a population source-label error estimate"
+}
