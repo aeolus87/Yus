@@ -1,0 +1,171 @@
+{
+  "run": "benchmarks/runs/pipeline-v2/applicability-bce-01",
+  "status": "candidate_rejected",
+  "report_sha256": "22310b93362c29330d754fc51aed3ce77533a662cf2c00c052c3b25ca5b34091",
+  "report": {
+    "status": "candidate_rejected",
+    "stages": [
+      {
+        "stage": "config",
+        "status": "passed",
+        "seconds": 0.00013095798203721642
+      },
+      {
+        "stage": "data",
+        "status": "passed",
+        "seconds": 1.586009708000347
+      },
+      {
+        "stage": "freeze",
+        "status": "passed",
+        "seconds": 0.09337920800317079
+      },
+      {
+        "stage": "smoke",
+        "status": "passed",
+        "seconds": 4.77020262501901
+      },
+      {
+        "stage": "smoke-binding",
+        "status": "passed",
+        "seconds": 0.03355037502478808
+      },
+      {
+        "stage": "smoke-score-baseline",
+        "status": "passed",
+        "seconds": 2.89699566696072
+      },
+      {
+        "stage": "smoke-score-candidate",
+        "status": "passed",
+        "seconds": 3.0341750000370666
+      },
+      {
+        "stage": "train",
+        "status": "passed",
+        "seconds": 39.544888042029925
+      },
+      {
+        "stage": "candidate-binding",
+        "status": "passed",
+        "seconds": 0.0366204590536654
+      },
+      {
+        "stage": "calibration-baseline",
+        "status": "passed",
+        "seconds": 8.692054332990665
+      },
+      {
+        "stage": "development-baseline",
+        "status": "passed",
+        "seconds": 6.488878374977503
+      },
+      {
+        "stage": "calibration-candidate",
+        "status": "passed",
+        "seconds": 7.192318834015168
+      },
+      {
+        "stage": "development-candidate",
+        "status": "passed",
+        "seconds": 6.513712666986976
+      },
+      {
+        "stage": "calibration",
+        "status": "passed",
+        "seconds": 0.00010412500705569983
+      }
+    ],
+    "wall_seconds": 80.88815524999518,
+    "automatic_promotion": false,
+    "protected_confirmation_opened": false,
+    "reason": "Development gates failed; evaluation not scored.",
+    "evaluation_scored": false,
+    "calibration": {
+      "thresholds": {
+        "baseline": 0.2827584147453308,
+        "candidate": -1.1328917741775513
+      },
+      "development_metrics": {
+        "baseline": {
+          "supported": 61,
+          "none": 19,
+          "forced_correct": 58,
+          "correct_accepted": 52,
+          "wrong_supported_accepted": 2,
+          "unsupported_accepted": 10,
+          "supported_abstained": 7
+        },
+        "candidate": {
+          "supported": 61,
+          "none": 19,
+          "forced_correct": 34,
+          "correct_accepted": 34,
+          "wrong_supported_accepted": 27,
+          "unsupported_accepted": 17,
+          "supported_abstained": 0
+        }
+      },
+      "development_gates": {
+        "forced": false,
+        "useful": false,
+        "unsupported": false,
+        "wrong_supported": false,
+        "first_pass_latency": false,
+        "cached_latency": true,
+        "changed_options_latency": false,
+        "weights": true,
+        "rss": true,
+        "no_supported_ranking_regression": false,
+        "no_useful_coverage_regression": false,
+        "no_supported_wrong_acceptance_regression": false,
+        "unsupported_acceptance_improved": false
+      },
+      "retention_rule": "largest cut retaining ceil(.95*n) ALL supported calibration top scores; ties abstain at margin<=1e-7"
+    }
+  },
+  "resources": {
+    "baseline": {
+      "total_parameters": 22713216,
+      "total_parameter_bytes": 90852864,
+      "serialized_weights_bytes": 90868376,
+      "process_peak_rss_bytes": 614301696,
+      "p95_ms": {
+        "first_pass": 26.534818427171555,
+        "cached": 5.350291050854138,
+        "changed_options": 25.10703122243285
+      }
+    },
+    "candidate": {
+      "total_parameters": 22713218,
+      "total_parameter_bytes": 90852872,
+      "serialized_weights_bytes": 90865944,
+      "process_peak_rss_bytes": 615415808,
+      "p95_ms": {
+        "first_pass": 24.465164227876805,
+        "cached": 5.552566066035069,
+        "changed_options": 23.58833304606378
+      }
+    }
+  },
+  "training": {
+    "steps": 200,
+    "encoder_parameters": 22713216,
+    "scalar_parameters": 2,
+    "total_parameters": 22713218,
+    "total_parameter_bytes": 90852872,
+    "serialized_weights_bytes": 90865944,
+    "checks": {
+      "finite_gradients": true,
+      "encoder_weight_changed": true,
+      "full_encoder_training": true,
+      "token_limits_no_truncation": true,
+      "reload_score_equivalence": true
+    }
+  },
+  "research_evaluation_cases": 150,
+  "research_evaluation_scored": false,
+  "default_model_changed": false,
+  "protected_confirmation_opened": false,
+  "cause_of_regression": "Not established. Do not infer a cause from this single run."
+}

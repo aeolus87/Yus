@@ -133,3 +133,20 @@ AI-reviewed-provisional overall, with owner authority recorded on the 33 seed ro
 quorum, diversity, counts, support types, known overlaps and the separately bound
 independent structural verification before writing immutable dataset/qualification
 artifacts. No model is loaded by this qualification step.
+
+The finalized v2 corpus contains 470 retained cases (33 owner-reviewed plus 437
+new provisional cases), with 13 new attempts quarantined. Initial independent
+agreement was 437/450; adjudication did not change that raw agreement figure.
+The separately bound verifier reproduced the source graph and final label joins.
+All data/token checks passed without truncation; the software suite had 146 passes.
+
+The single real run is `benchmarks/runs/pipeline-v2/applicability-bce-01`, configured
+by `benchmarks/experiments/applicability-bce-v2.json`. After 200 training steps,
+it was rejected at development: baseline versus candidate forced choices 58/61
+versus 34/61, useful accepted answers 52/61 versus 34/61, and no-match acceptance
+10/19 versus 17/19. Candidate first-pass/cached/changed-option p95 times were
+24.47/5.55/23.59 ms. It retained 22,713,218 parameters and 90,865,944 serialized
+weight bytes, within the size limit, but failed quality and noncached latency.
+The 150 research evaluation cases were not scored, the protected confirmation
+was not opened and the default model was not promoted or replaced. The cause
+of the regression is unestablished. Frozen summary: `research/applicability-v2/experiment-result.json`.
