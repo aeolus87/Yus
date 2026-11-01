@@ -1,0 +1,112 @@
+{
+  "freeze": "90c66e52a5aa0f4656177cab14003f13f3eae8565f6fbb912d7eee413f488882",
+  "calibration": "663e7cb68adfe92f17300b17da013ddb59a20dfa35959a8537394e3d772f8722",
+  "scores_sha256": "e528802fa49ca9ad9318e3de87fb35a9b8c295499ffd494f6f73fce9595a4714",
+  "metrics": {
+    "lexical": {
+      "n": 100,
+      "supported": 80,
+      "none": 20,
+      "supported_forced_choice_correct": 34,
+      "supported_correct_accepted": 0,
+      "supported_wrong_accepted": 0,
+      "supported_abstained": 80,
+      "none_accepted": 0,
+      "errors": 0
+    },
+    "minilm": {
+      "n": 100,
+      "supported": 80,
+      "none": 20,
+      "supported_forced_choice_correct": 69,
+      "supported_correct_accepted": 13,
+      "supported_wrong_accepted": 0,
+      "supported_abstained": 67,
+      "none_accepted": 0,
+      "errors": 0
+    }
+  },
+  "gates": {
+    "forced_choice_quality": false,
+    "correct_accepted_coverage": false,
+    "none_acceptance": true,
+    "useful_no_worse_than_lexical": true,
+    "no_errors": true,
+    "invariance_and_limits": true,
+    "cached_p95": true,
+    "weight_bytes": true,
+    "process_peak_rss": true
+  },
+  "acceptance_pass": false,
+  "model": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "device": "mps:0",
+    "parameters": 22713216,
+    "parameter_bytes": 90852864,
+    "preprocessing": "raw-text-v1",
+    "max_request_tokens": 128,
+    "max_option_tokens": 48,
+    "cache_capacity": 256,
+    "cached_option_texts": 2,
+    "profile": {
+      "threshold": 0.5703320799000267,
+      "scope": "Experimental English commerce routing, 2–8 short caller actions; threshold fitted on AI-authored development only",
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "preprocessing": "raw-text-v1",
+      "schema_version": 1
+    },
+    "scope_note": "Experimental routing only; no tools/actions execute; no calibrated confidence",
+    "serialized_weight_bytes": 90868376
+  },
+  "fixture_errors": [],
+  "cached_latency_ms": {
+    "n": 100,
+    "median": 5.100499518448487,
+    "p95": 5.6927961617475376,
+    "max": 8.383083040826023
+  },
+  "uncached_changed_options_ms": {
+    "n": 20,
+    "median": 11.774291488109156,
+    "p95": 24.68594410165686
+  },
+  "peak_process_rss_bytes": 660307968,
+  "main_process_peak_rss_bytes": 660307968,
+  "rss_gate_scope": "maximum measured high-water RSS across main and3cold child processes; not summed",
+  "mps_memory": {
+    "current_tensor_bytes": 91165184,
+    "driver_allocated_bytes": 1099644928,
+    "note": "Different overlapping accounting views; do not add to process RSS"
+  },
+  "cold_runs": [
+    {
+      "launch_to_exit_seconds": 3.475004750012886,
+      "load_and_first_decision_seconds": 2.8193894579890184,
+      "peak_process_rss_bytes": 468926464,
+      "choice_id": null,
+      "forced_choice_id": "choice-0-0"
+    },
+    {
+      "launch_to_exit_seconds": 2.553521416033618,
+      "load_and_first_decision_seconds": 2.023363249958493,
+      "peak_process_rss_bytes": 615366656,
+      "choice_id": null,
+      "forced_choice_id": "choice-0-0"
+    },
+    {
+      "launch_to_exit_seconds": 2.6608848750474863,
+      "load_and_first_decision_seconds": 2.1119452920393087,
+      "peak_process_rss_bytes": 531464192,
+      "choice_id": null,
+      "forced_choice_id": "choice-0-0"
+    }
+  ],
+  "evaluation_wall_seconds": 13.458856458019,
+  "status": "experimental prototype; no production or general reliability claim",
+  "human_validated": false,
+  "protected_final_untouched": true,
+  "no_training": true,
+  "no_post_acceptance_retuning": true
+}

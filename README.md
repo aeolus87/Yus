@@ -6,6 +6,8 @@ Yus explores whether models that choose among supplied answers can use less stor
 
 ## Status
 
+An **experimental runtime-choice API** now accepts 2–8 caller-supplied English action descriptions and returns an option ID or abstains, with actual local inference and no retraining when choices change. It uses the original compact MiniLM encoder. Its first scoped commerce acceptance check **failed quality/coverage targets**: 69/80 supported choices ranked correctly, but only 13/80 correctly accepted under the frozen refusal rule. It refused 20/20 unsupported examples. These are AI-authored provisional cases, not a general reliability claim. [Run the API/demo](docs/runtime-options.md) or read the [complete acceptance result](benchmarks/RUNTIME_OPTIONS_V1.md). The banking specialist below remains separately available.
+
 Initial implementation: pretrained compact baselines, deterministic benchmark preparation, multi-machine evaluation shards and strict result merging. A first task-specific model trains a small BANKING77 classifier head over a frozen 22.7M-parameter encoder. It scored 2,641/2,880 (91.70%) on test requests excluded from the initial exploration, with a warmed median of 4.58 ms on an Apple M4. This is a fixed-label intent classifier, not a general typed-decision model. A local Laya English comparison is documented in the reliability report; Jev has not been run. Published competitor measurements in the research notes remain external results.
 
 ```sh

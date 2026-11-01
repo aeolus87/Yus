@@ -1,0 +1,40 @@
+{
+  "scope": "One independentAI contract/implementation/result check onsharedhost; no humangold, productionvalidation or independenttraining",
+  "freeze_commit": "93404a5",
+  "calibration_seal_commit": "fb8c50f",
+  "freeze_sha256": "90c66e52a5aa0f4656177cab14003f13f3eae8565f6fbb912d7eee413f488882",
+  "profile_sha256": "98f5076cb31e31d83a2f04efaeeec75dc9ec7b46e4aa0bbb9d725d5488f1d109",
+  "summary_sha256": "c6e6efea8b17fd62b2aaccde523db2ff0f6211fc9c6a88dfb0afd9caada72097",
+  "scores_sha256": "e528802fa49ca9ad9318e3de87fb35a9b8c295499ffd494f6f73fce9595a4714",
+  "blind_label_review": {
+    "cases": 140,
+    "agreement": 140,
+    "unclear": 0,
+    "intended_labels_and_partitions_hidden": true,
+    "human_validated": false
+  },
+  "prefreeze_review": {
+    "api_contract_cache_ids_limits_and_ties": true,
+    "frozen_assets_data_tokens_and_profile_algorithm": true,
+    "saved_calibration_replay_guard": true,
+    "all_phase_wallbudget": true,
+    "rss_gate_maximum_measured_main_and_children_not_sum": true,
+    "precommit_guard_corrections_before_any_score": true
+  },
+  "postscore_review": {
+    "verdict": "correctnesspass; experimentalartifactonly;qualityscreenfail",
+    "public_router_decisions_independently_replayed": 100,
+    "maximum_absolute_score_difference": 0.0,
+    "forced_selected_ids_and_reasons_exact": true,
+    "calibration_thresholds_and_profile_exact_saved_rule": true,
+    "all_case_counts_metrics_gates_and_cached_p95_exact": true,
+    "max_process_rss_and_separate_mps_views_valid": true,
+    "exhaustive_fixture_replay": false,
+    "fixture_errors_record": [],
+    "changed_option_timing_limitation": "20rawtimingsnotretained; reportedaggregatecannotbeindependentlyrecomputed; no timingrerunperformed"
+  },
+  "software_tests_passed": 92,
+  "no_encoder_training_or_post_acceptance_retuning": true,
+  "quality_acceptance_pass": false,
+  "protected_final_untouched": true
+}
