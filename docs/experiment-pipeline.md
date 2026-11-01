@@ -67,7 +67,7 @@ Meaningful tests exercise early worker suppression, protected input rejection, d
 
 Run `uv run --no-sync python -m yus.dashboard_server --port 8788` and open `http://127.0.0.1:8788/runs.html`. The journey site links to the same dashboard. A background indexer imports saved pipeline reports/stage markers into `benchmarks/runs/run-history.sqlite3`; future run directories appear automatically while the server is running. Original scientific reports remain authoritative, and the SQLite history survives removal of source folders.
 
-The app shows run/type/status/time/duration/progress/outcome plus stage details, checks and recorded cohort measurements. It separates artificial smoke checks from model qualification and imports a few explicitly labeled earlier studies. The web interface is read-only and cannot start training. See [site operations and persistence](../site/README.md) for the temporary Cloudflare link and storage details.
+The app shows run/type/status/time/duration/progress/outcome plus stage details, checks and recorded cohort measurements. It separates artificial smoke checks from model qualification and imports a few explicitly labeled earlier studies. Run history is read-only. The owner-protected Review examples page stores separate annotations and cannot start training. See [site operations and persistence](../site/README.md) for the temporary Cloudflare link and storage details.
 
 ## Seed contract repair
 

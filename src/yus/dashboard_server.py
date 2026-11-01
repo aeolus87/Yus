@@ -1,4 +1,4 @@
-"""Local read-only Yus journey/dashboard server backed by SQLite."""
+"""Local Yus dashboard with read-only runs and owner-protected data review."""
 import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
@@ -8,9 +8,10 @@ import threading
 from urllib.parse import urlsplit,parse_qs,unquote
 
 from .run_history import History,REPO,DEFAULT_DB
+from .data_review import Reviews,ReviewConflict
 
 class Handler(SimpleHTTPRequestHandler):
-    def __init__(self,*args,history,**kwargs):self.history=history;super().__init__(*args,directory=str(REPO/'site'),**kwargs)
+    def __init__(self,*args,history,reviews=None,**kwargs):self.history=history;self.reviews=reviews;super().__init__(*args,directory=str(REPO/'site'),**kwargs)
     def end_headers(self):
         self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','no-referrer')
         self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
@@ -19,7 +20,18 @@ class Handler(SimpleHTTPRequestHandler):
         raw=json.dumps(value,allow_nan=False).encode();self.send_response(status);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
     def do_GET(self):
         parsed=urlsplit(self.path);path=unquote(parsed.path)
+        if path.startswith('/api/review/'):
+            if self.reviews is None:return self.respond({'error':'Review service unavailable'},503)
+            if not self.reviews.authorized(self.headers.get('Authorization')):return self.respond({'error':'Open your personal review link to unlock this screen.'},401)
+            try:
+                if path=='/api/review/cases':return self.respond(self.reviews.listing())
+                if path=='/api/review/export':return self.respond(self.reviews.export())
+                if path.startswith('/api/review/cases/'):return self.respond(self.reviews.detail(path.removeprefix('/api/review/cases/')))
+            except KeyError:return self.respond({'error':'Example not found'},404)
+            except (OSError,ValueError):return self.respond({'error':'Review dataset unavailable'},503)
+            return self.respond({'error':'Not found'},404)
         if path.startswith('/api/'):
+
             self.history.sync()
             if path=='/api/runs':
                 params=parse_qs(parsed.query)
@@ -38,12 +50,26 @@ class Handler(SimpleHTTPRequestHandler):
         if not target.is_relative_to((REPO/'site').resolve()) or not target.is_file() or target.suffix not in ('.html','.css','.js','.ttf','.woff','.woff2','.svg','.png','.ico'):
             return self.send_error(404)
         return super().do_GET()
-    def do_POST(self):return self.respond({'error':'Read-only dashboard'},405)
+    def do_POST(self):
+        path=unquote(urlsplit(self.path).path)
+        if not path.startswith('/api/review/cases/') or self.reviews is None:return self.respond({'error':'Read-only endpoint'},405)
+        if not self.reviews.authorized(self.headers.get('Authorization')):return self.respond({'error':'Review access required'},401)
+        if self.headers.get('Content-Type','').split(';')[0]!='application/json':return self.respond({'error':'JSON required'},415)
+        try:
+            size=int(self.headers.get('Content-Length','0'))
+            if not 0<size<=12000:return self.respond({'error':'Invalid request size'},413)
+            value=json.loads(self.rfile.read(size))
+            if not isinstance(value,dict):raise ValueError('Expected an object')
+            return self.respond(self.reviews.save(path.removeprefix('/api/review/cases/'),value))
+        except ReviewConflict as exc:return self.respond({'error':str(exc)},409)
+        except KeyError:return self.respond({'error':'Example not found'},404)
+        except (ValueError,TypeError) as exc:return self.respond({'error':str(exc)},400)
+
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--port',type=int,default=8788);parser.add_argument('--db',default=str(DEFAULT_DB));args=parser.parse_args()
-    history=History(args.db);history.sync(force=True)
-    server=ThreadingHTTPServer(('127.0.0.1',args.port),partial(Handler,history=history))
+    history=History(args.db);history.sync(force=True);reviews=Reviews(history)
+    server=ThreadingHTTPServer(('127.0.0.1',args.port),partial(Handler,history=history,reviews=reviews))
     stop=threading.Event()
     def index_loop():
         while not stop.wait(2):history.sync()

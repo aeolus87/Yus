@@ -76,3 +76,23 @@ events remain available under Technical record. The diagram is read-only.
 
 Verify presentation mappings with `node --test tests/run-flow.test.cjs` and the
 Python suite with `uv run --no-sync pytest -q`.
+
+## Owner data review
+
+`/review.html` reviews the 33-example repaired training seed. The main navigation
+links to it. Check all independently matching actions, explicitly select None,
+or mark unsure; add an optional note and save before moving on. AI suggestions
+start hidden, and revealing them is recorded in the saved annotation. Unsure
+records do not count as reviewed. Revisions are append-only, bound to the exact
+dataset SHA-256, and reject stale-tab overwrites. Download my reviews exports the
+current dataset's latest decisions and revision history.
+
+The server creates `benchmarks/runs/run-history.sqlite3.review-key` with mode
+0600. This ignored file and the SQLite database must stay local. A personal link
+has `/review.html#key=<the key>`; the page removes the fragment and keeps the key
+in tab session storage. All review API reads/writes/exports require this key in
+an Authorization header. General run history stays read-only. To revoke access,
+replace the key file with a fresh random key and restart the dashboard server.
+Review endpoints never edit the source dataset, alter qualification or train.
+Only the owner should save here; automated checks use separate temporary DBs,
+so test annotations never become apparent human review on the real 33 examples.
