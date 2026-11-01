@@ -1,0 +1,581 @@
+{
+  "freeze_sha256": "65d14764c7f01533176ad1aae46727dfe476d70d459bc64c02ee5196d39a6af4",
+  "calibration_seal_sha256": "8c97aaeb835aeb15f6033fc8284c46872ddfb24c2d6247af22905c73a42fd73b",
+  "heads_sha256": "9c23ba5a3cdae0d6f35b8ca4f05b3b87016090c9c25588fe88cad8da196abccd",
+  "test_scores_sha256": "d2cb01a440e317973770541f80be4a2a268719e75963eeb7dc385aa37e5c5442",
+  "folds": [
+    {
+      "fold": 0,
+      "test_anchors": 146,
+      "per_label": [
+        {
+          "label": "IN:CREATE_ALARM",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.09,
+            "negative_acceptance": 0.9666666666666667,
+            "positive_acceptance": 0.9666666666666667,
+            "balanced_accuracy_zero": 0.19999999999999998
+          },
+          "cosine": {
+            "auc": 0.9066666666666666,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.09333333333333334,
+            "negative_acceptance": 0.9666666666666667,
+            "positive_acceptance": 0.9333333333333333,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:GET_AGE",
+          "anchors": 12,
+          "linear": {
+            "auc": 0.4722222222222222,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.5
+          },
+          "cosine": {
+            "auc": 0.6527777777777778,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.3472222222222222,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:GET_STORIES_NEWS",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.6511111111111111,
+            "negative_acceptance": 0.8,
+            "positive_acceptance": 0.9,
+            "balanced_accuracy_zero": 0.6499999999999999
+          },
+          "cosine": {
+            "auc": 0.37777777777777777,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.9666666666666667,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.6222222222222222,
+            "negative_acceptance": 0.9666666666666667,
+            "positive_acceptance": 0.9333333333333333,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:QUESTION_NEWS",
+          "anchors": 27,
+          "linear": {
+            "auc": 0.8655692729766804,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.6851851851851851
+          },
+          "cosine": {
+            "auc": 0.2112482853223594,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.9259259259259259,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.7887517146776406,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:SEND_MESSAGE",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.8633333333333333,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.75
+          },
+          "cosine": {
+            "auc": 0.19111111111111112,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.9,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.8088888888888889,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:SET_UNAVAILABLE",
+          "anchors": 17,
+          "linear": {
+            "auc": 0.5155709342560554,
+            "negative_acceptance": 0.7647058823529411,
+            "positive_acceptance": 0.8235294117647058,
+            "balanced_accuracy_zero": 0.5882352941176471
+          },
+          "cosine": {
+            "auc": 0.4186851211072664,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.5813148788927336,
+            "negative_acceptance": 0.7647058823529411,
+            "positive_acceptance": 0.9411764705882353,
+            "balanced_accuracy_zero": null
+          }
+        }
+      ],
+      "macro": {
+        "linear": {
+          "auc": 0.5763011456499004,
+          "negative_acceptance": 0.9218954248366013,
+          "positive_acceptance": 0.9483660130718955
+        },
+        "cosine": {
+          "auc": 0.4597111232938265,
+          "negative_acceptance": 1.0,
+          "positive_acceptance": 0.9654320987654321
+        },
+        "control": {
+          "auc": 0.5402888767061734,
+          "negative_acceptance": 0.9496732026143792,
+          "positive_acceptance": 0.9679738562091504
+        }
+      },
+      "effect": {
+        "auc_gain_vs_cosine": 0.11659002235607391,
+        "negative_acceptance_reduction_vs_cosine": 0.07810457516339875,
+        "auc_gain_vs_control": 0.036012268943727,
+        "negative_acceptance_reduction_vs_control": 0.0277777777777779
+      },
+      "favorable": true
+    },
+    {
+      "fold": 1,
+      "test_anchors": 157,
+      "per_label": [
+        {
+          "label": "IN:CREATE_REMINDER",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.8722222222222222,
+            "negative_acceptance": 0.9666666666666667,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.7833333333333333
+          },
+          "cosine": {
+            "auc": 0.08888888888888889,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.9,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.9111111111111111,
+            "negative_acceptance": 0.9666666666666667,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:CREATE_TIMER",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.37777777777777777,
+            "negative_acceptance": 0.9666666666666667,
+            "positive_acceptance": 0.8666666666666667,
+            "balanced_accuracy_zero": 0.3833333333333333
+          },
+          "cosine": {
+            "auc": 0.67,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.33,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.8333333333333334,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:GET_EMPLOYER",
+          "anchors": 22,
+          "linear": {
+            "auc": 0.7727272727272727,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.6363636363636364
+          },
+          "cosine": {
+            "auc": 0.3243801652892562,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.8181818181818182,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.6756198347107438,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:GET_REMINDER",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.7944444444444444,
+            "negative_acceptance": 0.7666666666666667,
+            "positive_acceptance": 0.9666666666666667,
+            "balanced_accuracy_zero": 0.7
+          },
+          "cosine": {
+            "auc": 0.25555555555555554,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.7444444444444445,
+            "negative_acceptance": 0.9,
+            "positive_acceptance": 0.9666666666666667,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:GET_TRACK_INFO_MUSIC",
+          "anchors": 15,
+          "linear": {
+            "auc": 0.35555555555555557,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.3
+          },
+          "cosine": {
+            "auc": 0.7733333333333333,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.22666666666666666,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:GET_WEATHER",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.4811111111111111,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.36666666666666664
+          },
+          "cosine": {
+            "auc": 0.6088888888888889,
+            "negative_acceptance": 0.9333333333333333,
+            "positive_acceptance": 0.9333333333333333,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.39111111111111113,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        }
+      ],
+      "macro": {
+        "linear": {
+          "auc": 0.6089730639730639,
+          "negative_acceptance": 0.9500000000000001,
+          "positive_acceptance": 0.9722222222222223
+        },
+        "cosine": {
+          "auc": 0.45350780532598717,
+          "negative_acceptance": 0.9888888888888889,
+          "positive_acceptance": 0.941919191919192
+        },
+        "control": {
+          "auc": 0.5464921946740128,
+          "negative_acceptance": 0.9777777777777779,
+          "positive_acceptance": 0.9666666666666668
+        }
+      },
+      "effect": {
+        "auc_gain_vs_cosine": 0.15546525864707678,
+        "negative_acceptance_reduction_vs_cosine": 0.03888888888888886,
+        "auc_gain_vs_control": 0.06248086929905117,
+        "negative_acceptance_reduction_vs_control": 0.02777777777777779
+      },
+      "favorable": true
+    },
+    {
+      "fold": 2,
+      "test_anchors": 165,
+      "per_label": [
+        {
+          "label": "IN:CREATE_CALL",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.7566666666666667,
+            "negative_acceptance": 0.9333333333333333,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.7166666666666667
+          },
+          "cosine": {
+            "auc": 0.37,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.9666666666666667,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.63,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:GET_LOCATION",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.6566666666666666,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.55
+          },
+          "cosine": {
+            "auc": 0.31666666666666665,
+            "negative_acceptance": 0.9666666666666667,
+            "positive_acceptance": 0.7666666666666667,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.6833333333333333,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:GET_RECIPES",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.5011111111111111,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.5166666666666667
+          },
+          "cosine": {
+            "auc": 0.6111111111111112,
+            "negative_acceptance": 0.8333333333333334,
+            "positive_acceptance": 0.9,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.3888888888888889,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:GET_TIMER",
+          "anchors": 30,
+          "linear": {
+            "auc": 0.5711111111111111,
+            "negative_acceptance": 0.9666666666666667,
+            "positive_acceptance": 0.9,
+            "balanced_accuracy_zero": 0.6
+          },
+          "cosine": {
+            "auc": 0.6766666666666666,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.9666666666666667,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.3233333333333333,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.9,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:SNOOZE_ALARM",
+          "anchors": 17,
+          "linear": {
+            "auc": 0.1314878892733564,
+            "negative_acceptance": 0.8823529411764706,
+            "positive_acceptance": 0.5882352941176471,
+            "balanced_accuracy_zero": 0.17647058823529413
+          },
+          "cosine": {
+            "auc": 0.8996539792387543,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.10034602076124567,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.6470588235294118,
+            "balanced_accuracy_zero": null
+          }
+        },
+        {
+          "label": "IN:UPDATE_REMINDER_DATE_TIME",
+          "anchors": 28,
+          "linear": {
+            "auc": 0.7079081632653061,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": 0.6071428571428572
+          },
+          "cosine": {
+            "auc": 0.3482142857142857,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 0.9642857142857143,
+            "balanced_accuracy_zero": null
+          },
+          "control": {
+            "auc": 0.6517857142857143,
+            "negative_acceptance": 1.0,
+            "positive_acceptance": 1.0,
+            "balanced_accuracy_zero": null
+          }
+        }
+      ],
+      "macro": {
+        "linear": {
+          "auc": 0.5541586013490364,
+          "negative_acceptance": 0.9637254901960786,
+          "positive_acceptance": 0.9147058823529411
+        },
+        "cosine": {
+          "auc": 0.5370521182329141,
+          "negative_acceptance": 0.9666666666666668,
+          "positive_acceptance": 0.9273809523809523
+        },
+        "control": {
+          "auc": 0.46294788176708596,
+          "negative_acceptance": 1.0,
+          "positive_acceptance": 0.9245098039215686
+        }
+      },
+      "effect": {
+        "auc_gain_vs_cosine": 0.017106483116122284,
+        "negative_acceptance_reduction_vs_cosine": 0.002941176470588225,
+        "auc_gain_vs_control": 0.09121071958195043,
+        "negative_acceptance_reduction_vs_control": 0.03627450980392144
+      },
+      "favorable": true
+    }
+  ],
+  "mean_effects": {
+    "auc_gain_vs_cosine": 0.09638725470642433,
+    "negative_acceptance_reduction_vs_cosine": 0.039978213507625274,
+    "auc_gain_vs_control": 0.06323461927490949,
+    "negative_acceptance_reduction_vs_control": 0.030610021786492372
+  },
+  "criteria": {
+    "auc_gain_vs_cosine": true,
+    "negative_acceptance_reduction_vs_cosine": false,
+    "auc_gain_vs_control": true,
+    "negative_acceptance_reduction_vs_control": false,
+    "every_fold_favorable": true
+  },
+  "advance_screen_pass": false,
+  "uncertainty": {
+    "columns": [
+      "auc_gain_vs_cosine",
+      "negative_acceptance_reduction_vs_cosine",
+      "auc_gain_vs_control",
+      "negative_acceptance_reduction_vs_control"
+    ],
+    "anchor_cluster_95": [
+      [
+        0.04169158301834621,
+        0.019063180827886703,
+        0.040128353317432516,
+        0.01579520697167756
+      ],
+      [
+        0.15144314353874502,
+        0.06187363834422658,
+        0.08938651414436138,
+        0.046405228758169936
+      ]
+    ],
+    "label_mixture_sensitivity_95": [
+      [
+        -0.13168468017870083,
+        -0.005555555555555554,
+        0.030871360849790266,
+        0.009259259259259257
+      ],
+      [
+        0.31117009664373163,
+        0.08834422657952068,
+        0.09677070718868824,
+        0.056535947712418294
+      ]
+    ],
+    "scope": "fixed trained heads and fixed references/pair construction; shared references are not resampled; overlapping fold training sets, not independent training seeds or confirmation"
+  },
+  "calibration_sensitivity": {
+    "columns": [
+      "negative_acceptance_reduction_vs_cosine",
+      "positive_acceptance_difference_vs_cosine",
+      "negative_acceptance_reduction_vs_control",
+      "positive_acceptance_difference_vs_control"
+    ],
+    "percentiles_2_5_50_97_5": [
+      [
+        -0.0008021390374331667,
+        -0.03454128508867078,
+        -0.006546840958605678,
+        -0.022331154684095893
+      ],
+      [
+        0.033749257278669065,
+        0.00121444761967641,
+        0.021350762527233114,
+        -0.0009803921568627416
+      ],
+      [
+        0.06375067002109489,
+        0.03577367394769354,
+        0.040003393332641704,
+        0.018956971677559952
+      ]
+    ],
+    "scope": "paired positive-calibration-anchor resampling within folds, fixed references/heads/test scores"
+  },
+  "parameter_count_each_head": 769,
+  "control_parameter_count": 2,
+  "float64_numeric_head_bytes": 6152,
+  "not_ood_detection": true,
+  "no_promotion": true,
+  "no_final_access": true,
+  "cpu_seconds": 1.7250270000000003
+}

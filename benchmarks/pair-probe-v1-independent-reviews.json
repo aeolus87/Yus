@@ -1,0 +1,75 @@
+{
+  "scope": "Separate conversational contexts, same filesystem/host; no independent encoder training or human semantic validation",
+  "freeze_commit": "7a7ed3a",
+  "heads_calibration_commit": "1c6f570",
+  "freeze_sha256": "65d14764c7f01533176ad1aae46727dfe476d70d459bc64c02ee5196d39a6af4",
+  "head_record_sha256": "9c23ba5a3cdae0d6f35b8ca4f05b3b87016090c9c25588fe88cad8da196abccd",
+  "calibration_seal_sha256": "8c97aaeb835aeb15f6033fc8284c46872ddfb24c2d6247af22905c73a42fd73b",
+  "summary_sha256": "7ddc44efed784208c37ffb1ba8b00b3e2b5dde44cd6188f627c184175757dc77",
+  "public_predictions_sha256": "d975e3c7138bd41b0b71e348ce46c834e863dec21967a8f92beb1b35fd2e152d",
+  "pre_fit_research": {
+    "verdict": "go for bounded feasibility only",
+    "finding": "Cosine-selected hard negatives require affine-cosine control before fitting; added without changing endpoints/pairs",
+    "no_fitting_or_outcomes_during_review": true
+  },
+  "pre_fit_verifier": {
+    "verdict": "go",
+    "checks": [
+      "source/plan/snapshot preservation",
+      "ordered finite head validation",
+      "convergence",
+      "refit and overwrite guards",
+      "fixed-reference uncertainty limits"
+    ],
+    "no_fitting_or_outcomes_during_review": true
+  },
+  "pre_test_verifier": {
+    "verdict": "pass",
+    "training_pairs_only_independent_refits": 6,
+    "exported_parameter_sets_exact": true,
+    "iterations_min_max": [
+      4,
+      10
+    ],
+    "calibration_cutoffs_counts_exact": true,
+    "no_test_scores_computed": true
+  },
+  "post_test_verifier": {
+    "verdict": "audit pass, advance fail",
+    "test_pairs": 936,
+    "anchors": 468,
+    "held_labels": 18,
+    "folds": 3,
+    "checks": [
+      "all exported test scores and decisions",
+      "per-label/fold/macro outcomes",
+      "advance screen",
+      "2000 anchor resamples",
+      "2000 label-mixture draws",
+      "1000 calibration draws",
+      "source/plan/head/calibration/score hashes"
+    ],
+    "mismatches": 0,
+    "protected_final_access": false
+  },
+  "post_test_researcher": {
+    "verdict": "stop and archive",
+    "findings": [
+      "modest ranking beyond affine cosine",
+      "negative acceptance reductions below5points",
+      "severe label heterogeneity",
+      "no request-level OOD or action-understanding conclusion"
+    ],
+    "no_tuning_or_extra_experiment": true
+  },
+  "software_tests_passed": 61,
+  "no_promotion": true,
+  "final_artifact_review": {
+    "verdict": "pass",
+    "public_summary_equals_local": true,
+    "public_pair_records_checked": 936,
+    "mismatches": 0,
+    "report_numeric_and_scope_claims_verified": true,
+    "no_new_fits_or_scoring": true
+  }
+}
