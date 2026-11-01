@@ -88,10 +88,13 @@ dataset SHA-256, and reject stale-tab overwrites. Download my reviews exports th
 current dataset's latest decisions and revision history.
 
 The server creates `benchmarks/runs/run-history.sqlite3.review-key` with mode
-0600. This ignored file and the SQLite database must stay local. A personal link
-has `/review.html#key=<the key>`; the page removes the fragment and keeps the key
-in tab session storage. All review API reads/writes/exports require this key in
-an Authorization header. General run history stays read-only. To revoke access,
+0600. This ignored file and the SQLite database must stay local. A personal phone-friendly link has `/review.html?access=<the key>`. The server
+validates it, sets a 30-day HttpOnly/Secure/SameSite=Strict review cookie, and
+redirects to the clean review URL. Entry secrets are redacted in local server
+logs. Legacy fragment links and pasted codes exchange their key for the same
+cookie; browser storage is optional. Review API reads/writes/exports require
+either the owner Authorization header or the signed cookie. Cookie-only writes
+also require a same-origin Origin header. General run history stays read-only. To revoke access,
 replace the key file with a fresh random key and restart the dashboard server.
 Review endpoints never edit the source dataset, alter qualification or train.
 Only the owner should save here; automated checks use separate temporary DBs,

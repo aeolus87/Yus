@@ -3,6 +3,7 @@ import argparse
 from functools import partial
 from http.server import SimpleHTTPRequestHandler,ThreadingHTTPServer
 import json
+import re
 from pathlib import Path
 import threading
 from urllib.parse import urlsplit,parse_qs,unquote
@@ -12,6 +13,14 @@ from .data_review import Reviews,ReviewConflict
 
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*args,history,reviews=None,**kwargs):self.history=history;self.reviews=reviews;super().__init__(*args,directory=str(REPO/'site'),**kwargs)
+    def log_message(self,format,*args):
+        # Personal entry links must not put owner credentials in server logs.
+        cleaned=tuple(re.sub(r'([?&](?:access|key)=)[^&\s]+',r'\1[redacted]',a) if isinstance(a,str) else a for a in args)
+        super().log_message(format,*cleaned)
+    def review_authorized(self):
+        return self.reviews is not None and self.reviews.authorized(self.headers.get('Authorization'),self.headers.get('Cookie'))
+    def set_review_cookie(self):
+        self.send_header('Set-Cookie','yus_review='+self.reviews.session_token()+'; Path=/api/review/; HttpOnly; Secure; SameSite=Strict; Max-Age=2592000')
     def end_headers(self):
         self.send_header('X-Content-Type-Options','nosniff');self.send_header('Referrer-Policy','no-referrer')
         self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
@@ -20,10 +29,15 @@ class Handler(SimpleHTTPRequestHandler):
         raw=json.dumps(value,allow_nan=False).encode();self.send_response(status);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
     def do_GET(self):
         parsed=urlsplit(self.path);path=unquote(parsed.path)
+        if path=='/review.html' and 'access' in parse_qs(parsed.query):
+            access=parse_qs(parsed.query)['access'][0]
+            if self.reviews is None or not self.reviews.authorized('Bearer '+access):return self.respond({'error':'This personal review link is invalid.'},401)
+            self.send_response(303);self.send_header('Location','/review.html');self.send_header('Cache-Control','no-store');self.set_review_cookie();self.send_header('Content-Length','0');self.end_headers();return
         if path.startswith('/api/review/'):
             if self.reviews is None:return self.respond({'error':'Review service unavailable'},503)
-            if not self.reviews.authorized(self.headers.get('Authorization')):return self.respond({'error':'Open your personal review link to unlock this screen.'},401)
+            if not self.review_authorized():return self.respond({'error':'Open your personal review link to unlock this screen.'},401)
             try:
+                if path=='/api/review/session':return self.respond({'unlocked':True})
                 if path=='/api/review/cases':return self.respond(self.reviews.listing())
                 if path=='/api/review/export':return self.respond(self.reviews.export())
                 if path.startswith('/api/review/cases/'):return self.respond(self.reviews.detail(path.removeprefix('/api/review/cases/')))
@@ -52,8 +66,14 @@ class Handler(SimpleHTTPRequestHandler):
         return super().do_GET()
     def do_POST(self):
         path=unquote(urlsplit(self.path).path)
+        if path=='/api/review/session':
+            if not self.review_authorized():return self.respond({'error':'Review access required'},401)
+            self.send_response(200);self.send_header('Cache-Control','no-store');self.set_review_cookie();self.send_header('Content-Length','0');self.end_headers();return
         if not path.startswith('/api/review/cases/') or self.reviews is None:return self.respond({'error':'Read-only endpoint'},405)
-        if not self.reviews.authorized(self.headers.get('Authorization')):return self.respond({'error':'Review access required'},401)
+        if not self.review_authorized():return self.respond({'error':'Review access required'},401)
+        if not self.reviews.authorized(self.headers.get('Authorization')):
+            origin=urlsplit(self.headers.get('Origin',''))
+            if origin.scheme not in ('https','http') or origin.netloc!=self.headers.get('Host'):return self.respond({'error':'Same-site review request required'},403)
         if self.headers.get('Content-Type','').split(';')[0]!='application/json':return self.respond({'error':'JSON required'},415)
         try:
             size=int(self.headers.get('Content-Length','0'))

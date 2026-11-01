@@ -1,5 +1,7 @@
 """Owner annotation records, kept apart from provisional AI labels."""
 import hashlib
+import hmac
+from http.cookies import SimpleCookie
 import json
 from pathlib import Path
 import secrets
@@ -36,8 +38,16 @@ class Reviews:
                 reviewer TEXT NOT NULL)''')
             c.execute('CREATE INDEX IF NOT EXISTS review_case ON data_reviews(dataset_sha256,case_id,revision)')
 
-    def authorized(self, header):
-        return secrets.compare_digest(header or '', 'Bearer ' + self.key)
+    def session_token(self):
+        return hmac.new(self.key.encode(), b'yus-owner-review-session-v1', hashlib.sha256).hexdigest()
+
+    def authorized(self, header, cookie=None):
+        if secrets.compare_digest(header or '', 'Bearer ' + self.key):return True
+        try:
+            cookies=SimpleCookie();cookies.load(cookie or '')
+            value=cookies.get('yus_review')
+            return value is not None and secrets.compare_digest(value.value,self.session_token())
+        except (ValueError,TypeError):return False
 
     def dataset(self):
         blob = self.path.read_bytes()

@@ -1,5 +1,5 @@
 {
-  "python_tests_passed": 137,
+  "python_tests_passed": 138,
   "flow_tests_passed": 7,
   "browser_checks": [
     "Owner link unlocks the review screen",
@@ -13,5 +13,17 @@
   ],
   "real_owner_annotations_created_by_agent": 0,
   "dataset_auto_modified": false,
-  "training_started": false
+  "training_started": false,
+  "mobile_access_fix": {
+    "entry": "server-validated query link redirects to clean URL",
+    "storage": "30-day HttpOnly Secure SameSite=Strict signed cookie; tab storage optional",
+    "regressions": [
+      "Query entry sets cookie",
+      "Fresh tab uses cookie without sessionStorage",
+      "Cross-origin cookie-only save rejected",
+      "Invalid entry key rejected",
+      "HTTP errors retain correct numeric log formatting"
+    ],
+    "phone_size_check": "390 x 844 browser viewport; not a physical iPhone test"
+  }
 }

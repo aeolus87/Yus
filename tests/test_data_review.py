@@ -71,3 +71,26 @@ def test_http_requires_key_for_read_save_and_export_and_rejects_cross_site_form(
         assert exc.value.code==409
         with urlopen(Request(base+'/api/review/export',headers=headers)) as r:assert len(json.load(r)['history'])==1
     finally:server.shutdown();server.server_close();thread.join(timeout=2)
+
+
+def test_personal_entry_link_sets_durable_cookie_and_cookie_saves_need_same_origin(tmp_path):
+    import http.client
+    reviews=fixture(tmp_path);server=ThreadingHTTPServer(('127.0.0.1',0),partial(Handler,history=reviews.history,reviews=reviews))
+    thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start()
+    host=f'127.0.0.1:{server.server_port}'
+    conn=http.client.HTTPConnection(host)
+    try:
+        conn.request('GET','/review.html?access='+reviews.key);response=conn.getresponse()
+        assert response.status==303 and response.getheader('Location')=='/review.html'
+        cookie=response.getheader('Set-Cookie');response.read()
+        assert all(flag in cookie for flag in ['HttpOnly','Secure','SameSite=Strict','Max-Age=2592000'])
+        cookie=cookie.split(';')[0]
+        # A fresh tab can read using only the browser cookie, without sessionStorage.
+        conn.request('GET','/api/review/cases',headers={'Cookie':cookie});response=conn.getresponse();listing=json.loads(response.read());assert response.status==200
+        d=reviews.detail(listing['cases'][0]['id']);body=json.dumps(payload(d))
+        conn.request('POST','/api/review/cases/'+d['id'],body,{'Cookie':cookie,'Content-Type':'application/json','Origin':'https://unrelated.example'})
+        response=conn.getresponse();assert response.status==403;response.read()
+        conn.request('POST','/api/review/cases/'+d['id'],body,{'Cookie':cookie,'Content-Type':'application/json','Origin':'https://'+host})
+        response=conn.getresponse();assert response.status==200;assert json.loads(response.read())['saved']
+        conn.request('GET','/review.html?access=wrong');response=conn.getresponse();assert response.status==401;response.read()
+    finally:conn.close();server.shutdown();server.server_close();thread.join(timeout=2)
