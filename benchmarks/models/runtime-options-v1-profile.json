@@ -1,0 +1,13 @@
+{
+  "threshold": 0.5703320799000267,
+  "scope": "Experimental English commerce routing, 2–8 short caller actions; threshold fitted on AI-authored development only",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "preprocessing": "raw-text-v1",
+  "schema_version": 1,
+  "status": "experimental, acceptance not yet opened at creation",
+  "calibration_rule": "per backend, one threshold = nextafter(max development-none top score,+infinity); no grid or rescue",
+  "development_data_sha256": "660393a0c9bc94677e9c05ab8f706d1a2deb65626cfb3614f1db2bcbfb0c034d",
+  "freeze": "90c66e52a5aa0f4656177cab14003f13f3eae8565f6fbb912d7eee413f488882",
+  "score_status": "Raw cosine, not calibrated confidence"
+}

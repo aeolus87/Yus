@@ -1,0 +1,1355 @@
+{
+  "freeze_commit": "93404a5",
+  "freeze": "90c66e52a5aa0f4656177cab14003f13f3eae8565f6fbb912d7eee413f488882",
+  "calibration": {
+    "freeze": "90c66e52a5aa0f4656177cab14003f13f3eae8565f6fbb912d7eee413f488882",
+    "development_scores_sha256": "21bf2f00dcfcf8b2a27191f16b6b91fed79ab2a066a443bedb9e4f812c7dd3eb",
+    "thresholds": {
+      "lexical": 0.25688295082580187,
+      "minilm": 0.5703320799000267
+    },
+    "lexical_backend": "TF-IDF word unigrams+bigrams, default lowercasing/L2; fit only current options+request, no corpus fit",
+    "minilm_profile_sha256": "98f5076cb31e31d83a2f04efaeeec75dc9ec7b46e4aa0bbb9d725d5488f1d109",
+    "development_scoring_seconds": 2.9170014170231298,
+    "acceptance_unopened": true
+  },
+  "profile_sha256": "98f5076cb31e31d83a2f04efaeeec75dc9ec7b46e4aa0bbb9d725d5488f1d109",
+  "development_scores": {
+    "lexical": [
+      {
+        "id": "dev-000",
+        "choice_id": "choice-0-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-0-1",
+        "scores": {
+          "choice-0-0": 0.04047065469223065,
+          "choice-0-1": 0.0488769988935505
+        },
+        "top_score": 0.0488769988935505,
+        "margin": 0.008406344201319853,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-001",
+        "choice_id": "choice-1-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-1-1",
+        "scores": {
+          "choice-1-0": 0.0,
+          "choice-1-1": 0.02596147247800306,
+          "choice-1-2": 0.0
+        },
+        "top_score": 0.02596147247800306,
+        "margin": 0.02596147247800306,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-002",
+        "choice_id": "choice-2-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-2-1",
+        "scores": {
+          "choice-2-0": 0.0,
+          "choice-2-1": 0.04325757048961303,
+          "choice-2-2": 0.01713144469523526,
+          "choice-2-3": 0.03540081861156103
+        },
+        "top_score": 0.04325757048961303,
+        "margin": 0.007856751878052001,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-003",
+        "choice_id": "choice-3-3",
+        "reason": "selected",
+        "forced_choice_id": "choice-3-3",
+        "scores": {
+          "choice-3-0": 0.0,
+          "choice-3-1": 0.025666451894987136,
+          "choice-3-2": 0.0,
+          "choice-3-3": 0.035528172570352845,
+          "choice-3-4": 0.0
+        },
+        "top_score": 0.035528172570352845,
+        "margin": 0.009861720675365709,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-004",
+        "choice_id": "choice-4-5",
+        "reason": "selected",
+        "forced_choice_id": "choice-4-5",
+        "scores": {
+          "choice-4-0": 0.027881805123143963,
+          "choice-4-1": 0.02660684974483059,
+          "choice-4-2": 0.0,
+          "choice-4-3": 0.0,
+          "choice-4-4": 0.0,
+          "choice-4-5": 0.11122284220690518
+        },
+        "top_score": 0.11122284220690518,
+        "margin": 0.08334103708376121,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-005",
+        "choice_id": "choice-5-6",
+        "reason": "selected",
+        "forced_choice_id": "choice-5-6",
+        "scores": {
+          "choice-5-0": 0.0,
+          "choice-5-1": 0.0,
+          "choice-5-2": 0.0,
+          "choice-5-3": 0.028154247130766464,
+          "choice-5-4": 0.15223710553772954,
+          "choice-5-5": 0.03952517190206774,
+          "choice-5-6": 0.15886955374283815
+        },
+        "top_score": 0.15886955374283815,
+        "margin": 0.00663244820510861,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-006",
+        "choice_id": "choice-6-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-6-4",
+        "scores": {
+          "choice-6-0": 0.05010821481946594,
+          "choice-6-1": 0.0,
+          "choice-6-2": 0.04857685676685607,
+          "choice-6-3": 0.021174952152769107,
+          "choice-6-4": 0.05601987012282829,
+          "choice-6-5": 0.0,
+          "choice-6-6": 0.0,
+          "choice-6-7": 0.0
+        },
+        "top_score": 0.05601987012282829,
+        "margin": 0.005911655303362351,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-007",
+        "choice_id": "choice-7-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-7-1",
+        "scores": {
+          "choice-7-0": 0.02209708135600534,
+          "choice-7-1": 0.044716368556921134
+        },
+        "top_score": 0.044716368556921134,
+        "margin": 0.022619287200915793,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-008",
+        "choice_id": "choice-8-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-8-2",
+        "scores": {
+          "choice-8-0": 0.0,
+          "choice-8-1": 0.0,
+          "choice-8-2": 0.029891882642008413
+        },
+        "top_score": 0.029891882642008413,
+        "margin": 0.029891882642008413,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-009",
+        "choice_id": "choice-9-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-9-0",
+        "scores": {
+          "choice-9-0": 0.04814510185280244,
+          "choice-9-1": 0.031860730516241165,
+          "choice-9-2": 0.0,
+          "choice-9-3": 0.03293622378925746
+        },
+        "top_score": 0.04814510185280244,
+        "margin": 0.015208878063544984,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-010",
+        "choice_id": "choice-10-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-10-4",
+        "scores": {
+          "choice-10-0": 0.0,
+          "choice-10-1": 0.0,
+          "choice-10-2": 0.0,
+          "choice-10-3": 0.0,
+          "choice-10-4": 0.03236387624364341
+        },
+        "top_score": 0.03236387624364341,
+        "margin": 0.03236387624364341,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-011",
+        "choice_id": "choice-11-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-11-1",
+        "scores": {
+          "choice-11-0": 0.03809659396193744,
+          "choice-11-1": 0.049322910711924184,
+          "choice-11-2": 0.0,
+          "choice-11-3": 0.0,
+          "choice-11-4": 0.0,
+          "choice-11-5": 0.024443010850379594
+        },
+        "top_score": 0.049322910711924184,
+        "margin": 0.011226316749986746,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-012",
+        "choice_id": "choice-12-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-12-2",
+        "scores": {
+          "choice-12-0": 0.0,
+          "choice-12-1": 0.0,
+          "choice-12-2": 0.08849515801754249,
+          "choice-12-3": 0.0,
+          "choice-12-4": 0.0,
+          "choice-12-5": 0.0,
+          "choice-12-6": 0.034614088480877186
+        },
+        "top_score": 0.08849515801754249,
+        "margin": 0.0538810695366653,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-013",
+        "choice_id": "choice-13-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-13-2",
+        "scores": {
+          "choice-13-0": 0.0,
+          "choice-13-1": 0.0,
+          "choice-13-2": 0.058165761312455315,
+          "choice-13-3": 0.0,
+          "choice-13-4": 0.0,
+          "choice-13-5": 0.0,
+          "choice-13-6": 0.0,
+          "choice-13-7": 0.0
+        },
+        "top_score": 0.058165761312455315,
+        "margin": 0.058165761312455315,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-014",
+        "choice_id": "choice-14-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-14-0",
+        "scores": {
+          "choice-14-0": 0.05739001095400917,
+          "choice-14-1": 0.0
+        },
+        "top_score": 0.05739001095400917,
+        "margin": 0.05739001095400917,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-015",
+        "choice_id": null,
+        "reason": "score_tie",
+        "forced_choice_id": "choice-15-0",
+        "scores": {
+          "choice-15-0": 0.0,
+          "choice-15-1": 0.0,
+          "choice-15-2": 0.0
+        },
+        "top_score": 0.0,
+        "margin": 0.0,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-016",
+        "choice_id": "choice-16-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-16-0",
+        "scores": {
+          "choice-16-0": 0.034730391693531634,
+          "choice-16-1": 0.0,
+          "choice-16-2": 0.0310146851115028,
+          "choice-16-3": 0.0
+        },
+        "top_score": 0.034730391693531634,
+        "margin": 0.003715706582028834,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-017",
+        "choice_id": "choice-17-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-17-4",
+        "scores": {
+          "choice-17-0": 0.0,
+          "choice-17-1": 0.0,
+          "choice-17-2": 0.0,
+          "choice-17-3": 0.08012230348447087,
+          "choice-17-4": 0.09105743424053793
+        },
+        "top_score": 0.09105743424053793,
+        "margin": 0.010935130756067057,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-018",
+        "choice_id": "choice-18-5",
+        "reason": "selected",
+        "forced_choice_id": "choice-18-5",
+        "scores": {
+          "choice-18-0": 0.0,
+          "choice-18-1": 0.0,
+          "choice-18-2": 0.0,
+          "choice-18-3": 0.0,
+          "choice-18-4": 0.0,
+          "choice-18-5": 0.0487509543952024
+        },
+        "top_score": 0.0487509543952024,
+        "margin": 0.0487509543952024,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-019",
+        "choice_id": "choice-19-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-19-1",
+        "scores": {
+          "choice-19-0": 0.028633061446371226,
+          "choice-19-1": 0.07696791909514497,
+          "choice-19-2": 0.02731186785322646,
+          "choice-19-3": 0.0,
+          "choice-19-4": 0.0,
+          "choice-19-5": 0.041323403918622666,
+          "choice-19-6": 0.0
+        },
+        "top_score": 0.07696791909514497,
+        "margin": 0.035644515176522305,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-020",
+        "choice_id": null,
+        "reason": "score_tie",
+        "forced_choice_id": "choice-20-1",
+        "scores": {
+          "choice-20-0": 0.0,
+          "choice-20-1": 0.0
+        },
+        "top_score": 0.0,
+        "margin": 0.0,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-021",
+        "choice_id": "choice-21-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-21-0",
+        "scores": {
+          "choice-21-0": 0.040636251817997925,
+          "choice-21-1": 0.01584032848804241,
+          "choice-21-2": 0.023175079675565643
+        },
+        "top_score": 0.040636251817997925,
+        "margin": 0.017461172142432282,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-022",
+        "choice_id": "choice-22-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-22-0",
+        "scores": {
+          "choice-22-0": 0.03786191049999022,
+          "choice-22-1": 0.0,
+          "choice-22-2": 0.0,
+          "choice-22-3": 0.0
+        },
+        "top_score": 0.03786191049999022,
+        "margin": 0.03786191049999022,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-023",
+        "choice_id": null,
+        "reason": "score_tie",
+        "forced_choice_id": "choice-23-2",
+        "scores": {
+          "choice-23-0": 0.0,
+          "choice-23-1": 0.0,
+          "choice-23-2": 0.0,
+          "choice-23-3": 0.0,
+          "choice-23-4": 0.0
+        },
+        "top_score": 0.0,
+        "margin": 0.0,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-024",
+        "choice_id": "choice-24-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-24-4",
+        "scores": {
+          "choice-24-0": 0.0,
+          "choice-24-1": 0.0,
+          "choice-24-2": 0.0,
+          "choice-24-3": 0.0,
+          "choice-24-4": 0.041122259080136774,
+          "choice-24-5": 0.0
+        },
+        "top_score": 0.041122259080136774,
+        "margin": 0.041122259080136774,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-025",
+        "choice_id": "choice-25-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-25-4",
+        "scores": {
+          "choice-25-0": 0.0,
+          "choice-25-1": 0.03234600665805182,
+          "choice-25-2": 0.0,
+          "choice-25-3": 0.0,
+          "choice-25-4": 0.09234326945845354,
+          "choice-25-5": 0.0,
+          "choice-25-6": 0.0
+        },
+        "top_score": 0.09234326945845354,
+        "margin": 0.05999726280040173,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-026",
+        "choice_id": "choice-26-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-26-1",
+        "scores": {
+          "choice-26-0": 0.0,
+          "choice-26-1": 0.04788835368021375,
+          "choice-26-2": 0.0,
+          "choice-26-3": 0.0,
+          "choice-26-4": 0.0,
+          "choice-26-5": 0.0,
+          "choice-26-6": 0.0,
+          "choice-26-7": 0.0
+        },
+        "top_score": 0.04788835368021375,
+        "margin": 0.04788835368021375,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-027",
+        "choice_id": null,
+        "reason": "score_tie",
+        "forced_choice_id": "choice-27-1",
+        "scores": {
+          "choice-27-0": 0.0,
+          "choice-27-1": 0.0
+        },
+        "top_score": 0.0,
+        "margin": 0.0,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-028",
+        "choice_id": "choice-28-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-28-2",
+        "scores": {
+          "choice-28-0": 0.0,
+          "choice-28-1": 0.0,
+          "choice-28-2": 0.08281936013098787
+        },
+        "top_score": 0.08281936013098787,
+        "margin": 0.08281936013098787,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-029",
+        "choice_id": "choice-29-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-29-2",
+        "scores": {
+          "choice-29-0": 0.0,
+          "choice-29-1": 0.0,
+          "choice-29-2": 0.029957025483034777,
+          "choice-29-3": 0.0
+        },
+        "top_score": 0.029957025483034777,
+        "margin": 0.029957025483034777,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-030",
+        "choice_id": "choice-30-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-30-0",
+        "scores": {
+          "choice-30-0": 0.07215321670201665,
+          "choice-30-1": 0.0
+        },
+        "top_score": 0.07215321670201665,
+        "margin": 0.07215321670201665,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-031",
+        "choice_id": "choice-31-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-31-2",
+        "scores": {
+          "choice-31-0": 0.0,
+          "choice-31-1": 0.0,
+          "choice-31-2": 0.029897652966160218
+        },
+        "top_score": 0.029897652966160218,
+        "margin": 0.029897652966160218,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-032",
+        "choice_id": "choice-32-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-32-1",
+        "scores": {
+          "choice-32-0": 0.0,
+          "choice-32-1": 0.2568829508258018,
+          "choice-32-2": 0.0303291498537417,
+          "choice-32-3": 0.02940786228179271
+        },
+        "top_score": 0.2568829508258018,
+        "margin": 0.22655380097206013,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-033",
+        "choice_id": "choice-33-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-33-4",
+        "scores": {
+          "choice-33-0": 0.0,
+          "choice-33-1": 0.024868271859968132,
+          "choice-33-2": 0.020250736728173867,
+          "choice-33-3": 0.02927512173478385,
+          "choice-33-4": 0.0329155696395647
+        },
+        "top_score": 0.0329155696395647,
+        "margin": 0.003640447904780849,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-034",
+        "choice_id": "choice-34-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-34-2",
+        "scores": {
+          "choice-34-0": 0.0,
+          "choice-34-1": 0.0,
+          "choice-34-2": 0.026893165249167062,
+          "choice-34-3": 0.0,
+          "choice-34-4": 0.0,
+          "choice-34-5": 0.0
+        },
+        "top_score": 0.026893165249167062,
+        "margin": 0.026893165249167062,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-035",
+        "choice_id": "choice-35-3",
+        "reason": "selected",
+        "forced_choice_id": "choice-35-3",
+        "scores": {
+          "choice-35-0": 0.0,
+          "choice-35-1": 0.0,
+          "choice-35-2": 0.0,
+          "choice-35-3": 0.1390896937676729,
+          "choice-35-4": 0.0,
+          "choice-35-5": 0.0,
+          "choice-35-6": 0.03779908958029769
+        },
+        "top_score": 0.1390896937676729,
+        "margin": 0.10129060418737522,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-036",
+        "choice_id": "choice-36-5",
+        "reason": "selected",
+        "forced_choice_id": "choice-36-5",
+        "scores": {
+          "choice-36-0": 0.03264011808963659,
+          "choice-36-1": 0.0,
+          "choice-36-2": 0.0,
+          "choice-36-3": 0.0,
+          "choice-36-4": 0.0,
+          "choice-36-5": 0.05958796535683235,
+          "choice-36-6": 0.035510340080763834,
+          "choice-36-7": 0.0
+        },
+        "top_score": 0.05958796535683235,
+        "margin": 0.024077625276068514,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-037",
+        "choice_id": "choice-37-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-37-1",
+        "scores": {
+          "choice-37-0": 0.0,
+          "choice-37-1": 0.031976860868119246
+        },
+        "top_score": 0.031976860868119246,
+        "margin": 0.031976860868119246,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-038",
+        "choice_id": "choice-38-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-38-0",
+        "scores": {
+          "choice-38-0": 0.024409692642604897,
+          "choice-38-1": 0.02054341299166778,
+          "choice-38-2": 0.0
+        },
+        "top_score": 0.024409692642604897,
+        "margin": 0.003866279650937117,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-039",
+        "choice_id": null,
+        "reason": "score_tie",
+        "forced_choice_id": "choice-39-2",
+        "scores": {
+          "choice-39-0": 0.0,
+          "choice-39-1": 0.0,
+          "choice-39-2": 0.0,
+          "choice-39-3": 0.0
+        },
+        "top_score": 0.0,
+        "margin": 0.0,
+        "profile_scope": "Lexical development score rule",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      }
+    ],
+    "minilm": [
+      {
+        "id": "dev-000",
+        "choice_id": "choice-0-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-0-0",
+        "scores": {
+          "choice-0-0": 0.5356613528154458,
+          "choice-0-1": 0.342655007347976
+        },
+        "top_score": 0.5356613528154458,
+        "margin": 0.1930063454674698,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-001",
+        "choice_id": "choice-1-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-1-1",
+        "scores": {
+          "choice-1-0": 0.31392817673000506,
+          "choice-1-1": 0.5038296418975764,
+          "choice-1-2": 0.27971779453184636
+        },
+        "top_score": 0.5038296418975764,
+        "margin": 0.18990146516757134,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-002",
+        "choice_id": "choice-2-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-2-2",
+        "scores": {
+          "choice-2-0": 0.16302059559371337,
+          "choice-2-1": 0.37865957477775747,
+          "choice-2-2": 0.48521455834512295,
+          "choice-2-3": 0.4025099886605451
+        },
+        "top_score": 0.48521455834512295,
+        "margin": 0.08270456968457784,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-003",
+        "choice_id": "choice-3-3",
+        "reason": "selected",
+        "forced_choice_id": "choice-3-3",
+        "scores": {
+          "choice-3-0": 0.22734466620632487,
+          "choice-3-1": 0.19826845819325153,
+          "choice-3-2": 0.290192688428535,
+          "choice-3-3": 0.6123332702696106,
+          "choice-3-4": 0.25347774623363967
+        },
+        "top_score": 0.6123332702696106,
+        "margin": 0.3221405818410756,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-004",
+        "choice_id": "choice-4-5",
+        "reason": "selected",
+        "forced_choice_id": "choice-4-5",
+        "scores": {
+          "choice-4-0": 0.44125677844492317,
+          "choice-4-1": 0.3215301306931697,
+          "choice-4-2": 0.23327479357974448,
+          "choice-4-3": 0.18283817379109304,
+          "choice-4-4": 0.2669793518152098,
+          "choice-4-5": 0.6376906525599254
+        },
+        "top_score": 0.6376906525599254,
+        "margin": 0.19643387411500224,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-005",
+        "choice_id": "choice-5-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-5-4",
+        "scores": {
+          "choice-5-0": 0.260177082805868,
+          "choice-5-1": 0.12456123602948613,
+          "choice-5-2": 0.28383061618981287,
+          "choice-5-3": 0.3709345496956033,
+          "choice-5-4": 0.4769019684759423,
+          "choice-5-5": 0.38909407025304643,
+          "choice-5-6": 0.28382225880869627
+        },
+        "top_score": 0.4769019684759423,
+        "margin": 0.08780789822289586,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-006",
+        "choice_id": "choice-6-3",
+        "reason": "selected",
+        "forced_choice_id": "choice-6-3",
+        "scores": {
+          "choice-6-0": 0.3744888110580572,
+          "choice-6-1": 0.3759152996701824,
+          "choice-6-2": 0.3215707402179001,
+          "choice-6-3": 0.4751937985044204,
+          "choice-6-4": 0.2986889813469836,
+          "choice-6-5": 0.20184395221253063,
+          "choice-6-6": 0.21465166606043742,
+          "choice-6-7": 0.1659915113151493
+        },
+        "top_score": 0.4751937985044204,
+        "margin": 0.099278498834238,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-007",
+        "choice_id": "choice-7-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-7-1",
+        "scores": {
+          "choice-7-0": 0.28483507630691923,
+          "choice-7-1": 0.41994782418521887
+        },
+        "top_score": 0.41994782418521887,
+        "margin": 0.13511274787829963,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-008",
+        "choice_id": "choice-8-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-8-2",
+        "scores": {
+          "choice-8-0": 0.14788401167100257,
+          "choice-8-1": 0.2624677310602769,
+          "choice-8-2": 0.5697988669184202
+        },
+        "top_score": 0.5697988669184202,
+        "margin": 0.3073311358581433,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-009",
+        "choice_id": "choice-9-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-9-1",
+        "scores": {
+          "choice-9-0": 0.3016305140972152,
+          "choice-9-1": 0.6789237279633081,
+          "choice-9-2": 0.12456388755435317,
+          "choice-9-3": 0.3259771881145716
+        },
+        "top_score": 0.6789237279633081,
+        "margin": 0.35294653984873653,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-010",
+        "choice_id": "choice-10-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-10-4",
+        "scores": {
+          "choice-10-0": 0.36075097722096855,
+          "choice-10-1": 0.16794677135907002,
+          "choice-10-2": 0.1532286514143248,
+          "choice-10-3": 0.3554033849577325,
+          "choice-10-4": 0.38779874408262976
+        },
+        "top_score": 0.38779874408262976,
+        "margin": 0.027047766861661215,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-011",
+        "choice_id": "choice-11-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-11-4",
+        "scores": {
+          "choice-11-0": 0.19498405015807682,
+          "choice-11-1": 0.14939177412786417,
+          "choice-11-2": 0.132143724047554,
+          "choice-11-3": 0.371972293532107,
+          "choice-11-4": 0.38329936824313005,
+          "choice-11-5": 0.16581913185058827
+        },
+        "top_score": 0.38329936824313005,
+        "margin": 0.011327074711023066,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-012",
+        "choice_id": "choice-12-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-12-4",
+        "scores": {
+          "choice-12-0": 0.1987332720864855,
+          "choice-12-1": 0.17436085062593465,
+          "choice-12-2": 0.337851655972698,
+          "choice-12-3": 0.35009669293938894,
+          "choice-12-4": 0.3655598554224096,
+          "choice-12-5": 0.18938685474099995,
+          "choice-12-6": 0.20981649340116054
+        },
+        "top_score": 0.3655598554224096,
+        "margin": 0.015463162483020654,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-013",
+        "choice_id": "choice-13-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-13-2",
+        "scores": {
+          "choice-13-0": 0.06391870117167806,
+          "choice-13-1": 0.04511927567236566,
+          "choice-13-2": 0.2419383106336552,
+          "choice-13-3": 0.160680616336707,
+          "choice-13-4": 0.10643432963692706,
+          "choice-13-5": 0.2400738205856395,
+          "choice-13-6": 0.15140062159746845,
+          "choice-13-7": 0.13488399184153413
+        },
+        "top_score": 0.2419383106336552,
+        "margin": 0.001864490048015699,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-014",
+        "choice_id": "choice-14-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-14-0",
+        "scores": {
+          "choice-14-0": 0.6108074285403349,
+          "choice-14-1": 0.3112299877167558
+        },
+        "top_score": 0.6108074285403349,
+        "margin": 0.29957744082357907,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-015",
+        "choice_id": "choice-15-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-15-0",
+        "scores": {
+          "choice-15-0": 0.41044266872822555,
+          "choice-15-1": 0.23514456848252,
+          "choice-15-2": 0.206205444641019
+        },
+        "top_score": 0.41044266872822555,
+        "margin": 0.17529810024570555,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-016",
+        "choice_id": "choice-16-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-16-0",
+        "scores": {
+          "choice-16-0": 0.38280094285723737,
+          "choice-16-1": 0.11192091605334457,
+          "choice-16-2": 0.27586636703511763,
+          "choice-16-3": 0.19554204075507894
+        },
+        "top_score": 0.38280094285723737,
+        "margin": 0.10693457582211974,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-017",
+        "choice_id": "choice-17-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-17-4",
+        "scores": {
+          "choice-17-0": 0.24007058032344616,
+          "choice-17-1": 0.22713118741199936,
+          "choice-17-2": 0.28405463544061593,
+          "choice-17-3": 0.0774676695103297,
+          "choice-17-4": 0.5319942163868822
+        },
+        "top_score": 0.5319942163868822,
+        "margin": 0.24793958094626622,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-018",
+        "choice_id": "choice-18-5",
+        "reason": "selected",
+        "forced_choice_id": "choice-18-5",
+        "scores": {
+          "choice-18-0": -0.03195217886234194,
+          "choice-18-1": 0.0074252586625643095,
+          "choice-18-2": 0.016800704300868146,
+          "choice-18-3": 0.008016973534768414,
+          "choice-18-4": 0.01821366703754503,
+          "choice-18-5": 0.1817797307051389
+        },
+        "top_score": 0.1817797307051389,
+        "margin": 0.16356606366759385,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-019",
+        "choice_id": "choice-19-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-19-0",
+        "scores": {
+          "choice-19-0": 0.10813702509352305,
+          "choice-19-1": 0.06427364283857448,
+          "choice-19-2": 0.06601471911579354,
+          "choice-19-3": 0.028492517164919563,
+          "choice-19-4": 0.06198377132438573,
+          "choice-19-5": -0.010318514355375823,
+          "choice-19-6": 0.021345505792092746
+        },
+        "top_score": 0.10813702509352305,
+        "margin": 0.04212230597772951,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-020",
+        "choice_id": "choice-20-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-20-0",
+        "scores": {
+          "choice-20-0": 0.29984208961234776,
+          "choice-20-1": 0.16947729553482402
+        },
+        "top_score": 0.29984208961234776,
+        "margin": 0.13036479407752374,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-021",
+        "choice_id": "choice-21-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-21-1",
+        "scores": {
+          "choice-21-0": 0.23902408123956853,
+          "choice-21-1": 0.36188865548252114,
+          "choice-21-2": 0.3341546909765155
+        },
+        "top_score": 0.36188865548252114,
+        "margin": 0.027733964506005626,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-022",
+        "choice_id": "choice-22-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-22-0",
+        "scores": {
+          "choice-22-0": 0.20551182398301918,
+          "choice-22-1": 0.1067877047239604,
+          "choice-22-2": 0.04788138414915158,
+          "choice-22-3": 0.1816907850740343
+        },
+        "top_score": 0.20551182398301918,
+        "margin": 0.023821038908984876,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-023",
+        "choice_id": "choice-23-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-23-0",
+        "scores": {
+          "choice-23-0": 0.21265026975214354,
+          "choice-23-1": 0.1143906993139393,
+          "choice-23-2": 0.17918789026898008,
+          "choice-23-3": 0.04046655616265207,
+          "choice-23-4": 0.06024104183387337
+        },
+        "top_score": 0.21265026975214354,
+        "margin": 0.03346237948316347,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-024",
+        "choice_id": "choice-24-3",
+        "reason": "selected",
+        "forced_choice_id": "choice-24-3",
+        "scores": {
+          "choice-24-0": 0.14612390217736254,
+          "choice-24-1": 0.11055410131963317,
+          "choice-24-2": 0.04478835665239824,
+          "choice-24-3": 0.23830567555896673,
+          "choice-24-4": 0.2092135761877884,
+          "choice-24-5": 0.2119323476714928
+        },
+        "top_score": 0.23830567555896673,
+        "margin": 0.02637332788747393,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-025",
+        "choice_id": "choice-25-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-25-0",
+        "scores": {
+          "choice-25-0": 0.3792899700391654,
+          "choice-25-1": 0.015449069392562279,
+          "choice-25-2": 0.14869286206868348,
+          "choice-25-3": 0.14009589650280366,
+          "choice-25-4": 0.21513766671792564,
+          "choice-25-5": 0.11163822170723121,
+          "choice-25-6": 0.30712704781327976
+        },
+        "top_score": 0.3792899700391654,
+        "margin": 0.07216292222588566,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-026",
+        "choice_id": "choice-26-7",
+        "reason": "selected",
+        "forced_choice_id": "choice-26-7",
+        "scores": {
+          "choice-26-0": 0.23601845180746103,
+          "choice-26-1": 0.17544605453078088,
+          "choice-26-2": 0.21627515636777472,
+          "choice-26-3": 0.11135659337237544,
+          "choice-26-4": 0.19948525802014064,
+          "choice-26-5": 0.26799272143549163,
+          "choice-26-6": 0.2725063481217226,
+          "choice-26-7": 0.31867716949601094
+        },
+        "top_score": 0.31867716949601094,
+        "margin": 0.04617082137428835,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-027",
+        "choice_id": "choice-27-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-27-1",
+        "scores": {
+          "choice-27-0": 0.25507141391069615,
+          "choice-27-1": 0.25918520316750504
+        },
+        "top_score": 0.25918520316750504,
+        "margin": 0.004113789256808886,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-028",
+        "choice_id": "choice-28-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-28-0",
+        "scores": {
+          "choice-28-0": 0.16249244199234827,
+          "choice-28-1": 0.1372300944081496,
+          "choice-28-2": 0.08769770986629379
+        },
+        "top_score": 0.16249244199234827,
+        "margin": 0.02526234758419868,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-029",
+        "choice_id": "choice-29-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-29-0",
+        "scores": {
+          "choice-29-0": 0.2973490072332492,
+          "choice-29-1": 0.15671459113987757,
+          "choice-29-2": 0.03688809304423511,
+          "choice-29-3": 0.12437082606482054
+        },
+        "top_score": 0.2973490072332492,
+        "margin": 0.14063441609337163,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-030",
+        "choice_id": "choice-30-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-30-0",
+        "scores": {
+          "choice-30-0": 0.28712119586556867,
+          "choice-30-1": 0.10558009856701556
+        },
+        "top_score": 0.28712119586556867,
+        "margin": 0.1815410972985531,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-031",
+        "choice_id": "choice-31-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-31-2",
+        "scores": {
+          "choice-31-0": 0.22242168831455417,
+          "choice-31-1": 0.23849533549801843,
+          "choice-31-2": 0.43041250026124006
+        },
+        "top_score": 0.43041250026124006,
+        "margin": 0.19191716476322163,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-032",
+        "choice_id": "choice-32-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-32-2",
+        "scores": {
+          "choice-32-0": 0.2538297923588896,
+          "choice-32-1": 0.45402614091844157,
+          "choice-32-2": 0.5703320799000265,
+          "choice-32-3": 0.20604435060799003
+        },
+        "top_score": 0.5703320799000265,
+        "margin": 0.11630593898158498,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-033",
+        "choice_id": "choice-33-3",
+        "reason": "selected",
+        "forced_choice_id": "choice-33-3",
+        "scores": {
+          "choice-33-0": 0.24330768864913083,
+          "choice-33-1": 0.30477056371811473,
+          "choice-33-2": 0.35145617832324205,
+          "choice-33-3": 0.5307140302635083,
+          "choice-33-4": 0.4261440717764988
+        },
+        "top_score": 0.5307140302635083,
+        "margin": 0.10456995848700945,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-034",
+        "choice_id": "choice-34-5",
+        "reason": "selected",
+        "forced_choice_id": "choice-34-5",
+        "scores": {
+          "choice-34-0": 0.3517888025390197,
+          "choice-34-1": 0.3433864318776941,
+          "choice-34-2": 0.3033525751137914,
+          "choice-34-3": 0.23385276731401022,
+          "choice-34-4": 0.29605364387642935,
+          "choice-34-5": 0.4379367451773229
+        },
+        "top_score": 0.4379367451773229,
+        "margin": 0.08614794263830322,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-035",
+        "choice_id": "choice-35-2",
+        "reason": "selected",
+        "forced_choice_id": "choice-35-2",
+        "scores": {
+          "choice-35-0": 0.12855985565708103,
+          "choice-35-1": 0.3316113633067299,
+          "choice-35-2": 0.4311798287828794,
+          "choice-35-3": 0.3610950479897449,
+          "choice-35-4": 0.22225061476802216,
+          "choice-35-5": 0.11896683061787736,
+          "choice-35-6": 0.3394365411002549
+        },
+        "top_score": 0.4311798287828794,
+        "margin": 0.07008478079313452,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-036",
+        "choice_id": "choice-36-4",
+        "reason": "selected",
+        "forced_choice_id": "choice-36-4",
+        "scores": {
+          "choice-36-0": 0.0816195382723875,
+          "choice-36-1": 0.22025575002738668,
+          "choice-36-2": 0.16155650448295958,
+          "choice-36-3": 0.24658749562944937,
+          "choice-36-4": 0.28490357835702385,
+          "choice-36-5": 0.24858756296991602,
+          "choice-36-6": 0.09565883604324987,
+          "choice-36-7": 0.12959840259823055
+        },
+        "top_score": 0.28490357835702385,
+        "margin": 0.036316015387107825,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-037",
+        "choice_id": "choice-37-0",
+        "reason": "selected",
+        "forced_choice_id": "choice-37-0",
+        "scores": {
+          "choice-37-0": 0.2974069242811782,
+          "choice-37-1": 0.26511366302565015
+        },
+        "top_score": 0.2974069242811782,
+        "margin": 0.03229326125552806,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-038",
+        "choice_id": "choice-38-1",
+        "reason": "selected",
+        "forced_choice_id": "choice-38-1",
+        "scores": {
+          "choice-38-0": 0.12351195274003163,
+          "choice-38-1": 0.1446636320318923,
+          "choice-38-2": 0.12042292794910929
+        },
+        "top_score": 0.1446636320318923,
+        "margin": 0.02115167929186068,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "dev-039",
+        "choice_id": "choice-39-3",
+        "reason": "selected",
+        "forced_choice_id": "choice-39-3",
+        "scores": {
+          "choice-39-0": 0.07309847112384808,
+          "choice-39-1": 0.003357819653001401,
+          "choice-39-2": 0.02623256244049107,
+          "choice-39-3": 0.10655614851429206
+        },
+        "top_score": 0.10655614851429206,
+        "margin": 0.033457677390443974,
+        "profile_scope": "Development scoring only",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      }
+    ]
+  },
+  "acceptance_predictions_unopened": true,
+  "thresholds_selected_by_fixed_rule_only": true
+}
