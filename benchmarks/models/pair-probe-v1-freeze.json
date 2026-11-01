@@ -1,0 +1,68 @@
+{
+  "spec": {
+    "source": "original MiniLM block6 cached fitting partition only",
+    "label_salt": "yus-pair-probe-v1|labels|",
+    "row_salt": "yus-pair-probe-v1|rows|",
+    "positive_salt": "yus-pair-probe-v1|positive|",
+    "folds": 3,
+    "held_labels": 6,
+    "train_reference_fraction": 0.5,
+    "held_reference_fraction": 0.4,
+    "held_calibration_fraction": 0.3,
+    "negative": "highest cosine other-root reference in same split; first original fitting index breaks ties",
+    "positive": "lowest salted anchor-id/reference-id hash among same-root references",
+    "pairs": "one positive and one hard negative per anchor, positive first",
+    "features": "[abs(u-v),u*v], float64 unit-normalized cached float32 vectors",
+    "control": "one affine-cosine logistic control/fold, same C/solver/pairs; two parameters; checks similarity reversal",
+    "head": {
+      "C": 1.0,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "max_iter": 5000,
+      "fit_intercept": true,
+      "class_weight": null,
+      "scaling": "none"
+    },
+    "calibration": "held-label positive calibration pairs only, lower .05 quantile, accept >=",
+    "score": "linear decision_function (not rounded sigmoid)",
+    "primary": "macro mean of per-anchor-root pair AUROCs and negative acceptance fractions",
+    "advance": {
+      "mean_auc_gain": 0.05,
+      "mean_negative_acceptance_reduction": 0.05,
+      "comparators": [
+        "cosine",
+        "control"
+      ],
+      "every_fold": "strictly positive macro AUC gain AND negative acceptance reduction versus BOTH comparators"
+    },
+    "anchor_resamples": 2000,
+    "anchor_seed": 20261123,
+    "label_resamples": 2000,
+    "label_seed": 20261124,
+    "calibration_resamples": 1000,
+    "calibration_seed": 20261125,
+    "uncertainty": "fixed trained heads and fixed references/pair construction; shared references are not resampled",
+    "cpu_budget_seconds": 3600,
+    "no_encoder_forward": true,
+    "no_ood_access": true,
+    "no_original_calibration_or_development_access": true,
+    "no_final_access": true,
+    "no_promotion": true,
+    "nonconvergence": "stop; no scientific failure claim or fallback"
+  },
+  "source": {
+    "rows_sha256": "7461c30b57c8fec651c629e693fa3bb324d28bbd0f5725e7b784138337a6c3f2",
+    "features_sha256": "bf319241172b8b474d3003a38f12c3039ab54a738e54cd9f947c0a464a285a7b",
+    "metadata_sha256": "189acab2f9f0e7c00e1671f22fbb12af6604d57349081f850aa5cd748a043401",
+    "parent_seal_sha256": "9e33d5f908ce4a42b8c9ca69b2422d53b777753fc7ee9dfd975b96d5aca6784a"
+  },
+  "plan_sha256": "72a21eec25dc033d4c33e08749a0cd7510fa58023ca6b5cc90e749ab291fd931",
+  "code_sha256": "bbce3f2a8a9b0dc5a48d63a8b04fc106a43bfecaeff48d94af51a133eb87faf9",
+  "brief_sha256": "1c122612a2056f3864dd9d6b5c4660f665115e43666fc9bb8e0c883b01cd9287",
+  "pre_review_seal_sha256": "974cfe3035e8b49f24f32c108cc937529e09e93c2ea3a7c295c308338e4d9169",
+  "packages": {
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1"
+  },
+  "cpu_seconds": 0.269578
+}

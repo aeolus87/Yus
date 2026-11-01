@@ -1,0 +1,33 @@
+# Pair probe v1: frozen linear feasibility test
+
+Authorized next step after the action-checker research, not a model replacement. Task: **class-disjoint, reference-supported corpus-root equality discrimination**. Use only 1,539 original MiniLM block-6 cached fitting vectors. No encoder forward/update, original calibration/development/OOD access, official test, final-unknown access, generated examples or capability relabeling.
+
+## Fixed design
+
+Sort eighteen fitting root labels by SHA256(`yus-pair-probe-v1|labels|`+label), form three consecutive groups of six. Each group is held out once from pair-head training; the other twelve train that fold's head. These are overlapping training folds, not independent seeds. Held labels are unseen by the learned head but their reference examples and positive calibration pairs are supplied for evaluation.
+
+Within each label, order canonical requests by SHA256(`yus-pair-probe-v1|rows|`+canonical text). Training labels use floor(50%) as references, remainder anchors. Held labels use floor(40%) references, floor(30%) calibration anchors, remainder test anchors. Endpoint roles are mutually disjoint per fold. Calibration and test share a fixed reference bank; this dependence is disclosed. A request can occupy different roles in different folds, but its own held-out predictions always come from a head trained on other labels.
+
+Each anchor produces exactly one same-root positive and one different-root hard negative. Positive reference minimizes SHA256(`yus-pair-probe-v1|positive|`+anchor ID+`|`+reference ID). Negative is highest-cosine different-root reference within that bank; ties choose the first original fitting row. No learned score mines pairs. Self-pairs/canonical duplicates prohibited. Train uses twelve candidate root classes, evaluation six, with different reference fractions; difficulty differences limit causal interpretation. This tests one hard-negative construction only, not all pairs or arbitrary unsupported requests.
+
+Normalize cached float32 vectors in float64; require finite nonzero norms. Symmetric feature vector `[abs(u-v),u*v]`, 768 dimensions. One logistic head per fold, C=1, lbfgs, tolerance1e-4, max_iter5000, intercept, no scaling/class weighting/search. Require convergence and exact exported-logit replay; nonconvergence blocks a scientific negative conclusion, no replacement optimization. 769 parameters/head, no MLP fallback. Baseline cosine uses identical pairs. Also fit one two-parameter affine-cosine logistic control per fold with the identical labels, pairs, C, solver, tolerance and iteration cap. This control can reverse cosine ordering and tests whether a gain is merely a similarity reversal caused by the hard-negative sampling. Its calibration uses its own held-label positive pairs. No new feature/candidate arm or fallback is introduced. Higher scores favor same root. Learned score is decision_function to avoid sigmoid saturation.
+
+## Calibration and advance screen
+
+For each head and cosine baseline separately, use **positive held-label calibration pairs only**, lower5%quantile with `method=lower`, accept score>=cutoff. Seal heads, cutoffs and counts in git before test scores/metrics. This is not zero-shot, and original Yus calibration requests are not used. Test-label positives have examples available through references and calibration; test anchor endpoints are withheld.
+
+For every held label report pair AUROC (ties half-credit), positive acceptance, negative acceptance and linear balanced accuracy at the fixed zero logit. Primary fold metrics are equal-label means. Overall equals eighteen-label mean.
+
+Advance only if mean AUROC gain>=.05, mean negative-acceptance reduction>=.05, and **both** changes are strictly positive in **every** fold, **against both raw cosine and the learned affine-cosine control**. These are pragmatic exploratory effect screens, not proof, confidence-bound criteria, OOD targets or a relaxation of the final no-tradeoff adoption requirement. Negative acceptance is acceptance of a different-root pair, not acceptance of an unsupported request. Positive retention changes must remain visible. A pass only supports proposing a separate request-level experiment; no automatic integration or final access. Failure closes this precise recipe without tuning or extra arms.
+
+## Uncertainty, budget and preservation
+
+2,000 paired anchor-cluster resamples within each held label (seed20261123): sample anchors with both positive/negative pairs together; compute label AUC and negative acceptance, average across all labels. Fixed references, heads, selected pairs and cutoffs; **no reference-bank uncertainty covered**. 2,000 label-mixture sensitivity draws over eighteen per-label effects (seed20261124), not independent-fold/model inference. 1,000 paired positive-calibration-anchor resamples within each fold (seed20261125), recomputing cutoffs only; report negative-acceptance and positive-retention differences, conditional on heads/banks/test scores. No independent-pair binomial intervals.
+
+Cumulative root-stage CPU budget1hour, including prepare/train/calibrate/evaluate but excluding interpreter startup, tests, independent verification and reporting. Three tiny candidate heads plus three two-parameter control fits only, no paid services. Report actual numeric/artifact bytes; no serving-speed or model-accuracy claim. This task tests corpus-root agreement, not human-validated action equivalence. Preserve all source labels and existing ambiguity findings; these fitting categories and the overall development task were previously inspected, so this is exploratory.
+
+Freeze source hashes, exact endpoint/pair plan, code, brief and package versions before any fits. Refuse artifact overwrite. Independently review before fitting and replay after results. Keep the existing model/default unchanged regardless of screen outcome.
+
+## Pre-fit review revision
+
+Before any fitting, the isolated researcher identified the similarity-selection confound. The first uncommitted prepare-only seal is preserved at `models/pair-probe-v1-pre-review-freeze.json`; its exact code, brief and plan remain locally under `runs/pair-probe-v1-pre-review`. No heads, calibration or outcomes existed. The reviewed design adds the affine-cosine control and requires gains over it as well as raw cosine; source rows, folds, endpoints and pairs are unchanged. The definitive freeze binds the prior seal. This is a pre-fit methodological correction, not an outcome-informed extra experiment. The control is still limited to a monotonic affine cosine transform; passing it does not establish semantic action understanding.
