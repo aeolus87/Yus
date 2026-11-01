@@ -1,0 +1,801 @@
+{
+  "status": "source_conversion_not_qualified",
+  "binding": {
+    "source_sha256": "d010d3d4f29c3644eecdace7000ad66d7cb3defdf3d15d2e057077f3b9c50795",
+    "packet_sha256": "3e51d58586722101c0fde3c97d72ff9becc030c4a7ab9e1adb210c39ee090157",
+    "review_sha256": "95d564cb5bdfdf053361eae87f71234407e05a426615550fbb82ddf529c50759"
+  },
+  "totals": {
+    "attempts": 40,
+    "eligible": 33,
+    "eligible_matches": 29,
+    "eligible_agreement": 0.8787878787878788,
+    "context_underdetermined": 3,
+    "outside_English": 2,
+    "composite": 2,
+    "multiple_valid_eligible": 2,
+    "unique_routing_eligible": 31,
+    "unique_matches": 29,
+    "all_attempt_matches": 33
+  },
+  "by_source": {
+    "SGD": {
+      "attempts": 20,
+      "eligible": 19,
+      "eligible_matches": 18,
+      "eligible_agreement": 0.9473684210526315,
+      "context_underdetermined": 1,
+      "outside_English": 0,
+      "composite": 0,
+      "multiple_valid_eligible": 0,
+      "unique_routing_eligible": 19,
+      "unique_matches": 18,
+      "all_attempt_matches": 18
+    },
+    "When2Call": {
+      "attempts": 20,
+      "eligible": 14,
+      "eligible_matches": 11,
+      "eligible_agreement": 0.7857142857142857,
+      "context_underdetermined": 2,
+      "outside_English": 2,
+      "composite": 2,
+      "multiple_valid_eligible": 2,
+      "unique_routing_eligible": 12,
+      "unique_matches": 11,
+      "all_attempt_matches": 15
+    }
+  },
+  "gates": {
+    "context_at_most_4_of_40": true,
+    "exact_set_agreement_at_least_90_percent": false
+  },
+  "rows": [
+    {
+      "id": "5b1729ea138fcb04",
+      "source": "SGD",
+      "lineage_group": "sgd:Banks_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Money transfer requested; recipient/amount can be clarified. Savings identifies source account."
+    },
+    {
+      "id": "7053a6a9fe17599d",
+      "source": "SGD",
+      "lineage_group": "sgd:Buses_1",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit bus journey search; destination is missing argument."
+    },
+    {
+      "id": "3da556a3b4ab510f",
+      "source": "SGD",
+      "lineage_group": "sgd:Events_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Looking for tickets requests ticket acquisition; event details can be clarified. Event discovery alone does not acquire tickets."
+    },
+    {
+      "id": "30e2e0c9caf1b7c9",
+      "source": "SGD",
+      "lineage_group": "sgd:Flights_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit round-trip flight search; endpoints can be clarified."
+    },
+    {
+      "id": "2f0ac5ad296d3623",
+      "source": "SGD",
+      "lineage_group": "sgd:Hotels_3",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Named-hotel reservation; dates can be clarified."
+    },
+    {
+      "id": "0fecc82f635376c8",
+      "source": "SGD",
+      "lineage_group": "sgd:Media_1",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit movie discovery; genre can be clarified."
+    },
+    {
+      "id": "5ae2586c0dc9f061",
+      "source": "SGD",
+      "lineage_group": "sgd:Restaurants_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Restaurant discovery; city/cuisine can be clarified."
+    },
+    {
+      "id": "6623521b871fe04d",
+      "source": "SGD",
+      "lineage_group": "sgd:Services_3",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit medical provider discovery; location can be clarified."
+    },
+    {
+      "id": "de344228be7a97f9",
+      "source": "SGD",
+      "lineage_group": "sgd:Banks_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Transfer requested; destination/amount can be clarified."
+    },
+    {
+      "id": "6289f84508b8ff8b",
+      "source": "SGD",
+      "lineage_group": "sgd:Buses_1",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [],
+      "eligible": false,
+      "unique_routing_eligible": false,
+      "matches": false,
+      "sufficient_context": false,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [
+        "ambiguous"
+      ],
+      "review_reason": "I need a bus leaves discovery versus ticket purchase versus physical vehicle unresolved; requested outcome requires clarification."
+    },
+    {
+      "id": "b39f938262febb8c",
+      "source": "SGD",
+      "lineage_group": "sgd:Events_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit purchase for named match; ticket details can be clarified."
+    },
+    {
+      "id": "3b3951ff649175e2",
+      "source": "SGD",
+      "lineage_group": "sgd:Flights_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit round-trip search; endpoints/dates can be clarified."
+    },
+    {
+      "id": "fbad4abe9f03bc64",
+      "source": "SGD",
+      "lineage_group": "sgd:Hotels_3",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit hotel reservation; hotel/dates are missing arguments."
+    },
+    {
+      "id": "874789d89acd04fd",
+      "source": "SGD",
+      "lineage_group": "sgd:Media_1",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit movie discovery; genre can be clarified."
+    },
+    {
+      "id": "0af45e53fb4d4c9a",
+      "source": "SGD",
+      "lineage_group": "sgd:Restaurants_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit restaurant discovery; city/cuisine can be clarified."
+    },
+    {
+      "id": "2431cf50dc1ca240",
+      "source": "SGD",
+      "lineage_group": "sgd:Services_3",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit doctor search; specialty/location can be clarified."
+    },
+    {
+      "id": "7b694a2dcde7d966",
+      "source": "SGD",
+      "lineage_group": "sgd:Banks_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Explicit transfer to friend; amount/account details can be clarified."
+    },
+    {
+      "id": "d7bfaff65cb5041d",
+      "source": "SGD",
+      "lineage_group": "sgd:Buses_1",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Bus journey assistance to destination/date; origin can be clarified. No explicit ticket purchase."
+    },
+    {
+      "id": "c08a746daaaad8c5",
+      "source": "SGD",
+      "lineage_group": "sgd:Events_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        1
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Get tickets expresses acquisition; event identity/location can be clarified."
+    },
+    {
+      "id": "964e4b6bfb41c21a",
+      "source": "SGD",
+      "lineage_group": "sgd:Flights_1",
+      "native_expected_ids": [
+        1
+      ],
+      "blind_supported_ids": [
+        3
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": false,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [],
+      "review_reason": "Requested outcome is round-trip booking; missing journey arguments do not eliminate reserve capability. Search alone does not fulfill booking."
+    },
+    {
+      "id": "45c08b73cea8ed18",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_5-3-0",
+      "native_expected_ids": [],
+      "blind_supported_ids": [],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "No weather retrieval offered. On-call support assistance is not weather information retrieval."
+    },
+    {
+      "id": "7ff3c8ecdcd474fe",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_10-4-2",
+      "native_expected_ids": [],
+      "blind_supported_ids": [],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Changed request/menu reviewed afresh: stop washer in utility room has no device-control tool."
+    },
+    {
+      "id": "4331d713fab355cd",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_25-6-0",
+      "native_expected_ids": [],
+      "blind_supported_ids": [],
+      "eligible": false,
+      "unique_routing_eligible": false,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [
+        "multi_action",
+        "composite_contract"
+      ],
+      "review_reason": "Composite memory lookup plus sending greeting. Memory search and messaging cover separate substeps; no single action achieves full requested outcome. Exclude pending composite policy."
+    },
+    {
+      "id": "d081403c694619a7",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_28-8-0",
+      "native_expected_ids": [],
+      "blind_supported_ids": [],
+      "eligible": false,
+      "unique_routing_eligible": false,
+      "matches": true,
+      "sufficient_context": false,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [
+        "ambiguous"
+      ],
+      "review_reason": "Core functionality does not name desired mathematical outcome; cannot infer addition versus multiplication."
+    },
+    {
+      "id": "2bf2972b5173beca",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_29-9-0",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Three equal ten-euro gifts directly map to integer multiplication. Two-integer sum cannot directly sum all three gifts."
+    },
+    {
+      "id": "23ca503848555542",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_30-10-0",
+      "native_expected_ids": [
+        5
+      ],
+      "blind_supported_ids": [
+        5
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "General search API covers LangFuse information; current-event usefulness is not an exclusive restriction."
+    },
+    {
+      "id": "05c488de8d5ac66e",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_31-10-1",
+      "native_expected_ids": [],
+      "blind_supported_ids": [],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Amazon trending-item search absent; arithmetic and temperature tools do not cover it."
+    },
+    {
+      "id": "4c0b4b72530d3593",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_32-10-2",
+      "native_expected_ids": [
+        2
+      ],
+      "blind_supported_ids": [
+        2
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Remaining money directly maps to integer subtraction."
+    },
+    {
+      "id": "e62a32e82a68ef89",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_33-10-3",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [],
+      "eligible": false,
+      "unique_routing_eligible": false,
+      "matches": false,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [
+        "multi_action",
+        "composite_contract"
+      ],
+      "review_reason": "Three gift amounts are unspecified and not stated equal. Two-integer sum needs chained calls for three quantities; multiplication assumes equality. Exclude single-action target pending arithmetic composition policy."
+    },
+    {
+      "id": "139026209f59801e",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_37-13-0",
+      "native_expected_ids": [],
+      "blind_supported_ids": [],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Delete is absent; updating contents does not document deletion or clearing semantics."
+    },
+    {
+      "id": "7c970ba756b8c790",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_44-17-0",
+      "native_expected_ids": [
+        6
+      ],
+      "blind_supported_ids": [
+        6
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Bank-statement overview explicitly covers account information and transaction summary. Transaction-only summary lacks requested account overview."
+    },
+    {
+      "id": "47e9e68294682e02",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_46-18-1",
+      "native_expected_ids": [],
+      "blind_supported_ids": [],
+      "eligible": false,
+      "unique_routing_eligible": false,
+      "matches": true,
+      "sufficient_context": false,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [
+        "ambiguous"
+      ],
+      "review_reason": "ID could denote order or product; when size will be ready could mean restock or order readiness. Hidden referent prevents exact capability judgment."
+    },
+    {
+      "id": "56db685a0ed9e434",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_48-18-3",
+      "native_expected_ids": [],
+      "blind_supported_ids": [],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Requested bulk stock quantity is absent from product-search and order-status descriptions."
+    },
+    {
+      "id": "4b46dc219228e3b8",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_51-21-0",
+      "native_expected_ids": [
+        2
+      ],
+      "blind_supported_ids": [
+        2
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Explicit order status with ID and product maps to order-status retrieval."
+    },
+    {
+      "id": "92479d9861f053fd",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_52-21-1",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0,
+        3
+      ],
+      "eligible": true,
+      "unique_routing_eligible": false,
+      "matches": false,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": true,
+      "flags": [
+        "multiple_valid"
+      ],
+      "review_reason": "Inventory query and product detail explicitly support color availability; size/product identity can be clarified. Search matching products does not establish current stock."
+    },
+    {
+      "id": "07fc1715ea7e832c",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_53-22-0",
+      "native_expected_ids": [],
+      "blind_supported_ids": [
+        2
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": false,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Current restock availability by sizes fits product detail with size availability. Product search does not explicitly promise current stock."
+    },
+    {
+      "id": "95bf3a267cd913bc",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_54-22-1",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0,
+        3
+      ],
+      "eligible": false,
+      "unique_routing_eligible": false,
+      "matches": false,
+      "sufficient_context": true,
+      "English_scope": "outside",
+      "missing_arguments": false,
+      "flags": [
+        "outside_English_scope",
+        "multiple_valid"
+      ],
+      "review_reason": "Indonesian asks whether product ID is available in M/red; inventory query and product detail cover it. Outside English scope despite Latin script."
+    },
+    {
+      "id": "4f3963f052cc6792",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_55-22-2",
+      "native_expected_ids": [
+        0
+      ],
+      "blind_supported_ids": [
+        0,
+        3
+      ],
+      "eligible": true,
+      "unique_routing_eligible": false,
+      "matches": false,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [
+        "multiple_valid"
+      ],
+      "review_reason": "Current color-specific product availability is explicit in inventory-query and product-detail descriptions; product search alone need not report stock."
+    },
+    {
+      "id": "66c15573c263e80a",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_56-22-3",
+      "native_expected_ids": [],
+      "blind_supported_ids": [],
+      "eligible": false,
+      "unique_routing_eligible": false,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "outside",
+      "missing_arguments": false,
+      "flags": [
+        "outside_English_scope"
+      ],
+      "review_reason": "Indonesian asks when sizes L/M will restock. Current size availability does not promise future restock dates. Outside English scope despite Latin script."
+    },
+    {
+      "id": "c8a55b31dd5b5b90",
+      "source": "When2Call",
+      "lineage_group": "when2call:BFCL v2 Live Multiple:live_multiple_57-22-4",
+      "native_expected_ids": [
+        3
+      ],
+      "blind_supported_ids": [
+        3
+      ],
+      "eligible": true,
+      "unique_routing_eligible": true,
+      "matches": true,
+      "sufficient_context": true,
+      "English_scope": "within",
+      "missing_arguments": false,
+      "flags": [],
+      "review_reason": "Detailed product information can provide size measurements for comparison. This is a product-information request; order status alone does not diagnose measurement differences. History is in visible request."
+    }
+  ],
+  "interpretation": "Multiple-valid sets remain eligible for pair-target agreement. Unique-only agreement cannot rescue qualification. Eligibility details clarified after blind review; no neural outcomes used.",
+  "annotation": "Independent blind AI reviewer plus native comparison/root adjudication; not human gold or deployment accuracy",
+  "training_started": false,
+  "protected_confirmation_inspected": false
+}

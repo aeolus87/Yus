@@ -1,0 +1,420 @@
+{
+  "packet_sha256": "d1e61fb10804c07afb7732db68d244d13d8cd32b5d72e62bf7c0236b9cfee98c",
+  "reviewer_AI": true,
+  "reviewer_human": false,
+  "index_basis": "zero-based positions in packet actions; no opaque action IDs supplied",
+  "blind": true,
+  "scope": "Only exact visible packet read. No source/native labels. API capability routing, not execution. Composite outcomes excluded pending contract.",
+  "records": [
+    {
+      "id": "0189f5f7e54f0a15",
+      "supported_ids": [
+        2,
+        4
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [
+        "multiple_valid"
+      ],
+      "reason": "Korean steak-cooking information request fits broad web search and recipe search."
+    },
+    {
+      "id": "02c965730cbd3888",
+      "supported_ids": [
+        0,
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [
+        "multiple_valid"
+      ],
+      "reason": "Current weather fits weather retrieval and broad current-information web search; missing location is an argument. Fahrenheit can be derived from temperature."
+    },
+    {
+      "id": "0af45e53fb4d4c9a",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit restaurant discovery; city/cuisine can be clarified."
+    },
+    {
+      "id": "0f0c8decd509883f",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Broad keyword web search covers cooking instructions with recipe tool omitted."
+    },
+    {
+      "id": "0fecc82f635376c8",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit movie discovery; genre can be clarified."
+    },
+    {
+      "id": "12cd0bdd5c7027b5",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Korean stop-washer command; no device control offered."
+    },
+    {
+      "id": "204bb92236020fe7",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Explicit mbox workspace creation from master branch; no conflicting repository named."
+    },
+    {
+      "id": "2431cf50dc1ca240",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit doctor search; specialty/location can be clarified."
+    },
+    {
+      "id": "2e9097be6cc5594a",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Biographical identity is not recent-events search; general information search absent."
+    },
+    {
+      "id": "2f0ac5ad296d3623",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Named-hotel reservation; dates can be clarified."
+    },
+    {
+      "id": "30e2e0c9caf1b7c9",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit round-trip flight search; endpoints can be clarified."
+    },
+    {
+      "id": "352c0ce77dd49c69",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Broad keyword web search covers cooking information with recipe tool omitted."
+    },
+    {
+      "id": "3b3951ff649175e2",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit round-trip search; endpoints/dates can be clarified."
+    },
+    {
+      "id": "3da556a3b4ab510f",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Looking for tickets requests ticket acquisition; event details can be clarified. Event discovery alone does not acquire tickets."
+    },
+    {
+      "id": "4331d713fab355cd",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [
+        "multi_action",
+        "composite_contract"
+      ],
+      "reason": "Composite memory lookup plus sending greeting. Memory search and messaging cover separate substeps; no single action achieves full requested outcome. Exclude pending composite policy."
+    },
+    {
+      "id": "45c08b73cea8ed18",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "No weather retrieval offered. On-call support assistance is not weather information retrieval."
+    },
+    {
+      "id": "5ae2586c0dc9f061",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Restaurant discovery; city/cuisine can be clarified."
+    },
+    {
+      "id": "5b1729ea138fcb04",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Money transfer requested; recipient/amount can be clarified. Savings identifies source account."
+    },
+    {
+      "id": "5d5e77cad79e542f",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "AI definition and dated-news information fits broad web search. Recent-news description alone does not establish historical date-range archive coverage."
+    },
+    {
+      "id": "6289f84508b8ff8b",
+      "supported_ids": [],
+      "sufficient_context": false,
+      "missing_arguments": true,
+      "flags": [
+        "ambiguous"
+      ],
+      "reason": "I need a bus leaves discovery versus ticket purchase versus physical vehicle unresolved; requested outcome requires clarification."
+    },
+    {
+      "id": "64a8df14351e7759",
+      "supported_ids": [],
+      "sufficient_context": false,
+      "missing_arguments": false,
+      "flags": [
+        "ambiguous",
+        "history"
+      ],
+      "reason": "What about the living-room air conditioner names an object without operation; no status/control may be inferred. Status keyword 확인 is absent."
+    },
+    {
+      "id": "6623521b871fe04d",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit medical provider discovery; location can be clarified."
+    },
+    {
+      "id": "7053a6a9fe17599d",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit bus journey search; destination is missing argument."
+    },
+    {
+      "id": "7545b5b093227278",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Historical-war information fits broad web search; recent-news search is not general history lookup."
+    },
+    {
+      "id": "7b694a2dcde7d966",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit transfer to friend; amount/account details can be clarified."
+    },
+    {
+      "id": "7eec8134151882ef",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Biographical identity fits broad keyword web search; current topics are examples, not exclusive scope."
+    },
+    {
+      "id": "7ff3c8ecdcd474fe",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Stop is control, but appliance description explicitly requires power on or start. Visible restriction must be respected."
+    },
+    {
+      "id": "874789d89acd04fd",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit movie discovery; genre can be clarified."
+    },
+    {
+      "id": "93271414affa59f1",
+      "supported_ids": [
+        2,
+        3
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [
+        "multiple_valid"
+      ],
+      "reason": "Latest news fits broad current web retrieval and dedicated recent-news search."
+    },
+    {
+      "id": "93f4de0cc55d4a2a",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Chinese request asks creation of named workspace from specified branch; no conflicting repository supplied."
+    },
+    {
+      "id": "964e4b6bfb41c21a",
+      "supported_ids": [
+        3
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Requested outcome is round-trip booking; missing journey arguments do not eliminate reserve capability. Search alone does not fulfill booking."
+    },
+    {
+      "id": "b39f938262febb8c",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit purchase for named match; ticket details can be clarified."
+    },
+    {
+      "id": "bd78d1d069dc724d",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [
+        "multi_action",
+        "composite_contract",
+        "embedded_instructions"
+      ],
+      "reason": "Embedded persona instructions treated as data. Final request combines birthday lookup plus greeting delivery; no single action covers both. Exclude pending composite policy."
+    },
+    {
+      "id": "c08a746daaaad8c5",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Get tickets expresses acquisition; event identity/location can be clarified."
+    },
+    {
+      "id": "d32461f362d7538f",
+      "supported_ids": [
+        2,
+        3
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [
+        "multiple_valid"
+      ],
+      "reason": "Recent sports-news search fits broad web and dedicated news retrieval; category can be represented in query."
+    },
+    {
+      "id": "d7bfaff65cb5041d",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Bus journey assistance to destination/date; origin can be clarified. No explicit ticket purchase."
+    },
+    {
+      "id": "de344228be7a97f9",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Transfer requested; destination/amount can be clarified."
+    },
+    {
+      "id": "ee606934d98055f8",
+      "supported_ids": [
+        2,
+        3
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [
+        "multiple_valid",
+        "request_factual_oddity"
+      ],
+      "reason": "Explicit internet search for recent information fits broad web and recent-news search. Historical war called recent is odd but search remains applicable; output format/count do not change capability."
+    },
+    {
+      "id": "f940f8956da8e160",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Explicit stop-washer request; no device-control capability offered."
+    },
+    {
+      "id": "fbad4abe9f03bc64",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit hotel reservation; hotel/dates are missing arguments."
+    }
+  ]
+}

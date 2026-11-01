@@ -1,0 +1,17 @@
+# Independent applicability qualification verdict
+
+1 November 2026. AI-only independent review, not human gold. No model inference, training or protected 300-case inspection performed.
+
+**Do not train from this qualification.** The source conversion fails the predeclared >=90% eligible exact-valid-set agreement gate: 29/33 = 87.88%. The insufficient-context gate passes at 3/40 = 7.5%, within <=10%. Both conditions are required. This is a source-semantics feasibility result, not a model-quality result.
+
+The 40 fixed attempts contain 33 English, context-sufficient, noncomposite cases, including two English multiple-valid cases. SGD contributes 18/19 exact agreements; When2Call contributes 11/14. Multiple-valid cases have well-defined pairwise target sets and must remain in this denominator. Removing them yields 29/31 = 93.55%, but that unique-only subset is descriptive, not a qualification rescue. Two non-English Latin-script cases and two composite cases are excluded; three outcome/context-ambiguous cases are excluded. All 40 remain in the attempt denominator. Missing arguments alone never imply absent capability.
+
+The review was locked before native labels were opened. V3 packet SHA256 is `3e51d58586722101c0fde3c97d72ff9becc030c4a7ab9e1adb210c39ee090157`. Twenty-two exact unchanged judgments were reused from the preserved V2 review; eighteen new or changed records were reviewed. V2 violated the pre-existing language/length contract and cannot qualify. V3 applied a disclosed mechanical amendment before semantic review; its Latin-script proxy still admitted two Indonesian requests. Those misses remain in the frozen sample; no semantic replacements were made.
+
+Post-lock inspection of the two unique-action disagreements preserves the blind judgments. The flight request asks to get a round-trip flight booked; the native current-dialogue search intent is not visible request-outcome truth. Missing flight details remain arguments. The restock query has an offered product-detail action explicitly covering color/size availability; its schema accepts product/color/size strings. Removing a separate inventory tool does not remove that overlapping capability. The missing product ID can be clarified. Two further disagreements arise because native single-target labels omit another visibly valid availability action. Native labels therefore cannot be imported unchanged as pair-applicability truth.
+
+Thirty-one curated unique-action rows are too small and insufficiently separated by API/operation family to establish a meaningful train/calibration/evaluation test. Training them now would demonstrate fitting a tiny reviewed sample, not test the proposed task-training hypothesis. No larger corpus, complete valid-set labels, lineage-held-out split, independent refusal calibration or bounded model experiment has been qualified. No automatic fallback training is justified.
+
+The concrete next prerequisite is a frozen corpus conversion using reviewed full valid-action sets and an explicit outcome-versus-dialogue-stage policy, with source/API descendants grouped before train/calibration/evaluation splitting. SGD first-turn examples remain a lead, not an automatically qualified corpus: their one observed stage mismatch persists. Preserve all excluded rows and native disagreements. Expand qualification before any model update. The fresh 300 remains unopened.
+
+Machine counts and disagreement IDs: `independent-verdict.json`. Blind per-case evidence: `blind-review.json`; preserved first packet review: `blind-review-v2.json`.

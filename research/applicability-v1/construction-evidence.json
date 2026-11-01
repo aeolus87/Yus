@@ -1,0 +1,49 @@
+{
+  "selector_version": 3,
+  "frozen_packet_sha256": "3e51d58586722101c0fde3c97d72ff9becc030c4a7ab9e1adb210c39ee090157",
+  "source_semantic_units": 40,
+  "source_unit_unique": 40,
+  "sgd_services": [
+    "sgd:Banks_1",
+    "sgd:Buses_1",
+    "sgd:Events_1",
+    "sgd:Flights_1",
+    "sgd:Hotels_3",
+    "sgd:Media_1",
+    "sgd:Restaurants_1",
+    "sgd:Services_3"
+  ],
+  "structural_rejected_rows": 1203,
+  "rejected_rows_by_reason_nonexclusive": {
+    "offered_action_count_outside_2_to_8": 1032,
+    "non_latin_script_letter": 84,
+    "action_tokens_over_48": 175,
+    "request_characters_over_2048": 3,
+    "request_tokens_over_128": 21,
+    "prefixed_model_context_over_256": 6
+  },
+  "contract": {
+    "script": "Reject any Unicode letter not named LATIN; proxy only, not perfect English language identification",
+    "request": "max128 tokenizer tokens including special tokens and2048characters",
+    "action": "max48 tokenizer tokens including special tokens and2048characters",
+    "duplicates": "NFKC casefold whitespace-normalized action equality",
+    "prefixes": [
+      "request: ",
+      "action: "
+    ],
+    "max_prefixed_context_tokens": 256,
+    "tokenizer_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "tokenizer_files_sha256": {
+      "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3"
+    }
+  },
+  "excluded_from_semantic_denominator": "Only pre-sampling mechanical rejects; all40 selected attempts remain in semantic denominator.",
+  "selector_amendment": "V2 contained violations of existing English/length input contract. V3 corrects mechanical eligibility before review; v2 artifacts preserved in selector-v2-archive. Root reports not having read semantic review outcomes. No semantic-review-driven replacements.",
+  "language_proxy_limit": "Latin letters only is a deterministic script proxy, not validated English language detection. Non-English Latin-script text may pass and remains for semantic audit.",
+  "raw_source_evidence": "The fullsource artifact retains every selected raw request, native descriptions/schema, native labels and available state/provenance. Full upstream files remain local and are ignored for git; manifest pins SHA256 and revision URLs for retrieval.",
+  "license_note": "SGD full CC-BY-SA-4.0 text and When2Call pinnedREADME CC-BY-4.0 declaration checksummed in source manifest. No independent licensing claim for every upstream API owner.",
+  "review_status": "Frozen awaiting root structural check; not released to reviewers."
+}

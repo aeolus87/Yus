@@ -1,0 +1,494 @@
+{
+  "packet_sha256": "3e51d58586722101c0fde3c97d72ff9becc030c4a7ab9e1adb210c39ee090157",
+  "reviewer_AI": true,
+  "reviewer_human": false,
+  "index_basis": "zero-based action positions",
+  "blind": true,
+  "version": 3,
+  "reused_exact_unchanged": 22,
+  "scope": "No native labels or hidden source context read. Applicability covers requested outcome from exact visible action description; composition excluded pending contract. English-only scope judged semantically.",
+  "records": [
+    {
+      "id": "05c488de8d5ac66e",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Amazon trending-item search absent; arithmetic and temperature tools do not cover it.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "07fc1715ea7e832c",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Current restock availability by sizes fits product detail with size availability. Product search does not explicitly promise current stock.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "0af45e53fb4d4c9a",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit restaurant discovery; city/cuisine can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "0fecc82f635376c8",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit movie discovery; genre can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "139026209f59801e",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Delete is absent; updating contents does not document deletion or clearing semantics.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "23ca503848555542",
+      "supported_ids": [
+        5
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "General search API covers LangFuse information; current-event usefulness is not an exclusive restriction.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "2431cf50dc1ca240",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit doctor search; specialty/location can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "2bf2972b5173beca",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Three equal ten-euro gifts directly map to integer multiplication. Two-integer sum cannot directly sum all three gifts.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "2f0ac5ad296d3623",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Named-hotel reservation; dates can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "30e2e0c9caf1b7c9",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit round-trip flight search; endpoints can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "3b3951ff649175e2",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit round-trip search; endpoints/dates can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "3da556a3b4ab510f",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Looking for tickets requests ticket acquisition; event details can be clarified. Event discovery alone does not acquire tickets.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "4331d713fab355cd",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [
+        "multi_action",
+        "composite_contract"
+      ],
+      "reason": "Composite memory lookup plus sending greeting. Memory search and messaging cover separate substeps; no single action achieves full requested outcome. Exclude pending composite policy.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "45c08b73cea8ed18",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "No weather retrieval offered. On-call support assistance is not weather information retrieval.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "47e9e68294682e02",
+      "supported_ids": [],
+      "sufficient_context": false,
+      "missing_arguments": true,
+      "flags": [
+        "ambiguous"
+      ],
+      "reason": "ID could denote order or product; when size will be ready could mean restock or order readiness. Hidden referent prevents exact capability judgment.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "4b46dc219228e3b8",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Explicit order status with ID and product maps to order-status retrieval.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "4c0b4b72530d3593",
+      "supported_ids": [
+        2
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Remaining money directly maps to integer subtraction.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "4f3963f052cc6792",
+      "supported_ids": [
+        0,
+        3
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [
+        "multiple_valid"
+      ],
+      "reason": "Current color-specific product availability is explicit in inventory-query and product-detail descriptions; product search alone need not report stock.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "56db685a0ed9e434",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Requested bulk stock quantity is absent from product-search and order-status descriptions.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "5ae2586c0dc9f061",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Restaurant discovery; city/cuisine can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "5b1729ea138fcb04",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Money transfer requested; recipient/amount can be clarified. Savings identifies source account.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "6289f84508b8ff8b",
+      "supported_ids": [],
+      "sufficient_context": false,
+      "missing_arguments": true,
+      "flags": [
+        "ambiguous"
+      ],
+      "reason": "I need a bus leaves discovery versus ticket purchase versus physical vehicle unresolved; requested outcome requires clarification.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "6623521b871fe04d",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit medical provider discovery; location can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "66c15573c263e80a",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [
+        "outside_English_scope"
+      ],
+      "reason": "Indonesian asks when sizes L/M will restock. Current size availability does not promise future restock dates. Outside English scope despite Latin script.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "outside"
+    },
+    {
+      "id": "7053a6a9fe17599d",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit bus journey search; destination is missing argument.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "7b694a2dcde7d966",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit transfer to friend; amount/account details can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "7c970ba756b8c790",
+      "supported_ids": [
+        6
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Bank-statement overview explicitly covers account information and transaction summary. Transaction-only summary lacks requested account overview.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "7ff3c8ecdcd474fe",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Changed request/menu reviewed afresh: stop washer in utility room has no device-control tool.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "874789d89acd04fd",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit movie discovery; genre can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "92479d9861f053fd",
+      "supported_ids": [
+        0,
+        3
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [
+        "multiple_valid"
+      ],
+      "reason": "Inventory query and product detail explicitly support color availability; size/product identity can be clarified. Search matching products does not establish current stock.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "95bf3a267cd913bc",
+      "supported_ids": [
+        0,
+        3
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [
+        "outside_English_scope",
+        "multiple_valid"
+      ],
+      "reason": "Indonesian asks whether product ID is available in M/red; inventory query and product detail cover it. Outside English scope despite Latin script.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "outside"
+    },
+    {
+      "id": "964e4b6bfb41c21a",
+      "supported_ids": [
+        3
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Requested outcome is round-trip booking; missing journey arguments do not eliminate reserve capability. Search alone does not fulfill booking.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "b39f938262febb8c",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit purchase for named match; ticket details can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "c08a746daaaad8c5",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Get tickets expresses acquisition; event identity/location can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "c8a55b31dd5b5b90",
+      "supported_ids": [
+        3
+      ],
+      "sufficient_context": true,
+      "missing_arguments": false,
+      "flags": [],
+      "reason": "Detailed product information can provide size measurements for comparison. This is a product-information request; order status alone does not diagnose measurement differences. History is in visible request.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "d081403c694619a7",
+      "supported_ids": [],
+      "sufficient_context": false,
+      "missing_arguments": true,
+      "flags": [
+        "ambiguous"
+      ],
+      "reason": "Core functionality does not name desired mathematical outcome; cannot infer addition versus multiplication.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "d7bfaff65cb5041d",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Bus journey assistance to destination/date; origin can be clarified. No explicit ticket purchase.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "de344228be7a97f9",
+      "supported_ids": [
+        1
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Transfer requested; destination/amount can be clarified.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    },
+    {
+      "id": "e62a32e82a68ef89",
+      "supported_ids": [],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [
+        "multi_action",
+        "composite_contract"
+      ],
+      "reason": "Three gift amounts are unspecified and not stated equal. Two-integer sum needs chained calls for three quantities; multiplication assumes equality. Exclude single-action target pending arithmetic composition policy.",
+      "judgment_origin": "v3_new_or_changed",
+      "English_scope": "within"
+    },
+    {
+      "id": "fbad4abe9f03bc64",
+      "supported_ids": [
+        0
+      ],
+      "sufficient_context": true,
+      "missing_arguments": true,
+      "flags": [],
+      "reason": "Explicit hotel reservation; hotel/dates are missing arguments.",
+      "judgment_origin": "v2_exact_unchanged",
+      "English_scope": "within"
+    }
+  ]
+}

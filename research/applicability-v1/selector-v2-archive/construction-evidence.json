@@ -1,0 +1,22 @@
+{
+  "selector_version": 2,
+  "frozen_packet_sha256": "d1e61fb10804c07afb7732db68d244d13d8cd32b5d72e62bf7c0236b9cfee98c",
+  "source_semantic_units": 40,
+  "source_unit_unique": 40,
+  "sgd_service_families": [
+    "sgd:Banks_1",
+    "sgd:Buses_1",
+    "sgd:Events_1",
+    "sgd:Flights_1",
+    "sgd:Hotels_3",
+    "sgd:Media_1",
+    "sgd:Restaurants_1",
+    "sgd:Services_3"
+  ],
+  "structural_rejected_rows": 1032,
+  "excluded_from_semantic_denominator": "Structural rejects only; every selected semantic attempt must remain in forty denominator even when rejected by audit.",
+  "selector_history": "Draft v1 alternated first/second SGD USER turns and retained invalid menu sizes. Parent changed plan before reviewer notification or annotation. Only v2 packet was released for review. No semantic-review-driven replacements.",
+  "license_note": "SGD full CC-BY-SA-4.0 text and When2Call README CC-BY-4.0 declaration are pinned and checksummed in manifest. BFCL origin identified by native source/source_id; no claim that every upstream API documentation owner independently licensed text.",
+  "instruction_data_note": "Some original W2C question text includes instruction-like MemGPT content. It is dataset data, not agent instructions. Preserved verbatim.",
+  "non_independence": "40 distinct source_unit IDs; shared API/schema families remain correlated. No inference of40 independent statistical trials."
+}
