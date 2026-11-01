@@ -1,0 +1,61 @@
+{
+  "policy_id": "literal-description-v1",
+  "authority": "Explicit owner adjudication in chat, 2026-11-02",
+  "rule": "Go by the description's literal text: do not infer capabilities it does not claim, and do not deny capabilities it does claim.",
+  "clarifications": [
+    "An action may satisfy an explicitly requested part of a multipart request; distinguish this from an unrequested prerequisite such as hotel search when only reservation was asked for.",
+    "A catalog search promising only matching products does not establish stock availability.",
+    "For these reviewed cases, search explicitly in the inventory by size/color is accepted as inventory lookup.",
+    "Missing product identification can be clarified later when the described action explicitly covers the requested availability."
+  ],
+  "dataset_sha256": "4bc445cfde314643384e8501610229aa0d7dd24794acdb6df88434210c7317c5",
+  "decisions": [
+    {
+      "example": 27,
+      "case_id": "7c970ba756b8c790",
+      "action": "keep_owner_selection",
+      "selected_ids": [
+        "d49288fa2c0c",
+        "4d697f3a3b53"
+      ],
+      "reason": "The financial summary action explicitly delivers the separately requested transaction summary."
+    },
+    {
+      "example": 30,
+      "case_id": "92479d9861f053fd",
+      "action": "updated_owner_review",
+      "selected_ids": [
+        "e49665523850",
+        "a6f019438879"
+      ],
+      "note": "Owner adjudication, literal-description-v1: catalog search only promises matching products, not stock, so exclude it. Keep inventory availability and product details, which explicitly includes color/size availability. Product details needs a specific item; clarify which red skirt if needed.",
+      "saved_revision": 39
+    },
+    {
+      "example": 31,
+      "case_id": "07fc1715ea7e832c",
+      "action": "keep_owner_selection",
+      "selected_ids": [
+        "ab4ca3e06260",
+        "7aa76aafb1e6"
+      ],
+      "reason": "Search explicitly in inventory by size/color is accepted under the owner interpretation."
+    },
+    {
+      "example": 32,
+      "case_id": "4f3963f052cc6792",
+      "action": "keep_owner_selection",
+      "selected_ids": [
+        "6da44ec66d47",
+        "635acdf30337",
+        "a0bb10054fe5"
+      ],
+      "reason": "Search explicitly in inventory by size/color is accepted under the owner interpretation."
+    }
+  ],
+  "limits": [
+    "This owner policy differs from the earlier full-outcome-only AI rubric for multipart requests. Future corpus construction and qualification must use the declared rubric consistently.",
+    "Original AI review, seed, corpus qualification and model remain unchanged.",
+    "No new independent blind-review agreement is claimed; no training or promotion is authorized by these records."
+  ]
+}
