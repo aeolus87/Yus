@@ -1,0 +1,28 @@
+{
+  "scope": "CPU token assembly only; no neural forward, loss or optimizer work; future utility is not wired into or used to restart frozen experiment",
+  "freeze": "c862f462f164cf8205956c180907f77abecfc9952bff5d4b3b9e90bc85295400",
+  "helper_sha256": "6d4ff34e34a21aa291f6d4e52074f13539166ce62938c7f14e24690a0514688d",
+  "tokenizer_pad_id": 0,
+  "first_original_failure": {
+    "step": 1,
+    "selected_batch_width": 45,
+    "old_cache_width": 44,
+    "authored_cache_width": 49
+  },
+  "all_schedules": {
+    "replay": {
+      "batches": 200,
+      "rows": 3200,
+      "min_batch_width": 20,
+      "max_batch_width": 44
+    },
+    "repair": {
+      "batches": 200,
+      "rows": 3200,
+      "min_batch_width": 36,
+      "max_batch_width": 49
+    }
+  },
+  "active_ids_masks_types_and_directions_preserved": true,
+  "no_model_work": true
+}

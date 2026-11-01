@@ -1,0 +1,54 @@
+{
+  "scope": "Separate AI contexts on shared host, no human gold/security isolation/independent training replication",
+  "prescore_researcher": "bounded targeted-repair vs matched replay-only control and unchangedparent; fixedrecipe/gates and synthetic/exposure limits",
+  "prescore_verifier": {
+    "freeze_ready": true,
+    "source_and_canonical_token_regeneration": true,
+    "pairs_by_partition": {
+      "authored_train": 432,
+      "old_replay": 1539,
+      "new_eval": 216,
+      "broad_eval": 471,
+      "historical_eval": 216,
+      "old_positive_calibration": 154
+    },
+    "maximum_tokens": 52,
+    "both_reviewers_agree120": true,
+    "shared_replay_pairs_and_directions_match200_steps": true
+  },
+  "prefit_review_limitation": "Source/token/sampler checks did not exercise heterogeneous batch assembly; this missed implementation bug invalidated execution",
+  "postfailure_verifier": {
+    "repair_failing_step": 1,
+    "selected_batch_width": 45,
+    "old_cache_width": 44,
+    "authored_cache_width": 49,
+    "repair_updates_before_failure": 0,
+    "no_repair_forward_before_failure": true,
+    "replay_control_200_ordered_finite_updates_and_weight_integrity": true,
+    "no_evaluation_scores": true,
+    "stop_rule_honored": true
+  },
+  "postfailure_researcher": "No efficacy result; a later separately authorized fresh freeze may retain exact scientific recipe with mechanical padding fix; prefer restart both arms from original parent",
+  "prospective_root_cpu_dry_run": {
+    "batches": 400,
+    "selected_rows": 6400,
+    "active_tokens_masks_types_directions_preserved": true,
+    "no_neural_work": true
+  },
+  "no_training_retry": true,
+  "no_promotion": true,
+  "protected_final_untouched": true,
+  "prospective_fix_verifier": {
+    "verdict": "CPU array assembly pass only",
+    "independently_assembled_batches": 400,
+    "selected_rows": 6400,
+    "active_ids_masks_types_orientations_exact": true,
+    "actual_first_failure_45_token_batch_assembles": true,
+    "helper_hash_and_dry_run_export_match": true,
+    "frozen_experiment_check_still_passes": true,
+    "helper_unwired_no_neural_restart": true,
+    "limits": "Not verification of future training trajectory, numerical success or efficacy"
+  },
+  "software_tests_before_training": 75,
+  "software_tests_after_prospective_helper": 79
+}
