@@ -213,3 +213,7 @@ Relevant primary evidence includes [SigLIP](https://arxiv.org/abs/2303.15343),
 [SelectiveNet](https://proceedings.mlr.press/v97/geifman19a.html). Their experiments
 are not Yus benchmarks. The source-by-source research record states which
 recommendations are direct observations, mathematical facts or transfer hypotheses.
+
+Historical investigation source is committed at `eb4913b`. Later batching changes intentionally invalidate old experiment source freezes in the current checkout; replay from that commit, never rewrite the old seals. The experimental worker now uses the verified batched preparation method; the default runtime already did so.
+
+Prior pair-head evidence was checked before recommending a refusal readout: `benchmarks/results/pair-probe-v1-summary.json` failed advancement. Its mean false-acceptance reduction was 0.03998 versus cosine and 0.03061 versus its affine control, below both 0.05 targets. A selected-action applicability readout has a different target, but closely related features; no success is presumed. See `research/applicability-v2-investigation/next-step.json` for the proposal, overfitting risks and required preregistration. No further training was executed.

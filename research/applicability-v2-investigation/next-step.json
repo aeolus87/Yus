@@ -1,0 +1,26 @@
+{
+  "status": "Research recommendation only; no further training executed",
+  "decision": "Preserve the original encoder and action picker. Investigate rejecting an invalid selected action separately.",
+  "prior_evidence": {
+    "artifact": "benchmarks/results/pair-probe-v1-summary.json",
+    "advance_screen_pass": false,
+    "negative_acceptance_reduction_vs_cosine": 0.039978213507625274,
+    "negative_acceptance_reduction_vs_control": 0.030610021786492372,
+    "limitation": "Earlier 769-parameter pair head missed both 0.05 rejection-improvement targets. It used reference/root equality, not full-menu action applicability or selected-winner validity. Its failure limits confidence in a similar new head."
+  },
+  "proposal": "One fixed regularized linear acceptance readout on frozen original raw embeddings. Candidate features: absolute pair difference, pair product, top cosine and top-runner-up gap. Train only on 141 training cases, label the selected action by membership in the full valid set. Never change argmax.",
+  "risks": [
+    "770 features with only 141 training requests risks overfitting; regularization and scaling must be fixed using training groups before calibration.",
+    "Repeated development inspection makes development exploratory, not independent confirmation.",
+    "19 development no-match cases require zero false acceptances to satisfy a 5% cap.",
+    "Calibration may show no feasible threshold; that is a stop, not permission to retune."
+  ],
+  "preconditions": [
+    "Preregister exact recipe and group-aware training-only checks; isolated verifier review before execution.",
+    "Calibrate joint correct-acceptance, wrong-answer and no-match constraints rather than merely retaining supported top scores.",
+    "Stop before reserved evaluation if any development gate fails; measure full-handler timing and size."
+  ],
+  "historical_replay_commit": "eb4913b",
+  "protected_confirmation_opened": false,
+  "research_evaluation_scored": false
+}

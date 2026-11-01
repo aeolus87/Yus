@@ -128,14 +128,25 @@ class Encoder:
         return self.torch.nn.functional.normalize(self.model(features)['sentence_embedding'].float(), dim=-1)
 
     def prepare(self, options):
+        missing = []
+        seen = set()
+        # Protect requested cache hits before inserting newly encoded actions.
         for option in options:
             text = option['text']
             self.validate(text, 'action')
-            if text not in self.cache:
-                self.cache[text] = self.vectors([text], 'action').detach().float()
+            if text in self.cache:
+                self.cache.move_to_end(text)
+            elif text not in seen:
+                missing.append(text)
+                seen.add(text)
+        if missing:
+            vectors = self.vectors(missing, 'action').detach().float()
+            for index, text in enumerate(missing):
+                self.cache[text] = vectors[index:index + 1]
                 if len(self.cache) > 256:
                     self.cache.popitem(last=False)
-            self.cache.move_to_end(text)
+        for option in options:
+            self.cache.move_to_end(option['text'])
 
     def scores(self, case):
         normalize_options(case['options'])
