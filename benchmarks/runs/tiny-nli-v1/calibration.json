@@ -1,0 +1,50 @@
+{
+  "freeze": "81cc79d9e9f749d2ea8756e95bb539d9d6780f7f4896a4c215f9c2b5b05e7b5f",
+  "development_hashes": {
+    "minilm": "400ed7c719ae3ccda530917a7b746c9f5095865a56a9277b3abf246c0f74a5e4",
+    "nli": "a686e8049ad01212abb3f6ae5bb320eb09eff3e7fc47badbe9c121383e238f7c"
+  },
+  "thresholds": {
+    "minilm": 0.1817797307051389,
+    "nli": -4.824941873550415
+  },
+  "metrics": {
+    "minilm": {
+      "n": 40,
+      "supported": 20,
+      "none": 20,
+      "supported_forced_choice_correct": 18,
+      "supported_correct_accepted": 18,
+      "supported_wrong_accepted": 1,
+      "supported_abstained": 1,
+      "none_accepted": 17,
+      "errors": 0
+    },
+    "nli": {
+      "n": 40,
+      "supported": 20,
+      "none": 20,
+      "supported_forced_choice_correct": 11,
+      "supported_correct_accepted": 11,
+      "supported_wrong_accepted": 8,
+      "supported_abstained": 1,
+      "none_accepted": 19,
+      "errors": 0
+    }
+  },
+  "candidate_gates": {
+    "forced": false,
+    "useful": false,
+    "wrong": false,
+    "none": false,
+    "errors": true,
+    "latency": false,
+    "weights": true,
+    "rss": true,
+    "fixtures": true
+  },
+  "candidate_eligible": false,
+  "profiles": {},
+  "stop_if_ineligible": true,
+  "confirmation_opened": false
+}

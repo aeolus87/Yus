@@ -34,6 +34,8 @@ The [new-task hybrid confirmation](benchmarks/HYBRID_CONFIRMATION_V1.md) improve
 
 ## Current research
 
+The [tiny entailment qualification](benchmarks/TINY_NLI_V1_RESULTS.md) is closed at development: the 12.75M candidate ranked 11/20 supported actions correctly versus MiniLM’s 18/20, and accepted 19/20 unsupported requests under the matched new calibration rule. It was not promoted; fresh confirmation and old regression cohorts remain unscored in that experiment. The original runtime/profile is unchanged.
+
 - Investigate multilingual embedding compression, a major share of Laya multilingual’s parameters.
 - Evaluate quality across unseen workflows, languages, candidate counts, and abstention conditions.
 - Separate model improvements from preprocessing, caching, and multi-pass system improvements.

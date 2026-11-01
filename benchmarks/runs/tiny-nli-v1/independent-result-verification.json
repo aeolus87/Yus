@@ -1,0 +1,179 @@
+{
+  "status": "Verified saved arithmetic/source checks; candidate closed, no promotion",
+  "no_model_execution": true,
+  "role_disclosure": "Reviewer authored confirmation data; independent implementation/arithmetic review, not independent data authorship or human validation.",
+  "freeze_digest": "81cc79d9e9f749d2ea8756e95bb539d9d6780f7f4896a4c215f9c2b5b05e7b5f",
+  "checks": {
+    "freeze_bound": true,
+    "brief_hash": true,
+    "source_hashes": true,
+    "review_hashes": true,
+    "token_audit_hashes": true,
+    "code_hash": true,
+    "asset_hashes_bytes": true,
+    "minilm_score_binding": true,
+    "minilm_threshold": true,
+    "minilm_raw_arithmetic": true,
+    "minilm_metrics": true,
+    "minilm_timings": true,
+    "minilm_changed_timings": true,
+    "minilm_timings_by_count": true,
+    "minilm_parameter_arithmetic": true,
+    "nli_score_binding": true,
+    "nli_threshold": true,
+    "nli_raw_arithmetic": true,
+    "nli_metrics": true,
+    "nli_timings": true,
+    "nli_changed_timings": true,
+    "nli_timings_by_count": true,
+    "nli_parameter_arithmetic": true,
+    "native_logit_difference_exact": true,
+    "gate_arithmetic": true,
+    "ineligible": true,
+    "confirmation_regression_unscored_profiles_unexported": true,
+    "fresh_backend_processes": true,
+    "smoke": true,
+    "amendment_scientific_recipe_unchanged": true
+  },
+  "recomputed_thresholds": {
+    "minilm": 0.1817797307051389,
+    "nli": -4.824941873550415
+  },
+  "recomputed_metrics": {
+    "minilm": {
+      "n": 40,
+      "supported": 20,
+      "none": 20,
+      "supported_forced_choice_correct": 18,
+      "supported_correct_accepted": 18,
+      "supported_wrong_accepted": 1,
+      "supported_abstained": 1,
+      "none_accepted": 17,
+      "errors": 0
+    },
+    "nli": {
+      "n": 40,
+      "supported": 20,
+      "none": 20,
+      "supported_forced_choice_correct": 11,
+      "supported_correct_accepted": 11,
+      "supported_wrong_accepted": 8,
+      "supported_abstained": 1,
+      "none_accepted": 19,
+      "errors": 0
+    }
+  },
+  "recomputed_candidate_gates": {
+    "forced": false,
+    "useful": false,
+    "wrong": false,
+    "none": false,
+    "errors": true,
+    "latency": false,
+    "weights": true,
+    "rss": true,
+    "fixtures": true
+  },
+  "candidate_eligible": false,
+  "resources": {
+    "minilm": {
+      "latency": true,
+      "weights": true,
+      "rss": true,
+      "fixtures": true,
+      "latency_ms": {
+        "n": 40,
+        "median": 5.226979003055021,
+        "p95": 8.213508329936301,
+        "max": 8.938790997490287
+      },
+      "changed_latency_ms": {
+        "n": 20,
+        "median": 9.191395511152223,
+        "p95": 15.202242025407035,
+        "max": 19.44066700525582
+      },
+      "parameters": 22713216,
+      "live_parameter_bytes": 90852864,
+      "serialized_weight_bytes": 90868376,
+      "peak_process_rss_bytes": 598228992,
+      "process_id": 50509
+    },
+    "nli": {
+      "latency": false,
+      "weights": true,
+      "rss": true,
+      "fixtures": true,
+      "latency_ms": {
+        "n": 40,
+        "median": 7.419729518005624,
+        "p95": 103.8743128883652,
+        "max": 132.46658397838473
+      },
+      "changed_latency_ms": {
+        "n": 20,
+        "median": 6.9481249956879765,
+        "p95": 8.608530936180616,
+        "max": 9.837792022153735
+      },
+      "parameters": 12750594,
+      "live_parameter_bytes": 51002376,
+      "serialized_weight_bytes": 25513196,
+      "peak_process_rss_bytes": 610844672,
+      "process_id": 50550
+    }
+  },
+  "calibration_details": {
+    "minilm": {
+      "supported_n": 20,
+      "ascending_threshold_index": 1,
+      "threshold": 0.1817797307051389,
+      "score_retained_supported": 19,
+      "first8_timings_ms": [
+        4.291958000976592,
+        4.9233330064453185,
+        5.17954200040549,
+        4.896041995380074,
+        4.5399999944493175,
+        3.9520839927718043,
+        3.994916973169893,
+        4.241209011524916
+      ],
+      "remaining32_max_ms": 8.938790997490287
+    },
+    "nli": {
+      "supported_n": 20,
+      "ascending_threshold_index": 1,
+      "threshold": -4.824941873550415,
+      "score_retained_supported": 19,
+      "first8_timings_ms": [
+        60.39941596100107,
+        132.46658397838473,
+        97.65750000951812,
+        78.87145900167525,
+        118.34558396367356,
+        80.65583399729803,
+        103.11266704229638,
+        44.49262504931539
+      ],
+      "remaining32_max_ms": 12.841375020798296
+    }
+  },
+  "native_option_pairs_checked": 185,
+  "native_logit_difference_max_error": 0,
+  "profiles_exported": false,
+  "forbidden_confirmation_regression_artifacts_found": [],
+  "interpretation": {
+    "quality": "Fixed NLI checkpoint/template fails ranking, useful coverage, supported mistakes and none acceptance on development. Does not disprove all small task-trained classifiers.",
+    "timing": "First8NLIcase timings exceed20ms; remaining32maximum12.8414ms, changed-options maximum9.8378ms. Consistent with first-shape/startup effects, but saved timings alone cannot prove backend cause. Do not drop observations or replace frozenp95.",
+    "scope": "Candidate eager versus controlSDPA and pairwise versus independent inputs confound architectural latency isolation. Parameter bytes are not process/driver memory.",
+    "mechanical_amendment": "Reviewed cbb3bfb bookkeeping-only dict filtering before model construction; archived amendment reports no forward. Scientific freeze unchanged except code hash. Chronology supported by versioned records, not independently observed process history."
+  },
+  "source_hashes": {
+    "freeze_file": "5c57bcf7473e181b0c74d392e36db08c3a7edff72d712d17fcc831e9b00124a0",
+    "calibration": "a2facd94538ce491201974095dc12e131b3fb063b038111a0ec4d444e99b3669",
+    "development_minilm": "400ed7c719ae3ccda530917a7b746c9f5095865a56a9277b3abf246c0f74a5e4",
+    "development_nli": "a686e8049ad01212abb3f6ae5bb320eb09eff3e7fc47badbe9c121383e238f7c",
+    "smoke": "92aa37644dd422fbd6a50ea0c378907f977f812663c11f1a6cf2b1780f28abc9"
+  }
+}
