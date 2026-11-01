@@ -1,0 +1,72 @@
+{
+  "spec": {
+    "models": [
+      "parent",
+      "replay",
+      "repair"
+    ],
+    "query_sets": [
+      "old",
+      "new"
+    ],
+    "reference_banks": [
+      "old",
+      "new"
+    ],
+    "queries_per_set": 36,
+    "references_per_bank": 6,
+    "pairs_per_cell": 216,
+    "pairs_total": 2592,
+    "directional_inputs": 5184,
+    "new_cross_pairs": 1296,
+    "diagonal_control_pairs": 1296,
+    "score": "raw pair, both directional logits averaged, mean2fixedreferences/class, firstclass tie",
+    "cutoff": -3.635312557220459,
+    "cutoff_scope": "individual pair only, never class means",
+    "batch": 32,
+    "forward_budget_seconds_per_model_cell": 120,
+    "diagonal_replay_tolerance": 0.0001,
+    "analysis": "all cells; paired bank changes within identical queries; no paired query-set causal estimate",
+    "no_training": true,
+    "no_bank_selection": true,
+    "no_recalibration": true,
+    "no_promotion": true,
+    "no_protected_access": true,
+    "scope": "retrospective inspected authored diagnostic; no new confirmation or natural-user accuracy"
+  },
+  "source": {
+    "repair_freeze": "84acf61144224fd1be59a37006dbe2f4e938c4782dede0aa948c7b6792a6bf73",
+    "repair_summary": "388062dd5855784e58547f1deb6277e074ddb9722b26ddba4e478455b92bda4b",
+    "repair_training": "eb3e48dcfbaf219b8457abfa6db2a170e48b119fd05f2ecae091346bdfce5920",
+    "parent_arrays": "f7ae77cbfda7a356247bf327681ed4b3f35d0fa11e3c7eb5306c57916b5b7fcd",
+    "repair_training_seal": "774879e4347a1c7f859e4d8ff58e30eb07f4dbe9b10dc808384dd0625f18ff0d",
+    "data": {
+      "benchmarks/challenges/operation-topic-v1.json": "adba53e418cab41ccafd52f0d7f0823e9defcda8358962bfe0ece9278b464ba2",
+      "benchmarks/challenges/operation-repair-v1-eval.json": "69b0cd44cba1f68a1ee267b1246648fa4f937a42e13ba48bf57b693c1e549d95"
+    },
+    "weights": {
+      "parent": "4d5aeed4efbb55fbf75aa5060c72e8a8b5fae3d7328452bc3b9c4476775bbd06",
+      "replay": "8a013d33280e0e798eb49270ca8b30dc9397f81a58151b4ebea797cdf76fb33d",
+      "repair": "e0aa00853be0863c63470ec93e21eee912ef489c25eb26053ef8b5927bc10484"
+    }
+  },
+  "plan": "3c70c99b64cee8a6bce5fcbfb34a055ba64ccdc1b92532e2328a46f555bcdce7",
+  "tokens": "37beed98689ca69bd2b21caef7d803c3ce70374622aaef34326f04a487e735b4",
+  "lengths": {
+    "old_old": 49,
+    "old_new": 51,
+    "new_old": 50,
+    "new_new": 52
+  },
+  "code": "bf76cf927daba8814ea40827382a9ccb763d70db87d8dd9ff0c48af4e51a8fe3",
+  "brief": "78378c6c1fcd5ad96334dd7812a25cd0ff34eeb5ae4181224f939021c5d7d50a",
+  "ancillary": {
+    "research/YUS_CROSSED_REFERENCE_V1_PROPOSAL.md": "a551849c2d8947a0257d82f21d09fa110690abea858aa1b9e0a97c25701bae60",
+    "research/YUS_CROSSED_REFERENCE_V1_CHALLENGE.md": "a4afefab30733b0cbe7bab0d698baae70a30827b6dde081d1ad9406ce17e5891"
+  },
+  "packages": {
+    "numpy": "2.5.4",
+    "torch": "2.15.0",
+    "transformers": "5.22.1"
+  }
+}
