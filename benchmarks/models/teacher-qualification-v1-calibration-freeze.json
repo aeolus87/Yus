@@ -1,0 +1,51 @@
+{
+  "freeze_sha256": "6cf6d98bfe84d281625a600e15763466b26399764a896e1d785f1de17fd69d7e",
+  "training_sha256": "0ba0a26fefede04fc0c8500077ee22d430bd912ce28e6a46e94ad0403d6d615b",
+  "arrays_sha256": "01c336808dbae18ffae887da16e1e2ad094d2e7c6de237e3be40c45b2db3abe0",
+  "records": [
+    {
+      "fold": 0,
+      "positive_n": 143,
+      "thresholds": {
+        "teacher": -9.452228546142578,
+        "cosine": 0.3672059272763444,
+        "control": -0.6139778054787743
+      },
+      "accepted": {
+        "teacher": 136,
+        "cosine": 136,
+        "control": 136
+      }
+    },
+    {
+      "fold": 1,
+      "positive_n": 154,
+      "thresholds": {
+        "teacher": -3.635312557220459,
+        "cosine": 0.40201684239507374,
+        "control": -0.42350235490791244
+      },
+      "accepted": {
+        "teacher": 147,
+        "cosine": 147,
+        "control": 147
+      }
+    },
+    {
+      "fold": 2,
+      "positive_n": 162,
+      "thresholds": {
+        "teacher": -3.916697919368744,
+        "cosine": 0.4561820843836131,
+        "control": -0.3344003144843771
+      },
+      "accepted": {
+        "teacher": 154,
+        "cosine": 154,
+        "control": 154
+      }
+    }
+  ],
+  "inference_seconds": 1.2453457920637447,
+  "test_scores_opened": false
+}
