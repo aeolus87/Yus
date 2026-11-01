@@ -1,0 +1,43 @@
+{
+  "scope": "Isolated static code/design review; no protected case contents, inference or training",
+  "status": "changes_requested",
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "blocking",
+      "issue": "Runner resource gate accesses total_live_parameter_bytes but worker emits total_parameter_bytes",
+      "remedy": "Align gate with measured field"
+    },
+    {
+      "id": "R2",
+      "severity": "blocking",
+      "issue": "Heldout eligibility omits matched baseline ranking/useful coverage and unsupported-acceptance benefit",
+      "remedy": "Apply declared benefit and no-regression on heldout"
+    },
+    {
+      "id": "R3",
+      "severity": "blocking",
+      "issue": "Candidate weights and self-hashed manifest are not bound into immutable runner freeze after training",
+      "remedy": "Record hashes once after training; verify before/after candidate scoring"
+    },
+    {
+      "id": "R4",
+      "severity": "blocking",
+      "issue": "Latency gate uses warmed cached options only, although new menus require option encoding",
+      "remedy": "Gate cold/warm shapes separately or explicitly scope eligibility"
+    }
+  ],
+  "verified_design_properties": [
+    "Full valid sets preserve empty/multiple actions",
+    "Explicit lineage groups checked across all splits",
+    "Independent baseline/candidate calibration",
+    "Artificial smoke cannot directly qualify candidate",
+    "Known protected path rejected before read; no protected-final stage",
+    "Real optimizer embedding/block changes and reload equivalence",
+    "Exclusive stage file creation"
+  ],
+  "limitations": [
+    "Declarations do not independently certify labels/licenses",
+    "Static review only; root owns tests and resolution"
+  ]
+}

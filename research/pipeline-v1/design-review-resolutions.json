@@ -1,0 +1,15 @@
+{
+  "status": "resolved_static_review_and_tests",
+  "remaining_blockers": [],
+  "resolutions": {
+    "R1": "Runner reads worker total_parameter_bytes",
+    "R2": "Development and heldout both require no forced/useful/wrong-supported regression and strict unsupported acceptance reduction",
+    "R3": "Runner seals checkpoint and manifest hashes plus train record before scoring, checks before/after workers",
+    "R4": "Both cached and changed-options handler p95 are gated"
+  },
+  "verification": {
+    "command": "uv run --no-sync pytest -q tests/test_experiment_pipeline.py",
+    "result": "11 passed in 0.54s"
+  },
+  "scope": "Focused review of R1-R4 fixes; no inference/training/protected case contents read. Does not qualify any corpus or candidate."
+}

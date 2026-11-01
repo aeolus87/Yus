@@ -1,0 +1,64 @@
+# One small experiment pipeline
+
+The runner reuses one path for validation, smoke testing, frozen inputs, training, calibration, development gates and evaluation. It never promotes a model automatically and has no stage that opens the existing protected 300-case confirmation.
+
+Run from the repository using its existing model environment:
+
+```sh
+uv run --no-sync python -m yus.experiment_pipeline run \
+  --config benchmarks/experiments/applicability-bce-v1.json \
+  --output benchmarks/runs/my-experiment-01
+```
+
+The checked-in configuration deliberately references the current reviewed seed and failed qualification evidence. **It stops at data validation.** Do not change a status flag to unlock training: the next input needs a qualified larger corpus and explicit family-separated splits. Existing 33 reviewed source units do not provide that corpus. The proposed 100/40/60/100 train/development/calibration/evaluation floors are engineering configuration choices, not statistical power calculations or guarantees.
+
+A separate command verifies the engineering mechanism without using real source examples:
+
+```sh
+uv run --no-sync python -m yus.experiment_pipeline smoke \
+  --device mps \
+  --output benchmarks/runs/my-artificial-smoke-01
+```
+
+Use `--device cpu` if MPS is unavailable. This uses three artificial cases with 2, 8 and 3 options: positive, no-match and multiple-valid. It performs one real optimizer step, verifies finite gradients and actual changes to word embeddings and a transformer block, writes a safetensors checkpoint, reloads it and compares scores. The known unused BERT pooler is the only permitted missing-gradient exception. This is neither a candidate training run nor an accuracy benchmark; it cannot unlock a failed real-data gate.
+
+## Stages and outputs
+
+Each run gets a new directory; an existing directory cannot be overwritten or resumed. Every stage has a started marker and a result or failure record. `report.json` names the outcome and actionable issues. Worker logs and partial checkpoint artifacts are preserved on failure; there is no silent retry, replacement dataset or fallback model.
+
+1. **Config/data:** strict settings, exact valid-option sets (including empty and multiple), unique IDs/descriptions, declared language/review/license policy, qualified evidence bound to the exact dataset, explicit split counts, normalized request overlap and source/API/edit/twin/paraphrase lineage separation. Tokenizer audit enforces raw request <=128 and action <=48 tokens, prefixed input <=256, no truncation. License/language declarations are checked, not proved true.
+2. **Freeze:** hashes of settings, dataset, qualification, executable code and pinned local encoder assets, plus installed package versions. Missing local assets fail explicitly; the worker does not download a substitute. Inputs are checked before and after every worker process.
+3. **Artificial smoke:** mixed-batch full encoder optimizer/save/reload mechanism check on the frozen code/assets. Its artifact and status are separate from the trained candidate.
+4. **Train:** one fixed seed/step budget; role-marked shared MiniLM plus two scalar parameters; no checkpoint tournament or validation-based selection. Cases share total loss mass, with balanced positive/negative pair mass when both exist. Every compatible action is positive. The encoder is updated, not only scale/bias. Final weights and manifest are bound independently to the immutable training result before scoring.
+5. **Calibrate/develop:** original raw MiniLM and candidate run in separate processes. Each gets its own threshold from calibration only: largest cut retaining `ceil(.95*n)` of ALL supported top scores. Equal-score ties abstain at margin <=1e-7. Development checks actual correct acceptance, supported mistakes and unsupported acceptance; retention is not useful coverage. Candidate must meet absolute targets, not regress supported ranking/useful coverage/wrong acceptance, and improve unsupported acceptance. If it fails, evaluation scoring never starts.
+6. **Evaluate:** score the configured research evaluation split once with sealed thresholds. Apply the same quality/resource/baseline comparison rules. Fewer unsupported acceptances is the declared benefit for this experiment; a baseline with zero unsupported errors cannot be improved on that count, and a tie does not establish benefit. Results are descriptive engineering evidence, not a population guarantee or competitor ranking. No automatic deployment or protected-final evaluation follows.
+
+Model work has one wall budget covering the workers; timeout/failure preserves the record. A fixed seed records one run's recipe but does not guarantee bit-identical MPS training across environments.
+
+## Corpus contract
+
+The dataset JSON needs `language: "en"`, `label_policy`, `annotation_status` (`human-reviewed` or `AI-reviewed-provisional`), a `licenses` mapping keyed by source, and `cases`. Every case contains:
+
+- `id`, `request`, `options: [{id, text}]`, `valid_option_ids: []` or the complete matching set.
+- `split`: `train`, `development`, `calibration` or `evaluation`.
+- `provenance`: `source`, `source_unit`, `lineage_group`, and applicable `api_family_key`, `edit_lineage`, `paraphrase_group`, `twin_group`. All descendants of each group stay in one split.
+
+Every split needs supported and no-match examples. Pair menus and schema variants are not independent observations. The qualification JSON needs a `qualified` or `provisionally_qualified` status, nonempty boolean `gates` all true, and `dataset_sha256` for these exact bytes. This is an evidence interface, not a semantic truth detector: upstream label review and source licensing still require real checking. AI-only qualification remains provisional in reports.
+
+Training receives only the training cases. Calibration and development workers receive only their own split; evaluation cases reach a worker only after development passes. Schema/lineage validation reads the configured research dataset before training; that validation is not a model evaluation. The unrelated protected 300-case file is explicitly rejected before reading.
+
+## Resource accounting
+
+Full FP32 parameters include the 22,713,216-parameter shared encoder and two scalars. Serialized weights and live parameter bytes must each fit 100,000,000 bytes. Inference RSS must fit 1,000,000,000 bytes; training/smoke process RSS is reported separately and never used as a stand-in for inference memory.
+
+Each fresh score process keeps individual full-handler timings: initial cache-cleared calls (including first-seen shapes), explicitly warmed cached calls, and later changed-option cache-cleared calls. All three p95 values must meet 20 ms. Tokenization, validation, option encoding when uncached, query encoding, scoring, current-ID mapping and synchronization are included. Startup model loading is reported separately. MPS current/driver allocation figures are separate overlapping views, never added to RSS. These measured p95s do not guarantee every future request meets 20 ms.
+
+## Status meanings
+
+- `blocked`: prerequisite evidence/data contract failed; no model worker should have run.
+- `failed`: execution error/timeout; inspect the named stage/log.
+- `candidate_rejected`: a completed quality/resource/comparison gate failed.
+- `engineering_smoke_passed`: artificial training plumbing works; candidate remains ineligible.
+- `research_gates_passed`: configured research evaluation passed; promotion remains disabled.
+
+Meaningful tests exercise early worker suppression, protected input rejection, data and lineage mistakes, full valid sets, independent calibration, checkpoint tampering, immutable results, cold-option costs, heldout regression and a successful fake-worker stage flow. Real-model smoke separately verifies optimizer gradients and serialization rather than mocking them.

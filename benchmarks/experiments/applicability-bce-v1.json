@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "applicability-bce-v1",
+  "dataset": "benchmarks/challenges/applicability-v1-reviewed-seed.json",
+  "qualification": "research/applicability-v1/assessment.json",
+  "device": "mps",
+  "minimum_cases": {"train": 100, "development": 40, "calibration": 60, "evaluation": 100},
+  "training": {"seed": 87, "steps": 200, "batch_cases": 8, "lr": 0.00002, "weight_decay": 0.01, "max_seconds": 3600},
+  "gates": {
+    "forced_min": 0.9,
+    "useful_min": 0.85,
+    "unsupported_max": 0.05,
+    "wrong_supported_max": 0.05,
+    "p95_ms_max": 20,
+    "weight_bytes_max": 100000000,
+    "rss_bytes_max": 1000000000
+  }
+}
