@@ -52,7 +52,15 @@ def standard_run(directory,repo):
     issues=[]
     for item in (report or {}).get('issues',[]):
         code=safe(item.get('code','issue'));message=safe(item.get('message',''))
-        if code not in {v['code'] for v in issues}:issues.append({'code':code,'message':message})
+        existing=next((v for v in issues if v['code']==code),None)
+        if existing:
+            existing['count']+=1
+            if len(existing['examples'])<4:existing['examples'].append(message)
+        else:issues.append({'code':code,'message':message,'count':1,'examples':[message]})
+    practice=load(directory/'smoke.worker.json') or {}
+    batch=practice.get('artificial_batch_audit',{})
+    practice_summary={'menu_sizes':batch.get('case_option_counts',[]),'includes_no_match':batch.get('includes_none_valid'),
+                      'includes_multiple_correct':batch.get('includes_multiple_valid'),'reload_difference':number(practice.get('reload_max_abs_error'))}
     files=freeze.get('files',{})
     data_hash=next((short_hash(v) for k,v in files.items() if '/challenges/' in k),None)
     code_hash=files.get(str(repo/'src/yus/experiment_pipeline.py'))
@@ -80,7 +88,7 @@ def standard_run(directory,repo):
             'model':freeze.get('model','Not recorded'),'revision':freeze.get('revision'),
             'synthetic':bool(synthetic),'evaluation_scored':(report or {}).get('evaluation_scored'),
             'protected_confirmation_opened':(report or {}).get('protected_confirmation_opened'),
-            'stages':stages,'checks':checks,'issues':issues,'metrics':metrics,
+            'stages':stages,'checks':checks,'issues':issues,'metrics':metrics,'practice_summary':practice_summary,
             'scope':safe((report or {}).get('scope') or (report or {}).get('limitations')),
             'origin':'Reusable pipeline','source_label':str(directory.relative_to(repo))}
 

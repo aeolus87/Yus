@@ -1,0 +1,37 @@
+/* Pure presentation mapping. Unreached steps are plans, never invented executions. */
+(function(root){
+'use strict';
+const statuses={engineering_smoke_passed:'Setup works',research_gates_passed:'Research checks passed',blocked:'Needs fixing',failed:'Run error',candidate_rejected:'Did not meet the target',awaiting_report:'Waiting for report'};
+const definitions=[
+ ['Choose the test settings',['config'],'Choose the model, test data and limits before the experiment starts.'],
+ ['Check the data',['data'],'Make sure the examples have reviewed answers, permission to reuse them, and separate learning and testing groups.'],
+ ['Lock the setup',['freeze'],'Record the exact files and model version so the experiment can be repeated.'],
+ ['Test the setup',['smoke','smoke-binding','smoke-score-baseline','smoke-score-candidate'],'Try artificial examples first and check that saving and loading the model works.'],
+ ['Train the model',['train','candidate-binding'],'Let the model learn from the approved training examples.'],
+ ['Set the confidence rule',['calibration-baseline','calibration-candidate'],'Choose when the model should answer and when it should refuse.'],
+ ['Check new examples',['development-baseline','development-candidate','calibration'],'Check examples that were not used to teach the model.'],
+ ['Final test',['evaluation-baseline','evaluation-candidate'],'Measure the original and new models on the reserved final test.']
+];
+function name(r){const n=r.name||'';if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
+function state(stages){return stages.some(s=>s.status==='failed')?'failed':stages.some(s=>s.status==='blocked')?'blocked':stages.length&&stages.every(s=>s.status==='passed')?'passed':stages.length?'pending':'unreached';}
+function step(title,raw,description){return {title,raw,description,status:state(raw),seconds:raw.length&&raw.every(s=>typeof s.seconds==='number')?raw.reduce((a,s)=>a+s.seconds,0):null};}
+function flow(r){let nodes=[],note='Follow the arrows. Click a step for details. These are grouped phases; individual scoring jobs can be interleaved.';
+ if(r.kind==='engineering_smoke'){
+ const defs=[['Lock the setup',['freeze'],definitions[2][2]],['Try a tiny practice batch',['smoke'],'Use artificial requests to test learning, saving and loading. This measures the machinery, not accuracy.']];
+ if(r.stages.some(s=>s.name.startsWith('smoke-score')||s.name==='smoke-binding'))defs.push(['Remember the saved model',['smoke-binding'],'Record the saved model fingerprint so later checks use the same files.'],['Check the original model',['smoke-score-baseline'],'Load and score the original model in a fresh process.'],['Check the saved test model',['smoke-score-candidate'],'Load and score the saved practice model in a fresh process.']);
+ nodes=defs.map(([t,keys,d])=>step(t,r.stages.filter(s=>keys.includes(s.name)),d));
+ }else if(['legacy_experiment','data_audit'].includes(r.kind)){
+ note='These are recorded result checks. Their execution order was not recorded; the lines show grouping, not a timeline.';
+ nodes=r.stages.map(s=>step(friendlyCheck(s.name),[s],'Check whether this recorded requirement met its target. Open the technical record for the original check name.'));
+ }else nodes=definitions.map(([t,keys,d])=>step(t,r.stages.filter(s=>keys.includes(s.name)),d));
+ // Preserve unknown stages rather than silently hiding future runner versions.
+ const known=new Set(nodes.flatMap(n=>n.raw.map(s=>s.name)));
+ for(const s of r.stages)if(!known.has(s.name))nodes.push(step(friendlyCheck(s.name),[s],'An additional recorded step from this run.'));
+ if(r.kind==='experiment'&&r.status==='candidate_rejected'&&Object.values(r.checks||{}).some(v=>v===false)){const quality=nodes.find(n=>n.raw.some(s=>s.name==='calibration'));if(quality){quality.status='blocked';quality.explanation='The scoring finished, but the model did not meet the required quality targets. This is a failed result check, not a software crash.';}}
+ const stop=nodes.find(n=>['failed','blocked'].includes(n.status));
+ for(const n of nodes)if(n.status==='unreached')n.explanation=stop?`This step did not run. The run stopped at “${stop.title}”. No result exists for this step.`:'No execution was recorded for this step.';
+ return {nodes,note,stop,summary:statuses[r.status]||r.status};
+}
+function friendlyCheck(s){const k=s.replaceAll('_',' ').toLowerCase();const map={finite_gradients:'Learning calculations stayed valid',encoder_weight_changed:'The model actually changed',full_encoder_training:'The whole model could learn',token_limits_no_truncation:'No example was cut short',reload_score_equivalence:'Saved model gave the same scores',fresh_process_baseline_scoring:'Original model loaded independently',fresh_process_candidate_scoring:'Saved model loaded independently'};if(map[s])return map[s];if(k.includes('forced'))return 'Choose the correct action';if(k.includes('none')||k.includes('unsupported'))return 'Refuse when no action fits';if(k.includes('accepted')||k.includes('coverage'))return 'Answer enough useful requests';if(k.includes('latency'))return 'Answer quickly enough';if(k.includes('memory')||k.includes('size')||k.includes('parameter'))return 'Stay within the size limit';if(k.includes('context'))return 'Understand the request';if(k.includes('exact')||k.includes('agreement'))return 'Check every correct action';return k.charAt(0).toUpperCase()+k.slice(1);}
+const api={flow,name,statuses,friendlyCheck};if(typeof module!=='undefined')module.exports=api;else root.YusFlow=api;
+})(typeof window!=='undefined'?window:globalThis);

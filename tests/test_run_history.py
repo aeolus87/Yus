@@ -90,7 +90,7 @@ def test_http_serves_dashboard_only_and_denies_repo_database_and_mutations(tmp_p
     thread=threading.Thread(target=server.serve_forever,daemon=True);thread.start();base=f'http://127.0.0.1:{server.server_port}'
     try:
         with urlopen(base+'/runs') as response:
-            assert response.status==200 and b'Pipeline runs' in response.read()
+            assert response.status==200 and b'Visual pipeline' in response.read()
             assert 'frame-ancestors' in response.headers['Content-Security-Policy']
         with urlopen(base+'/api/runs') as response:assert json.load(response)['total']==1
         for path in ['/../pyproject.toml','/%2e%2e/pyproject.toml','/benchmarks/runs/run-history.sqlite3','/.hallmark/','/api/runs/not-a-run','/api/runs?limit=oops']:
@@ -98,3 +98,14 @@ def test_http_serves_dashboard_only_and_denies_repo_database_and_mutations(tmp_p
         with pytest.raises(HTTPError) as exc:urlopen(Request(base+'/api/runs',data=b'{}',method='POST'))
         assert exc.value.code==405
     finally:server.shutdown();server.server_close();thread.join(timeout=2)
+
+def test_visual_details_keep_issue_counts_and_practice_summary_without_scores(tmp_path):
+    history,directory=fixture(tmp_path)
+    report=json.loads((directory/'report.json').read_text())
+    report['issues']=[{'code':'split_count','message':f'Group {i} too small'} for i in range(6)]
+    save(directory/'report.json',report)
+    save(directory/'smoke.worker.json',{'artificial_batch_audit':{'case_option_counts':[2,8,3],'includes_none_valid':True,'includes_multiple_valid':True},'reload_max_abs_error':0.0,'scores':[{'private':'must not be copied'}]})
+    history.sync(force=True);detail=history.detail(history.list()['runs'][0]['id'])
+    assert detail['issues'][0]['count']==6 and len(detail['issues'][0]['examples'])==4
+    assert detail['practice_summary']=={'menu_sizes':[2,8,3],'includes_no_match':True,'includes_multiple_correct':True,'reload_difference':0.0}
+    assert 'must not be copied' not in json.dumps(detail)

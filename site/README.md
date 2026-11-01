@@ -66,3 +66,13 @@ A background indexer scans every two seconds while the server is running, even w
 Endpoints: `GET /api/runs` (search/status/type/paging) and `GET /api/runs/<id>`. There are no browser-triggered training, write, delete or arbitrary-file endpoints. Raw prompts/datasets, tracebacks, credentials and local absolute paths are not part of the public payload. The corrected source corpus and protected confirmation data are not read by the app.
 
 Tests cover durable/idempotent indexing, observed-update events, partial JSON writes, SQL parameter handling, missing times, actual historical import and HTTP route restrictions. Browser checks cover search/status filters, opening/closing a successful run, public-tunnel rendering and keyboard focus retention.
+
+The run history opens as a connected workflow, with plain-language steps and a
+clickable explanation panel (a dialog on smaller screens). Green means completed,
+amber marks a stop, and dashed gray nodes have not run. Zoom and Fit control the
+view. Historical experiments show result checks without claiming an execution
+order. Original stage names, exact issue examples, fingerprints and SQLite index
+events remain available under Technical record. The diagram is read-only.
+
+Verify presentation mappings with `node --test tests/run-flow.test.cjs` and the
+Python suite with `uv run --no-sync pytest -q`.
