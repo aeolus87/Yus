@@ -1,0 +1,239 @@
+{
+  "as_of": "2026-11-01",
+  "scope": "Primary-source competitive/task-alignment research only; no model weights downloaded/inference/training/paid API. Public source text/config metadata fetched.",
+  "sources": [
+    {
+      "id": "laya-repo",
+      "url": "https://github.com/NandhaKishorM/laya/blob/03179e818f5922a3a2d9b5b14d418e3977cd2451/README.md",
+      "kind": "maintainer repository",
+      "revision": "03179e818f5922a3a2d9b5b14d418e3977cd2451",
+      "license_scope": "Apache-2.0",
+      "finding_or_limit": "Base-vs-finetuned separation and explicit zero-shot/calibration limitations; not independent comparative measurements"
+    },
+    {
+      "id": "laya-card",
+      "url": "https://huggingface.co/convaiinnovations/laya/blob/7b928d828b7b0e022f929d9bd2e44165aa270148/README.md",
+      "kind": "official model card",
+      "revision": "7b928d828b7b0e022f929d9bd2e44165aa270148",
+      "license_scope": "Apache-2.0",
+      "finding_or_limit": "421M English joint option-mask architecture; T4 benchmarks not M4/Yus quality"
+    },
+    {
+      "id": "jev-docs",
+      "url": "https://docs.typesafe.ai/introduction",
+      "kind": "vendor documentation",
+      "revision": null,
+      "license_scope": "proprietary model",
+      "finding_or_limit": "Public typed API, no public weights/size or full recipe verified"
+    },
+    {
+      "id": "jev-primer",
+      "url": "https://docs.typesafe.ai/introduction/machine-learning-primer",
+      "kind": "vendor documentation",
+      "revision": null,
+      "license_scope": "proprietary model",
+      "finding_or_limit": "RLCD output contract claims, not independent calibration proof"
+    },
+    {
+      "id": "kev-08-card",
+      "url": "https://github.com/jaredpalmer/kev/blob/2074cc44256200bb37540103fa4572901faa10f3/docs/model-cards/kev-0.8b.md",
+      "kind": "maintainer model card",
+      "revision": "2074cc44256200bb37540103fa4572901faa10f3",
+      "license_scope": "Apache-2.0",
+      "finding_or_limit": "0.8B pointer/LoRA architecture; owner transfer metrics not a matched Yus benchmark"
+    },
+    {
+      "id": "nanojev",
+      "url": "https://github.com/TianyuCodings/NanoJev/tree/45b629283ddeb3b3784806f352bbf5e97f71dd40",
+      "kind": "maintainer repository",
+      "revision": "45b629283ddeb3b3784806f352bbf5e97f71dd40",
+      "license_scope": "MIT code only; separate weight/data terms not established",
+      "finding_or_limit": "Candidate set attention and complete-question CE; game evaluation not text-router proof"
+    },
+    {
+      "id": "jevembed",
+      "url": "https://github.com/HITsz-TMG/JevEmbed/tree/d331c4b0f5a0f69b92d94b8f5b2f82853ac83277",
+      "kind": "maintainer repository",
+      "revision": "d331c4b0f5a0f69b92d94b8f5b2f82853ac83277",
+      "license_scope": "Apache-2.0 code",
+      "finding_or_limit": "Embedding decision fine-tuning/data pipeline; not proof for raw MiniLM zero-shot"
+    },
+    {
+      "id": "setfit",
+      "url": "https://arxiv.org/abs/2209.11055",
+      "kind": "primary paper",
+      "revision": "v1",
+      "license_scope": null,
+      "finding_or_limit": "Contrastive sentence adaptation plus supervised class head; fixed-label training contract"
+    },
+    {
+      "id": "setfit-repo",
+      "url": "https://github.com/huggingface/setfit/tree/d70dad84de757d30f03465d120e0d3fad2c725b0",
+      "kind": "maintainer repository",
+      "revision": "d70dad84de757d30f03465d120e0d3fad2c725b0",
+      "license_scope": "Apache-2.0",
+      "finding_or_limit": "Current implementation, no independent inference run"
+    },
+    {
+      "id": "fastfit",
+      "url": "https://arxiv.org/abs/2404.12365",
+      "kind": "primary paper",
+      "revision": "v1",
+      "license_scope": null,
+      "finding_or_limit": "Few-shot many-class token-level contrastive classification; training speed claims only in paper setup"
+    },
+    {
+      "id": "fastfit-repo",
+      "url": "https://github.com/IBM/fastfit/tree/da35a0776f7f8a225608aeb0021188ef02eb29fc",
+      "kind": "maintainer repository",
+      "revision": "da35a0776f7f8a225608aeb0021188ef02eb29fc",
+      "license_scope": "Apache-2.0",
+      "finding_or_limit": "Archived repository observed; not a faithful reproduction of Yus token matching"
+    },
+    {
+      "id": "minilm",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "kind": "official model card",
+      "revision": null,
+      "license_scope": "Apache-2.0",
+      "finding_or_limit": "Semantic similarity/embedding objective; no dynamic action eligibility validation"
+    },
+    {
+      "id": "nli-universal",
+      "url": "https://arxiv.org/abs/2312.17543",
+      "kind": "primary paper",
+      "revision": "v2",
+      "license_scope": null,
+      "finding_or_limit": "NLI universal classification; larger trained classifiers do not prove tiny variant transfer"
+    },
+    {
+      "id": "nli-all33",
+      "url": "https://huggingface.co/MoritzLaurer/deberta-v3-large-zeroshot-v1.1-all-33",
+      "kind": "official model card",
+      "revision": null,
+      "license_scope": "MIT",
+      "finding_or_limit": "Mixture includes BANKING77 and MASSIVE; contamination/overlap disclosure needed"
+    },
+    {
+      "id": "nli-xsmall-metadata",
+      "url": "https://huggingface.co/api/models/MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33",
+      "kind": "official Hub metadata",
+      "revision": "262ae02f29173eec1c250f90804dc7edc677dcff",
+      "license_scope": "MIT",
+      "finding_or_limit": "70,830,722 F16 values; backbone-only prose not total storage"
+    },
+    {
+      "id": "tiny-nli-card",
+      "url": "https://huggingface.co/MoritzLaurer/xtremedistil-l6-h256-zeroshot-v1.1-all-33/blob/c07f66d9cbf781191bee66edfe8ad7856f045781/README.md",
+      "kind": "official model card",
+      "revision": "c07f66d9cbf781191bee66edfe8ad7856f045781",
+      "license_scope": "MIT",
+      "finding_or_limit": "Explicit no held-task zero-shot evaluation; parameter prose inconsistent with actual metadata/config"
+    },
+    {
+      "id": "tiny-nli-metadata",
+      "url": "https://huggingface.co/api/models/MoritzLaurer/xtremedistil-l6-h256-zeroshot-v1.1-all-33",
+      "kind": "official Hub metadata",
+      "revision": "c07f66d9cbf781191bee66edfe8ad7856f045781",
+      "license_scope": "MIT",
+      "finding_or_limit": "12,750,594 F16 values; 25,501,188 raw F16 bytes, 51,002,376 hypothetical FP32 bytes"
+    },
+    {
+      "id": "tiny-nli-config",
+      "url": "https://huggingface.co/MoritzLaurer/xtremedistil-l6-h256-zeroshot-v1.1-all-33/resolve/c07f66d9cbf781191bee66edfe8ad7856f045781/config.json",
+      "kind": "official config",
+      "revision": "c07f66d9cbf781191bee66edfe8ad7856f045781",
+      "license_scope": "MIT",
+      "finding_or_limit": "6layers/256width/30522vocab; labels0entailment/1not_entailment"
+    },
+    {
+      "id": "gliclass-edge",
+      "url": "https://huggingface.co/knowledgator/gliclass-edge-v3.0/blob/df03993a2ed98e5e4a0d2dd7efbbd105abe874cf/README.md",
+      "kind": "official model card",
+      "revision": "df03993a2ed98e5e4a0d2dd7efbbd105abe874cf",
+      "license_scope": "Apache-2.0",
+      "finding_or_limit": "32.7M joint-label alternative; own macroF1~.49/BANKING.0272; A6000 not M4"
+    },
+    {
+      "id": "gliclass-edge-metadata",
+      "url": "https://huggingface.co/api/models/knowledgator/gliclass-edge-v3.0",
+      "kind": "official Hub metadata",
+      "revision": "df03993a2ed98e5e4a0d2dd7efbbd105abe874cf",
+      "license_scope": "Apache-2.0",
+      "finding_or_limit": "32,705,153F32 values=130,820,612 raw bytes; exceeds100MB cap"
+    },
+    {
+      "id": "ettin-reranker",
+      "url": "https://huggingface.co/cross-encoder/ettin-reranker-17m-v1",
+      "kind": "official model card",
+      "revision": "9e4aa35321a6dd1a43ca313f500c4b4f7cfb5cc6",
+      "license_scope": "Apache-2.0",
+      "finding_or_limit": "Retrieval MSE-distilled initialization, not task-aligned decision model; modular extra head files need full accounting"
+    },
+    {
+      "id": "ettin-base",
+      "url": "https://huggingface.co/jhu-clsp/ettin-encoder-17m",
+      "kind": "official model card",
+      "revision": "987607455c61e7a5bbc85f7758e0512ea6d0ae4c",
+      "license_scope": "MIT",
+      "finding_or_limit": "7layers/256width/50368vocab; no local inference measured"
+    },
+    {
+      "id": "ettin-release",
+      "url": "https://huggingface.co/blog/ettin-reranker",
+      "kind": "maintainer release article",
+      "revision": "2026-05-19",
+      "license_scope": null,
+      "finding_or_limit": "267.4pairs/s i7-13700K is retrieval pair throughput, not M4 routing latency"
+    },
+    {
+      "id": "unimc",
+      "url": "https://aclanthology.org/2022.emnlp-main.474/",
+      "kind": "primary paper",
+      "revision": "EMNLP2022",
+      "license_scope": null,
+      "finding_or_limit": "Universal multiple-choice supervision at235M; not a17M performance proof"
+    },
+    {
+      "id": "instructdial",
+      "url": "https://aclanthology.org/2022.emnlp-main.33.pdf",
+      "kind": "primary paper",
+      "revision": "EMNLP2022",
+      "license_scope": null,
+      "finding_or_limit": "Section3.5 trains NONE as correct after gold removal and as distractor; not an OOD guarantee"
+    }
+  ],
+  "observed_repositories": {
+    "NandhaKishorM/laya": {
+      "head": "03179e818f5922a3a2d9b5b14d418e3977cd2451",
+      "commit_date": "2026-10-31T20:28:57Z"
+    },
+    "jaredpalmer/kev": {
+      "head": "2074cc44256200bb37540103fa4572901faa10f3",
+      "commit_date": "2026-10-22T19:27:10Z"
+    },
+    "TianyuCodings/NanoJev": {
+      "head": "45b629283ddeb3b3784806f352bbf5e97f71dd40",
+      "commit_date": "2026-10-16T01:00:50Z"
+    },
+    "HITsz-TMG/JevEmbed": {
+      "head": "d331c4b0f5a0f69b92d94b8f5b2f82853ac83277",
+      "commit_date": "2026-10-12T11:29:12Z"
+    },
+    "IBM/fastfit": {
+      "head": "da35a0776f7f8a225608aeb0021188ef02eb29fc",
+      "archived_observed": true
+    },
+    "huggingface/setfit": {
+      "head": "d70dad84de757d30f03465d120e0d3fad2c725b0",
+      "commit_date": "2026-10-06T09:43:14Z"
+    }
+  },
+  "selected_next_action": "One tiny universal-NLI qualification against current cosine; custom17M training deferred; GLiClass reference off critical path",
+  "not_established": [
+    "Yus superiority to Laya/Jev",
+    "NLI candidate commerce quality or M4 latency",
+    "Guaranteed calibration or OOD detection",
+    "Novel architecture or new trained Yus weights"
+  ]
+}

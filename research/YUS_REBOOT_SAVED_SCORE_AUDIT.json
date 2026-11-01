@@ -1,0 +1,16 @@
+{
+  "scope": "Retrospective oracle bound from saved inspected scores only; no operating threshold selected/exported/applied, no neural inference",
+  "acceptance_data_sha256": "f1cc8133780722734e6bce1b148578e779dfe7e5e87ab368975fbeb209bf7b68",
+  "scores_sha256": "e528802fa49ca9ad9318e3de87fb35a9b8c295499ffd494f6f73fce9595a4714",
+  "supported": 80,
+  "none": 20,
+  "forced_choice_ceiling": 69,
+  "tie_policy": "margin<=1e-7 abstains",
+  "maximum_useful_with_at_most_one_none_accepted": 28,
+  "minimum_wrong_at_that_useful_count": 1,
+  "minimum_none_accepted_for_at_least_68_useful": 20,
+  "minimum_wrong_accepted_for_at_least_68_useful": 10,
+  "statistical_note": "Under hypothetical independent Bernoulli sampling only, 0/20 upper one-sided95% bound is ~13.91%; authored dependent data does not justify that population interpretation",
+  "hypothetical_iid_upper95_zero_of20": 0.13910834066826516,
+  "no_profile_change": true
+}

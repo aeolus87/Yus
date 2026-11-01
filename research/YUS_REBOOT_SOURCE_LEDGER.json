@@ -1,0 +1,125 @@
+{
+  "checked_date": "2026-11-01",
+  "method": "Read author-hosted model API/card/config metadata and primary papers; no weights downloaded or inference. Mutable main metadata resolved to exact revisions listed. Counts are metadata, not measured process memory. License tags are declared licenses; downstream dataset terms need separate checking for retraining.",
+  "models": [
+    {
+      "model": "knowledgator/gliclass-edge-v3.0",
+      "revision": "df03993a2ed98e5e4a0d2dd7efbbd105abe874cf",
+      "declared_license": "apache-2.0",
+      "api_safetensors_total_entries": 32705153,
+      "stored_dtype": "F32",
+      "last_modified_utc_date": "2025-08-12",
+      "card_url": "https://huggingface.co/knowledgator/gliclass-edge-v3.0/blob/df03993a2ed98e5e4a0d2dd7efbbd105abe874cf/README.md",
+      "api_url": "https://huggingface.co/api/models/knowledgator/gliclass-edge-v3.0/revision/df03993a2ed98e5e4a0d2dd7efbbd105abe874cf",
+      "limitation": "Compact joint classifier; eligible only as quality reference under100MBFP32cap."
+    },
+    {
+      "model": "knowledgator/gliclass-v4-edge",
+      "revision": "885af1af8a07edf4ed34df83ca0d995ed8201283",
+      "declared_license": "apache-2.0",
+      "api_safetensors_total_entries": 439790595,
+      "stored_dtype": "mixed F32/BF16",
+      "last_modified_utc_date": "2026-10-24",
+      "card_url": "https://huggingface.co/knowledgator/gliclass-v4-edge/blob/885af1af8a07edf4ed34df83ca0d995ed8201283/README.md",
+      "api_url": "https://huggingface.co/api/models/knowledgator/gliclass-v4-edge/revision/885af1af8a07edf4ed34df83ca0d995ed8201283",
+      "limitation": "Different much larger checkpoint; no model-size equivalence withv3edge."
+    },
+    {
+      "model": "MoritzLaurer/xtremedistil-l6-h256-zeroshot-v1.1-all-33",
+      "revision": "c07f66d9cbf781191bee66edfe8ad7856f045781",
+      "declared_license": "mit",
+      "api_safetensors_total_entries": 12750594,
+      "stored_dtype": "F16",
+      "last_modified_utc_date": "2025-01-16",
+      "card_url": "https://huggingface.co/MoritzLaurer/xtremedistil-l6-h256-zeroshot-v1.1-all-33/blob/c07f66d9cbf781191bee66edfe8ad7856f045781/README.md",
+      "api_url": "https://huggingface.co/api/models/MoritzLaurer/xtremedistil-l6-h256-zeroshot-v1.1-all-33/revision/c07f66d9cbf781191bee66edfe8ad7856f045781",
+      "limitation": "Card no held-task zero-shot evaluation; trainedBANKING77/MASSIVE; copied count prose conflicts withmetadata."
+    },
+    {
+      "model": "cross-encoder/nli-deberta-v3-small",
+      "revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+      "declared_license": "apache-2.0",
+      "api_safetensors_total_entries": 141897731,
+      "stored_dtype": "F32 plus512I64buffer entries",
+      "last_modified_utc_date": "2025-04-15",
+      "card_url": "https://huggingface.co/cross-encoder/nli-deberta-v3-small/blob/fa2804872c3b4bd748f38c0185cc85775361e735/README.md",
+      "api_url": "https://huggingface.co/api/models/cross-encoder/nli-deberta-v3-small/revision/fa2804872c3b4bd748f38c0185cc85775361e735",
+      "limitation": "Small name does not mean MiniLM-sized; API totalincludesbuffer entries."
+    },
+    {
+      "model": "MoritzLaurer/ModernBERT-base-zeroshot-v2.0",
+      "revision": "d421c4545a438fd006fb43f8b981c5d908faa1e1",
+      "declared_license": "apache-2.0",
+      "api_safetensors_total_entries": 149606402,
+      "stored_dtype": "BF16",
+      "last_modified_utc_date": "2025-01-24",
+      "card_url": "https://huggingface.co/MoritzLaurer/ModernBERT-base-zeroshot-v2.0/blob/d421c4545a438fd006fb43f8b981c5d908faa1e1/README.md",
+      "api_url": "https://huggingface.co/api/models/MoritzLaurer/ModernBERT-base-zeroshot-v2.0/revision/d421c4545a438fd006fb43f8b981c5d908faa1e1",
+      "limitation": "Author reports trained-task scores and GPUthroughput, not localtaskruntime."
+    },
+    {
+      "model": "jinaai/jina-reranker-v1-tiny-en",
+      "revision": "aca45de6945b5dc6399abcd2a9c55ded5dc9111f",
+      "declared_license": "apache-2.0",
+      "api_safetensors_total_entries": 33046273,
+      "stored_dtype": "BF16",
+      "last_modified_utc_date": "2025-09-10",
+      "card_url": "https://huggingface.co/jinaai/jina-reranker-v1-tiny-en/blob/aca45de6945b5dc6399abcd2a9c55ded5dc9111f/README.md",
+      "api_url": "https://huggingface.co/api/models/jinaai/jina-reranker-v1-tiny-en/revision/aca45de6945b5dc6399abcd2a9c55ded5dc9111f",
+      "limitation": "Legacyv1license; pairwiserelevance not supportmembership; customcode usage."
+    },
+    {
+      "model": "Qwen/Qwen3-Reranker-0.6B",
+      "revision": "e61197ed45024b0ed8a2d74b80b4d909f1255473",
+      "declared_license": "apache-2.0",
+      "api_safetensors_total_entries": 595776512,
+      "stored_dtype": "BF16",
+      "last_modified_utc_date": "2026-04-16",
+      "card_url": "https://huggingface.co/Qwen/Qwen3-Reranker-0.6B/blob/e61197ed45024b0ed8a2d74b80b4d909f1255473/README.md",
+      "api_url": "https://huggingface.co/api/models/Qwen/Qwen3-Reranker-0.6B/revision/e61197ed45024b0ed8a2d74b80b4d909f1255473",
+      "limitation": "Instruction-aware relevance, outside compactbudget; no inferenceperformed."
+    }
+  ],
+  "papers": [
+    {
+      "title": "GLiClass",
+      "url": "https://arxiv.org/html/2508.07662v1",
+      "version_date": "2025-08-11"
+    },
+    {
+      "title": "Universal NLI classifiers",
+      "url": "https://arxiv.org/html/2312.17543v2",
+      "version_date": "2024-03-22"
+    },
+    {
+      "title": "Qwen3 Embedding/Reranking",
+      "url": "https://arxiv.org/html/2506.05176v1",
+      "version_date": "2025-06-05"
+    },
+    {
+      "title": "Poly-encoders",
+      "url": "https://arxiv.org/abs/1905.01969v4",
+      "version_date": "2020-03-25"
+    },
+    {
+      "title": "ColBERT",
+      "url": "https://arxiv.org/html/2004.12832v1",
+      "version_date": "2020-04-27"
+    },
+    {
+      "title": "Margin MSE",
+      "url": "https://arxiv.org/abs/2010.02666",
+      "version_date": "2020-10"
+    },
+    {
+      "title": "UniMC",
+      "url": "https://aclanthology.org/2022.emnlp-main.474/",
+      "version_date": "2022-12"
+    },
+    {
+      "title": "InstructDial",
+      "url": "https://aclanthology.org/2022.emnlp-main.33/",
+      "version_date": "2022-12"
+    }
+  ]
+}
