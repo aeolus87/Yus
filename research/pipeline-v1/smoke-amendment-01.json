@@ -1,0 +1,12 @@
+{
+  "failed_run": "benchmarks/runs/pipeline-v1/engineering-smoke-01",
+  "code_commit": "aef5023",
+  "failure": "ST wrapper uses 0.model parameter paths, not 0.auto_model",
+  "before_any_forward": true,
+  "before_any_optimizer_step": true,
+  "fix": "Bind exact known BERT pooler/embedding/block tensors by parameter identity instead of wrapper-name strings",
+  "regression_test": "test_parameter_identity_binding_survives_wrapper_rename",
+  "next_run": "engineering-smoke-02",
+  "candidate_data_settings_unchanged": true,
+  "real_corpus_still_ineligible": true
+}

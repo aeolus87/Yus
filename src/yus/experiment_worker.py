@@ -52,9 +52,14 @@ def validate_cases(cases):
         raise ValueError('Duplicate case IDs')
 
 
-UNUSED_POOLER = {'0.auto_model.pooler.dense.weight', '0.auto_model.pooler.dense.bias'}
-TRACKED_WEIGHTS = ('0.auto_model.embeddings.word_embeddings.weight',
-                   '0.auto_model.encoder.layer.0.attention.self.query.weight')
+def parameter_bindings(model):
+    """Bind BERT tensors by identity, independent of ST wrapper names."""
+    backbone = model[0].auto_model
+    names = {id(parameter): name for name, parameter in model.named_parameters()}
+    unused = {names[id(backbone.pooler.dense.weight)], names[id(backbone.pooler.dense.bias)]}
+    tracked = (names[id(backbone.embeddings.word_embeddings.weight)],
+               names[id(backbone.encoder.layer[0].attention.self.query.weight)])
+    return unused, tracked
 
 
 def file_sha256(path):
@@ -196,9 +201,8 @@ def run(job, report):
         if steps < 1 or batch_cases < 1:
             raise ValueError('Positive steps/batch_cases required')
         named_parameters = dict(encoder.model.named_parameters())
-        if not UNUSED_POOLER <= named_parameters.keys() or not set(TRACKED_WEIGHTS) <= named_parameters.keys():
-            raise ValueError('Pinned parameter names differ')
-        before = {name: named_parameters[name].detach().clone() for name in TRACKED_WEIGHTS}
+        unused_pooler, tracked_weights = parameter_bindings(encoder.model)
+        before = {name: named_parameters[name].detach().clone() for name in tracked_weights}
         losses = []
         report['stage'] = 'training'
         for step in range(steps):
@@ -211,15 +215,15 @@ def run(job, report):
             missing = [name for name, p in named_parameters.items() if p.requires_grad and p.grad is None]
             used = [name for name, p in named_parameters.items() if p.grad is not None]
             report.update(missing_gradient_parameter_names=missing, used_gradient_parameter_names=used,
-                          allowed_unused_parameter_names=sorted(UNUSED_POOLER))
-            gradients = [p.grad for name, p in named_parameters.items() if name not in UNUSED_POOLER]
+                          allowed_unused_parameter_names=sorted(unused_pooler))
+            gradients = [p.grad for name, p in named_parameters.items() if name not in unused_pooler]
             gradients += [encoder.raw_scale.grad, encoder.bias.grad]
-            if set(missing) != UNUSED_POOLER or any(g is None or not torch.isfinite(g).all() for g in gradients):
+            if set(missing) != unused_pooler or any(g is None or not torch.isfinite(g).all() for g in gradients):
                 raise ValueError('Missing/nonfinite encoder gradients')
-            if any(not bool(torch.any(named_parameters[name].grad != 0).item()) for name in TRACKED_WEIGHTS):
+            if any(not bool(torch.any(named_parameters[name].grad != 0).item()) for name in tracked_weights):
                 raise ValueError('Embedding or transformer block has zero gradient')
             optimizer.step(); losses.append(float(loss.detach().cpu()))
-        changed_weights = {name: bool(torch.any(named_parameters[name].detach() != before[name]).item()) for name in TRACKED_WEIGHTS}
+        changed_weights = {name: bool(torch.any(named_parameters[name].detach() != before[name]).item()) for name in tracked_weights}
         changed = all(changed_weights.values())
         report['changed_encoder_weights'] = changed_weights
         if not changed:

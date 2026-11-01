@@ -145,3 +145,18 @@ def test_worker_loss_balances_cases_and_retains_multiple_valid_targets():
 def math_log_two():
     import math
     return math.log(2)
+
+
+def test_parameter_identity_binding_survives_wrapper_rename():
+    from types import SimpleNamespace as N
+    from yus.experiment_worker import parameter_bindings
+    tensors=[object() for _ in range(4)]
+    backbone=N(pooler=N(dense=N(weight=tensors[0],bias=tensors[1])),embeddings=N(word_embeddings=N(weight=tensors[2])),
+               encoder=N(layer=[N(attention=N(self=N(query=N(weight=tensors[3]))))]))
+    class Wrapper:
+        def __init__(self,prefix):self.prefix=prefix
+        def __getitem__(self,key):return N(auto_model=backbone)
+        def named_parameters(self):return [(self.prefix+str(i),v) for i,v in enumerate(tensors)]
+    for prefix in ('0.auto_model.','0.model.'):
+        unused,tracked=parameter_bindings(Wrapper(prefix))
+        assert unused=={prefix+'0',prefix+'1'} and tracked==(prefix+'2',prefix+'3')
