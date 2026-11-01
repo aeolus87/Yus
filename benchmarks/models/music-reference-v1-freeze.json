@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "teacher_fold": 1,
+    "queries": "all15held music test anchors, parent positive-row order",
+    "references": "all205held references from same fold, ascending original fitting index",
+    "score": "same fixed weights, raw pair input and mean of both directional logits",
+    "threshold": "unchanged parent fold1 positive-calibration cutoff",
+    "replay_tolerance": 0.0001,
+    "batch": 32,
+    "forward_budget_seconds": 120,
+    "percentile": "(count same-root scores lower + .5*count equal)/18",
+    "top1_tie": "first ascending original fitting index",
+    "row_wide_failure": "no same-root reference accepted at original cutoff",
+    "reference_sensitive": "at least one accepted and at least one rejected same-root reference",
+    "oracle": "best same-root reference uses gold class and is not a deployable selection rule",
+    "scope": "one fixed15query/205reference grid, retrospective fitting-only diagnostic, no independent pair inference",
+    "no_training": true,
+    "no_threshold_change": true,
+    "no_facet_bins": true,
+    "no_new_candidate": true,
+    "no_final_access": true,
+    "no_promotion": true
+  },
+  "source": {
+    "parent_freeze_sha256": "6cf6d98bfe84d281625a600e15763466b26399764a896e1d785f1de17fd69d7e",
+    "training_sha256": "0ba0a26fefede04fc0c8500077ee22d430bd912ce28e6a46e94ad0403d6d615b",
+    "calibration_sha256": "10974de380a7b89d0ab9edaa2e215dce2fd236a6ec0ce7c47a44f81cd4e16737",
+    "parent_summary_sha256": "7a18e6575af4c9bac12927406f7d2af67d196a647b276b9acea149a188798646",
+    "parent_test_scores_sha256": "6cc3e6d74ff8dc319e6068e46ada77da1d32d1b017b67a80371f72e7b4abf10f",
+    "weights_sha256": "4d5aeed4efbb55fbf75aa5060c72e8a8b5fae3d7328452bc3b9c4476775bbd06",
+    "fit_rows_sha256": "7461c30b57c8fec651c629e693fa3bb324d28bbd0f5725e7b784138337a6c3f2"
+  },
+  "plan_sha256": "722a90e01cc6ac0d764999b9d45daed8eed6702ac3a6e9946942c909eed2ee83",
+  "tokens_sha256": "4ef9cb4844f8ebe205393a327e12a354320a85485027e58216532cc480a2c728",
+  "token_audit": {
+    "n": 3075,
+    "maximum_full_tokens": 33,
+    "truncated": 0
+  },
+  "saved_diagnosis_sha256": "51e806e4c203ce419dd31aeedad5ca96cb8878eae106191fd881a0fcb67e05d5",
+  "code_sha256": "c9ba6a4febc8794012e1de5e146bd75945092e72dde8ee17e7b052fd722bc4c2",
+  "brief_sha256": "f02ce92ba3a120143bf1466637ebbd7f8260b37687e2226f00e403dca1aeb954",
+  "packages": {
+    "numpy": "2.5.4",
+    "torch": "2.15.0",
+    "transformers": "5.22.1"
+  }
+}
