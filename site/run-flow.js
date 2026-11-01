@@ -12,7 +12,7 @@ const definitions=[
  ['Check new examples',['development-baseline','development-candidate','calibration'],'Check examples that were not used to teach the model.'],
  ['Final test',['evaluation-baseline','evaluation-candidate'],'Measure the original and new models on the reserved final test.']
 ];
-function name(r){const n=r.name||'';if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
+function name(r){const n=r.name||'';if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('seed-contract-repair-'))return 'Data check · repaired seed';if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
 function state(stages){return stages.some(s=>s.status==='failed')?'failed':stages.some(s=>s.status==='blocked')?'blocked':stages.length&&stages.every(s=>s.status==='passed')?'passed':stages.length?'pending':'unreached';}
 function step(title,raw,description){return {title,raw,description,status:state(raw),seconds:raw.length&&raw.every(s=>typeof s.seconds==='number')?raw.reduce((a,s)=>a+s.seconds,0):null};}
 function flow(r){let nodes=[],note='Follow the arrows. Click a step for details. These are grouped phases; individual scoring jobs can be interleaved.';

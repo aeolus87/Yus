@@ -10,7 +10,7 @@ uv run --no-sync python -m yus.experiment_pipeline run \
   --output benchmarks/runs/my-experiment-01
 ```
 
-The checked-in configuration deliberately references the current reviewed seed and failed qualification evidence. **It stops at data validation.** Do not change a status flag to unlock training: the next input needs a qualified larger corpus and explicit family-separated splits. Existing 33 reviewed source units do not provide that corpus. The proposed 100/40/60/100 train/development/calibration/evaluation floors are engineering configuration choices, not statistical power calculations or guarantees.
+The checked-in configuration references the repaired training-only seed and its explicitly unqualified, hash-bound evidence. **It stops at data validation.** Do not change a status flag to unlock training: the next input needs a qualified larger corpus and explicit family-separated splits. Existing 33 reviewed source units do not provide that corpus. The proposed 100/40/60/100 train/development/calibration/evaluation floors are engineering configuration choices, not statistical power calculations or guarantees.
 
 A separate command verifies the engineering mechanism without using real source examples:
 
@@ -68,3 +68,28 @@ Meaningful tests exercise early worker suppression, protected input rejection, d
 Run `uv run --no-sync python -m yus.dashboard_server --port 8788` and open `http://127.0.0.1:8788/runs.html`. The journey site links to the same dashboard. A background indexer imports saved pipeline reports/stage markers into `benchmarks/runs/run-history.sqlite3`; future run directories appear automatically while the server is running. Original scientific reports remain authoritative, and the SQLite history survives removal of source folders.
 
 The app shows run/type/status/time/duration/progress/outcome plus stage details, checks and recorded cohort measurements. It separates artificial smoke checks from model qualification and imports a few explicitly labeled earlier studies. The web interface is read-only and cannot start training. See [site operations and persistence](../site/README.md) for the temporary Cloudflare link and storage details.
+
+## Seed contract repair
+
+Reproduce with `uv run --no-sync python -m yus.seed_repair`. This reads only the
+existing frozen source packet, blind AI review, source assessment, reviewed seed
+and pinned license evidence. It checks complete eligible/quarantine coverage,
+exact visible inputs, complete reviewed valid sets, lineage and input hashes.
+It writes `benchmarks/challenges/applicability-v1-training-seed.json` and the
+qualification/verification records in `research/applicability-v1/`. Original
+review and seed artifacts stay unchanged.
+
+All 33 already inspected cases are reserved for **training only**. They contain
+five no-match and two multiple-valid examples; all four native-label conflicts
+and seven quarantined examples are preserved. Replaying saved labels is not a
+new independent semantic review. Language and license metadata retain the
+original provisional scope and upstream lineage caveats.
+
+The repaired seed clears `case_schema`, `label_contract`, `licenses` and
+`qualification_binding`. The new `seed-contract-repair-01` attempt still blocks
+at data validation: the original conversion failed qualification, training has
+33/100 cases, and development/calibration/evaluation have 0/40, 0/60 and 0/100.
+There are no model workers or protected test reads. The unchanged configured
+floors require at least 267 additional usable examples, with full-set review and
+family separation; that count alone cannot qualify the corpus. Previously
+inspected rows must not be repackaged as fresh heldout evidence.

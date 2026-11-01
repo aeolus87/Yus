@@ -1,0 +1,102 @@
+{
+  "before_issue_counts": {
+    "qualification_failed": 1,
+    "qualification_binding": 1,
+    "label_contract": 1,
+    "licenses": 1,
+    "case_schema": 33,
+    "split_count": 4,
+    "split_support": 4
+  },
+  "after_issue_counts": {
+    "qualification_failed": 1,
+    "split_count": 4,
+    "split_support": 3
+  },
+  "counts": {
+    "train": 33,
+    "development": 0,
+    "calibration": 0,
+    "evaluation": 0
+  },
+  "token_audit": {
+    "maximum_tokens": {
+      "request": 120,
+      "action": 48,
+      "prefixed": 122
+    },
+    "truncation": false,
+    "tokenizer_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "cleared_issue_types": [
+    "case_schema",
+    "label_contract",
+    "licenses",
+    "qualification_binding"
+  ],
+  "remaining_issue_types": [
+    "qualification_failed",
+    "split_count",
+    "split_support"
+  ],
+  "training_started": false,
+  "protected_confirmation_opened": false,
+  "run": "benchmarks/runs/pipeline-v1/seed-contract-repair-01",
+  "report_sha256": "37e7d7d52c17d858d323f107eb8ed6eab51bc252a4cebdeb584dfc8f10c24463",
+  "report": {
+    "status": "blocked",
+    "stages": [
+      {
+        "stage": "config",
+        "status": "passed",
+        "seconds": 0.00010962499072775245
+      },
+      {
+        "stage": "data",
+        "status": "blocked",
+        "seconds": 0.0007905419915914536
+      }
+    ],
+    "wall_seconds": 0.0016339580179192126,
+    "automatic_promotion": false,
+    "protected_confirmation_opened": false,
+    "error": "GateFailure",
+    "reason": "Prerequisites failed: qualification_failed (1), split_count (4), split_support (3)",
+    "issues": [
+      {
+        "code": "qualification_failed",
+        "message": "Source/label qualification has not passed; corrected seed labels do not override it."
+      },
+      {
+        "code": "split_count",
+        "message": "train: 33 cases, need 100."
+      },
+      {
+        "code": "split_count",
+        "message": "development: 0 cases, need 40."
+      },
+      {
+        "code": "split_support",
+        "message": "development: both supported and no-match cases required."
+      },
+      {
+        "code": "split_count",
+        "message": "calibration: 0 cases, need 60."
+      },
+      {
+        "code": "split_support",
+        "message": "calibration: both supported and no-match cases required."
+      },
+      {
+        "code": "split_count",
+        "message": "evaluation: 0 cases, need 100."
+      },
+      {
+        "code": "split_support",
+        "message": "evaluation: both supported and no-match cases required."
+      }
+    ],
+    "evaluation_scored": false,
+    "next_action": "Repair the named prerequisite; preserve this run and use a new output directory. No fallback or retry performed."
+  }
+}
