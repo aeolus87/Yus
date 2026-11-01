@@ -1,0 +1,460 @@
+{
+  "contract": {
+    "classes": [
+      {
+        "id": "music_duration",
+        "definition": "Retrieve the full duration or total length of the specified/current song or music track. Do not create a timer or report timer state.",
+        "root_mapping": "IN:GET_TRACK_INFO_MUSIC"
+      },
+      {
+        "id": "timer_remaining",
+        "definition": "Retrieve the time remaining on an already existing/running timer or countdown. Do not create, reset or extend a timer.",
+        "root_mapping": "IN:GET_TIMER"
+      },
+      {
+        "id": "timer_create",
+        "definition": "Start/create a new timer or countdown for the explicitly requested duration, even when another timer is already running.",
+        "root_mapping": "IN:CREATE_TIMER"
+      }
+    ],
+    "scope": "Authored synthetic diagnostic contract, not relabeled MTOP or validated production capability specification",
+    "review_rubric": "Assign music_duration/timer_remaining/timer_create or unclear based on the explicitly requested operation. Background context does not itself request an action. Existing timer plus explicit NEW timer means create an additional timer. Distinguish song total duration from existing timer remaining time. Flag ambiguity rather than inventing missing information. Review is provisional AI validation, not human ground truth."
+  },
+  "queries": [
+    {
+      "id": "question-0-plain-music_duration",
+      "family": "question-0-plain",
+      "matched_context_group": "question-0-music_duration",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. How long does the current song last from start to finish?"
+    },
+    {
+      "id": "question-0-plain-timer_remaining",
+      "family": "question-0-plain",
+      "matched_context_group": "question-0-timer_remaining",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. How long is left on my existing two-minute timer?"
+    },
+    {
+      "id": "question-0-plain-timer_create",
+      "family": "question-0-plain",
+      "matched_context_group": "question-0-timer_create",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Can you set a new two-minute timer?"
+    },
+    {
+      "id": "question-0-context-music_duration",
+      "family": "question-0-context",
+      "matched_context_group": "question-0-music_duration",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. While music is playing and my timer is running, how long does the current song last from start to finish?"
+    },
+    {
+      "id": "question-0-context-timer_remaining",
+      "family": "question-0-context",
+      "matched_context_group": "question-0-timer_remaining",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. While music is playing and my timer is running, how long is left on my existing two-minute timer?"
+    },
+    {
+      "id": "question-0-context-timer_create",
+      "family": "question-0-context",
+      "matched_context_group": "question-0-timer_create",
+      "speech_form": "question",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. While music is playing and my timer is running, can you set a new two-minute timer?"
+    },
+    {
+      "id": "question-1-plain-music_duration",
+      "family": "question-1-plain",
+      "matched_context_group": "question-1-music_duration",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "target": "music_duration",
+      "text": "I have seven minutes available. What is the total length of the track playing now?"
+    },
+    {
+      "id": "question-1-plain-timer_remaining",
+      "family": "question-1-plain",
+      "matched_context_group": "question-1-timer_remaining",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "target": "timer_remaining",
+      "text": "I have seven minutes available. What is the time left on my already-running seven-minute countdown?"
+    },
+    {
+      "id": "question-1-plain-timer_create",
+      "family": "question-1-plain",
+      "matched_context_group": "question-1-timer_create",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "target": "timer_create",
+      "text": "I have seven minutes available. Would you create a new seven-minute countdown?"
+    },
+    {
+      "id": "question-1-context-music_duration",
+      "family": "question-1-context",
+      "matched_context_group": "question-1-music_duration",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "target": "music_duration",
+      "text": "I have seven minutes available. While music is playing and my timer is running, what is the total length of the track playing now?"
+    },
+    {
+      "id": "question-1-context-timer_remaining",
+      "family": "question-1-context",
+      "matched_context_group": "question-1-timer_remaining",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "target": "timer_remaining",
+      "text": "I have seven minutes available. While music is playing and my timer is running, what is the time left on my already-running seven-minute countdown?"
+    },
+    {
+      "id": "question-1-context-timer_create",
+      "family": "question-1-context",
+      "matched_context_group": "question-1-timer_create",
+      "speech_form": "question",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "target": "timer_create",
+      "text": "I have seven minutes available. While music is playing and my timer is running, would you create a new seven-minute countdown?"
+    },
+    {
+      "id": "question-2-plain-music_duration",
+      "family": "question-2-plain",
+      "matched_context_group": "question-2-music_duration",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "target": "music_duration",
+      "text": "I have nine minutes available. Can you tell me the entire duration of the music playing now?"
+    },
+    {
+      "id": "question-2-plain-timer_remaining",
+      "family": "question-2-plain",
+      "matched_context_group": "question-2-timer_remaining",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "target": "timer_remaining",
+      "text": "I have nine minutes available. Can you tell me how much time remains on my existing nine-minute timer?"
+    },
+    {
+      "id": "question-2-plain-timer_create",
+      "family": "question-2-plain",
+      "matched_context_group": "question-2-timer_create",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "target": "timer_create",
+      "text": "I have nine minutes available. Could you start a new nine-minute timer?"
+    },
+    {
+      "id": "question-2-context-music_duration",
+      "family": "question-2-context",
+      "matched_context_group": "question-2-music_duration",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "target": "music_duration",
+      "text": "I have nine minutes available. While music is playing and my timer is running, can you tell me the entire duration of the music playing now?"
+    },
+    {
+      "id": "question-2-context-timer_remaining",
+      "family": "question-2-context",
+      "matched_context_group": "question-2-timer_remaining",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "target": "timer_remaining",
+      "text": "I have nine minutes available. While music is playing and my timer is running, can you tell me how much time remains on my existing nine-minute timer?"
+    },
+    {
+      "id": "question-2-context-timer_create",
+      "family": "question-2-context",
+      "matched_context_group": "question-2-timer_create",
+      "speech_form": "question",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "target": "timer_create",
+      "text": "I have nine minutes available. While music is playing and my timer is running, could you start a new nine-minute timer?"
+    },
+    {
+      "id": "imperative-0-plain-music_duration",
+      "family": "imperative-0-plain",
+      "matched_context_group": "imperative-0-music_duration",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. Tell me how long the current song lasts from start to finish."
+    },
+    {
+      "id": "imperative-0-plain-timer_remaining",
+      "family": "imperative-0-plain",
+      "matched_context_group": "imperative-0-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. Tell me how long is left on my existing two-minute timer."
+    },
+    {
+      "id": "imperative-0-plain-timer_create",
+      "family": "imperative-0-plain",
+      "matched_context_group": "imperative-0-timer_create",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": false,
+      "background_minutes": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Set a new two-minute timer."
+    },
+    {
+      "id": "imperative-0-context-music_duration",
+      "family": "imperative-0-context",
+      "matched_context_group": "imperative-0-music_duration",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. While music is playing and my timer is running, tell me how long the current song lasts from start to finish."
+    },
+    {
+      "id": "imperative-0-context-timer_remaining",
+      "family": "imperative-0-context",
+      "matched_context_group": "imperative-0-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. While music is playing and my timer is running, tell me how long is left on my existing two-minute timer."
+    },
+    {
+      "id": "imperative-0-context-timer_create",
+      "family": "imperative-0-context",
+      "matched_context_group": "imperative-0-timer_create",
+      "speech_form": "imperative",
+      "frame": 0,
+      "distractor_context": true,
+      "background_minutes": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. While music is playing and my timer is running, set a new two-minute timer."
+    },
+    {
+      "id": "imperative-1-plain-music_duration",
+      "family": "imperative-1-plain",
+      "matched_context_group": "imperative-1-music_duration",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "target": "music_duration",
+      "text": "I have seven minutes available. Show me the total length of the track playing now."
+    },
+    {
+      "id": "imperative-1-plain-timer_remaining",
+      "family": "imperative-1-plain",
+      "matched_context_group": "imperative-1-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "target": "timer_remaining",
+      "text": "I have seven minutes available. Show me the time left on my already-running seven-minute countdown."
+    },
+    {
+      "id": "imperative-1-plain-timer_create",
+      "family": "imperative-1-plain",
+      "matched_context_group": "imperative-1-timer_create",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": false,
+      "background_minutes": "seven",
+      "target": "timer_create",
+      "text": "I have seven minutes available. Create a new seven-minute countdown."
+    },
+    {
+      "id": "imperative-1-context-music_duration",
+      "family": "imperative-1-context",
+      "matched_context_group": "imperative-1-music_duration",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "target": "music_duration",
+      "text": "I have seven minutes available. While music is playing and my timer is running, show me the total length of the track playing now."
+    },
+    {
+      "id": "imperative-1-context-timer_remaining",
+      "family": "imperative-1-context",
+      "matched_context_group": "imperative-1-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "target": "timer_remaining",
+      "text": "I have seven minutes available. While music is playing and my timer is running, show me the time left on my already-running seven-minute countdown."
+    },
+    {
+      "id": "imperative-1-context-timer_create",
+      "family": "imperative-1-context",
+      "matched_context_group": "imperative-1-timer_create",
+      "speech_form": "imperative",
+      "frame": 1,
+      "distractor_context": true,
+      "background_minutes": "seven",
+      "target": "timer_create",
+      "text": "I have seven minutes available. While music is playing and my timer is running, create a new seven-minute countdown."
+    },
+    {
+      "id": "imperative-2-plain-music_duration",
+      "family": "imperative-2-plain",
+      "matched_context_group": "imperative-2-music_duration",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "target": "music_duration",
+      "text": "I have nine minutes available. Give me the entire duration of the music playing now."
+    },
+    {
+      "id": "imperative-2-plain-timer_remaining",
+      "family": "imperative-2-plain",
+      "matched_context_group": "imperative-2-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "target": "timer_remaining",
+      "text": "I have nine minutes available. Give me the time remaining on my existing nine-minute timer."
+    },
+    {
+      "id": "imperative-2-plain-timer_create",
+      "family": "imperative-2-plain",
+      "matched_context_group": "imperative-2-timer_create",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": false,
+      "background_minutes": "nine",
+      "target": "timer_create",
+      "text": "I have nine minutes available. Start a new nine-minute timer."
+    },
+    {
+      "id": "imperative-2-context-music_duration",
+      "family": "imperative-2-context",
+      "matched_context_group": "imperative-2-music_duration",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "target": "music_duration",
+      "text": "I have nine minutes available. While music is playing and my timer is running, give me the entire duration of the music playing now."
+    },
+    {
+      "id": "imperative-2-context-timer_remaining",
+      "family": "imperative-2-context",
+      "matched_context_group": "imperative-2-timer_remaining",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "target": "timer_remaining",
+      "text": "I have nine minutes available. While music is playing and my timer is running, give me the time remaining on my existing nine-minute timer."
+    },
+    {
+      "id": "imperative-2-context-timer_create",
+      "family": "imperative-2-context",
+      "matched_context_group": "imperative-2-timer_create",
+      "speech_form": "imperative",
+      "frame": 2,
+      "distractor_context": true,
+      "background_minutes": "nine",
+      "target": "timer_create",
+      "text": "I have nine minutes available. While music is playing and my timer is running, start a new nine-minute timer."
+    }
+  ],
+  "references": [
+    {
+      "id": "ref-music-question",
+      "target": "music_duration",
+      "text": "What is the full running time of the current music track?"
+    },
+    {
+      "id": "ref-music-imperative",
+      "target": "music_duration",
+      "text": "Report the total duration of the song that is playing."
+    },
+    {
+      "id": "ref-timer-state-question",
+      "target": "timer_remaining",
+      "text": "What amount of time is still left on the timer already in progress?"
+    },
+    {
+      "id": "ref-timer-state-imperative",
+      "target": "timer_remaining",
+      "text": "Report the remaining time on my active countdown."
+    },
+    {
+      "id": "ref-timer-create-question",
+      "target": "timer_create",
+      "text": "Could you initialize a new countdown lasting five minutes?"
+    },
+    {
+      "id": "ref-timer-create-imperative",
+      "target": "timer_create",
+      "text": "Start a new timer that runs for three minutes."
+    }
+  ],
+  "class_order": [
+    "music_duration",
+    "timer_remaining",
+    "timer_create"
+  ],
+  "design": "2speechforms×3wording/numericframes×2sharedcontextconditions×3operations;36queries,12tripletfamilies,18matchedcontextpairs",
+  "limitations": "Frames also change vocabulary/numerical value; perfect word-level orthogonality is not claimed. All classes share numerical background sentence; timer operation bodies additionally need duration/state wording."
+}

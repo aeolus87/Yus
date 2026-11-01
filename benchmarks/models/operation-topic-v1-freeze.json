@@ -1,0 +1,64 @@
+{
+  "spec": {
+    "teacher_fold": 1,
+    "queries": 36,
+    "references": 6,
+    "pairs": 216,
+    "original_control_pairs": 45,
+    "design": "2speechforms×3wording/numericframes×2jointcontextconditions×3operations",
+    "score": "same fixed teacher, raw pair text, mean both directional logits",
+    "class_score": "mean of the two fixed reference scores per class; equal counts",
+    "tie": "first in frozen class_order",
+    "cutoff": "parent fold1 cutoff used per PAIR only; no class-mean acceptance gate",
+    "replay_tolerance": 0.0001,
+    "batch": 32,
+    "forward_budget_seconds": 120,
+    "repeated_confusion": "at least2distinct wording/numeric frames exhibit the named confusion; descriptive only",
+    "named_confusions": [
+      "information_to_creation",
+      "music_to_timer_remaining",
+      "creation_to_information"
+    ],
+    "matched_context": "18plain/context pairs, identical body/label/references; prefix adds two cues and length jointly",
+    "no_training": true,
+    "no_threshold_change": true,
+    "no_promotion": true,
+    "no_final_access": true,
+    "scope": "Authored, templated synthetic stress audit; no natural-user accuracy, qualification or causal-mechanism claim"
+  },
+  "source": {
+    "music_freeze_sha256": "288c57db5847bdb3a96b5381e884a45a0945ca0bb950778866811f09c5263220",
+    "music_summary_sha256": "8f174a3815b80490fe499ae20013af7a1d52eba062dccb4225c473b0c625ebb2",
+    "weights_sha256": "4d5aeed4efbb55fbf75aa5060c72e8a8b5fae3d7328452bc3b9c4476775bbd06",
+    "teacher_parent_scores_sha256": "6cc3e6d74ff8dc319e6068e46ada77da1d32d1b017b67a80371f72e7b4abf10f",
+    "threshold": -3.635312557220459
+  },
+  "data_sha256": "adba53e418cab41ccafd52f0d7f0823e9defcda8358962bfe0ece9278b464ba2",
+  "draft_sha256": "adba53e418cab41ccafd52f0d7f0823e9defcda8358962bfe0ece9278b464ba2",
+  "plan_sha256": "dd38931096adbf103f0d3ad7fa4ba4918ffbeceabcec63c3f2c7629bb0dee352",
+  "review": {
+    "packet_sha256": "d0a7fca72dbf4946aaaa8f96a472120d63c9b4516794f609a28f950dc66177a8",
+    "mapping_sha256": "91423b2c93a60b99d86325ff7c0a5c980296c26795ba3eba2685feb5bd42c42b",
+    "judgments_sha256": "391c4f7402a6bdcf72679c6570abb293ecfb6398ab93e0224b69a2f48d268f05",
+    "contract_sha256": "753cd8f57459fa6331d33e81f69de2e96285f314cdfa83be8b67548b8deac6f4",
+    "reviewer": "/root/operation_label_review",
+    "fork_turns": "none",
+    "reviewed_n": 42,
+    "disagreements": [],
+    "human_validated": false,
+    "scope": "One fresh contract-aware AI label/ambiguity review; intended labels/model outcomes hidden"
+  },
+  "tokens_sha256": "5ceaf7d4784d9ba1907c4dc2f3d125b67a29a0f2bce20ffc0342e989731efe61",
+  "token_audit": {
+    "pairs": 261,
+    "maximum_full_tokens": 49,
+    "truncated": 0
+  },
+  "code_sha256": "68823f04078672e1d164e2c0b34dce7046ce4b6f9e276422360a187b4ecd7adc",
+  "brief_sha256": "c464ae4985c764261b016d4a793a5cc44dc3aa4687df0b35dc683ca449573386",
+  "packages": {
+    "numpy": "2.5.4",
+    "torch": "2.15.0",
+    "transformers": "5.22.1"
+  }
+}
