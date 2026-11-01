@@ -1,0 +1,62 @@
+{
+  "reviewed_on": "2026-11-01",
+  "reviewed_artifact": "research/YUS_RELIABILITY_DECISION_2026_11.md",
+  "scope": "Methods/prior-art/primary metrics and overlap with previous Yus objectives; read-only research, no inference/training/protected data",
+  "verdict": "No fatal counterevidence to the bounded feasibility experiment. Not a novel method; substantially overlaps prior proposed supervised adaptation, but tests a different label target from prior broad-root teacher equality and changes the encoder unlike the failed frozen pair head.",
+  "primary_metric_checks": [
+    {
+      "claim": "Banking77 hard-negative OOS AUROC .810/.874/.996",
+      "status": "matches reviewed primary Table4",
+      "qualification": "INS-only/general-OOS/HN-OOS training; not accuracy and not unseen-description transfer"
+    },
+    {
+      "claim": "MNAV30.04 vs threshold13.57",
+      "status": "matches primary Table4",
+      "qualification": "5-way5-shot target-relation microF1, Few-Shot TACRED; support examples rather than descriptions"
+    },
+    {
+      "claim": "GROOS74.3 vs MinDist80.1",
+      "status": "matches primary Table2",
+      "qualification": "ImageNet-trained to CIFAR100 AUROC; plain GROOS, not Centered GROOS"
+    },
+    {
+      "claim": "Gold removal has published precedent",
+      "status": "correct",
+      "qualification": "InstructDial\u00a73.5; removal creates NOTA only if no remaining option also valid; no additional pair labels in BCE"
+    }
+  ],
+  "important_nonfatal_challenges": [
+    {
+      "issue": "Symmetric cosine is a constrained applicability model",
+      "detail": "Support is direction-sensitive, while shared cosine has s(q,d)=s(d,q), plus a fixed norm geometry. Request and description text distributions may allow useful separation, but BCE does not guarantee entailment, qualifier binding or compositional operation support. This is a real reason pooled training could fail and a reason to retain the token-interaction reserve."
+    },
+    {
+      "issue": "No ranking improvement from two scalars",
+      "detail": "Positive scale and bias preserve cosine ranking. Root explicitly trains encoder theta, so proposal avoids this fatal implementation mistake. Check actual implementation updates encoder parameters if later authorized."
+    },
+    {
+      "issue": "Prior objective overlap must be disclosed",
+      "detail": "YUS_POST_PAIR_RESEARCH already proposed supervised adaptation compared with teacher-margin adaptation on same six-layer student. The new proposal is not an untested model family. Its distinct falsifiable target is runtime-description applicability including negative membership, with audited labels rather than broad root equality; its BCE loss is not a novel mechanism."
+    },
+    {
+      "issue": "Paired menus do not add independent evidence",
+      "detail": "Gold-present/removed twins share request and options. They must remain grouped for sampling, uncertainty and split assignment; for pairwise BCE, repeat removal episodes can merely reweight identical negative pairs. Count-matching addresses simple count shortcuts but does not prove all shortcut removal."
+    },
+    {
+      "issue": "Unknown maximum grows with K",
+      "detail": "Absolute pair support still returns max over2\u20138 options; more options create additional false-accept opportunities. Root already requires count-specific reporting, so no correction needed."
+    }
+  ],
+  "suggested_small_revision": "Add one sentence that ordinary supervised adaptation of the same encoder was already proposed in YUS_POST_PAIR_RESEARCH; the changed supervision target/data qualification, not BCE or gold removal, is the prospective difference. State that shared symmetric cosine may remain too restrictive for directional applicability.",
+  "novelty_status": "Prior art includes shared sentence embedding pair objectives, binary matching, synthetic/teacher relevance supervision, hard OOS negatives, episodic NOTA, counterfactual edits and retained-token interaction. No unprecedented-combination claim is supported.",
+  "stop_condition": "Proceed only to data qualification; no evidence justifies training authorization or promotion now.",
+  "role_prefix_addendum": {
+    "reviewed_on": "2026-11-01",
+    "scope": "Only updated role-prefix paragraph; no new research",
+    "verdict": "Mathematically sound and appropriately qualified.",
+    "math": "Define g_R(x)=f(request-prefix+x), g_A(x)=f(action-prefix+x). Then s(x,y)=cos(g_R(x),g_A(y)) need not equal s(y,x)=cos(g_R(y),g_A(x)); symmetry of cosine only gives cos(g_R(x),g_A(y))=cos(g_A(y),g_R(x)). Different role preprocessing therefore permits, but does not ensure, directional behavior.",
+    "parameter_accounting": "Fixed prefixes add no learned parameters if they use the existing tokenizer vocabulary. Positive scale and bias add two scalars; prefix tokens add sequence length and can affect truncation and runtime, which remain measurement questions.",
+    "claim_limit": "E5 query/passage use is architectural/interface precedent, not evidence for these MiniLM prefixes or Yus applicability quality. The paragraph correctly discloses simultaneous training/preprocessing changes and lack of isolated prefix attribution.",
+    "required_revision": "None. Optional explicit note: role prefixes consume tokens and must be included in length caps/cache keys/latency measurement."
+  }
+}

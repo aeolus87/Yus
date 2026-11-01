@@ -34,6 +34,8 @@ The [new-task hybrid confirmation](benchmarks/HYBRID_CONFIRMATION_V1.md) improve
 
 ## Current research
 
+The [post-failure reliability research decision](research/YUS_RELIABILITY_DECISION_2026_11.md) recommends qualifying action-applicability labels before one role-marked, task-trained shared-encoder experiment. It includes independent methods, architecture and skeptical reviews, prior art and negative results. This is a research proposal; no new model was trained or promoted.
+
 The [tiny entailment qualification](benchmarks/TINY_NLI_V1_RESULTS.md) is closed at development: the 12.75M candidate ranked 11/20 supported actions correctly versus MiniLM’s 18/20, and accepted 19/20 unsupported requests under the matched new calibration rule. It was not promoted; fresh confirmation and old regression cohorts remain unscored in that experiment. The original runtime/profile is unchanged.
 
 - Investigate multilingual embedding compression, a major share of Laya multilingual’s parameters.

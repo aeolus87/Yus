@@ -1,0 +1,373 @@
+{
+  "researched_on": "2026-11-01",
+  "scope": "Independent contexts, primary-source methods/data/architecture research for active Yus development; no new model inference/training/weights/protected cases",
+  "source_entry_count": 44,
+  "unique_exact_urls": 42,
+  "sources": [
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "mnav",
+      "title": "Revisiting Few-shot Relation Classification: Evaluation Data and Classification Schemes",
+      "date": "2021-08",
+      "url": "https://aclanthology.org/2021.tacl-1.42/",
+      "primary_source": true,
+      "inspected_location": "Tables 2–4; §§3,5–7",
+      "original_result": "Few-Shot TACRED 5-way5-shot microF1 MNAV30.04±1.92 threshold13.57±0.46 NAV18.38±2.01",
+      "limitation": "Relation examples rather than descriptions; severe realistic-domain performance drop",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "groos",
+      "title": "One Representation to Rule Them All: Identifying Out-of-Support Examples in Few-shot Learning with Generic Representations",
+      "date": "2021-06-02",
+      "url": "https://arxiv.org/html/2106.01423",
+      "primary_source": true,
+      "inspected_location": "Tables1–2 AppendixA",
+      "original_result": "CIFAR100 AUROC GROOS90.2±0.3 MinDist88.6±0.1; ImageNet-to-CIFAR100 GROOS74.3±3.0 MinDist80.1±0.6",
+      "limitation": "Image few-shot; background representation may fail cross-domain",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "peeler",
+      "title": "Few-Shot Open-Set Recognition using Meta-Learning",
+      "date": "2020-06-07",
+      "url": "https://arxiv.org/html/2005.13713",
+      "primary_source": true,
+      "inspected_location": "§5.2 Table3",
+      "original_result": "miniImageNet5-way5-shot AUROC basic66.00±0.67 full69.85±0.70; knownaccuracy74.19±0.75 to75.08±0.72",
+      "limitation": "Image support episodes; no label-description proof",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "hard_negative_oos",
+      "title": "Generating Hard-Negative Out-of-Scope Data with ChatGPT for Intent Classification",
+      "date": "2024-05",
+      "url": "https://aclanthology.org/2024.lrec-main.674/",
+      "primary_source": true,
+      "inspected_location": "Table4",
+      "original_result": "Banking77 HN-OOS AUROC INSonly.810 generalOOS.874 HNOOS.996; CLINC150 .914/.916/.988",
+      "limitation": "Fixed inventory; generated OOS manually reviewed; no deployment coverage guarantee",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "gpl",
+      "title": "GPL: Generative Pseudo Labeling for Unsupervised Domain Adaptation of Dense Retrieval",
+      "date": "2022-07",
+      "url": "https://aclanthology.org/2022.naacl-main.168/",
+      "primary_source": true,
+      "inspected_location": "Abstract; §3",
+      "original_result": "Up to9.3nDCG@10 points across six specialized datasets; TSDAE combination +1.4 average",
+      "limitation": "Ranking and target-corpus adaptation, no NONE evidence",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "genco",
+      "title": "Generation-driven Contrastive Self-training for Zero-shot Text Classification with Instruction-following LLM",
+      "date": "2024-03",
+      "url": "https://aclanthology.org/2024.eacl-long.39/",
+      "primary_source": true,
+      "inspected_location": "Table2, not appendixTable6",
+      "original_result": "AGNews89.2 vs83.2 SimCSE+selftraining; Yahoo68.7 vs62.7",
+      "limitation": "Closed-set target-corpus self-training; generated rewrites may alter intent",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "dino",
+      "title": "Generating Datasets with Pretrained Language Models",
+      "date": "2021-11",
+      "url": "https://aclanthology.org/2021.emnlp-main.555/",
+      "primary_source": true,
+      "inspected_location": "Tables1–3",
+      "original_result": "Average STS Spearman75.20 vs74.21 listed NLI-SRoBERTa; only47% purported same-meaning generated pairs verified",
+      "limitation": "STS rather than actionvalidity; significant synthetic label noise",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "cad",
+      "title": "Learning the Difference that Makes a Difference with Counterfactually-Augmented Data",
+      "date": "2020-02-14",
+      "url": "https://arxiv.org/html/1909.12434",
+      "primary_source": true,
+      "inspected_location": "Introduction, experimental results",
+      "original_result": "IMDbBiLSTM originaltrained79.3%original55.7%revised; combined81.7%/92.0%",
+      "limitation": "Sentiment/NLI; causal philosophy not causal identification",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "instructdial",
+      "title": "InstructDial: Improving Zero and Few-shot Generalization in Dialogue through Instruction Tuning",
+      "date": "2022-12",
+      "url": "https://aclanthology.org/2022.emnlp-main.33/",
+      "primary_source": true,
+      "inspected_location": "§3.5 Table8",
+      "original_result": "48tasks59datasets; NOTA construction10% classification instances",
+      "limitation": "Already in prior Yus research; large models; mixed ablation no tiny guarantee",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_METHOD_SOURCES.json",
+      "id": "tool_rex",
+      "title": "Tools are under-documented: Simple Document Expansion Boosts Tool Retrieval",
+      "date": "2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e54a9889f1048526365ed8fb56c8c8cd-Abstract-Conference.html",
+      "primary_source": true,
+      "inspected_location": "Proceedings abstract; author repository",
+      "original_result": "50k embedding and200k reranking training instances; no exact retrieval metric quoted",
+      "limitation": "Score table not inspected in this subtask; retrieval not rejection",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "polyencoders",
+      "title": "Poly-encoders: Transformer Architectures and Pre-training Strategies for Fast and Accurate Multi-sentence Scoring",
+      "year": 2020,
+      "url": "https://openreview.net/pdf?id=SkxgnnNFvH",
+      "type": "primary paper",
+      "evidence": "Table9; cached-candidate scoring latency, CPU/GPU; does not establish 2–8-option M4 latency"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "prettr",
+      "title": "Efficient Document Re-Ranking for Transformers by Precomputing Term Representations",
+      "year": 2020,
+      "url": "https://arxiv.org/html/2004.14255v1",
+      "type": "primary paper",
+      "evidence": "Table5; GTX1080Ti; representations resident in main memory, transfers included; top100 WebTrack1941ms to46ms"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "dcbert",
+      "title": "DC-BERT: Decoupling Question and Document for Efficient Contextual Encoding",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2002.12591",
+      "type": "primary paper",
+      "evidence": "Abstract:10x retrieval and approximately98%QA retained; all offline weights still count"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "dipair",
+      "title": "DiPair: Fast and Accurate Distillation for Trillion-Scale Text Matching and Pair Modeling",
+      "year": 2020,
+      "url": "https://arxiv.org/html/2010.03099v1",
+      "type": "primary paper",
+      "evidence": "Tables2–4 and §4.5: CPU heads-only speed timing excludes encoders; Q2P-Mat teacher.957 vsDiPair.932AUC"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "colbert",
+      "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+      "year": 2020,
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/sigir_colbert.pdf",
+      "type": "primary paper",
+      "evidence": "Table1: top1000 rerank61ms/.349MRR; BERT110M violates cap"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "cmc",
+      "title": "Comparing Neighbors Together Makes it Easy: Jointly Comparing Multiple Candidates for Efficient and Effective Retrieval",
+      "year": 2024,
+      "url": "https://aclanthology.org/2024.emnlp-main.1242/",
+      "type": "primary paper",
+      "evidence": "Final proceedings abstract R@16+6.7pp differs from arXiv abstract+4.8pp; use final proceedings"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "settransformer",
+      "title": "Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks",
+      "year": 2019,
+      "url": "https://proceedings.mlr.press/v97/lee19d.html",
+      "type": "primary paper",
+      "evidence": "Architectural set equivariance/invariance principle, not action-matching evidence"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "gliclass",
+      "title": "GLiClass: Generalist Lightweight Model for Sequence Classification Tasks",
+      "year": 2025,
+      "url": "https://arxiv.org/html/2508.07662v1",
+      "type": "primary paper",
+      "evidence": "Tables2,6; edge32.7M/131MB; A6000 batch1 average ten forwards, not p95"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "mice",
+      "title": "MICE: Minimal Interaction Cross-Encoders for efficient Re-ranking",
+      "year": 2026,
+      "url": "https://arxiv.org/html/2602.16299v2",
+      "type": "primary paper",
+      "evidence": "Tables1,4,5: Ettin17M; MiniLM cold2x/cached4x; Ettin32M OOD46.4vs48.2 counterexample"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "micep",
+      "title": "MICE to Meet You: From Re-ranking Only to End-to-End Retrieval",
+      "year": 2026,
+      "url": "https://arxiv.org/html/2610.31932v1",
+      "type": "primary paper",
+      "evidence": "22October2026; Table1:61M/130M exceed cap; MICE61M58.0, projectedMICE-P57.8, stored57.3BEIR13; separateSPLADE firststage; cached token storage, unnecessary for2–8 options"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_ARCHITECTURE_2026_11.sources.json",
+      "id": "kalm",
+      "title": "KaLM-Reranker-V1: Fast but Not Late Interaction for Compressed Document Reranking",
+      "year": 2026,
+      "url": "https://arxiv.org/html/2606.22807v1",
+      "type": "primary paper",
+      "evidence": "Table1 Nano100M nonembedding+168M embedding excludes encoder; Table3cost is complexity estimate, not latency"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "SGD format and license",
+      "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/master/README.md",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "Public SGD sample",
+      "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/master/train/dialogues_001.json",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "SGD original paper",
+      "url": "https://arxiv.org/html/1909.05855v1",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "SGD-X paper",
+      "url": "https://arxiv.org/html/2110.06800",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "ToolBench/ToolLLM",
+      "url": "https://arxiv.org/abs/2307.16789",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "ToolACE",
+      "url": "https://arxiv.org/html/2409.00920v1",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "Author release",
+      "url": "https://huggingface.co/datasets/Team-ACE/ToolACE",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "BFCL V2 Live author description",
+      "url": "https://gorilla.cs.berkeley.edu/blogs/12_bfcl_v2_live.html",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "When2Call paper",
+      "url": "https://arxiv.org/html/2504.18851v1",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "Repository",
+      "url": "https://github.com/NVIDIA/When2Call",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "ToolRet paper",
+      "url": "https://arxiv.org/html/2503.01763v1",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "Conformal Risk Control",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/f3549ef9b5ff520a7e41ff3cc306ab2b-Abstract-Conference.html",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "Proving Test Set Contamination",
+      "url": "https://arxiv.org/abs/2310.17623",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "Limits of distribution-free conditional predictive inference",
+      "url": "https://www.stat.berkeley.edu/~ryantibs/papers/limits.pdf",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "Shift-Jev, October2026 preprint",
+      "url": "https://arxiv.org/html/2610.34329v1",
+      "type": "primary"
+    },
+    {
+      "investigation": "YUS_RELIABILITY_VERIFIER_2026_11_SOURCES.json",
+      "title": "Typed Decision Models under Prevalence Shift",
+      "url": "https://arxiv.org/abs/2610.26325",
+      "type": "primary"
+    },
+    {
+      "investigation": "root",
+      "title": "NevIR",
+      "url": "https://arxiv.org/html/2305.07614v2",
+      "type": "primary",
+      "inspected_location": "Table2:pairedaccuracy; notordinaryaccuracy"
+    },
+    {
+      "investigation": "root",
+      "title": "FollowIR",
+      "url": "https://arxiv.org/html/2403.15246v3",
+      "type": "primary",
+      "inspected_location": "Table2:p-MRR;notrouteraccuracy"
+    },
+    {
+      "investigation": "root",
+      "title": "Tool-REX proceedings",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e54a9889f1048526365ed8fb56c8c8cd-Abstract-Conference.html",
+      "type": "primary",
+      "inspected_location": "Documentexpansion/training; no tinyNONEevidence"
+    },
+    {
+      "investigation": "root",
+      "title": "MICE-P",
+      "url": "https://arxiv.org/html/2610.31932v1",
+      "type": "primary",
+      "inspected_location": "Table1:61M/130M outside FP32cap"
+    },
+    {
+      "investigation": "root",
+      "title": "Learn then Test",
+      "url": "https://arxiv.org/abs/2110.01052",
+      "type": "primary",
+      "inspected_location": "Calibrationunderdeclaredsamplingassumptions"
+    },
+    {
+      "investigation": "root",
+      "title": "Exact binomial testing",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.binomtest.html",
+      "type": "primary",
+      "inspected_location": "Illustrativesampleboundonly,notYusdeploymentguarantee"
+    },
+    {
+      "investigation": "root",
+      "title": "E5 author model card, asymmetric query/passage prefixes",
+      "url": "https://huggingface.co/intfloat/e5-base-v2",
+      "type": "primary author model card",
+      "inspected_location": "Usage/FAQ, lines120 and168–176; does not validate proposed Yus request/action prefixes"
+    }
+  ],
+  "limitations": "Different paper tasks, metrics, hardware and versions are not a matched leaderboard. ExactURL uniqueness is not paper uniqueness. Ledger is a discovery/audit record, not copied paper content."
+}

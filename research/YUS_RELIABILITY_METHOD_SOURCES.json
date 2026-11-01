@@ -1,0 +1,116 @@
+{
+  "researched_on": "2026-11-01",
+  "scope": "Primary literature only; no inference, training, weight download, protected300 inspection",
+  "sources": [
+    {
+      "id": "mnav",
+      "title": "Revisiting Few-shot Relation Classification: Evaluation Data and Classification Schemes",
+      "date": "2021-08",
+      "url": "https://aclanthology.org/2021.tacl-1.42/",
+      "primary_source": true,
+      "inspected_location": "Tables 2\u20134; \u00a7\u00a73,5\u20137",
+      "original_result": "Few-Shot TACRED 5-way5-shot microF1 MNAV30.04\u00b11.92 threshold13.57\u00b10.46 NAV18.38\u00b12.01",
+      "limitation": "Relation examples rather than descriptions; severe realistic-domain performance drop",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "id": "groos",
+      "title": "One Representation to Rule Them All: Identifying Out-of-Support Examples in Few-shot Learning with Generic Representations",
+      "date": "2021-06-02",
+      "url": "https://arxiv.org/html/2106.01423",
+      "primary_source": true,
+      "inspected_location": "Tables1\u20132 AppendixA",
+      "original_result": "CIFAR100 AUROC GROOS90.2\u00b10.3 MinDist88.6\u00b10.1; ImageNet-to-CIFAR100 GROOS74.3\u00b13.0 MinDist80.1\u00b10.6",
+      "limitation": "Image few-shot; background representation may fail cross-domain",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "id": "peeler",
+      "title": "Few-Shot Open-Set Recognition using Meta-Learning",
+      "date": "2020-06-07",
+      "url": "https://arxiv.org/html/2005.13713",
+      "primary_source": true,
+      "inspected_location": "\u00a75.2 Table3",
+      "original_result": "miniImageNet5-way5-shot AUROC basic66.00\u00b10.67 full69.85\u00b10.70; knownaccuracy74.19\u00b10.75 to75.08\u00b10.72",
+      "limitation": "Image support episodes; no label-description proof",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "id": "hard_negative_oos",
+      "title": "Generating Hard-Negative Out-of-Scope Data with ChatGPT for Intent Classification",
+      "date": "2024-05",
+      "url": "https://aclanthology.org/2024.lrec-main.674/",
+      "primary_source": true,
+      "inspected_location": "Table4",
+      "original_result": "Banking77 HN-OOS AUROC INSonly.810 generalOOS.874 HNOOS.996; CLINC150 .914/.916/.988",
+      "limitation": "Fixed inventory; generated OOS manually reviewed; no deployment coverage guarantee",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "id": "gpl",
+      "title": "GPL: Generative Pseudo Labeling for Unsupervised Domain Adaptation of Dense Retrieval",
+      "date": "2022-07",
+      "url": "https://aclanthology.org/2022.naacl-main.168/",
+      "primary_source": true,
+      "inspected_location": "Abstract; \u00a73",
+      "original_result": "Up to9.3nDCG@10 points across six specialized datasets; TSDAE combination +1.4 average",
+      "limitation": "Ranking and target-corpus adaptation, no NONE evidence",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "id": "genco",
+      "title": "Generation-driven Contrastive Self-training for Zero-shot Text Classification with Instruction-following LLM",
+      "date": "2024-03",
+      "url": "https://aclanthology.org/2024.eacl-long.39/",
+      "primary_source": true,
+      "inspected_location": "Table2, not appendixTable6",
+      "original_result": "AGNews89.2 vs83.2 SimCSE+selftraining; Yahoo68.7 vs62.7",
+      "limitation": "Closed-set target-corpus self-training; generated rewrites may alter intent",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "id": "dino",
+      "title": "Generating Datasets with Pretrained Language Models",
+      "date": "2021-11",
+      "url": "https://aclanthology.org/2021.emnlp-main.555/",
+      "primary_source": true,
+      "inspected_location": "Tables1\u20133",
+      "original_result": "Average STS Spearman75.20 vs74.21 listed NLI-SRoBERTa; only47% purported same-meaning generated pairs verified",
+      "limitation": "STS rather than actionvalidity; significant synthetic label noise",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "id": "cad",
+      "title": "Learning the Difference that Makes a Difference with Counterfactually-Augmented Data",
+      "date": "2020-02-14",
+      "url": "https://arxiv.org/html/1909.12434",
+      "primary_source": true,
+      "inspected_location": "Introduction, experimental results",
+      "original_result": "IMDbBiLSTM originaltrained79.3%original55.7%revised; combined81.7%/92.0%",
+      "limitation": "Sentiment/NLI; causal philosophy not causal identification",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "id": "instructdial",
+      "title": "InstructDial: Improving Zero and Few-shot Generalization in Dialogue through Instruction Tuning",
+      "date": "2022-12",
+      "url": "https://aclanthology.org/2022.emnlp-main.33/",
+      "primary_source": true,
+      "inspected_location": "\u00a73.5 Table8",
+      "original_result": "48tasks59datasets; NOTA construction10% classification instances",
+      "limitation": "Already in prior Yus research; large models; mixed ablation no tiny guarantee",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    },
+    {
+      "id": "tool_rex",
+      "title": "Tools are under-documented: Simple Document Expansion Boosts Tool Retrieval",
+      "date": "2026",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e54a9889f1048526365ed8fb56c8c8cd-Abstract-Conference.html",
+      "primary_source": true,
+      "inspected_location": "Proceedings abstract; author repository",
+      "original_result": "50k embedding and200k reranking training instances; no exact retrieval metric quoted",
+      "limitation": "Score table not inspected in this subtask; retrieval not rejection",
+      "transfer_status": "Speculative adaptation to Yus; no measured Yus gain"
+    }
+  ]
+}

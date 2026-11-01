@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-01",
+  "scope": "research only; no weights, inference, training or protected300 inspection",
+  "sources": [
+    {
+      "id": "polyencoders",
+      "title": "Poly-encoders: Transformer Architectures and Pre-training Strategies for Fast and Accurate Multi-sentence Scoring",
+      "year": 2020,
+      "url": "https://openreview.net/pdf?id=SkxgnnNFvH",
+      "type": "primary paper",
+      "evidence": "Table9; cached-candidate scoring latency, CPU/GPU; does not establish 2\u20138-option M4 latency"
+    },
+    {
+      "id": "prettr",
+      "title": "Efficient Document Re-Ranking for Transformers by Precomputing Term Representations",
+      "year": 2020,
+      "url": "https://arxiv.org/html/2004.14255v1",
+      "type": "primary paper",
+      "evidence": "Table5; GTX1080Ti; representations resident in main memory, transfers included; top100 WebTrack1941ms to46ms"
+    },
+    {
+      "id": "dcbert",
+      "title": "DC-BERT: Decoupling Question and Document for Efficient Contextual Encoding",
+      "year": 2020,
+      "url": "https://arxiv.org/abs/2002.12591",
+      "type": "primary paper",
+      "evidence": "Abstract:10x retrieval and approximately98%QA retained; all offline weights still count"
+    },
+    {
+      "id": "dipair",
+      "title": "DiPair: Fast and Accurate Distillation for Trillion-Scale Text Matching and Pair Modeling",
+      "year": 2020,
+      "url": "https://arxiv.org/html/2010.03099v1",
+      "type": "primary paper",
+      "evidence": "Tables2\u20134 and \u00a74.5: CPU heads-only speed timing excludes encoders; Q2P-Mat teacher.957 vsDiPair.932AUC"
+    },
+    {
+      "id": "colbert",
+      "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+      "year": 2020,
+      "url": "https://people.eecs.berkeley.edu/~matei/papers/2020/sigir_colbert.pdf",
+      "type": "primary paper",
+      "evidence": "Table1: top1000 rerank61ms/.349MRR; BERT110M violates cap"
+    },
+    {
+      "id": "cmc",
+      "title": "Comparing Neighbors Together Makes it Easy: Jointly Comparing Multiple Candidates for Efficient and Effective Retrieval",
+      "year": 2024,
+      "url": "https://aclanthology.org/2024.emnlp-main.1242/",
+      "type": "primary paper",
+      "evidence": "Final proceedings abstract R@16+6.7pp differs from arXiv abstract+4.8pp; use final proceedings"
+    },
+    {
+      "id": "settransformer",
+      "title": "Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks",
+      "year": 2019,
+      "url": "https://proceedings.mlr.press/v97/lee19d.html",
+      "type": "primary paper",
+      "evidence": "Architectural set equivariance/invariance principle, not action-matching evidence"
+    },
+    {
+      "id": "gliclass",
+      "title": "GLiClass: Generalist Lightweight Model for Sequence Classification Tasks",
+      "year": 2025,
+      "url": "https://arxiv.org/html/2508.07662v1",
+      "type": "primary paper",
+      "evidence": "Tables2,6; edge32.7M/131MB; A6000 batch1 average ten forwards, not p95"
+    },
+    {
+      "id": "mice",
+      "title": "MICE: Minimal Interaction Cross-Encoders for efficient Re-ranking",
+      "year": 2026,
+      "url": "https://arxiv.org/html/2602.16299v2",
+      "type": "primary paper",
+      "evidence": "Tables1,4,5: Ettin17M; MiniLM cold2x/cached4x; Ettin32M OOD46.4vs48.2 counterexample"
+    },
+    {
+      "id": "micep",
+      "title": "MICE to Meet You: From Re-ranking Only to End-to-End Retrieval",
+      "year": 2026,
+      "url": "https://arxiv.org/html/2610.31932v1",
+      "type": "primary paper",
+      "evidence": "22October2026; Table1:61M/130M exceed cap; MICE61M58.0, projectedMICE-P57.8, stored57.3BEIR13; separateSPLADE firststage; cached token storage, unnecessary for2\u20138 options"
+    },
+    {
+      "id": "kalm",
+      "title": "KaLM-Reranker-V1: Fast but Not Late Interaction for Compressed Document Reranking",
+      "year": 2026,
+      "url": "https://arxiv.org/html/2606.22807v1",
+      "type": "primary paper",
+      "evidence": "Table1 Nano100M nonembedding+168M embedding excludes encoder; Table3cost is complexity estimate, not latency"
+    }
+  ],
+  "configuration_source": {
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/raw/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json",
+    "type": "official config",
+    "derived_conservative_bert_parameter_count": 22713216,
+    "derived_fp32_bytes": 90852864,
+    "proposed_head_parameters": 450433,
+    "proposed_total_fp32_bytes": 92654596,
+    "count_status": "architecture-derived, not checkpoint tensor inspection"
+  },
+  "unverified_names": [
+    "SpliT5"
+  ],
+  "recommendation": "Task-supervised shared bi-encoder with calibrated NONE first; conditional retained-token DiPair-style head ablation after representation bottleneck demonstrated",
+  "hardware_transfer": "No original paper proves20ms full-handlerp95 onM4 or1GBRSS"
+}
