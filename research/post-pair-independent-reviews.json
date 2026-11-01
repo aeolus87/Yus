@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-01",
+  "parent_result_commit": "2370887",
+  "scope": "Research-only; separate conversational contexts on one host. No new model fitting, model scoring, feature generation, semantic case adjudication or protected-final access.",
+  "researcher": {
+    "task": "Independent diagnosis and primary-literature research",
+    "verdict": "supports one bounded teacher-utility diagnostic before student training",
+    "verified_primary_details": [
+      "DNNC comparator difference",
+      "AugSBERT training-only teacher distinction",
+      "Margin-MSE Table3 DistilBERT-DOT .373 to .388",
+      "CPFT Table2 closed-set few-shot results",
+      "MiniLMv2 Table1 development results",
+      "Intent Semantics Toolkit tradeoffs",
+      "negation representation general-task regressions"
+    ],
+    "decision_review": "no material evidence mismatch"
+  },
+  "verifier": {
+    "task": "Independent challenge and synthesis review",
+    "verdict": "research decision passes factual review",
+    "checks": [
+      "sampling-induced reversal is not proof all gains exploit shortcut",
+      "linear coordinatewise algebra and limits",
+      "underfitting/overfitting not diagnosed by convergence",
+      "root equality versus action support",
+      "conditional uncertainty",
+      "teacher qualification before student training",
+      "parameter arithmetic",
+      "Margin-MSE additive offset versus scale"
+    ],
+    "correction": "Research report scale wording corrected to additive offsets plus compatible/calibrated margin-scale requirement; decision already stated this correctly"
+  },
+  "next_proposal_only": "Pin and qualify one offline joint-text teacher, fitting-only label-disjoint random/hard strata with fixed controls and category protections. No model choice, threshold or training settings sealed by this research.",
+  "external_paper_results_reproduced": false,
+  "no_new_tests_needed": "Only repository research documents changed; latest implementation test result remains61passed.",
+  "no_promotion": true,
+  "protected_final_untouched": true,
+  "artifact_sha256": {
+    "YUS_POST_PAIR_DECISION.md": "8c1a5e9adac1d983fb69f62f55b490509143adec4a3e014a780eb391b27130cc",
+    "YUS_POST_PAIR_RESEARCH.md": "28096b2018ed85ad0f0df857450436ec37fab55964f3cdf82f633893cdb4b23e",
+    "YUS_POST_PAIR_CHALLENGE.md": "3113f38cfaf0900c9fa9102171bd82b38ef35649214487ea3b227303fa63c0c5"
+  }
+}
