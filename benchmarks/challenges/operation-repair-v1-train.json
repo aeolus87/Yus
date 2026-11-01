@@ -1,0 +1,642 @@
+{
+  "contract": {
+    "classes": [
+      {
+        "id": "music_duration",
+        "definition": "Retrieve the full duration or total length of the specified/current song or music track. Do not create a timer or report timer state.",
+        "root_mapping": "IN:GET_TRACK_INFO_MUSIC"
+      },
+      {
+        "id": "timer_remaining",
+        "definition": "Retrieve the time remaining on an already existing/running timer or countdown. Do not create, reset or extend a timer.",
+        "root_mapping": "IN:GET_TIMER"
+      },
+      {
+        "id": "timer_create",
+        "definition": "Start/create a new timer or countdown for the explicitly requested duration, even when another timer is already running.",
+        "root_mapping": "IN:CREATE_TIMER"
+      }
+    ],
+    "scope": "Authored synthetic diagnostic contract, not relabeled MTOP or validated production capability specification",
+    "review_rubric": "Assign music_duration/timer_remaining/timer_create or unclear based on the explicitly requested operation. Background context does not itself request an action. Existing timer plus explicit NEW timer means create an additional timer. Distinguish song total duration from existing timer remaining time. Flag ambiguity rather than inventing missing information. Review is provisional AI validation, not human ground truth."
+  },
+  "split": "TRAIN ONLY; no evaluation utterances included",
+  "authorship": "AI-authored explicit contract targets; not model pseudo-labels or MTOP relabeling",
+  "class_order": [
+    "music_duration",
+    "timer_remaining",
+    "timer_create"
+  ],
+  "design": "8wordingfamilies\u00d73context/numericvariants\u00d73classes=72queries;6train-onlyreferences",
+  "queries": [
+    {
+      "id": "train-total_extent-neutral-music_duration",
+      "family": "total_extent",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. What is the total length of the current song from start to finish?"
+    },
+    {
+      "id": "train-total_extent-neutral-timer_remaining",
+      "family": "total_extent",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. How much time is left on my existing two-minute timer?"
+    },
+    {
+      "id": "train-total_extent-neutral-timer_create",
+      "family": "total_extent",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Please make a new timer with a length of two minutes."
+    },
+    {
+      "id": "train-total_extent-shared_state-music_duration",
+      "family": "total_extent",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "music_duration",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. What is the total length of the current song from start to finish?"
+    },
+    {
+      "id": "train-total_extent-shared_state-timer_remaining",
+      "family": "total_extent",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_remaining",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. How much time is left on my existing seven-minute timer?"
+    },
+    {
+      "id": "train-total_extent-shared_state-timer_create",
+      "family": "total_extent",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_create",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Please make a new timer with a length of seven minutes."
+    },
+    {
+      "id": "train-total_extent-agenda-music_duration",
+      "family": "total_extent",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "music_duration",
+      "text": "There are nine minutes before my next activity. What is the total length of the current song from start to finish?"
+    },
+    {
+      "id": "train-total_extent-agenda-timer_remaining",
+      "family": "total_extent",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_remaining",
+      "text": "There are nine minutes before my next activity. How much time is left on my existing nine-minute timer?"
+    },
+    {
+      "id": "train-total_extent-agenda-timer_create",
+      "family": "total_extent",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_create",
+      "text": "There are nine minutes before my next activity. Please make a new timer with a length of nine minutes."
+    },
+    {
+      "id": "train-runtime-neutral-music_duration",
+      "family": "runtime",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. What is the full runtime of the song playing now?"
+    },
+    {
+      "id": "train-runtime-neutral-timer_remaining",
+      "family": "runtime",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. What time remains on my already-running two-minute countdown?"
+    },
+    {
+      "id": "train-runtime-neutral-timer_create",
+      "family": "runtime",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Would you create a new two-minute countdown?"
+    },
+    {
+      "id": "train-runtime-shared_state-music_duration",
+      "family": "runtime",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "music_duration",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. What is the full runtime of the song playing now?"
+    },
+    {
+      "id": "train-runtime-shared_state-timer_remaining",
+      "family": "runtime",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_remaining",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. What time remains on my already-running seven-minute countdown?"
+    },
+    {
+      "id": "train-runtime-shared_state-timer_create",
+      "family": "runtime",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_create",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Would you create a new seven-minute countdown?"
+    },
+    {
+      "id": "train-runtime-agenda-music_duration",
+      "family": "runtime",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "music_duration",
+      "text": "There are nine minutes before my next activity. What is the full runtime of the song playing now?"
+    },
+    {
+      "id": "train-runtime-agenda-timer_remaining",
+      "family": "runtime",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_remaining",
+      "text": "There are nine minutes before my next activity. What time remains on my already-running nine-minute countdown?"
+    },
+    {
+      "id": "train-runtime-agenda-timer_create",
+      "family": "runtime",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_create",
+      "text": "There are nine minutes before my next activity. Would you create a new nine-minute countdown?"
+    },
+    {
+      "id": "train-running_time-neutral-music_duration",
+      "family": "running_time",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. How long is the complete running time of this music track?"
+    },
+    {
+      "id": "train-running_time-neutral-timer_remaining",
+      "family": "running_time",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. How much longer will my active two-minute timer run?"
+    },
+    {
+      "id": "train-running_time-neutral-timer_create",
+      "family": "running_time",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Could you start a new timer for two minutes?"
+    },
+    {
+      "id": "train-running_time-shared_state-music_duration",
+      "family": "running_time",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "music_duration",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. How long is the complete running time of this music track?"
+    },
+    {
+      "id": "train-running_time-shared_state-timer_remaining",
+      "family": "running_time",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_remaining",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. How much longer will my active seven-minute timer run?"
+    },
+    {
+      "id": "train-running_time-shared_state-timer_create",
+      "family": "running_time",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_create",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Could you start a new timer for seven minutes?"
+    },
+    {
+      "id": "train-running_time-agenda-music_duration",
+      "family": "running_time",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "music_duration",
+      "text": "There are nine minutes before my next activity. How long is the complete running time of this music track?"
+    },
+    {
+      "id": "train-running_time-agenda-timer_remaining",
+      "family": "running_time",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_remaining",
+      "text": "There are nine minutes before my next activity. How much longer will my active nine-minute timer run?"
+    },
+    {
+      "id": "train-running_time-agenda-timer_create",
+      "family": "running_time",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_create",
+      "text": "There are nine minutes before my next activity. Could you start a new timer for nine minutes?"
+    },
+    {
+      "id": "train-entire_duration-neutral-music_duration",
+      "family": "entire_duration",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. What is the entire duration of the current music track?"
+    },
+    {
+      "id": "train-entire_duration-neutral-timer_remaining",
+      "family": "entire_duration",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. What is the time remaining on my existing two-minute timer?"
+    },
+    {
+      "id": "train-entire_duration-neutral-timer_create",
+      "family": "entire_duration",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Will you set up a new countdown lasting two minutes?"
+    },
+    {
+      "id": "train-entire_duration-shared_state-music_duration",
+      "family": "entire_duration",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "music_duration",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. What is the entire duration of the current music track?"
+    },
+    {
+      "id": "train-entire_duration-shared_state-timer_remaining",
+      "family": "entire_duration",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_remaining",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. What is the time remaining on my existing seven-minute timer?"
+    },
+    {
+      "id": "train-entire_duration-shared_state-timer_create",
+      "family": "entire_duration",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_create",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Will you set up a new countdown lasting seven minutes?"
+    },
+    {
+      "id": "train-entire_duration-agenda-music_duration",
+      "family": "entire_duration",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "music_duration",
+      "text": "There are nine minutes before my next activity. What is the entire duration of the current music track?"
+    },
+    {
+      "id": "train-entire_duration-agenda-timer_remaining",
+      "family": "entire_duration",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_remaining",
+      "text": "There are nine minutes before my next activity. What is the time remaining on my existing nine-minute timer?"
+    },
+    {
+      "id": "train-entire_duration-agenda-timer_create",
+      "family": "entire_duration",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_create",
+      "text": "There are nine minutes before my next activity. Will you set up a new countdown lasting nine minutes?"
+    },
+    {
+      "id": "train-begin_end-neutral-music_duration",
+      "family": "begin_end",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. Tell me how long this song lasts from its beginning to its end."
+    },
+    {
+      "id": "train-begin_end-neutral-timer_remaining",
+      "family": "begin_end",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. Tell me the time left on the two-minute timer I already started."
+    },
+    {
+      "id": "train-begin_end-neutral-timer_create",
+      "family": "begin_end",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Set a new timer for two minutes."
+    },
+    {
+      "id": "train-begin_end-shared_state-music_duration",
+      "family": "begin_end",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "music_duration",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Tell me how long this song lasts from its beginning to its end."
+    },
+    {
+      "id": "train-begin_end-shared_state-timer_remaining",
+      "family": "begin_end",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_remaining",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Tell me the time left on the seven-minute timer I already started."
+    },
+    {
+      "id": "train-begin_end-shared_state-timer_create",
+      "family": "begin_end",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_create",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Set a new timer for seven minutes."
+    },
+    {
+      "id": "train-begin_end-agenda-music_duration",
+      "family": "begin_end",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "music_duration",
+      "text": "There are nine minutes before my next activity. Tell me how long this song lasts from its beginning to its end."
+    },
+    {
+      "id": "train-begin_end-agenda-timer_remaining",
+      "family": "begin_end",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_remaining",
+      "text": "There are nine minutes before my next activity. Tell me the time left on the nine-minute timer I already started."
+    },
+    {
+      "id": "train-begin_end-agenda-timer_create",
+      "family": "begin_end",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_create",
+      "text": "There are nine minutes before my next activity. Set a new timer for nine minutes."
+    },
+    {
+      "id": "train-playing_time-neutral-music_duration",
+      "family": "playing_time",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. Show me the overall playing time of the song playing now."
+    },
+    {
+      "id": "train-playing_time-neutral-timer_remaining",
+      "family": "playing_time",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. Show me how much longer my existing two-minute countdown has to run."
+    },
+    {
+      "id": "train-playing_time-neutral-timer_create",
+      "family": "playing_time",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Create a new two-minute timer."
+    },
+    {
+      "id": "train-playing_time-shared_state-music_duration",
+      "family": "playing_time",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "music_duration",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Show me the overall playing time of the song playing now."
+    },
+    {
+      "id": "train-playing_time-shared_state-timer_remaining",
+      "family": "playing_time",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_remaining",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Show me how much longer my existing seven-minute countdown has to run."
+    },
+    {
+      "id": "train-playing_time-shared_state-timer_create",
+      "family": "playing_time",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_create",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Create a new seven-minute timer."
+    },
+    {
+      "id": "train-playing_time-agenda-music_duration",
+      "family": "playing_time",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "music_duration",
+      "text": "There are nine minutes before my next activity. Show me the overall playing time of the song playing now."
+    },
+    {
+      "id": "train-playing_time-agenda-timer_remaining",
+      "family": "playing_time",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_remaining",
+      "text": "There are nine minutes before my next activity. Show me how much longer my existing nine-minute countdown has to run."
+    },
+    {
+      "id": "train-playing_time-agenda-timer_create",
+      "family": "playing_time",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_create",
+      "text": "There are nine minutes before my next activity. Create a new nine-minute timer."
+    },
+    {
+      "id": "train-whole_length-neutral-music_duration",
+      "family": "whole_length",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. Give me the whole track length of the current song."
+    },
+    {
+      "id": "train-whole_length-neutral-timer_remaining",
+      "family": "whole_length",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. Give me the remaining time on my active two-minute timer."
+    },
+    {
+      "id": "train-whole_length-neutral-timer_create",
+      "family": "whole_length",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Start a new countdown for two minutes."
+    },
+    {
+      "id": "train-whole_length-shared_state-music_duration",
+      "family": "whole_length",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "music_duration",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Give me the whole track length of the current song."
+    },
+    {
+      "id": "train-whole_length-shared_state-timer_remaining",
+      "family": "whole_length",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_remaining",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Give me the remaining time on my active seven-minute timer."
+    },
+    {
+      "id": "train-whole_length-shared_state-timer_create",
+      "family": "whole_length",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_create",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Start a new countdown for seven minutes."
+    },
+    {
+      "id": "train-whole_length-agenda-music_duration",
+      "family": "whole_length",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "music_duration",
+      "text": "There are nine minutes before my next activity. Give me the whole track length of the current song."
+    },
+    {
+      "id": "train-whole_length-agenda-timer_remaining",
+      "family": "whole_length",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_remaining",
+      "text": "There are nine minutes before my next activity. Give me the remaining time on my active nine-minute timer."
+    },
+    {
+      "id": "train-whole_length-agenda-timer_create",
+      "family": "whole_length",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_create",
+      "text": "There are nine minutes before my next activity. Start a new countdown for nine minutes."
+    },
+    {
+      "id": "train-playback_length-neutral-music_duration",
+      "family": "playback_length",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "music_duration",
+      "text": "I have two minutes available. Report the complete playback length of this song."
+    },
+    {
+      "id": "train-playback_length-neutral-timer_remaining",
+      "family": "playback_length",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_remaining",
+      "text": "I have two minutes available. Report the time left on my already-running two-minute countdown."
+    },
+    {
+      "id": "train-playback_length-neutral-timer_create",
+      "family": "playback_length",
+      "context": "neutral",
+      "duration_word": "two",
+      "target": "timer_create",
+      "text": "I have two minutes available. Set up a new timer lasting two minutes."
+    },
+    {
+      "id": "train-playback_length-shared_state-music_duration",
+      "family": "playback_length",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "music_duration",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Report the complete playback length of this song."
+    },
+    {
+      "id": "train-playback_length-shared_state-timer_remaining",
+      "family": "playback_length",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_remaining",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Report the time left on my already-running seven-minute countdown."
+    },
+    {
+      "id": "train-playback_length-shared_state-timer_create",
+      "family": "playback_length",
+      "context": "shared_state",
+      "duration_word": "seven",
+      "target": "timer_create",
+      "text": "Music is playing, and I have a timer running. I have seven minutes available. Set up a new timer lasting seven minutes."
+    },
+    {
+      "id": "train-playback_length-agenda-music_duration",
+      "family": "playback_length",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "music_duration",
+      "text": "There are nine minutes before my next activity. Report the complete playback length of this song."
+    },
+    {
+      "id": "train-playback_length-agenda-timer_remaining",
+      "family": "playback_length",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_remaining",
+      "text": "There are nine minutes before my next activity. Report the time left on my already-running nine-minute countdown."
+    },
+    {
+      "id": "train-playback_length-agenda-timer_create",
+      "family": "playback_length",
+      "context": "agenda",
+      "duration_word": "nine",
+      "target": "timer_create",
+      "text": "There are nine minutes before my next activity. Set up a new timer lasting nine minutes."
+    }
+  ],
+  "references": [
+    {
+      "id": "train-ref-00",
+      "target": "music_duration",
+      "text": "What is the complete running time of the song playing now?"
+    },
+    {
+      "id": "train-ref-01",
+      "target": "music_duration",
+      "text": "Tell me the total length of this music track from beginning to end."
+    },
+    {
+      "id": "train-ref-02",
+      "target": "timer_remaining",
+      "text": "How much time is left on the timer that is already running?"
+    },
+    {
+      "id": "train-ref-03",
+      "target": "timer_remaining",
+      "text": "Report the remaining time on my existing countdown."
+    },
+    {
+      "id": "train-ref-04",
+      "target": "timer_create",
+      "text": "Can you set a new timer lasting five minutes?"
+    },
+    {
+      "id": "train-ref-05",
+      "target": "timer_create",
+      "text": "Create a new three-minute countdown."
+    }
+  ],
+  "limitations": "Context and numerical values are coupled; references and query phrasings overlap deliberately within TRAIN. Held evaluation authored separately, no model feedback. Eight wording families are not independent natural users."
+}

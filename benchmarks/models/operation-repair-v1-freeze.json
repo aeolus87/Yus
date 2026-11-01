@@ -1,0 +1,78 @@
+{
+  "spec": {
+    "parent_fold": 1,
+    "arms": [
+      "parent",
+      "replay",
+      "repair"
+    ],
+    "steps": 200,
+    "seed": 87,
+    "batch": 16,
+    "lr": 5e-06,
+    "optimizer": "AdamW, weight_decay .01, betas .9/.999, eps1e-8, foreach=False, fused=False",
+    "loss": "mean BCEWithLogitsLoss, all weights, grad clip1, no schedule",
+    "repair_batch": "8 authored:4positive/4negative balanced random query class; 8 old replay:4positive/2random/2hard root-uniform",
+    "control_batch": "same first8 old replay draws; other8 independent old replay draws4positive/2random/2hard",
+    "input": "raw pairs, random direction at train; both-direction mean at evaluation; max128 no truncation",
+    "selection": "final200 only; no retries, tuning, early selection or promotion",
+    "cutoff": -3.635312557220459,
+    "gates": {
+      "new_each_class_correct_min": 10,
+      "new_gain_vs_each_control_min": 6,
+      "old_macro_auc_drop_max": 0.02,
+      "old_macro_negative_acceptance_increase_max": 0.02,
+      "old_additional_positive_losses_per_root_max": 1,
+      "same_parameters_and_serialized_bytes": true
+    },
+    "optimization_budget_seconds_per_arm": 300,
+    "forward_budget_seconds_per_batchset": 120,
+    "timing": "same new evaluation216pairs, batch32, bothorders; one warmup then5active-forward repeats per arm, descriptive only",
+    "no_student_training": true,
+    "no_promotion": true,
+    "no_final_access": true
+  },
+  "code": "c21ccd2b9617c43fb22e5cb9437abf112afa9f5eaf0414098efca023589eabb6",
+  "brief": "182c229f081bb973d498ec04ae4b524625191443f6a0ee38812f81de489858f1",
+  "binding": {
+    "parent_freeze": "6cf6d98bfe84d281625a600e15763466b26399764a896e1d785f1de17fd69d7e",
+    "parent_weights": "4d5aeed4efbb55fbf75aa5060c72e8a8b5fae3d7328452bc3b9c4476775bbd06",
+    "parent_test_scores": "6cc3e6d74ff8dc319e6068e46ada77da1d32d1b017b67a80371f72e7b4abf10f",
+    "train_data": "74a95fdb1d2742cb1b1bd2a4659fc52405a073d444907939858350718b0b3566",
+    "eval_data": "69b0cd44cba1f68a1ee267b1246648fa4f937a42e13ba48bf57b693c1e549d95",
+    "historical_data": "adba53e418cab41ccafd52f0d7f0823e9defcda8358962bfe0ece9278b464ba2"
+  },
+  "ancillary": {
+    "research/YUS_OPERATION_REPAIR_PROPOSAL.md": "49966a955b83e5b1b5f8ba5a003ea54072191ff40b369bb73592039d1a9ab4c7",
+    "research/YUS_OPERATION_REPAIR_CHALLENGE.md": "a2c7835bdea1b4df835176eb9be9cd88728e5a677030b272fb4bda0f691b26cc",
+    "benchmarks/operation-repair-v1-overlap-audit.json": "abe4fb04f3772eee8d178f13e2d99b82a4d27fd2bf8f0eaa9829be67d1144155",
+    "benchmarks/operation-repair-v1-review-protocol.json": "0dcb41cabf196881c9d0c484918fae5793a54b979183da2fb7917cf8218d8d7f"
+  },
+  "plan": "a3a69c2689f7d0a02aaf74f303ce8a20e9049e7d277fe3f3e08a49374c2c113d",
+  "tokens": "236ff303b950c79bf578a4d0de7634b8b5251acffbfb0cabdd01dadc0a104bed",
+  "lengths": {
+    "authored_train": 49,
+    "new_eval": 52,
+    "old_replay": 44,
+    "broad_eval": 39,
+    "old_positive_calibration": 49,
+    "historical_eval": 49
+  },
+  "review": {
+    "packet": "752a4435596cd68ee7195482b41904df08e154f58a102b627109fe410340821a",
+    "mapping": "c9b1018c646c093def3b3d3b6ab20069597cf0eeb9ea593dc44aacb78b4180f5",
+    "contract": "5c09ac2fe2d187143b5933e5213983b5d4cc2f488ce2ddd76c16cf538609d604",
+    "reviews": {
+      "a": "1b06c3464b5b0dd6a2728b16ddbd213b1e79f763fdd4f34865fad8d40ad4e26b",
+      "b": "19af5176ed05b8aea22d4723573527e74e7d793885fa2eb7f23d8a5d999e0bdc"
+    },
+    "n": 120,
+    "human_validated": false
+  },
+  "packages": {
+    "numpy": "2.5.4",
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "safetensors": "0.8.0"
+  }
+}

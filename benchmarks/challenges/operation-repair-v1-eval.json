@@ -1,0 +1,396 @@
+{
+  "purpose": "Independently authored synthetic evaluation for one prospectively frozen operation-repair experiment; not natural-user confirmation or MTOP relabeling",
+  "author_role": "independent_verifier",
+  "class_order": [
+    "music_duration",
+    "timer_remaining",
+    "timer_create"
+  ],
+  "queries": [
+    {
+      "id": "eval-f1-note-music_duration",
+      "family": "eval-f1",
+      "background": "note",
+      "speech_form": "question",
+      "duration_word": "four",
+      "target": "music_duration",
+      "text": "The note beside me mentions four minutes. What is the length field in the metadata for this song?"
+    },
+    {
+      "id": "eval-f1-note-timer_remaining",
+      "family": "eval-f1",
+      "background": "note",
+      "speech_form": "question",
+      "duration_word": "four",
+      "target": "timer_remaining",
+      "text": "The note beside me mentions four minutes. What does my current timer display before it reaches zero?"
+    },
+    {
+      "id": "eval-f1-note-timer_create",
+      "family": "eval-f1",
+      "background": "note",
+      "speech_form": "question",
+      "duration_word": "four",
+      "target": "timer_create",
+      "text": "The note beside me mentions four minutes. Could you activate a fresh timer with a four-minute interval?"
+    },
+    {
+      "id": "eval-f1-calendar-music_duration",
+      "family": "eval-f1",
+      "background": "calendar",
+      "speech_form": "question",
+      "duration_word": "eight",
+      "target": "music_duration",
+      "text": "An eight-minute appointment is listed on my calendar. What is the length field in the metadata for this song?"
+    },
+    {
+      "id": "eval-f1-calendar-timer_remaining",
+      "family": "eval-f1",
+      "background": "calendar",
+      "speech_form": "question",
+      "duration_word": "eight",
+      "target": "timer_remaining",
+      "text": "An eight-minute appointment is listed on my calendar. What does my current timer display before it reaches zero?"
+    },
+    {
+      "id": "eval-f1-calendar-timer_create",
+      "family": "eval-f1",
+      "background": "calendar",
+      "speech_form": "question",
+      "duration_word": "eight",
+      "target": "timer_create",
+      "text": "An eight-minute appointment is listed on my calendar. Could you activate a fresh timer with a eight-minute interval?"
+    },
+    {
+      "id": "eval-f1-active_context-music_duration",
+      "family": "eval-f1",
+      "background": "active_context",
+      "speech_form": "question",
+      "duration_word": "eleven",
+      "target": "music_duration",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. What is the length field in the metadata for this song?"
+    },
+    {
+      "id": "eval-f1-active_context-timer_remaining",
+      "family": "eval-f1",
+      "background": "active_context",
+      "speech_form": "question",
+      "duration_word": "eleven",
+      "target": "timer_remaining",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. What does my current timer display before it reaches zero?"
+    },
+    {
+      "id": "eval-f1-active_context-timer_create",
+      "family": "eval-f1",
+      "background": "active_context",
+      "speech_form": "question",
+      "duration_word": "eleven",
+      "target": "timer_create",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. Could you activate a fresh timer with a eleven-minute interval?"
+    },
+    {
+      "id": "eval-f2-note-music_duration",
+      "family": "eval-f2",
+      "background": "note",
+      "speech_form": "imperative",
+      "duration_word": "four",
+      "target": "music_duration",
+      "text": "The note beside me mentions four minutes. Report how many seconds one uninterrupted play of this music recording occupies."
+    },
+    {
+      "id": "eval-f2-note-timer_remaining",
+      "family": "eval-f2",
+      "background": "note",
+      "speech_form": "imperative",
+      "duration_word": "four",
+      "target": "timer_remaining",
+      "text": "The note beside me mentions four minutes. Read the unexpired interval on the timer I already activated."
+    },
+    {
+      "id": "eval-f2-note-timer_create",
+      "family": "eval-f2",
+      "background": "note",
+      "speech_form": "imperative",
+      "duration_word": "four",
+      "target": "timer_create",
+      "text": "The note beside me mentions four minutes. Please schedule a separate timer to expire four minutes from now."
+    },
+    {
+      "id": "eval-f2-calendar-music_duration",
+      "family": "eval-f2",
+      "background": "calendar",
+      "speech_form": "imperative",
+      "duration_word": "eight",
+      "target": "music_duration",
+      "text": "An eight-minute appointment is listed on my calendar. Report how many seconds one uninterrupted play of this music recording occupies."
+    },
+    {
+      "id": "eval-f2-calendar-timer_remaining",
+      "family": "eval-f2",
+      "background": "calendar",
+      "speech_form": "imperative",
+      "duration_word": "eight",
+      "target": "timer_remaining",
+      "text": "An eight-minute appointment is listed on my calendar. Read the unexpired interval on the timer I already activated."
+    },
+    {
+      "id": "eval-f2-calendar-timer_create",
+      "family": "eval-f2",
+      "background": "calendar",
+      "speech_form": "imperative",
+      "duration_word": "eight",
+      "target": "timer_create",
+      "text": "An eight-minute appointment is listed on my calendar. Please schedule a separate timer to expire eight minutes from now."
+    },
+    {
+      "id": "eval-f2-active_context-music_duration",
+      "family": "eval-f2",
+      "background": "active_context",
+      "speech_form": "imperative",
+      "duration_word": "eleven",
+      "target": "music_duration",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. Report how many seconds one uninterrupted play of this music recording occupies."
+    },
+    {
+      "id": "eval-f2-active_context-timer_remaining",
+      "family": "eval-f2",
+      "background": "active_context",
+      "speech_form": "imperative",
+      "duration_word": "eleven",
+      "target": "timer_remaining",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. Read the unexpired interval on the timer I already activated."
+    },
+    {
+      "id": "eval-f2-active_context-timer_create",
+      "family": "eval-f2",
+      "background": "active_context",
+      "speech_form": "imperative",
+      "duration_word": "eleven",
+      "target": "timer_create",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. Please schedule a separate timer to expire eleven minutes from now."
+    },
+    {
+      "id": "eval-f3-note-music_duration",
+      "family": "eval-f3",
+      "background": "note",
+      "speech_form": "question",
+      "duration_word": "four",
+      "target": "music_duration",
+      "text": "The note beside me mentions four minutes. What duration value is attached to this music recording?"
+    },
+    {
+      "id": "eval-f3-note-timer_remaining",
+      "family": "eval-f3",
+      "background": "note",
+      "speech_form": "question",
+      "duration_word": "four",
+      "target": "timer_remaining",
+      "text": "The note beside me mentions four minutes. How much of my active timer's interval has not elapsed?"
+    },
+    {
+      "id": "eval-f3-note-timer_create",
+      "family": "eval-f3",
+      "background": "note",
+      "speech_form": "question",
+      "duration_word": "four",
+      "target": "timer_create",
+      "text": "The note beside me mentions four minutes. Can you add another timer that expires after four minutes?"
+    },
+    {
+      "id": "eval-f3-calendar-music_duration",
+      "family": "eval-f3",
+      "background": "calendar",
+      "speech_form": "question",
+      "duration_word": "eight",
+      "target": "music_duration",
+      "text": "An eight-minute appointment is listed on my calendar. What duration value is attached to this music recording?"
+    },
+    {
+      "id": "eval-f3-calendar-timer_remaining",
+      "family": "eval-f3",
+      "background": "calendar",
+      "speech_form": "question",
+      "duration_word": "eight",
+      "target": "timer_remaining",
+      "text": "An eight-minute appointment is listed on my calendar. How much of my active timer's interval has not elapsed?"
+    },
+    {
+      "id": "eval-f3-calendar-timer_create",
+      "family": "eval-f3",
+      "background": "calendar",
+      "speech_form": "question",
+      "duration_word": "eight",
+      "target": "timer_create",
+      "text": "An eight-minute appointment is listed on my calendar. Can you add another timer that expires after eight minutes?"
+    },
+    {
+      "id": "eval-f3-active_context-music_duration",
+      "family": "eval-f3",
+      "background": "active_context",
+      "speech_form": "question",
+      "duration_word": "eleven",
+      "target": "music_duration",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. What duration value is attached to this music recording?"
+    },
+    {
+      "id": "eval-f3-active_context-timer_remaining",
+      "family": "eval-f3",
+      "background": "active_context",
+      "speech_form": "question",
+      "duration_word": "eleven",
+      "target": "timer_remaining",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. How much of my active timer's interval has not elapsed?"
+    },
+    {
+      "id": "eval-f3-active_context-timer_create",
+      "family": "eval-f3",
+      "background": "active_context",
+      "speech_form": "question",
+      "duration_word": "eleven",
+      "target": "timer_create",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. Can you add another timer that expires after eleven minutes?"
+    },
+    {
+      "id": "eval-f4-note-music_duration",
+      "family": "eval-f4",
+      "background": "note",
+      "speech_form": "imperative",
+      "duration_word": "four",
+      "target": "music_duration",
+      "text": "The note beside me mentions four minutes. Report the minutes-and-seconds figure for one complete rendition of this song."
+    },
+    {
+      "id": "eval-f4-note-timer_remaining",
+      "family": "eval-f4",
+      "background": "note",
+      "speech_form": "imperative",
+      "duration_word": "four",
+      "target": "timer_remaining",
+      "text": "The note beside me mentions four minutes. Report the unelapsed seconds on the timer currently counting down."
+    },
+    {
+      "id": "eval-f4-note-timer_create",
+      "family": "eval-f4",
+      "background": "note",
+      "speech_form": "imperative",
+      "duration_word": "four",
+      "target": "timer_create",
+      "text": "The note beside me mentions four minutes. Launch an extra countdown of four minutes."
+    },
+    {
+      "id": "eval-f4-calendar-music_duration",
+      "family": "eval-f4",
+      "background": "calendar",
+      "speech_form": "imperative",
+      "duration_word": "eight",
+      "target": "music_duration",
+      "text": "An eight-minute appointment is listed on my calendar. Report the minutes-and-seconds figure for one complete rendition of this song."
+    },
+    {
+      "id": "eval-f4-calendar-timer_remaining",
+      "family": "eval-f4",
+      "background": "calendar",
+      "speech_form": "imperative",
+      "duration_word": "eight",
+      "target": "timer_remaining",
+      "text": "An eight-minute appointment is listed on my calendar. Report the unelapsed seconds on the timer currently counting down."
+    },
+    {
+      "id": "eval-f4-calendar-timer_create",
+      "family": "eval-f4",
+      "background": "calendar",
+      "speech_form": "imperative",
+      "duration_word": "eight",
+      "target": "timer_create",
+      "text": "An eight-minute appointment is listed on my calendar. Launch an extra countdown of eight minutes."
+    },
+    {
+      "id": "eval-f4-active_context-music_duration",
+      "family": "eval-f4",
+      "background": "active_context",
+      "speech_form": "imperative",
+      "duration_word": "eleven",
+      "target": "music_duration",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. Report the minutes-and-seconds figure for one complete rendition of this song."
+    },
+    {
+      "id": "eval-f4-active_context-timer_remaining",
+      "family": "eval-f4",
+      "background": "active_context",
+      "speech_form": "imperative",
+      "duration_word": "eleven",
+      "target": "timer_remaining",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. Report the unelapsed seconds on the timer currently counting down."
+    },
+    {
+      "id": "eval-f4-active_context-timer_create",
+      "family": "eval-f4",
+      "background": "active_context",
+      "speech_form": "imperative",
+      "duration_word": "eleven",
+      "target": "timer_create",
+      "text": "A song is audible, and an eleven-minute timer is already counting down. Launch an extra countdown of eleven minutes."
+    }
+  ],
+  "references": [
+    {
+      "id": "eval-ref-music-question",
+      "target": "music_duration",
+      "text": "How many seconds does this song occupy when played once without interruption?"
+    },
+    {
+      "id": "eval-ref-music-imperative",
+      "target": "music_duration",
+      "text": "Read the duration entry in the metadata for this musical recording."
+    },
+    {
+      "id": "eval-ref-remaining-question",
+      "target": "timer_remaining",
+      "text": "What interval has yet to elapse on my timer that is already active?"
+    },
+    {
+      "id": "eval-ref-remaining-imperative",
+      "target": "timer_remaining",
+      "text": "Read the unexpired portion of the countdown already underway."
+    },
+    {
+      "id": "eval-ref-create-question",
+      "target": "timer_create",
+      "text": "Could you activate an additional timer that expires in six minutes?"
+    },
+    {
+      "id": "eval-ref-create-imperative",
+      "target": "timer_create",
+      "text": "Add a separate countdown with a ten-minute interval."
+    }
+  ],
+  "design": "4held-out wording families x3shared background conditions x3operation classes;36queries+6fixedrefs",
+  "boundaries": "Authored without reading training surface forms, after abstract family/lexicon coordination. Semantic keywords necessarily overlap. References and query templates are separately written but intentionally share operation vocabulary; this is not independent-reference generalization. No model outputs were accessed during authoring.",
+  "limitations": [
+    "Four families and three backgrounds are templated, dependent observations.",
+    "Background changes jointly alter wording, length, topic and numeric value; no isolated causal factor claim.",
+    "Creation requests and references specify different duration values, testing argument-value invariance as well as operation matching.",
+    "Targets are provisional authored-contract labels pending fresh blinded review, not human-validated production semantics."
+  ],
+  "contract": {
+    "classes": [
+      {
+        "id": "music_duration",
+        "definition": "Retrieve the full duration or total length of the specified/current song or music track. Do not create a timer or report timer state.",
+        "root_mapping": "IN:GET_TRACK_INFO_MUSIC"
+      },
+      {
+        "id": "timer_remaining",
+        "definition": "Retrieve the time remaining on an already existing/running timer or countdown. Do not create, reset or extend a timer.",
+        "root_mapping": "IN:GET_TIMER"
+      },
+      {
+        "id": "timer_create",
+        "definition": "Start/create a new timer or countdown for the explicitly requested duration, even when another timer is already running.",
+        "root_mapping": "IN:CREATE_TIMER"
+      }
+    ],
+    "scope": "Authored synthetic diagnostic contract, not relabeled MTOP or validated production capability specification",
+    "review_rubric": "Assign music_duration/timer_remaining/timer_create or unclear based on the explicitly requested operation. Background context does not itself request an action. Existing timer plus explicit NEW timer means create an additional timer. Distinguish song total duration from existing timer remaining time. Flag ambiguity rather than inventing missing information. Review is provisional AI validation, not human ground truth."
+  }
+}
