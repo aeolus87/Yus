@@ -1,0 +1,65 @@
+{
+  "status": "approved_exact_satisfaction_training_once",
+  "reviewer": "training_run_verifier",
+  "plan_sha256": "64ca676adbd6f784b9c039b38fd921965c3b1c6e9e9b33ab88b93d1fceca4d45",
+  "recipe_sha256": "fdec7201aeb5e916a5505a1a91d0447805b581ed3fb042e1241dc08169ef36ac",
+  "token_audit_sha256": "8973fe295c1ac733c50bff4efe9d16598093c76aba4aa2729ed48289bc280960",
+  "token_verification_sha256": "4cf8dc043e2fb820036676ac001e664f504075d8cf3ffee3c00377cec225a5e7",
+  "code_sha256": {
+    "src/yus/satisfaction_training.py": "187467b4ba1643420ea989516738ef9eb26c9c23d5fded921ac0fe5f0b7125c2",
+    "src/yus/joint_pair_pilot.py": "055b9319f1e2f61d34f478c1d354f7aa14b526135890cf4795cc529097c3ec93",
+    "src/yus/fresh256_runtime.py": "6b5f025a275ab9cff6e9c8521f5f15c6ae45b05f743d497408262ebf0bb9b190",
+    "src/yus/runtime.py": "f78331fb9f077a29060024f2abe2b1b1ef22788bccf9acdd25363c6b7cf2cad0",
+    "src/yus/models.py": "12b4b8b792bd3dfaed9ab13fcdb177c2ad0dc2413bb92478bb2e4679bf95bca0",
+    "tests/test_satisfaction_training.py": "c32048e6153ec29c3475e2a265f5f13c71298495623ae9e1e7a2da6ef53a2621"
+  },
+  "environment_sha256": "909b87a3af610b30a4474be85f12dd714f710ba25cec34160c27bcc4c85baa58",
+  "authorization": "Latest user go do it explicitly authorizes this bounded reviewed training pilot; prior corpus qualification alone did not authorize training.",
+  "approved_schedule": {
+    "worker_jobs": 31,
+    "baseline_quality_workers": 3,
+    "optimizer_workers": 1,
+    "candidate_quality_workers": 3,
+    "cost_workers": 24,
+    "optimizer_steps": 128,
+    "epochs": 16,
+    "request_slots": 1024,
+    "within_menu_pair_slots": 2048,
+    "positive_pair_slots": 544,
+    "negative_pair_slots": 1504,
+    "raw_training_sequence_positions": 3072,
+    "training_only_save_reload_probe_calls": 2,
+    "cold_processes_per_arm_menu": 3,
+    "warm_repetitions_per_condition": 30,
+    "menu_sizes": [
+      2,
+      4,
+      8
+    ],
+    "phase_wall_seconds": 3600,
+    "training_child_seconds": 600,
+    "other_child_seconds": 180,
+    "training_rss_bytes": 4000000000,
+    "serving_rss_bytes": 1000000000
+  },
+  "verified": [
+    "All17input/6code/10asset hashes and6packages independentlyreplayed afterfinalrecipeclarification; environmentAppleM4/macOS26.6.2/Python3.14.6 matchesobservedhost",
+    "One stockMiniLM initialization, same unchanged matchedbaseline; one newYussatisfactionfine-tune, noBankinghead/instruction or continuationclaim",
+    "No fitting source outside64qualifiedtrainingrequests; train() openstrainonly, guardedotherfileshashednotfit; no probes/oldheldout paths",
+    "Featuresonly raw8requests+16offeredtooltexts perbatch, noIDs/target/evidence/metadata text; labels onlycompletevalidsetmembership",
+    "128step16epoch4supported4none batches, RNGmatchesrecipe,34positive94negative withinmenu pairs, classbalancedhinge margin0.2 exact",
+    "Finite loss/clip-gradient checks, allparametersrequiresgrad,4GBtraining budget, actualtensorhashandsampledparamdelta change, onefinalsave, native256/22,713,216FP32parameters andTRAINonlyfreshreload score/tensorequality",
+    "One tokenizer-only audit96rows maxrequest33/tool98, no truncation; rowcoverage andsavedarithmetic verified withouttokenizer rerun",
+    "Per-arm CAL8none cutoff once, DEV8supported8none gates, FITdiagnosticglobalpairlossderivedsavedrows, strictusefulgain beforeadvance",
+    "All31workers prospectivelyfixed; qualityfailuremaycontinueonlyfixed24resourceworkers.20nativecostpool4CAL+16TRAIN noDEVtexts/probequeries; actual8cacheeviction",
+    "Exclusiveoutput/workerstartedguards, offlinepretrainedloads, hardphase/childtimeouts, fullhandler synchronizedcost and separatetraining/servingRSS; no automaticretry or fallback"
+  ],
+  "limitations": [
+    "Small64fit16CAL16DEV controlledAIseed, no naturaltraffic or human-gold claim",
+    "Only8DEVunsupported cannotestablishpopulation false-acceptance rate",
+    "Currentkernel/pooling/cosine retained; no guarantee directhinge supervision resolvesoutput/direction matching",
+    "Threefreshtrials permenusize p95=max3; launchincludesresearchguard/imports; sequentialcostnotpairedspeedcausality",
+    "No priorbanking/other-task regressionqualification, no unknownprobe scoring, no freshconfirmation, no defaultpromotion"
+  ],
+  "required_after_run": "Independently replay all saved scores/cutoffs/metrics/fitloss/traininglog+change+reload/exposure proofs/timing gates/assets and archive hashes, without another training/forward run."
+}
