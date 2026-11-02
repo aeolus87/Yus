@@ -1,0 +1,417 @@
+{
+  "model": "cosine",
+  "mode": "quality",
+  "plan_sha256": "8fcc8d394a0a540ba2a6fc7b7c0c474a835d258902316d9db7b9078d5c7849e6",
+  "load_ms": 1997.669458,
+  "threshold": 0.8615451387797274,
+  "description": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "device": "mps:0",
+    "parameters": 22713216,
+    "parameter_bytes": 90852864,
+    "preprocessing": "whole-prose-256-v1",
+    "max_request_tokens": 128,
+    "max_option_tokens": 256,
+    "research_interface": "whole-prose-256-v1",
+    "embedding_preprocessing": "raw-text-v1",
+    "option_limit": 256,
+    "request_limit": 128,
+    "character_limit": 2048,
+    "capacity": 8,
+    "cache_entries": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "profile": null
+  },
+  "cases_sha256": "fc3061be03f1680c4a55db2b44338ab790d17c154bf123031cc3e643a6b30ed1",
+  "rows": [
+    {
+      "id": "jp-05-01",
+      "scores": {
+        "action-32c95f69e6": 0.38232523352442394,
+        "action-e1ec9359aa": 0.35661806652300587
+      }
+    },
+    {
+      "id": "jp-05-02",
+      "scores": {
+        "action-32c95f69e6": 0.687008391711374,
+        "action-e1ec9359aa": 0.6857609305065273
+      }
+    },
+    {
+      "id": "jp-05-03",
+      "scores": {
+        "action-32c95f69e6": 0.43826231239379454,
+        "action-e1ec9359aa": 0.47625891536004056
+      }
+    },
+    {
+      "id": "jp-05-04",
+      "scores": {
+        "action-32c95f69e6": 0.44621925724112144,
+        "action-e1ec9359aa": 0.49873969274523233
+      }
+    },
+    {
+      "id": "jp-05-05",
+      "scores": {
+        "action-32c95f69e6": 0.637610015745833,
+        "action-e1ec9359aa": 0.6256337981884352
+      }
+    },
+    {
+      "id": "jp-05-06",
+      "scores": {
+        "action-32c95f69e6": 0.36242390944504965,
+        "action-e1ec9359aa": 0.3527632966607987
+      }
+    },
+    {
+      "id": "jp-05-07",
+      "scores": {
+        "action-32c95f69e6": 0.14417774243332943,
+        "action-e1ec9359aa": 0.1406605047932434
+      }
+    },
+    {
+      "id": "jp-05-08",
+      "scores": {
+        "action-32c95f69e6": 0.15433157966542413,
+        "action-e1ec9359aa": 0.146253524034059
+      }
+    },
+    {
+      "id": "jp-06-01",
+      "scores": {
+        "action-8a355d1c5f": 0.4797217441295404,
+        "action-b0379e9e2b": 0.4388827468233644
+      }
+    },
+    {
+      "id": "jp-06-02",
+      "scores": {
+        "action-8a355d1c5f": 0.3846472934587889,
+        "action-b0379e9e2b": 0.39898448994436936
+      }
+    },
+    {
+      "id": "jp-06-03",
+      "scores": {
+        "action-8a355d1c5f": 0.5919803688551728,
+        "action-b0379e9e2b": 0.6204299309461896
+      }
+    },
+    {
+      "id": "jp-06-04",
+      "scores": {
+        "action-8a355d1c5f": 0.48722169035025836,
+        "action-b0379e9e2b": 0.5235442643995761
+      }
+    },
+    {
+      "id": "jp-06-05",
+      "scores": {
+        "action-8a355d1c5f": 0.4483527651608633,
+        "action-b0379e9e2b": 0.4149499514863242
+      }
+    },
+    {
+      "id": "jp-06-06",
+      "scores": {
+        "action-8a355d1c5f": 0.3441169060654432,
+        "action-b0379e9e2b": 0.3225582988625058
+      }
+    },
+    {
+      "id": "jp-06-07",
+      "scores": {
+        "action-8a355d1c5f": 0.2600898390152262,
+        "action-b0379e9e2b": 0.21999355930741968
+      }
+    },
+    {
+      "id": "jp-06-08",
+      "scores": {
+        "action-8a355d1c5f": 0.37220956386662546,
+        "action-b0379e9e2b": 0.32268423705038357
+      }
+    },
+    {
+      "id": "jp-07-01",
+      "scores": {
+        "action-4390be6cff": 0.6626032321365981,
+        "action-fd6db2b30c": 0.7774580852806063
+      }
+    },
+    {
+      "id": "jp-07-02",
+      "scores": {
+        "action-4390be6cff": 0.5459174388396095,
+        "action-fd6db2b30c": 0.7497103242222357
+      }
+    },
+    {
+      "id": "jp-07-03",
+      "scores": {
+        "action-4390be6cff": 0.4994687235918989,
+        "action-fd6db2b30c": 0.7016135517798194
+      }
+    },
+    {
+      "id": "jp-07-04",
+      "scores": {
+        "action-4390be6cff": 0.5840626365265915,
+        "action-fd6db2b30c": 0.7330032605591239
+      }
+    },
+    {
+      "id": "jp-07-05",
+      "scores": {
+        "action-4390be6cff": 0.8236224496405015,
+        "action-fd6db2b30c": 0.5300939134845029
+      }
+    },
+    {
+      "id": "jp-07-06",
+      "scores": {
+        "action-4390be6cff": 0.4951805609625478,
+        "action-fd6db2b30c": 0.6890256424652782
+      }
+    },
+    {
+      "id": "jp-07-07",
+      "scores": {
+        "action-4390be6cff": 0.5493083724729391,
+        "action-fd6db2b30c": 0.6458928734376334
+      }
+    },
+    {
+      "id": "jp-07-08",
+      "scores": {
+        "action-4390be6cff": 0.5543545555026229,
+        "action-fd6db2b30c": 0.7765754858611409
+      }
+    },
+    {
+      "id": "jp-08-01",
+      "scores": {
+        "action-2137cfd400": 0.42977839598227285,
+        "action-ea259fc54d": 0.4816465212066725
+      }
+    },
+    {
+      "id": "jp-08-02",
+      "scores": {
+        "action-2137cfd400": 0.42925414318505817,
+        "action-ea259fc54d": 0.52518075142276
+      }
+    },
+    {
+      "id": "jp-08-03",
+      "scores": {
+        "action-2137cfd400": 0.4743934120883859,
+        "action-ea259fc54d": 0.49408095513484246
+      }
+    },
+    {
+      "id": "jp-08-04",
+      "scores": {
+        "action-2137cfd400": 0.2714681740496306,
+        "action-ea259fc54d": 0.2694937575626666
+      }
+    },
+    {
+      "id": "jp-08-05",
+      "scores": {
+        "action-2137cfd400": 0.3233398405886038,
+        "action-ea259fc54d": 0.3791531309453748
+      }
+    },
+    {
+      "id": "jp-08-06",
+      "scores": {
+        "action-2137cfd400": 0.4108985941854078,
+        "action-ea259fc54d": 0.4903804938136188
+      }
+    },
+    {
+      "id": "jp-08-07",
+      "scores": {
+        "action-2137cfd400": 0.34480467467644194,
+        "action-ea259fc54d": 0.39109024260428615
+      }
+    },
+    {
+      "id": "jp-08-08",
+      "scores": {
+        "action-2137cfd400": 0.394409420233096,
+        "action-ea259fc54d": 0.47494553646978954
+      }
+    }
+  ],
+  "quality": {
+    "counts": {
+      "total": 32,
+      "supported": 16,
+      "known_none": 16,
+      "forced_correct": 9,
+      "correct_accepted": 0,
+      "wrong_supported_accepted": 0,
+      "supported_refused": 16,
+      "known_none_refused": 16,
+      "known_none_accepted": 0,
+      "ties": 0,
+      "errors": 0
+    },
+    "category": {
+      "cardinality": {
+        "total": 6,
+        "supported": 3,
+        "known_none": 3,
+        "forced_correct": 1,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 3,
+        "known_none_refused": 3,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "direction": {
+        "total": 4,
+        "supported": 3,
+        "known_none": 1,
+        "forced_correct": 2,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 3,
+        "known_none_refused": 1,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "multiple_valid": {
+        "total": 2,
+        "supported": 2,
+        "known_none": 0,
+        "forced_correct": 2,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 2,
+        "known_none_refused": 0,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "optional_arguments": {
+        "total": 2,
+        "supported": 2,
+        "known_none": 0,
+        "forced_correct": 1,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 2,
+        "known_none_refused": 0,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "output_shape": {
+        "total": 6,
+        "supported": 3,
+        "known_none": 3,
+        "forced_correct": 1,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 3,
+        "known_none_refused": 3,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "return_role": {
+        "total": 6,
+        "supported": 3,
+        "known_none": 3,
+        "forced_correct": 2,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 3,
+        "known_none_refused": 3,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "unrelated_control": {
+        "total": 6,
+        "supported": 0,
+        "known_none": 6,
+        "forced_correct": 0,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 0,
+        "known_none_refused": 6,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      }
+    },
+    "family": {
+      "lodash:predicate_search": {
+        "total": 8,
+        "supported": 4,
+        "known_none": 4,
+        "forced_correct": 2,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 4,
+        "known_none_refused": 4,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "lodash:prefix_slice": {
+        "total": 8,
+        "supported": 4,
+        "known_none": 4,
+        "forced_correct": 3,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 4,
+        "known_none_refused": 4,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "rust:iterator_prefix": {
+        "total": 8,
+        "supported": 4,
+        "known_none": 4,
+        "forced_correct": 1,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 4,
+        "known_none_refused": 4,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "rust:unicode_iteration": {
+        "total": 8,
+        "supported": 4,
+        "known_none": 4,
+        "forced_correct": 3,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 4,
+        "known_none_refused": 4,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      }
+    }
+  },
+  "peak_process_rss_bytes": 524779520
+}

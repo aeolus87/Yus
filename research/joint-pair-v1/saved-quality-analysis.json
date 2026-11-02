@@ -1,0 +1,241 @@
+{
+  "status": "read_only_saved_quality_analysis_no_forward",
+  "models": {
+    "cosine": {
+      "threshold": 0.8615451387797274,
+      "highest_calibration_known_none": {
+        "id": "jp-02-08",
+        "request": "Convert binary data to hexadecimal and return a text string, not bytes.",
+        "score": 0.8615451387797273
+      },
+      "supported_calibration_top_range": [
+        0.44144589969129827,
+        0.8830940679857667
+      ],
+      "development_supported_correct": 9,
+      "development_supported_misses": [
+        {
+          "id": "jp-05-02",
+          "request": "Return the array index of the first object matching this predicate.",
+          "category": "return_role",
+          "family": "lodash:predicate_search",
+          "forced_choice": "action-32c95f69e6",
+          "valid_option_ids": [
+            "action-e1ec9359aa"
+          ],
+          "scores": {
+            "action-32c95f69e6": 0.687008391711374,
+            "action-e1ec9359aa": 0.6857609305065273
+          }
+        },
+        {
+          "id": "jp-05-03",
+          "request": "Find the first matching value starting the search at array index three.",
+          "category": "optional_arguments",
+          "family": "lodash:predicate_search",
+          "forced_choice": "action-e1ec9359aa",
+          "valid_option_ids": [
+            "action-32c95f69e6"
+          ],
+          "scores": {
+            "action-32c95f69e6": 0.43826231239379454,
+            "action-e1ec9359aa": 0.47625891536004056
+          }
+        },
+        {
+          "id": "jp-06-03",
+          "request": "Take one element from the beginning using the default count, keeping the result as an array.",
+          "category": "output_shape",
+          "family": "lodash:prefix_slice",
+          "forced_choice": "action-b0379e9e2b",
+          "valid_option_ids": [
+            "action-8a355d1c5f"
+          ],
+          "scores": {
+            "action-8a355d1c5f": 0.5919803688551728,
+            "action-b0379e9e2b": 0.6204299309461896
+          }
+        },
+        {
+          "id": "jp-07-01",
+          "request": "Iterate over this valid UTF-8 string and yield each Unicode scalar value alone.",
+          "category": "output_shape",
+          "family": "rust:unicode_iteration",
+          "forced_choice": "action-fd6db2b30c",
+          "valid_option_ids": [
+            "action-4390be6cff"
+          ],
+          "scores": {
+            "action-4390be6cff": 0.6626032321365981,
+            "action-fd6db2b30c": 0.7774580852806063
+          }
+        },
+        {
+          "id": "jp-08-01",
+          "request": "Return an iterator yielding only the first three values of this ten-value iterator.",
+          "category": "cardinality",
+          "family": "rust:iterator_prefix",
+          "forced_choice": "action-ea259fc54d",
+          "valid_option_ids": [
+            "action-2137cfd400"
+          ],
+          "scores": {
+            "action-2137cfd400": 0.42977839598227285,
+            "action-ea259fc54d": 0.4816465212066725
+          }
+        },
+        {
+          "id": "jp-08-03",
+          "request": "Limit the iterator to at most five yielded values; fewer is fine if it ends sooner.",
+          "category": "cardinality",
+          "family": "rust:iterator_prefix",
+          "forced_choice": "action-ea259fc54d",
+          "valid_option_ids": [
+            "action-2137cfd400"
+          ],
+          "scores": {
+            "action-2137cfd400": 0.4743934120883859,
+            "action-ea259fc54d": 0.49408095513484246
+          }
+        },
+        {
+          "id": "jp-08-04",
+          "request": "Ignore the initial five values and then yield the entire remainder.",
+          "category": "direction",
+          "family": "rust:iterator_prefix",
+          "forced_choice": "action-2137cfd400",
+          "valid_option_ids": [
+            "action-ea259fc54d"
+          ],
+          "scores": {
+            "action-2137cfd400": 0.2714681740496306,
+            "action-ea259fc54d": 0.2694937575626666
+          }
+        }
+      ],
+      "correct_ids": [
+        "jp-05-01",
+        "jp-05-04",
+        "jp-06-01",
+        "jp-06-02",
+        "jp-06-04",
+        "jp-07-02",
+        "jp-07-03",
+        "jp-07-04",
+        "jp-08-02"
+      ]
+    },
+    "joint": {
+      "threshold": 9.030019760131838,
+      "highest_calibration_known_none": {
+        "id": "jp-02-08",
+        "request": "Convert binary data to hexadecimal and return a text string, not bytes.",
+        "score": 9.030019760131836
+      },
+      "supported_calibration_top_range": [
+        -11.12398624420166,
+        9.120555877685547
+      ],
+      "development_supported_correct": 11,
+      "development_supported_misses": [
+        {
+          "id": "jp-05-01",
+          "request": "Return the first user object whose active field is true, not its array position.",
+          "category": "return_role",
+          "family": "lodash:predicate_search",
+          "forced_choice": "action-e1ec9359aa",
+          "valid_option_ids": [
+            "action-32c95f69e6"
+          ],
+          "scores": {
+            "action-32c95f69e6": -3.4343032836914062,
+            "action-e1ec9359aa": -3.0481138229370117
+          }
+        },
+        {
+          "id": "jp-05-03",
+          "request": "Find the first matching value starting the search at array index three.",
+          "category": "optional_arguments",
+          "family": "lodash:predicate_search",
+          "forced_choice": "action-e1ec9359aa",
+          "valid_option_ids": [
+            "action-32c95f69e6"
+          ],
+          "scores": {
+            "action-32c95f69e6": 1.8904590606689453,
+            "action-e1ec9359aa": 4.787833213806152
+          }
+        },
+        {
+          "id": "jp-06-02",
+          "request": "Discard the first three elements and return the remaining suffix as an array.",
+          "category": "direction",
+          "family": "lodash:prefix_slice",
+          "forced_choice": "action-8a355d1c5f",
+          "valid_option_ids": [
+            "action-b0379e9e2b"
+          ],
+          "scores": {
+            "action-8a355d1c5f": -0.6032055616378784,
+            "action-b0379e9e2b": -5.433053493499756
+          }
+        },
+        {
+          "id": "jp-08-01",
+          "request": "Return an iterator yielding only the first three values of this ten-value iterator.",
+          "category": "cardinality",
+          "family": "rust:iterator_prefix",
+          "forced_choice": "action-ea259fc54d",
+          "valid_option_ids": [
+            "action-2137cfd400"
+          ],
+          "scores": {
+            "action-2137cfd400": 0.2248907834291458,
+            "action-ea259fc54d": 2.855631113052368
+          }
+        },
+        {
+          "id": "jp-08-04",
+          "request": "Ignore the initial five values and then yield the entire remainder.",
+          "category": "direction",
+          "family": "rust:iterator_prefix",
+          "forced_choice": "action-2137cfd400",
+          "valid_option_ids": [
+            "action-ea259fc54d"
+          ],
+          "scores": {
+            "action-2137cfd400": -9.554763793945312,
+            "action-ea259fc54d": -9.833517074584961
+          }
+        }
+      ],
+      "correct_ids": [
+        "jp-05-02",
+        "jp-05-04",
+        "jp-06-01",
+        "jp-06-03",
+        "jp-06-04",
+        "jp-07-01",
+        "jp-07-02",
+        "jp-07-03",
+        "jp-07-04",
+        "jp-08-02",
+        "jp-08-03"
+      ]
+    }
+  },
+  "paired_development": {
+    "fixed_by_joint": [
+      "jp-05-02",
+      "jp-06-03",
+      "jp-07-01",
+      "jp-08-03"
+    ],
+    "broken_by_joint": [
+      "jp-05-01",
+      "jp-06-02"
+    ],
+    "both_correct": 7,
+    "both_wrong": 3
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "status": "verified_candidate_rejected_saved_output_replay_no_rerun",
+  "reviewer": "joint_verifier",
+  "report_sha256": "e2b5e79008cd78dd4173354ff534014bf384905e578cf586a245a05370eb5992",
+  "plan_sha256": "8fcc8d394a0a540ba2a6fc7b7c0c474a835d258902316d9db7b9078d5c7849e6",
+  "approval_sha256": "c9b4b6964e60d36f58e93e7e50dfcb88dfa6b1ca88657379d08dcaa49e2236bf",
+  "jobs_verified": 28,
+  "elapsed_seconds": 115.85727237502579,
+  "summary": {
+    "cosine": {
+      "development_counts": {
+        "total": 32,
+        "supported": 16,
+        "known_none": 16,
+        "forced_correct": 9,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 16,
+        "known_none_refused": 16,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "threshold": 0.8615451387797274,
+      "peak_rss_bytes": 552615936,
+      "checkpoint_bytes": 90868376,
+      "artifact_bytes": 91567913,
+      "fresh_first_ms_range": [
+        114.766708,
+        134.390166
+      ],
+      "repeated_p95_by_options": {
+        "2": 17.019042,
+        "4": 13.024708,
+        "8": 9.385375
+      }
+    },
+    "joint": {
+      "development_counts": {
+        "total": 32,
+        "supported": 16,
+        "known_none": 16,
+        "forced_correct": 11,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 16,
+        "known_none_refused": 16,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "threshold": 9.030019760131838,
+      "peak_rss_bytes": 562364416,
+      "checkpoint_bytes": 17552980,
+      "artifact_bytes": 18498133,
+      "fresh_first_ms_range": [
+        102.162542,
+        359.304917
+      ],
+      "repeated_p95_by_options": {
+        "2": 4.655375,
+        "4": 10.144084,
+        "8": 7.280792
+      }
+    }
+  },
+  "verified": [
+    "Exact cutoff recomputation permodel using16CALknownnone maxima; savedprofilebinding andqualityworkerthresholds agree.",
+    "Independentcompletevalidset/refusal/tie counts,category/family strata andabsolute/relative gates replayed fromsavedrawscores.",
+    "Allcold3trialquantiles and30rawtimings/condition nearest-rank quantiles match;costgates,sizeandpeakprocessRSS arithmetic agree.",
+    "All28exclusivejobstartedmarkers/results exist,4quality+24cost schedule, no retry or oldheldoutjob.",
+    "Allfrozeninput/code/assets/packagebindings unchanged aftertrial.",
+    "Candidate rejected forqualityandfirstuse; relative netrankinggain doesnotoverride absolutegates."
+  ],
+  "limitations": [
+    "No model/tokenizer rerun; qualitytargets remain provisionalAIreviews.",
+    "No inverse-onlycodec refusaltest; encodingdirectioncalibrationonly.",
+    "Launchfirst includes researchguards/imports;3coldtrials p95max3; cache8diagnosticnotlegacy256.",
+    "No accuracy/speedtradeoff-freeclaim or runtimepromotion."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "model": "cosine",
+  "mode": "cold",
+  "plan_sha256": "8fcc8d394a0a540ba2a6fc7b7c0c474a835d258902316d9db7b9078d5c7849e6",
+  "load_ms": 1736.034708,
+  "threshold": 0.8615451387797274,
+  "description": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "device": "mps:0",
+    "parameters": 22713216,
+    "parameter_bytes": 90852864,
+    "preprocessing": "whole-prose-256-v1",
+    "max_request_tokens": 128,
+    "max_option_tokens": 256,
+    "research_interface": "whole-prose-256-v1",
+    "embedding_preprocessing": "raw-text-v1",
+    "option_limit": 256,
+    "request_limit": 128,
+    "character_limit": 2048,
+    "capacity": 8,
+    "cache_entries": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "profile": null
+  },
+  "menu_size": 4,
+  "first_whole_handler_ms": 134.390166,
+  "launch_to_first_response_ms": 2426.102833,
+  "launch_timing_note": "Includes exact research guard hashes and imports before load; not pure production startup",
+  "peak_process_rss_bytes": 517439488
+}

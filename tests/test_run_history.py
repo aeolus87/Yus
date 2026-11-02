@@ -11,6 +11,20 @@ import pytest
 from yus.run_history import History,safe
 from yus.dashboard_server import Handler
 
+def test_joint_pair_import_publishes_counts_without_private_scores(tmp_path):
+    counts={k:0 for k in ['supported','forced_correct','correct_accepted','supported_refused','known_none_refused','known_none_accepted']}
+    counts.update(supported=16,forced_correct=11,supported_refused=16)
+    arm={'quality':{'counts':counts},'quality_gates':{'useful':False},'cost_gates':{'size':True},
+         'checkpoint_bytes':17552980,'cost':{'2':{'fresh_first_ms':{'p95':90},'warm':{'summary_ms':{'repeated':{'p95':6}}}}},
+         'private_scores':[{'request':'DO NOT PUBLISH THIS REQUEST','scores':{'tool':9.03}}]}
+    d=tmp_path/'benchmarks/runs/joint-pair-v1/qualification-01'
+    save(d/'report.json',{'status':'candidate_rejected','results':{'cosine':arm,'joint':arm},'elapsed_seconds':42,'stages':['joint-development']})
+    history=History(tmp_path/'history.sqlite3',repo=tmp_path);history.sync(force=True)
+    detail=history.detail(history.list()['runs'][0]['id'])
+    assert detail['status']=='candidate_rejected' and '11/16' in detail['outcome']
+    assert 'DO NOT PUBLISH' not in json.dumps(detail) and '9.03' not in json.dumps(detail)
+    assert detail['protected_confirmation_opened'] is False
+
 def save(path,data):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(data))
 
 def fixture(tmp_path,status='blocked'):

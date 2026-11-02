@@ -27,8 +27,37 @@ def number(value):
     return value if type(value) in (int,float) and math.isfinite(value) and value>=0 else None
 def short_hash(value):return value[:12] if isinstance(value,str) and re.fullmatch('[a-f0-9]{64}',value) else None
 
+def joint_pair_run(directory,repo,report):
+    """Project reviewed counts and timings only; never publish request/score rows."""
+    results=report['results'];metrics=[];checks={}
+    for model,label in [('cosine','Original'),('joint','Tiny joint model')]:
+        r=results[model]
+        for key in ['supported','forced_correct','correct_accepted','supported_refused','known_none_refused','known_none_accepted']:
+            metrics.append({'label':label+': '+key.replace('_',' '),'value':r['quality']['counts'][key],'unit':'count'})
+        metrics.append({'label':label+': checkpoint','value':r['checkpoint_bytes']/1e6,'unit':'MB'})
+        for size,cost in r['cost'].items():
+            for title,value in [('first use p95',cost['fresh_first_ms']['p95']),('repeated p95',cost['warm']['summary_ms']['repeated']['p95'])]:
+                metrics.append({'label':f'{label}, {size} tools: {title}','value':value,'unit':'ms'})
+        checks.update({model+'_'+k:v for k,v in {**r['quality_gates'],**r['cost_gates']}.items()})
+    c=results['joint']['quality']['counts'];freeze=load(directory/'freeze.json') or {}
+    stages=[{'name':name,'status':'passed','seconds':None,'started_at':None,'reason':''} for name in report['stages']]
+    return {'key':str(directory.relative_to(repo/'benchmarks/runs')),'name':'joint-pair-'+directory.name,
+            'kind':'experiment','status':'candidate_rejected' if report['status']=='candidate_rejected' else 'research_gates_passed',
+            'started_at':None,'time_basis':'Execution wall duration recorded; no UTC start stored',
+            'duration_seconds':number(report['elapsed_seconds']),'reason':'Exploratory joint-pair quality and resource screen; no runtime promotion.',
+            'outcome':f"Tiny joint model: {c['forced_correct']}/{c['supported']} correct forced choices; {c['correct_accepted']}/{c['supported']} useful accepted; {c['supported_refused']} supported refused.",
+            'data_label':'64 independently AI-reviewed requests; 32 development cases','data_version':None,
+            'config_version':short_hash(freeze.get('plan_sha256')),'code_version':None,'code_version_kind':'Exact frozen execution plan',
+            'model':'TinyBERT joint scorer versus MiniLM','revision':None,'synthetic':False,'evaluation_scored':True,
+            'protected_confirmation_opened':False,'stages':stages,'checks':checks,'issues':[],'metrics':metrics,
+            'practice_summary':{},'trace_rows':[],
+            'scope':'Small exploratory screen. Codec direction calibration only; inverse-only refusal untested. Cache pressure uses research capacity8. No held-out or training.',
+            'origin':'Reusable pipeline','source_label':str(directory.relative_to(repo))}
+
 def standard_run(directory,repo):
     report=load(directory/'report.json')
+    if directory.parent.name=='joint-pair-v1' and isinstance(report,dict) and set(report.get('results',{}))=={'cosine','joint'}:
+        return joint_pair_run(directory,repo,report)
     if report is not None and (not isinstance(report,dict) or not isinstance(report.get('stages'),list)):return None
     markers=list(directory.glob('*.started.json'))
     if not report and not markers:return None

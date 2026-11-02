@@ -1,0 +1,190 @@
+{
+  "status": "candidate_rejected",
+  "report_sha256": "e2b5e79008cd78dd4173354ff534014bf384905e578cf586a245a05370eb5992",
+  "one_attempt": true,
+  "worker_jobs": 28,
+  "elapsed_seconds": 115.85727237502579,
+  "models": {
+    "cosine": {
+      "development": {
+        "total": 32,
+        "supported": 16,
+        "known_none": 16,
+        "forced_correct": 9,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 16,
+        "known_none_refused": 16,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "calibration": {
+        "total": 32,
+        "supported": 16,
+        "known_none": 16,
+        "forced_correct": 15,
+        "correct_accepted": 2,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 14,
+        "known_none_refused": 16,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "threshold": 0.8615451387797274,
+      "checkpoint_bytes": 90868376,
+      "artifact_bytes": 91567913,
+      "peak_process_rss_bytes": 552615936,
+      "quality_gates": {
+        "counts": true,
+        "forced15of16": false,
+        "useful14of16": false,
+        "wrong_supported0": true,
+        "none_accepted0": true,
+        "errors0": true,
+        "ties0": true
+      },
+      "cost_gates": {
+        "weights100MB": true,
+        "rss1GB": true,
+        "repeated20ms": true,
+        "fresh_first100ms": false,
+        "warm_uncached100ms": true,
+        "one_changed100ms": true,
+        "all_changed100ms": true,
+        "pressure_revisit100ms": true
+      },
+      "cost": {
+        "2": {
+          "fresh_first_p95_ms": 120.361708,
+          "launch_to_first_p95_ms": 2580.795333,
+          "warm_p95_ms": {
+            "warm_empty_menu": 35.453333,
+            "repeated": 17.019042,
+            "one_changed": 24.427416,
+            "all_changed": 21.465417,
+            "pressure_revisit": 25.851583
+          }
+        },
+        "4": {
+          "fresh_first_p95_ms": 134.390166,
+          "launch_to_first_p95_ms": 2918.8955,
+          "warm_p95_ms": {
+            "warm_empty_menu": 26.600833,
+            "repeated": 13.024708,
+            "one_changed": 16.863167,
+            "all_changed": 38.447875,
+            "pressure_revisit": 23.535333
+          }
+        },
+        "8": {
+          "fresh_first_p95_ms": 133.901875,
+          "launch_to_first_p95_ms": 2757.204625,
+          "warm_p95_ms": {
+            "warm_empty_menu": 43.225917,
+            "repeated": 9.385375,
+            "one_changed": 19.217666,
+            "all_changed": 31.965666,
+            "pressure_revisit": 33.566625
+          }
+        }
+      }
+    },
+    "joint": {
+      "development": {
+        "total": 32,
+        "supported": 16,
+        "known_none": 16,
+        "forced_correct": 11,
+        "correct_accepted": 0,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 16,
+        "known_none_refused": 16,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "calibration": {
+        "total": 32,
+        "supported": 16,
+        "known_none": 16,
+        "forced_correct": 14,
+        "correct_accepted": 1,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 15,
+        "known_none_refused": 16,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "threshold": 9.030019760131838,
+      "checkpoint_bytes": 17552980,
+      "artifact_bytes": 18498133,
+      "peak_process_rss_bytes": 562364416,
+      "quality_gates": {
+        "counts": true,
+        "forced15of16": false,
+        "useful14of16": false,
+        "wrong_supported0": true,
+        "none_accepted0": true,
+        "errors0": true,
+        "ties0": true
+      },
+      "cost_gates": {
+        "weights100MB": true,
+        "rss1GB": true,
+        "repeated20ms": true,
+        "fresh_first100ms": false,
+        "warm_uncached100ms": true,
+        "one_changed100ms": true,
+        "all_changed100ms": true,
+        "pressure_revisit100ms": true
+      },
+      "cost": {
+        "2": {
+          "fresh_first_p95_ms": 124.452375,
+          "launch_to_first_p95_ms": 2154.804042,
+          "warm_p95_ms": {
+            "warm_empty_menu": 7.300417,
+            "repeated": 4.655375,
+            "one_changed": 6.172083,
+            "all_changed": 5.723958,
+            "pressure_revisit": 5.549916
+          }
+        },
+        "4": {
+          "fresh_first_p95_ms": 359.304917,
+          "launch_to_first_p95_ms": 2349.951167,
+          "warm_p95_ms": {
+            "warm_empty_menu": 6.22725,
+            "repeated": 10.144084,
+            "one_changed": 9.804916,
+            "all_changed": 13.6055,
+            "pressure_revisit": 19.71625
+          }
+        },
+        "8": {
+          "fresh_first_p95_ms": 304.962958,
+          "launch_to_first_p95_ms": 2364.890542,
+          "warm_p95_ms": {
+            "warm_empty_menu": 8.538292,
+            "repeated": 7.280792,
+            "one_changed": 8.917,
+            "all_changed": 13.562041,
+            "pressure_revisit": 8.439583
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Provisional AI-reviewed, small exploratory pilot; 16 supported/16none development cases",
+    "Codec-direction ranking is calibration-only, both directions offered; inverse-only refusal untested",
+    "Many known-none are unrelated controls; no claim of adversarial unknown reliability",
+    "Baseline cache8 diagnostic differs from legacy256; candidate has no cache",
+    "Three cold trials per menu; p95 is maximum of three; research guards/imports included in launch-to-first",
+    "Raw single relevance logit is not capability probability",
+    "Old24heldout untouched; no training, retuning, second attempt or promotion"
+  ]
+}
