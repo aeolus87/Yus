@@ -1,7 +1,7 @@
 {
   "status": "approved_for_one_bounded_experiment",
   "plan_sha256": "915a3c6efdc64ac94e857d19eff8f087f0ddcbca96317b7b1e280cdcf189a3cd",
-  "code_sha256": "29b19f84261dc6e192160d0352adf691b4e64acff55885acce79091d8f0c8afb",
+  "code_sha256": "f278703e1cb6cda25137d880b9cca1e48439cd42609d87712eb7152476dc5d5b",
   "checks": {
     "fixed_original_raw_encoder_and_full_valid_set_winner_target": true,
     "770_feature_recipe_and_training_only_standardization_fixed": true,
@@ -23,5 +23,6 @@
     "Original cosine and two-feature explanatory calibration results cannot rescue a failed main candidate. No new C, scaling, feature, threshold-policy or candidate search.",
     "Runtime head features must eventually reproduce this float64 feature/score path and original tie veto; serialized head must include folded coefficients. Current approval does not certify an SDK integration."
   ],
-  "scope": "Source/protocol review and six portable unit tests only. No encoder loading, fitting on actual cases, calibration/development scoring, reserved or protected access performed."
+  "scope": "Source/protocol review and six portable unit tests only. No encoder loading, fitting on actual cases, calibration/development scoring, reserved or protected access performed.",
+  "metadata_revision_reviewed": "Dataset filename and report scope/kind/evaluation/quality metadata reviewed; fixed scientific recipe unchanged."
 }
