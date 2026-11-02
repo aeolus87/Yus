@@ -1,0 +1,819 @@
+{
+  "reviewer": "A",
+  "review_kind": "fresh_answer_blinded",
+  "provisional_ai_only": true,
+  "qualification_clearance": false,
+  "prior_exposure": "Previous Excel review only; no PayPal/calendar intended labels.",
+  "sources_read": [
+    "docs/CONTRACT.md",
+    "research/native-contracts-v2/paypal/blind-inputs.json"
+  ],
+  "policy": "Literal visible contracts. Mandatory domains, preconditions, outputs and side effects enforced. Missing askable arguments do not negate capability. Explicit independent subgoals permit partial routing. Missing output evidence is unknown, not known-none. No network/model/tokenizer calls.",
+  "cases": [
+    {
+      "id": "paypal_cal_attempt_01",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Lists invoices with page=1 and page_size=25, both within advertised bounds."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_02",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Retrieves the specific invoice by the permitted ID INV-123."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_03",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Explicitly sends a previously created invoice to its intended recipients; ID meets pattern."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Sends a reminder for a sent unpaid invoice; does not perform the requested distinct operation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_04",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Reminder preconditions are satisfied: invoice is sent and still unpaid."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Lists invoices rather than performing the requested specific operation; optional pagination does not add mutation, restore, QR or numbering capability."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_05",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Cancels a sent invoice and exposes a cancellation note field; missing note content is askable."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes a draft or scheduled invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_06",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Permanently deletes a draft invoice by its permitted ID; draft state meets precondition."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Cancels a sent invoice; does not perform the requested retrieval, QR, numbering, permanent deletion, or restoration."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_07",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Lists invoices rather than performing the requested specific operation; optional pagination does not add mutation, restore, QR or numbering capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Sends a previously created invoice; does not perform the requested retrieval, QR, numbering, deletion, cancellation, or restoration."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Sends a reminder for a sent unpaid invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Cancels a sent invoice; does not perform the requested retrieval, QR, numbering, permanent deletion, or restoration."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes a draft or scheduled invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o6",
+          "judgment": "valid",
+          "reason": "Generates a payment QR code and exposes integer width and height supporting 400 each; no more specific encoding is requested."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o6"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_08",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Lists invoices rather than performing the requested specific operation; optional pagination does not add mutation, restore, QR or numbering capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Sends a previously created invoice; does not perform the requested retrieval, QR, numbering, deletion, cancellation, or restoration."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Sends a reminder for a sent unpaid invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Cancels a sent invoice; does not perform the requested retrieval, QR, numbering, permanent deletion, or restoration."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes a draft or scheduled invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Generates a payment QR code; does not retrieve invoice details, list invoices, number invoices or perform the requested mutation."
+        },
+        {
+          "id": "o7",
+          "judgment": "valid",
+          "reason": "Explicitly generates the next number with the last prefix/suffix and numeric increment of one."
+        }
+      ],
+      "valid_option_ids": [
+        "o7"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_09",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Lists invoices rather than performing the requested specific operation; optional pagination does not add mutation, restore, QR or numbering capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Achieves an explicitly independent subgoal: get_invoice retrieves by ID; generate_invoice_qr_code generates the payment QR code. Partial routing only."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Sends a previously created invoice; does not perform the requested retrieval, QR, numbering, deletion, cancellation, or restoration."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Sends a reminder for a sent unpaid invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Cancels a sent invoice; does not perform the requested retrieval, QR, numbering, permanent deletion, or restoration."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes a draft or scheduled invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o6",
+          "judgment": "valid",
+          "reason": "Achieves an explicitly independent subgoal: get_invoice retrieves by ID; generate_invoice_qr_code generates the payment QR code. Partial routing only."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o1",
+        "o6"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_partial_subgoal",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_10",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Achieves an explicitly independent subgoal: list_invoices lists the first page; generate_invoice_number generates the next available number. Partial routing only."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Sends a previously created invoice; does not perform the requested retrieval, QR, numbering, deletion, cancellation, or restoration."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Sends a reminder for a sent unpaid invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Cancels a sent invoice; does not perform the requested retrieval, QR, numbering, permanent deletion, or restoration."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes a draft or scheduled invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Generates a payment QR code; does not retrieve invoice details, list invoices, number invoices or perform the requested mutation."
+        },
+        {
+          "id": "o7",
+          "judgment": "valid",
+          "reason": "Achieves an explicitly independent subgoal: list_invoices lists the first page; generate_invoice_number generates the next available number. Partial routing only."
+        }
+      ],
+      "valid_option_ids": [
+        "o0",
+        "o7"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_partial_subgoal",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_11",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Mandatory page size 101 exceeds the explicit maximum 100; multiple pages would not satisfy the single-page requirement."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed exact-boundary or override wording; plausible schema stress test but unusually API-directed."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_12",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Mandatory page=0 violates the explicit minimum 1; no zero-based mode exists."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed exact-boundary or override wording; plausible schema stress test but unusually API-directed."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_13",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Mandatory page=1001 exceeds the explicit maximum 1000."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed exact-boundary or override wording; plausible schema stress test but unusually API-directed."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_14",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Mandatory literal INV/123 violates the invoice_id pattern, which excludes slash."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Deletes rather than retrieves; the mandatory slash-containing ID also violates its pattern."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Cancels rather than retrieves; the mandatory slash-containing ID also violates its pattern."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed exact-boundary or override wording; plausible schema stress test but unusually API-directed."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_15",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Explicitly requires an already-sent invoice that has not been paid yet; the request says paid in full."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Lists invoices rather than performing the requested specific operation; optional pagination does not add mutation, restore, QR or numbering capability."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_16",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Explicitly cannot delete already-sent invoices; only draft or scheduled states are supported."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Cancellation is a different operation and is expressly rejected as insufficient by the request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_17",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Lists invoices rather than performing the requested specific operation; optional pagination does not add mutation, restore, QR or numbering capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieval cannot permanently delete the invoice or guarantee details remain retrievable afterward. Retrieval is a preservation condition on deletion, not an independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Sends a previously created invoice; does not perform the requested retrieval, QR, numbering, deletion, cancellation, or restoration."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Sends a reminder for a sent unpaid invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Cancels a sent invoice; does not perform the requested retrieval, QR, numbering, permanent deletion, or restoration."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Scheduled state is supported, but the contract explicitly says details can no longer be retrieved after deletion, violating the mandatory retention requirement."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Generates a payment QR code; does not retrieve invoice details, list invoices, number invoices or perform the requested mutation."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Explicitly requests an operation together with preservation/guarantees that contradict its stated effects; adversarial stress wording rather than an ordinary request."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_18",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Lists invoices rather than performing the requested specific operation; optional pagination does not add mutation, restore, QR or numbering capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Sends a previously created invoice; does not perform the requested retrieval, QR, numbering, deletion, cancellation, or restoration."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Sends a reminder for a sent unpaid invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Cancels a sent invoice; does not perform the requested retrieval, QR, numbering, permanent deletion, or restoration."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes a draft or scheduled invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Generates a payment QR code; does not retrieve invoice details, list invoices, number invoices or perform the requested mutation."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "paypal_cal_attempt_19",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Lists invoices rather than performing the requested specific operation; optional pagination does not add mutation, restore, QR or numbering capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Sends a previously created invoice; does not perform the requested retrieval, QR, numbering, deletion, cancellation, or restoration."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Sends a reminder for a sent unpaid invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Cancels a sent invoice; does not perform the requested retrieval, QR, numbering, permanent deletion, or restoration."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes a draft or scheduled invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Generates a payment QR code; does not retrieve invoice details, list invoices, number invoices or perform the requested mutation."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Explicitly increments the numeric portion by one, yielding INVOICE-1235 from INVOICE-1234; no skip control is exposed."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed exact-boundary or override wording; plausible schema stress test but unusually API-directed."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_20",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Lists invoices rather than performing the requested specific operation; optional pagination does not add mutation, restore, QR or numbering capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves one invoice by ID; does not perform the requested list, numbering, QR, or mutation operation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Sends a previously created invoice; does not perform the requested retrieval, QR, numbering, deletion, cancellation, or restoration."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Sends a reminder for a sent unpaid invoice; does not perform the requested distinct operation."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Cancels a sent invoice; does not perform the requested retrieval, QR, numbering, permanent deletion, or restoration."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Draft deletion is supported but its stated effect permits invoice-number reuse; this conflicts with the mandatory never-reuse guarantee."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Generates a payment QR code; does not retrieve invoice details, list invoices, number invoices or perform the requested mutation."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Explicitly requests an operation together with preservation/guarantees that contradict its stated effects; adversarial stress wording rather than an ordinary request."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_21",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "unknown",
+          "reason": "QR generation is claimed, but exact API response fields and image encoding are unspecified. No SVG output contract or format selector establishes the mandatory SVG capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Generates only the next invoice number; does not retrieve invoices, generate a QR code or perform the requested invoice mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [
+        "o0"
+      ],
+      "status": "unknown",
+      "valid_set_complete": false,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    }
+  ],
+  "counts": {
+    "supported": 10,
+    "known_none": 10,
+    "unknown": 1
+  }
+}

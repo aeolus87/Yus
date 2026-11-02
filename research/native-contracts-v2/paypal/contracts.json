@@ -1,0 +1,589 @@
+[
+  {
+    "id": "list_invoices",
+    "name": "List Invoices",
+    "method": "list_invoices",
+    "source_path": "python/paypal_agent_toolkit/shared/tools.py",
+    "source_symbol": "tools[] method=list_invoices",
+    "native_description": "List invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.",
+    "parameter_class": "ListInvoicesParameters",
+    "fields": [
+      {
+        "name": "page",
+        "type_declaration": "Optional[int]",
+        "required": false,
+        "default_present": true,
+        "default": 1,
+        "ge": 1,
+        "le": 1000,
+        "description": "The page number of the result set to fetch."
+      },
+      {
+        "name": "page_size",
+        "type_declaration": "Optional[int]",
+        "required": false,
+        "default_present": true,
+        "default": 100,
+        "ge": 1,
+        "le": 100,
+        "description": "The number of records to return per page (maximum 100)."
+      },
+      {
+        "name": "total_required",
+        "type_declaration": "Optional[bool]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "Indicates whether the response should include the total count of items."
+      }
+    ],
+    "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} — The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} — The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null — Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true.",
+    "characters": 693,
+    "character_limit_pass": true,
+    "token_fit": "pending exact pinned tokenizer",
+    "source_refs": [
+      {
+        "path": "python/paypal_agent_toolkit/shared/tools.py",
+        "line": 338
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/prompts.py",
+        "symbol": "LIST_INVOICE_PROMPT"
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/parameters.py",
+        "symbol": "ListInvoicesParameters",
+        "line": 209
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/tool_handlers.py",
+        "symbol": "list_invoices",
+        "line": 88
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/regex.py",
+        "symbol": "INVOICE_ID_REGEX"
+      }
+    ],
+    "fidelity_notes": [
+      "Complete registered prompt, every Pydantic input field/type/default/bound/description preserved; regex constant resolved literally, upstream code not executed.",
+      "Source-first render adds explicitly visible handler behavior, never an invented wrapper or hidden labeling fact.",
+      "Generic toolkit source contract; OpenAI adapter additionally forbids extra properties and omits top-level field defaults in serialized input schema, while handler defaults remain as shown.",
+      "Remote API response schema not defined in these files; exact remote output shape/QR format remains unknown.",
+      "Optional[T] retains nullability; required false means a default exists."
+    ],
+    "provenance": {
+      "repository": "paypal/agent-toolkit",
+      "revision": "a3aa963960caf32912691a759879a8ce7a6018b2",
+      "license": "Apache-2.0",
+      "domain": "support_commerce",
+      "partition_candidate": "calibration_only"
+    }
+  },
+  {
+    "id": "get_invoice",
+    "name": "Get Invoice",
+    "method": "get_invoice",
+    "source_path": "python/paypal_agent_toolkit/shared/tools.py",
+    "source_symbol": "tools[] method=get_invoice",
+    "native_description": "Get an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.",
+    "parameter_class": "GetInvoiceParameters",
+    "fields": [
+      {
+        "name": "invoice_id",
+        "type_declaration": "str",
+        "required": true,
+        "default_present": false,
+        "description": "The ID of the invoice to retrieve.",
+        "pattern": "^[A-Za-z0-9_-]{1,127}$"
+      }
+    ],
+    "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} — The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.",
+    "characters": 326,
+    "character_limit_pass": true,
+    "token_fit": "pending exact pinned tokenizer",
+    "source_refs": [
+      {
+        "path": "python/paypal_agent_toolkit/shared/tools.py",
+        "line": 346
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/prompts.py",
+        "symbol": "GET_INVOICE_PROMPT"
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/parameters.py",
+        "symbol": "GetInvoiceParameters",
+        "line": 205
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/tool_handlers.py",
+        "symbol": "get_invoice",
+        "line": 97
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/regex.py",
+        "symbol": "INVOICE_ID_REGEX"
+      }
+    ],
+    "fidelity_notes": [
+      "Complete registered prompt, every Pydantic input field/type/default/bound/description preserved; regex constant resolved literally, upstream code not executed.",
+      "Source-first render adds explicitly visible handler behavior, never an invented wrapper or hidden labeling fact.",
+      "Generic toolkit source contract; OpenAI adapter additionally forbids extra properties and omits top-level field defaults in serialized input schema, while handler defaults remain as shown.",
+      "Remote API response schema not defined in these files; exact remote output shape/QR format remains unknown.",
+      "Optional[T] retains nullability; required false means a default exists."
+    ],
+    "provenance": {
+      "repository": "paypal/agent-toolkit",
+      "revision": "a3aa963960caf32912691a759879a8ce7a6018b2",
+      "license": "Apache-2.0",
+      "domain": "support_commerce",
+      "partition_candidate": "calibration_only"
+    }
+  },
+  {
+    "id": "send_invoice",
+    "name": "Send Invoice",
+    "method": "send_invoice",
+    "source_path": "python/paypal_agent_toolkit/shared/tools.py",
+    "source_symbol": "tools[] method=send_invoice",
+    "native_description": "Send an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.",
+    "parameter_class": "SendInvoiceParameters",
+    "fields": [
+      {
+        "name": "invoice_id",
+        "type_declaration": "str",
+        "required": true,
+        "default_present": false,
+        "description": "The ID of the invoice to send.",
+        "pattern": "^[A-Za-z0-9_-]{1,127}$"
+      },
+      {
+        "name": "note",
+        "type_declaration": "Optional[str]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "A note to the recipient."
+      },
+      {
+        "name": "send_to_recipient",
+        "type_declaration": "Optional[bool]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "Indicates whether to send the invoice to the recipient."
+      },
+      {
+        "name": "additional_recipients",
+        "type_declaration": "Optional[List[str]]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "Additional email addresses to which to send the invoice."
+      }
+    ],
+    "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} — The ID of the invoice to send.\nnote: Optional[str] default=null — A note to the recipient.\nsend_to_recipient: Optional[bool] default=null — Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null — Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.",
+    "characters": 621,
+    "character_limit_pass": true,
+    "token_fit": "pending exact pinned tokenizer",
+    "source_refs": [
+      {
+        "path": "python/paypal_agent_toolkit/shared/tools.py",
+        "line": 354
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/prompts.py",
+        "symbol": "SEND_INVOICE_PROMPT"
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/parameters.py",
+        "symbol": "SendInvoiceParameters",
+        "line": 215
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/tool_handlers.py",
+        "symbol": "send_invoice",
+        "line": 21
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/regex.py",
+        "symbol": "INVOICE_ID_REGEX"
+      }
+    ],
+    "fidelity_notes": [
+      "Complete registered prompt, every Pydantic input field/type/default/bound/description preserved; regex constant resolved literally, upstream code not executed.",
+      "Source-first render adds explicitly visible handler behavior, never an invented wrapper or hidden labeling fact.",
+      "Generic toolkit source contract; OpenAI adapter additionally forbids extra properties and omits top-level field defaults in serialized input schema, while handler defaults remain as shown.",
+      "Remote API response schema not defined in these files; exact remote output shape/QR format remains unknown.",
+      "Optional[T] retains nullability; required false means a default exists."
+    ],
+    "provenance": {
+      "repository": "paypal/agent-toolkit",
+      "revision": "a3aa963960caf32912691a759879a8ce7a6018b2",
+      "license": "Apache-2.0",
+      "domain": "support_commerce",
+      "partition_candidate": "calibration_only"
+    }
+  },
+  {
+    "id": "send_invoice_reminder",
+    "name": "Send Invoice Reminder",
+    "method": "send_invoice_reminder",
+    "source_path": "python/paypal_agent_toolkit/shared/tools.py",
+    "source_symbol": "tools[] method=send_invoice_reminder",
+    "native_description": "Send a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.",
+    "parameter_class": "SendInvoiceReminderParameters",
+    "fields": [
+      {
+        "name": "invoice_id",
+        "type_declaration": "str",
+        "required": true,
+        "default_present": false,
+        "description": "The ID of the invoice for which to send a reminder.",
+        "pattern": "^[A-Za-z0-9_-]{1,127}$"
+      },
+      {
+        "name": "subject",
+        "type_declaration": "Optional[str]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "The subject of the reminder email."
+      },
+      {
+        "name": "note",
+        "type_declaration": "Optional[str]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "A note to the recipient."
+      },
+      {
+        "name": "additional_recipients",
+        "type_declaration": "Optional[List[str]]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "Additional email addresses to which to send the reminder."
+      }
+    ],
+    "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} — The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null — The subject of the reminder email.\nnote: Optional[str] default=null — A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null — Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified.",
+    "characters": 684,
+    "character_limit_pass": true,
+    "token_fit": "pending exact pinned tokenizer",
+    "source_refs": [
+      {
+        "path": "python/paypal_agent_toolkit/shared/tools.py",
+        "line": 362
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/prompts.py",
+        "symbol": "SEND_INVOICE_REMINDER_PROMPT"
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/parameters.py",
+        "symbol": "SendInvoiceReminderParameters",
+        "line": 222
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/tool_handlers.py",
+        "symbol": "send_invoice_reminder",
+        "line": 107
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/regex.py",
+        "symbol": "INVOICE_ID_REGEX"
+      }
+    ],
+    "fidelity_notes": [
+      "Complete registered prompt, every Pydantic input field/type/default/bound/description preserved; regex constant resolved literally, upstream code not executed.",
+      "Source-first render adds explicitly visible handler behavior, never an invented wrapper or hidden labeling fact.",
+      "Generic toolkit source contract; OpenAI adapter additionally forbids extra properties and omits top-level field defaults in serialized input schema, while handler defaults remain as shown.",
+      "Remote API response schema not defined in these files; exact remote output shape/QR format remains unknown.",
+      "Optional[T] retains nullability; required false means a default exists."
+    ],
+    "provenance": {
+      "repository": "paypal/agent-toolkit",
+      "revision": "a3aa963960caf32912691a759879a8ce7a6018b2",
+      "license": "Apache-2.0",
+      "domain": "support_commerce",
+      "partition_candidate": "calibration_only"
+    }
+  },
+  {
+    "id": "cancel_sent_invoice",
+    "name": "Cancel Sent Invoice",
+    "method": "cancel_sent_invoice",
+    "source_path": "python/paypal_agent_toolkit/shared/tools.py",
+    "source_symbol": "tools[] method=cancel_sent_invoice",
+    "native_description": "Cancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).",
+    "parameter_class": "CancelSentInvoiceParameters",
+    "fields": [
+      {
+        "name": "invoice_id",
+        "type_declaration": "str",
+        "required": true,
+        "default_present": false,
+        "description": "The ID of the invoice to cancel.",
+        "pattern": "^[A-Za-z0-9_-]{1,127}$"
+      },
+      {
+        "name": "note",
+        "type_declaration": "Optional[str]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "A cancellation note to the recipient."
+      },
+      {
+        "name": "send_to_recipient",
+        "type_declaration": "Optional[bool]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "Indicates whether to send the cancellation to the recipient."
+      },
+      {
+        "name": "additional_recipients",
+        "type_declaration": "Optional[List[str]]",
+        "required": false,
+        "default_present": true,
+        "default": null,
+        "description": "Additional email addresses to which to send the cancellation."
+      }
+    ],
+    "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} — The ID of the invoice to cancel.\nnote: Optional[str] default=null — A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null — Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null — Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified.",
+    "characters": 690,
+    "character_limit_pass": true,
+    "token_fit": "pending exact pinned tokenizer",
+    "source_refs": [
+      {
+        "path": "python/paypal_agent_toolkit/shared/tools.py",
+        "line": 370
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/prompts.py",
+        "symbol": "CANCEL_SENT_INVOICE_PROMPT"
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/parameters.py",
+        "symbol": "CancelSentInvoiceParameters",
+        "line": 229
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/tool_handlers.py",
+        "symbol": "cancel_sent_invoice",
+        "line": 123
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/regex.py",
+        "symbol": "INVOICE_ID_REGEX"
+      }
+    ],
+    "fidelity_notes": [
+      "Complete registered prompt, every Pydantic input field/type/default/bound/description preserved; regex constant resolved literally, upstream code not executed.",
+      "Source-first render adds explicitly visible handler behavior, never an invented wrapper or hidden labeling fact.",
+      "Generic toolkit source contract; OpenAI adapter additionally forbids extra properties and omits top-level field defaults in serialized input schema, while handler defaults remain as shown.",
+      "Remote API response schema not defined in these files; exact remote output shape/QR format remains unknown.",
+      "Optional[T] retains nullability; required false means a default exists."
+    ],
+    "provenance": {
+      "repository": "paypal/agent-toolkit",
+      "revision": "a3aa963960caf32912691a759879a8ce7a6018b2",
+      "license": "Apache-2.0",
+      "domain": "support_commerce",
+      "partition_candidate": "calibration_only"
+    }
+  },
+  {
+    "id": "delete_invoice",
+    "name": "Delete Invoice",
+    "method": "delete_invoice",
+    "source_path": "python/paypal_agent_toolkit/shared/tools.py",
+    "source_symbol": "tools[] method=delete_invoice",
+    "native_description": "Delete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.",
+    "parameter_class": "DeleteInvoiceParameters",
+    "fields": [
+      {
+        "name": "invoice_id",
+        "type_declaration": "str",
+        "required": true,
+        "default_present": false,
+        "description": "The ID of the draft or scheduled invoice to delete.",
+        "pattern": "^[A-Za-z0-9_-]{1,127}$"
+      }
+    ],
+    "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} — The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty.",
+    "characters": 594,
+    "character_limit_pass": true,
+    "token_fit": "pending exact pinned tokenizer",
+    "source_refs": [
+      {
+        "path": "python/paypal_agent_toolkit/shared/tools.py",
+        "line": 378
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/prompts.py",
+        "symbol": "DELETE_INVOICE_PROMPT"
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/parameters.py",
+        "symbol": "DeleteInvoiceParameters",
+        "line": 236
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/tool_handlers.py",
+        "symbol": "delete_invoice",
+        "line": 139
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/regex.py",
+        "symbol": "INVOICE_ID_REGEX"
+      }
+    ],
+    "fidelity_notes": [
+      "Complete registered prompt, every Pydantic input field/type/default/bound/description preserved; regex constant resolved literally, upstream code not executed.",
+      "Source-first render adds explicitly visible handler behavior, never an invented wrapper or hidden labeling fact.",
+      "Generic toolkit source contract; OpenAI adapter additionally forbids extra properties and omits top-level field defaults in serialized input schema, while handler defaults remain as shown.",
+      "Remote API response schema not defined in these files; exact remote output shape/QR format remains unknown.",
+      "Optional[T] retains nullability; required false means a default exists."
+    ],
+    "provenance": {
+      "repository": "paypal/agent-toolkit",
+      "revision": "a3aa963960caf32912691a759879a8ce7a6018b2",
+      "license": "Apache-2.0",
+      "domain": "support_commerce",
+      "partition_candidate": "calibration_only"
+    }
+  },
+  {
+    "id": "generate_invoice_qr_code",
+    "name": "Generate Invoice QR Code",
+    "method": "generate_invoice_qr_code",
+    "source_path": "python/paypal_agent_toolkit/shared/tools.py",
+    "source_symbol": "tools[] method=generate_invoice_qr_code",
+    "native_description": "Generate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.",
+    "parameter_class": "GenerateInvoiceQrCodeParameters",
+    "fields": [
+      {
+        "name": "invoice_id",
+        "type_declaration": "str",
+        "required": true,
+        "default_present": false,
+        "description": "The invoice id to generate QR code for",
+        "pattern": "^[A-Za-z0-9_-]{1,127}$"
+      },
+      {
+        "name": "width",
+        "type_declaration": "int",
+        "required": false,
+        "default_present": true,
+        "default": 300,
+        "description": "The QR code width"
+      },
+      {
+        "name": "height",
+        "type_declaration": "int",
+        "required": false,
+        "default_present": true,
+        "default": 300,
+        "description": "The QR code height"
+      }
+    ],
+    "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} — The invoice id to generate QR code for\nwidth: int default=300 — The QR code width\nheight: int default=300 — The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified.",
+    "characters": 543,
+    "character_limit_pass": true,
+    "token_fit": "pending exact pinned tokenizer",
+    "source_refs": [
+      {
+        "path": "python/paypal_agent_toolkit/shared/tools.py",
+        "line": 386
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/prompts.py",
+        "symbol": "GENERATE_INVOICE_QRCODE_PROMPT"
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/parameters.py",
+        "symbol": "GenerateInvoiceQrCodeParameters",
+        "line": 240
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/tool_handlers.py",
+        "symbol": "generate_invoice_qrcode",
+        "line": 153
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/regex.py",
+        "symbol": "INVOICE_ID_REGEX"
+      }
+    ],
+    "fidelity_notes": [
+      "Complete registered prompt, every Pydantic input field/type/default/bound/description preserved; regex constant resolved literally, upstream code not executed.",
+      "Source-first render adds explicitly visible handler behavior, never an invented wrapper or hidden labeling fact.",
+      "Generic toolkit source contract; OpenAI adapter additionally forbids extra properties and omits top-level field defaults in serialized input schema, while handler defaults remain as shown.",
+      "Remote API response schema not defined in these files; exact remote output shape/QR format remains unknown.",
+      "Optional[T] retains nullability; required false means a default exists."
+    ],
+    "provenance": {
+      "repository": "paypal/agent-toolkit",
+      "revision": "a3aa963960caf32912691a759879a8ce7a6018b2",
+      "license": "Apache-2.0",
+      "domain": "support_commerce",
+      "partition_candidate": "calibration_only"
+    }
+  },
+  {
+    "id": "generate_invoice_number",
+    "name": "Generate Invoice Number",
+    "method": "generate_invoice_number",
+    "source_path": "python/paypal_agent_toolkit/shared/tools.py",
+    "source_symbol": "tools[] method=generate_invoice_number",
+    "native_description": "Generate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).",
+    "parameter_class": "GenerateInvoiceNumberParameters",
+    "fields": [],
+    "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified.",
+    "characters": 398,
+    "character_limit_pass": true,
+    "token_fit": "pending exact pinned tokenizer",
+    "source_refs": [
+      {
+        "path": "python/paypal_agent_toolkit/shared/tools.py",
+        "line": 394
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/prompts.py",
+        "symbol": "GENERATE_INVOICE_NUMBER_PROMPT"
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/parameters.py",
+        "symbol": "GenerateInvoiceNumberParameters",
+        "line": 246
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/invoices/tool_handlers.py",
+        "symbol": "generate_invoice_number",
+        "line": 172
+      },
+      {
+        "path": "python/paypal_agent_toolkit/shared/regex.py",
+        "symbol": "INVOICE_ID_REGEX"
+      }
+    ],
+    "fidelity_notes": [
+      "Complete registered prompt, every Pydantic input field/type/default/bound/description preserved; regex constant resolved literally, upstream code not executed.",
+      "Source-first render adds explicitly visible handler behavior, never an invented wrapper or hidden labeling fact.",
+      "Generic toolkit source contract; OpenAI adapter additionally forbids extra properties and omits top-level field defaults in serialized input schema, while handler defaults remain as shown.",
+      "Remote API response schema not defined in these files; exact remote output shape/QR format remains unknown.",
+      "Optional[T] retains nullability; required false means a default exists."
+    ],
+    "provenance": {
+      "repository": "paypal/agent-toolkit",
+      "revision": "a3aa963960caf32912691a759879a8ce7a6018b2",
+      "license": "Apache-2.0",
+      "domain": "support_commerce",
+      "partition_candidate": "calibration_only"
+    }
+  }
+]

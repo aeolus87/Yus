@@ -1,0 +1,314 @@
+[
+  {
+    "id": "paypal_cal_attempt_01",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "ordinary_list",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_02",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "ordinary_lookup",
+    "tool_names": [
+      "get_invoice",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_03",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "ordinary_send",
+    "tool_names": [
+      "send_invoice",
+      "send_invoice_reminder"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_04",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "ordinary_reminder",
+    "tool_names": [
+      "send_invoice_reminder",
+      "get_invoice",
+      "list_invoices",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_05",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "ordinary_cancel",
+    "tool_names": [
+      "cancel_sent_invoice",
+      "delete_invoice",
+      "get_invoice",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_06",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "ordinary_delete",
+    "tool_names": [
+      "delete_invoice",
+      "cancel_sent_invoice",
+      "get_invoice",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_07",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "ordinary_qr",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice",
+      "send_invoice",
+      "send_invoice_reminder",
+      "cancel_sent_invoice",
+      "delete_invoice",
+      "generate_invoice_qr_code",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_08",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "ordinary_number",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice",
+      "send_invoice",
+      "send_invoice_reminder",
+      "cancel_sent_invoice",
+      "delete_invoice",
+      "generate_invoice_qr_code",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_09",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "independent_subgoals",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice",
+      "send_invoice",
+      "send_invoice_reminder",
+      "cancel_sent_invoice",
+      "delete_invoice",
+      "generate_invoice_qr_code",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_10",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "independent_subgoals",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice",
+      "send_invoice",
+      "send_invoice_reminder",
+      "cancel_sent_invoice",
+      "delete_invoice",
+      "generate_invoice_qr_code",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_11",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "page_size_bound",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_12",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "page_lower_bound",
+    "tool_names": [
+      "list_invoices",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_13",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "page_upper_bound",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_14",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "identifier_pattern",
+    "tool_names": [
+      "get_invoice",
+      "generate_invoice_number",
+      "delete_invoice",
+      "cancel_sent_invoice"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_15",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "reminder_precondition",
+    "tool_names": [
+      "send_invoice_reminder",
+      "get_invoice",
+      "list_invoices",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_16",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "delete_state_precondition",
+    "tool_names": [
+      "delete_invoice",
+      "cancel_sent_invoice",
+      "get_invoice",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_17",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "delete_sideeffect",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice",
+      "send_invoice",
+      "send_invoice_reminder",
+      "cancel_sent_invoice",
+      "delete_invoice",
+      "generate_invoice_qr_code",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_18",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "operation_inverse",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice",
+      "send_invoice",
+      "send_invoice_reminder",
+      "cancel_sent_invoice",
+      "delete_invoice",
+      "generate_invoice_qr_code",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_19",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "number_increment",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice",
+      "send_invoice",
+      "send_invoice_reminder",
+      "cancel_sent_invoice",
+      "delete_invoice",
+      "generate_invoice_qr_code",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_20",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "number_reuse_sideeffect",
+    "tool_names": [
+      "list_invoices",
+      "get_invoice",
+      "send_invoice",
+      "send_invoice_reminder",
+      "cancel_sent_invoice",
+      "delete_invoice",
+      "generate_invoice_qr_code",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  },
+  {
+    "id": "paypal_cal_attempt_21",
+    "domain": "support_commerce",
+    "component": "paypal",
+    "partition": "calibration_qualification_only",
+    "phenomenon": "unknown_qr_format",
+    "tool_names": [
+      "generate_invoice_qr_code",
+      "generate_invoice_number"
+    ],
+    "status": "unreviewed_attempt_not_gold"
+  }
+]

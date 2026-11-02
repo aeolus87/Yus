@@ -1,0 +1,30 @@
+{
+  "phase": "M2 provisional calibration qualification, no training",
+  "component": "paypal",
+  "domain": "support_commerce",
+  "partition": "calibration_only",
+  "source_contracts_sha256": "43c6afe51c0069de5c54e48c0f9656da7b7ca0741d738796e898746abe9b47e5",
+  "source_selection": [
+    "list_invoices",
+    "get_invoice",
+    "send_invoice",
+    "send_invoice_reminder",
+    "cancel_sent_invoice",
+    "delete_invoice",
+    "generate_invoice_qr_code",
+    "generate_invoice_number"
+  ],
+  "selection_frozen_before_requests": true,
+  "core_attempts": 20,
+  "supported_author_intent": 10,
+  "known_none_author_intent": 10,
+  "unknown_attempts": 1,
+  "core_menu_plan": {
+    "2": 6,
+    "4": 6,
+    "8": 8
+  },
+  "related_source_rule": "Entire provider/operation family, omitted tools, aliases, versions, copied contracts and request lineage reserved together; not fresh confirmation.",
+  "policy": "Unknown kept separate; two independently requested-subgoal cases; no model scores used. AI-only labels not human gold.",
+  "domain_quota_note": "No atomic multiple-valid case forced into this source; domain quota remains owed across second component."
+}

@@ -1,0 +1,94 @@
+{
+  "review_kind": "independent_source_only_v2_correction",
+  "reviewer": "native_source_verifier",
+  "date": "2026-11-03",
+  "decision": "source_fidelity_clear_with_partial_input_eligible_set",
+  "scope": "v2 correction against preserved v1 native snapshots. No requests, labels, models, scoring, official evaluations, network or upstream execution.",
+  "verified_changes": [
+    "Common text now states Pro read omitted-calendar fanout, nonempty dotted config.remote.calendar requirement and restriction to addressed calendar, matching tools/__init__.py lines 418-450.",
+    "Create text now explicitly accepts empty optional RRULE and restricts parse requirement to nonempty supplied values, matching mutation guard and _validate_rrule.",
+    "Same eight native tools and unchanged complete docstrings, public parameters/defaults, annotations, provenance and source anchors. Only planned semantic prose changed; extractor now reads preserved v1 source paths."
+  ],
+  "integrity": {
+    "snapshot_checks": "All ten v1 source-manifest byte lengths/SHA256/Git blob SHA1 reverified. MIT notice preserved.",
+    "replay": "v2 local extractor replay in memory exactly reproduces contracts.json; upstream code never imported or executed.",
+    "input_fit_linkage": "Every v2 text SHA256 and character length matches input-fit.json. Reported eligibility flags agree with <=256 tokens and <=2048 characters. Token counts consumed as root-provided evidence, not independently recomputed.",
+    "parent_commitment": "revision-plan parent SHA256 matches preserved v1 contracts.json.",
+    "normalized_collisions": 0,
+    "remote_authenticity": "Offline consistency is not independent remote commit-tree authentication."
+  },
+  "source_fidelity_blockers": [],
+  "input_eligibility": {
+    "eligible": [
+      {
+        "id": "caldav_list_calendars",
+        "tokens_with_specials": 89
+      },
+      {
+        "id": "caldav_get_events",
+        "tokens_with_specials": 253
+      },
+      {
+        "id": "caldav_get_event_by_uid",
+        "tokens_with_specials": 201
+      },
+      {
+        "id": "caldav_delete_event",
+        "tokens_with_specials": 199
+      }
+    ],
+    "excluded_overflow": [
+      {
+        "id": "caldav_search_events",
+        "tokens_with_specials": 290
+      },
+      {
+        "id": "caldav_get_freebusy",
+        "tokens_with_specials": 258
+      },
+      {
+        "id": "caldav_create_event",
+        "tokens_with_specials": 376
+      },
+      {
+        "id": "caldav_update_event",
+        "tokens_with_specials": 306
+      }
+    ],
+    "full_eight_tool_menu_eligible": false,
+    "partial_set_usable": true,
+    "quota_interpretation": "Frozen 2/4/8 quotas apply per domain/partition, not per component. Four eligible native tools may support two- or four-tool menus; no eight-tool menu or complete component quota feasibility is claimed. All overflow attempts preserved, no truncation.",
+    "prior_review_clarification": "v1 full-menu failure did not logically require rejecting every individually eligible tool. v2 source-fidelity correction resolves the separate precondition omission."
+  },
+  "remaining_label_holds": [
+    {
+      "topic": "output role, shape, status and count",
+      "rule": "Visible ToolResult wording is handler-level only. Do not infer wire JSON schema, simple/pro payload envelopes, exact return count or missing-UID statuses from hidden implementation. Pro aggregate and simple results differ."
+    },
+    {
+      "topic": "availability and side effects",
+      "rule": "Supplied write contract claims capability subject to stated read-only registration and addressing. Missing caller identifiers are askable. Do not use live credentials/connectivity/registration state as semantic negatives. Setting attendees does not establish invitation delivery."
+    },
+    {
+      "topic": "date and text edge cases",
+      "rule": "Do not generalize limited ISO-like parser to every ISO8601 syntax. Whitespace-only dates and sanitized-empty updates have edge behavior absent from text; do not label those from hidden facts. No invalid-timezone startup recovery claim."
+    },
+    {
+      "topic": "excluded operations",
+      "rule": "Overflowed search/freebusy/create/update and omitted today/week/move are not offered options in eligible menus. Their absence does not imply an offered tool is incompatible. Do not trim their text or split operations to fill quotas."
+    },
+    {
+      "topic": "label certainty",
+      "rule": "Derive all options solely from frozen visible facts. Missing decisive evidence remains unknown; mixed valid/unknown cases require adjudication/exclusion. No human gold, full valid set or source-level request quota has been established."
+    }
+  ],
+  "grouping": "One calibration-only gelse-caldav connected component, including eligible, overflowed, omitted aliases/versions and copied contracts. Historical fitting/source overlap audit and provider-style disclosure remain required; no confirmation novelty claim.",
+  "authoring_clearance": "Provisional source-grounded calibration authoring may proceed using the four eligible complete texts after source-group/menu reservation. Full per-option labels still require two answer-blinded reviews and adjudication; AI-only results remain provisional. This is not model clearance.",
+  "commerce_license_hold": "Unchanged and not cleared.",
+  "artifact_sha256": {
+    "revision-plan.json": "7964be44b113f829bed78e32402320240d20c3d1b0630660eacd432064fc5cc9",
+    "extract_contracts.py": "2f4701db38ebb352c4f232a5bb4f8d83fb0fa812e730d728a1696eb2c5b167d0",
+    "contracts.json": "6bcdd36f6b2cc4e8a8d26bb1af46895fcd88736758f6933beea315dff78a7875",
+    "input-fit.json": "ac3e70ebb1d72a9acb86716b8fafea0548bd534fd58e64635328f9e7593eddc6"
+  }
+}

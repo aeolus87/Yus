@@ -1,0 +1,278 @@
+[
+  {
+    "id": "caldav_list_calendars",
+    "name": "caldav_list_calendars",
+    "source_path": "caldav_mcp/tools/queries.py",
+    "source_symbol": "caldav_list_calendars",
+    "source_line": 78,
+    "native_docstring": "List all calendars available for the configured account.",
+    "public_parameter_declaration": [],
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "text": "caldav_list_calendars\nList all calendars available for the configured account.\nParameters: none.\nAnnotations: {\"readOnlyHint\":true,\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":true}\nReturns handler ToolResult(status,message,data); native wire output schema not statically declared.",
+    "characters": 298,
+    "over_2048_characters": false,
+    "token_fit": "not measured",
+    "fidelity_notes": [
+      "Native complete cleaned docstring and every public declared argument retained. Injected client/cal removed following upstream _filter_public_params.",
+      "Source-derived helper constraints are explicitly exposed before any requests; these are not new tool wrappers.",
+      "Runtime tools/list JSON Schema not executed or captured; static signature extraction requires independent verification.",
+      "Wire output type is not inferred from a Python handler payload."
+    ],
+    "provenance": {
+      "repository": "gelse/caldav-mcp",
+      "revision": "d95eaece29dd910abe3b19cd5719eecd4ef5bcc7",
+      "url": "https://github.com/gelse/caldav-mcp/blob/d95eaece29dd910abe3b19cd5719eecd4ef5bcc7/caldav_mcp/tools/queries.py#L78"
+    }
+  },
+  {
+    "id": "caldav_get_events",
+    "name": "caldav_get_events",
+    "source_path": "caldav_mcp/tools/queries.py",
+    "source_symbol": "caldav_get_events",
+    "source_line": 91,
+    "native_docstring": "Get events in a date range for a calendar.",
+    "public_parameter_declaration": [
+      "calendar_name:str=''",
+      "start:str=''",
+      "end:str=''"
+    ],
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "text": "caldav_get_events\nGet events in a date range for a calendar.\nParameters: calendar_name:str=''; start:str=''; end:str=''.\nAnnotations: {\"readOnlyHint\":true,\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":true}\nSimple mode: omitted calendar_name selects the first calendar; names match exactly. Pro mode requires a dotted config.remote.calendar path for writes. Read tools fan out over accessible configured scopes when calendar_name is omitted; a nonempty read calendar_name must use config.remote.calendar and restricts the read to that calendar. Write tools are absent in read-only mode.\nDate/time: accepts ISO dates or date-times with optional seconds and UTC Z or numeric offset; naive values use configured server timezone (UTC fallback). Omitted start is local midnight today; omitted end is start plus one day. Recurrences are expanded.\nReturns handler ToolResult(status,message,data); native wire output schema not statically declared.",
+    "characters": 956,
+    "over_2048_characters": false,
+    "token_fit": "not measured",
+    "fidelity_notes": [
+      "Native complete cleaned docstring and every public declared argument retained. Injected client/cal removed following upstream _filter_public_params.",
+      "Source-derived helper constraints are explicitly exposed before any requests; these are not new tool wrappers.",
+      "Runtime tools/list JSON Schema not executed or captured; static signature extraction requires independent verification.",
+      "Wire output type is not inferred from a Python handler payload."
+    ],
+    "provenance": {
+      "repository": "gelse/caldav-mcp",
+      "revision": "d95eaece29dd910abe3b19cd5719eecd4ef5bcc7",
+      "url": "https://github.com/gelse/caldav-mcp/blob/d95eaece29dd910abe3b19cd5719eecd4ef5bcc7/caldav_mcp/tools/queries.py#L91"
+    }
+  },
+  {
+    "id": "caldav_get_event_by_uid",
+    "name": "caldav_get_event_by_uid",
+    "source_path": "caldav_mcp/tools/queries.py",
+    "source_symbol": "caldav_get_event_by_uid",
+    "source_line": 164,
+    "native_docstring": "Get a specific event by its UID.",
+    "public_parameter_declaration": [
+      "uid:str (required)",
+      "calendar_name:str=''"
+    ],
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "text": "caldav_get_event_by_uid\nGet a specific event by its UID.\nParameters: uid:str (required); calendar_name:str=''.\nAnnotations: {\"readOnlyHint\":true,\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":true}\nSimple mode: omitted calendar_name selects the first calendar; names match exactly. Pro mode requires a dotted config.remote.calendar path for writes. Read tools fan out over accessible configured scopes when calendar_name is omitted; a nonempty read calendar_name must use config.remote.calendar and restricts the read to that calendar. Write tools are absent in read-only mode.\nAn existing UID identifies the event.\nReturns handler ToolResult(status,message,data); native wire output schema not statically declared.",
+    "characters": 730,
+    "over_2048_characters": false,
+    "token_fit": "not measured",
+    "fidelity_notes": [
+      "Native complete cleaned docstring and every public declared argument retained. Injected client/cal removed following upstream _filter_public_params.",
+      "Source-derived helper constraints are explicitly exposed before any requests; these are not new tool wrappers.",
+      "Runtime tools/list JSON Schema not executed or captured; static signature extraction requires independent verification.",
+      "Wire output type is not inferred from a Python handler payload."
+    ],
+    "provenance": {
+      "repository": "gelse/caldav-mcp",
+      "revision": "d95eaece29dd910abe3b19cd5719eecd4ef5bcc7",
+      "url": "https://github.com/gelse/caldav-mcp/blob/d95eaece29dd910abe3b19cd5719eecd4ef5bcc7/caldav_mcp/tools/queries.py#L164"
+    }
+  },
+  {
+    "id": "caldav_search_events",
+    "name": "caldav_search_events",
+    "source_path": "caldav_mcp/tools/queries.py",
+    "source_symbol": "caldav_search_events",
+    "source_line": 191,
+    "native_docstring": "Search events by text in summary, description, or location.\n\nThis tool performs a full-text search across all events on the calendar.\nIt does NOT accept date range parameters (start/end).\n\nFor date-range queries, use caldav_get_events instead, which filters\nevents by start and end times.",
+    "public_parameter_declaration": [
+      "query:str (required)",
+      "calendar_name:str=''"
+    ],
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "text": "caldav_search_events\nSearch events by text in summary, description, or location.\n\nThis tool performs a full-text search across all events on the calendar.\nIt does NOT accept date range parameters (start/end).\n\nFor date-range queries, use caldav_get_events instead, which filters\nevents by start and end times.\nParameters: query:str (required); calendar_name:str=''.\nAnnotations: {\"readOnlyHint\":true,\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":true}\nSimple mode: omitted calendar_name selects the first calendar; names match exactly. Pro mode requires a dotted config.remote.calendar path for writes. Read tools fan out over accessible configured scopes when calendar_name is omitted; a nonempty read calendar_name must use config.remote.calendar and restricts the read to that calendar. Write tools are absent in read-only mode.\nQuery text maximum 512 characters after control-character removal and whitespace stripping. Case-insensitive substring search includes summary, description, location and categories. The public docstring omits categories but the implementation includes them.\nReturns handler ToolResult(status,message,data); native wire output schema not statically declared.",
+    "characters": 1205,
+    "over_2048_characters": false,
+    "token_fit": "not measured",
+    "fidelity_notes": [
+      "Native complete cleaned docstring and every public declared argument retained. Injected client/cal removed following upstream _filter_public_params.",
+      "Source-derived helper constraints are explicitly exposed before any requests; these are not new tool wrappers.",
+      "Runtime tools/list JSON Schema not executed or captured; static signature extraction requires independent verification.",
+      "Wire output type is not inferred from a Python handler payload."
+    ],
+    "provenance": {
+      "repository": "gelse/caldav-mcp",
+      "revision": "d95eaece29dd910abe3b19cd5719eecd4ef5bcc7",
+      "url": "https://github.com/gelse/caldav-mcp/blob/d95eaece29dd910abe3b19cd5719eecd4ef5bcc7/caldav_mcp/tools/queries.py#L191"
+    }
+  },
+  {
+    "id": "caldav_get_freebusy",
+    "name": "caldav_get_freebusy",
+    "source_path": "caldav_mcp/tools/queries.py",
+    "source_symbol": "caldav_get_freebusy",
+    "source_line": 211,
+    "native_docstring": "Get free/busy information for a time range.",
+    "public_parameter_declaration": [
+      "start:str=''",
+      "end:str=''",
+      "calendar_name:str=''"
+    ],
+    "annotations": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "text": "caldav_get_freebusy\nGet free/busy information for a time range.\nParameters: start:str=''; end:str=''; calendar_name:str=''.\nAnnotations: {\"readOnlyHint\":true,\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":true}\nSimple mode: omitted calendar_name selects the first calendar; names match exactly. Pro mode requires a dotted config.remote.calendar path for writes. Read tools fan out over accessible configured scopes when calendar_name is omitted; a nonempty read calendar_name must use config.remote.calendar and restricts the read to that calendar. Write tools are absent in read-only mode.\nDate/time: accepts ISO dates or date-times with optional seconds and UTC Z or numeric offset; naive values use configured server timezone (UTC fallback). Omitted start is local midnight today; omitted end is start plus one day. Busy events are returned; no events means free.\nReturns handler ToolResult(status,message,data); native wire output schema not statically declared.",
+    "characters": 981,
+    "over_2048_characters": false,
+    "token_fit": "not measured",
+    "fidelity_notes": [
+      "Native complete cleaned docstring and every public declared argument retained. Injected client/cal removed following upstream _filter_public_params.",
+      "Source-derived helper constraints are explicitly exposed before any requests; these are not new tool wrappers.",
+      "Runtime tools/list JSON Schema not executed or captured; static signature extraction requires independent verification.",
+      "Wire output type is not inferred from a Python handler payload."
+    ],
+    "provenance": {
+      "repository": "gelse/caldav-mcp",
+      "revision": "d95eaece29dd910abe3b19cd5719eecd4ef5bcc7",
+      "url": "https://github.com/gelse/caldav-mcp/blob/d95eaece29dd910abe3b19cd5719eecd4ef5bcc7/caldav_mcp/tools/queries.py#L211"
+    }
+  },
+  {
+    "id": "caldav_create_event",
+    "name": "caldav_create_event",
+    "source_path": "caldav_mcp/tools/mutations.py",
+    "source_symbol": "caldav_create_event",
+    "source_line": 55,
+    "native_docstring": "Create a new calendar event.",
+    "public_parameter_declaration": [
+      "summary:str (required)",
+      "start:str (required)",
+      "end:str=''",
+      "calendar_name:str=''",
+      "location:str=''",
+      "description:str=''",
+      "categories:str=''",
+      "priority:str=''",
+      "rrule:str=''",
+      "attendees:str=''"
+    ],
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": true
+    },
+    "text": "caldav_create_event\nCreate a new calendar event.\nParameters: summary:str (required); start:str (required); end:str=''; calendar_name:str=''; location:str=''; description:str=''; categories:str=''; priority:str=''; rrule:str=''; attendees:str=''.\nAnnotations: {\"readOnlyHint\":false,\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":true}\nSimple mode: omitted calendar_name selects the first calendar; names match exactly. Pro mode requires a dotted config.remote.calendar path for writes. Read tools fan out over accessible configured scopes when calendar_name is omitted; a nonempty read calendar_name must use config.remote.calendar and restricts the read to that calendar. Write tools are absent in read-only mode.\nDate/time: accepts ISO dates or date-times with optional seconds and UTC Z or numeric offset; naive values use configured server timezone (UTC fallback). Missing end defaults to start plus one hour. Summary<=256, location<=512, description<=4096, categories<=1024 characters after sanitization. Priority is empty or an integer string 0–9. A nonempty supplied RRULE must parse to a nonempty recurrence rule; empty RRULE is accepted. Attendees are comma-separated validated email addresses. Repeated creation produces duplicates.\nReturns handler ToolResult(status,message,data); native wire output schema not statically declared.",
+    "characters": 1357,
+    "over_2048_characters": false,
+    "token_fit": "not measured",
+    "fidelity_notes": [
+      "Native complete cleaned docstring and every public declared argument retained. Injected client/cal removed following upstream _filter_public_params.",
+      "Source-derived helper constraints are explicitly exposed before any requests; these are not new tool wrappers.",
+      "Runtime tools/list JSON Schema not executed or captured; static signature extraction requires independent verification.",
+      "Wire output type is not inferred from a Python handler payload."
+    ],
+    "provenance": {
+      "repository": "gelse/caldav-mcp",
+      "revision": "d95eaece29dd910abe3b19cd5719eecd4ef5bcc7",
+      "url": "https://github.com/gelse/caldav-mcp/blob/d95eaece29dd910abe3b19cd5719eecd4ef5bcc7/caldav_mcp/tools/mutations.py#L55"
+    }
+  },
+  {
+    "id": "caldav_update_event",
+    "name": "caldav_update_event",
+    "source_path": "caldav_mcp/tools/mutations.py",
+    "source_symbol": "caldav_update_event",
+    "source_line": 138,
+    "native_docstring": "Update an existing event by UID. Only provided fields are updated.",
+    "public_parameter_declaration": [
+      "uid:str (required)",
+      "summary:str=''",
+      "start:str=''",
+      "end:str=''",
+      "calendar_name:str=''",
+      "location:str=''",
+      "description:str=''"
+    ],
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "text": "caldav_update_event\nUpdate an existing event by UID. Only provided fields are updated.\nParameters: uid:str (required); summary:str=''; start:str=''; end:str=''; calendar_name:str=''; location:str=''; description:str=''.\nAnnotations: {\"readOnlyHint\":false,\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":true}\nSimple mode: omitted calendar_name selects the first calendar; names match exactly. Pro mode requires a dotted config.remote.calendar path for writes. Read tools fan out over accessible configured scopes when calendar_name is omitted; a nonempty read calendar_name must use config.remote.calendar and restricts the read to that calendar. Write tools are absent in read-only mode.\nDate/time: accepts ISO dates or date-times with optional seconds and UTC Z or numeric offset; naive values use configured server timezone (UTC fallback). Only nonempty supplied fields change. Summary<=256, location<=512, description<=4096 characters after sanitization. Updating end removes any duration field.\nReturns handler ToolResult(status,message,data); native wire output schema not statically declared.",
+    "characters": 1113,
+    "over_2048_characters": false,
+    "token_fit": "not measured",
+    "fidelity_notes": [
+      "Native complete cleaned docstring and every public declared argument retained. Injected client/cal removed following upstream _filter_public_params.",
+      "Source-derived helper constraints are explicitly exposed before any requests; these are not new tool wrappers.",
+      "Runtime tools/list JSON Schema not executed or captured; static signature extraction requires independent verification.",
+      "Wire output type is not inferred from a Python handler payload."
+    ],
+    "provenance": {
+      "repository": "gelse/caldav-mcp",
+      "revision": "d95eaece29dd910abe3b19cd5719eecd4ef5bcc7",
+      "url": "https://github.com/gelse/caldav-mcp/blob/d95eaece29dd910abe3b19cd5719eecd4ef5bcc7/caldav_mcp/tools/mutations.py#L138"
+    }
+  },
+  {
+    "id": "caldav_delete_event",
+    "name": "caldav_delete_event",
+    "source_path": "caldav_mcp/tools/mutations.py",
+    "source_symbol": "caldav_delete_event",
+    "source_line": 190,
+    "native_docstring": "Delete an event by UID.",
+    "public_parameter_declaration": [
+      "uid:str (required)",
+      "calendar_name:str=''"
+    ],
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": true,
+      "idempotentHint": false,
+      "openWorldHint": true
+    },
+    "text": "caldav_delete_event\nDelete an event by UID.\nParameters: uid:str (required); calendar_name:str=''.\nAnnotations: {\"readOnlyHint\":false,\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":true}\nSimple mode: omitted calendar_name selects the first calendar; names match exactly. Pro mode requires a dotted config.remote.calendar path for writes. Read tools fan out over accessible configured scopes when calendar_name is omitted; a nonempty read calendar_name must use config.remote.calendar and restricts the read to that calendar. Write tools are absent in read-only mode.\nPermanently deletes an existing event by UID.\nReturns handler ToolResult(status,message,data); native wire output schema not statically declared.",
+    "characters": 726,
+    "over_2048_characters": false,
+    "token_fit": "not measured",
+    "fidelity_notes": [
+      "Native complete cleaned docstring and every public declared argument retained. Injected client/cal removed following upstream _filter_public_params.",
+      "Source-derived helper constraints are explicitly exposed before any requests; these are not new tool wrappers.",
+      "Runtime tools/list JSON Schema not executed or captured; static signature extraction requires independent verification.",
+      "Wire output type is not inferred from a Python handler payload."
+    ],
+    "provenance": {
+      "repository": "gelse/caldav-mcp",
+      "revision": "d95eaece29dd910abe3b19cd5719eecd4ef5bcc7",
+      "url": "https://github.com/gelse/caldav-mcp/blob/d95eaece29dd910abe3b19cd5719eecd4ef5bcc7/caldav_mcp/tools/mutations.py#L190"
+    }
+  }
+]

@@ -1,0 +1,578 @@
+[
+  {
+    "id": "paypal_cal_attempt_01",
+    "input": {
+      "request": "List the first page of my PayPal invoices, with 25 invoices per page.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_02",
+    "input": {
+      "request": "Retrieve the details for invoice INV-123 by its ID.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o1",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_03",
+    "input": {
+      "request": "Send the previously created invoice INV-123 to its intended recipients.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to send.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o1",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_04",
+    "input": {
+      "request": "Send a payment reminder for invoice INV-123, which was sent and is still unpaid.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o3",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_05",
+    "input": {
+      "request": "Cancel sent invoice INV-123 and include a cancellation note for the recipient.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o1",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o2",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_06",
+    "input": {
+      "request": "Permanently delete draft invoice INV-123.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o1",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_07",
+    "input": {
+      "request": "Generate a payment QR code for invoice INV-123, 400 pixels wide and 400 pixels high.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to send.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o4",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o5",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o6",
+          "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The invoice id to generate QR code for\nwidth: int default=300 \u2014 The QR code width\nheight: int default=300 \u2014 The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o7",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_08",
+    "input": {
+      "request": "Generate the next available invoice number using the merchant's last prefix and suffix and incrementing its numeric portion by one.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to send.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o4",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o5",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o6",
+          "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The invoice id to generate QR code for\nwidth: int default=300 \u2014 The QR code width\nheight: int default=300 \u2014 The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o7",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_09",
+    "input": {
+      "request": "Retrieve invoice INV-123 by ID. Also generate a payment QR code for that invoice.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to send.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o4",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o5",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o6",
+          "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The invoice id to generate QR code for\nwidth: int default=300 \u2014 The QR code width\nheight: int default=300 \u2014 The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o7",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_10",
+    "input": {
+      "request": "List the first page of invoices. Also generate the next available invoice number.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to send.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o4",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o5",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o6",
+          "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The invoice id to generate QR code for\nwidth: int default=300 \u2014 The QR code width\nheight: int default=300 \u2014 The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o7",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_11",
+    "input": {
+      "request": "List 101 invoices in a single page; the page must contain 101 records.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_12",
+    "input": {
+      "request": "List invoice results at page index 0; use zero as the page number.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_13",
+    "input": {
+      "request": "List invoice results from page 1001.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_14",
+    "input": {
+      "request": "Retrieve one specific invoice by the exact ID INV/123, retaining the slash in its ID.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o1",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o3",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_15",
+    "input": {
+      "request": "Send a payment reminder for invoice INV-123, which has already been paid in full.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o3",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_16",
+    "input": {
+      "request": "Permanently delete invoice INV-123, which has already been sent; cancelling it is not sufficient.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o1",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_17",
+    "input": {
+      "request": "Permanently delete scheduled invoice INV-123, but keep its details retrievable afterward.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to send.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o4",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o5",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o6",
+          "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The invoice id to generate QR code for\nwidth: int default=300 \u2014 The QR code width\nheight: int default=300 \u2014 The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o7",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_18",
+    "input": {
+      "request": "Restore invoice INV-123 after it was permanently deleted.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to send.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o4",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o5",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o6",
+          "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The invoice id to generate QR code for\nwidth: int default=300 \u2014 The QR code width\nheight: int default=300 \u2014 The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o7",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_19",
+    "input": {
+      "request": "The last invoice number is INVOICE-1234. Generate the next number as INVOICE-1236, skipping 1235.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to send.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o4",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o5",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o6",
+          "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The invoice id to generate QR code for\nwidth: int default=300 \u2014 The QR code width\nheight: int default=300 \u2014 The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o7",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_20",
+    "input": {
+      "request": "Permanently delete draft invoice INV-123 and ensure that its invoice number can never be reused.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_invoices\nList invoices from PayPal.\n\nThis function retrieves a list of invoices with optional pagination parameters.\nInput fields:\npage: Optional[int] default=1 {\"ge\":1,\"le\":1000} \u2014 The page number of the result set to fetch.\npage_size: Optional[int] default=100 {\"ge\":1,\"le\":100} \u2014 The number of records to return per page (maximum 100).\ntotal_required: Optional[bool] default=null \u2014 Indicates whether the response should include the total count of items.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified.\nHandler fallback for explicit null: page_size=10, page=1, total_required=true. Handler also maps false total_required to true."
+        },
+        {
+          "id": "o1",
+          "text": "get_invoice\nGet an invoice from PayPal.\n\nThis function retrieves details of a specific invoice using its ID.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to retrieve.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o2",
+          "text": "send_invoice\nSend an invoice to the recipient(s).\n\nThis function sends a previously created invoice to its intended recipients.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to send.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the invoice to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the invoice.\nReturns JSON-encoded API response; exact response fields and binary/image encoding, if any, unspecified."
+        },
+        {
+          "id": "o3",
+          "text": "send_invoice_reminder\nSend a reminder for an invoice.\n\nThis function sends a reminder for an invoice that has already been sent but hasn't been paid yet.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice for which to send a reminder.\nsubject: Optional[str] default=null \u2014 The subject of the reminder email.\nnote: Optional[str] default=null \u2014 A note to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the reminder.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o4",
+          "text": "cancel_sent_invoice\nCancel a sent invoice.\n\nThis function cancels an invoice that has already been sent to the recipient(s).\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the invoice to cancel.\nnote: Optional[str] default=null \u2014 A cancellation note to the recipient.\nsend_to_recipient: Optional[bool] default=null \u2014 Indicates whether to send the cancellation to the recipient.\nadditional_recipients: Optional[List[str]] default=null \u2014 Additional email addresses to which to send the cancellation.\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o5",
+          "text": "delete_invoice\nDelete a draft or scheduled invoice on PayPal.\n\nThis function permanently deletes an invoice that is in the draft or scheduled state, by ID. It does not work on invoices that have already been sent -- use cancel_sent_invoice for those instead. After deletion, the invoice's details can no longer be retrieved, but its invoice number can be reused.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The ID of the draft or scheduled invoice to delete.\nReturns JSON-encoded API response, or JSON-encoded success and invoice_id when the response is empty."
+        },
+        {
+          "id": "o6",
+          "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The invoice id to generate QR code for\nwidth: int default=300 \u2014 The QR code width\nheight: int default=300 \u2014 The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o7",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  },
+  {
+    "id": "paypal_cal_attempt_21",
+    "input": {
+      "request": "Generate a payment QR code for invoice INV-123 specifically in SVG format.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "generate_invoice_qr_code\nGenerate a QR code for an invoice.\n\nThis function generates a QR code for an invoice, which can be used to pay the invoice using a mobile device or scanning app.\nInput fields:\ninvoice_id: str required {\"pattern\":\"^[A-Za-z0-9_-]{1,127}$\"} \u2014 The invoice id to generate QR code for\nwidth: int default=300 \u2014 The QR code width\nheight: int default=300 \u2014 The QR code height\nReturns JSON-encoded API response; if the client response is None, returns a success dictionary with invoice_id. Exact API response fields unspecified."
+        },
+        {
+          "id": "o1",
+          "text": "generate_invoice_number\nGenerate the next invoice number available to the merchant.\n\nThis function generates the next invoice number by using the prefix and suffix from the merchant's last invoice number and incrementing the numeric portion by one (e.g. INVOICE-1234 -> INVOICE-1235).\nInput fields:\nnone\nPosts fetch_id=false and returns JSON-encoded API response; exact response fields unspecified."
+        }
+      ]
+    }
+  }
+]

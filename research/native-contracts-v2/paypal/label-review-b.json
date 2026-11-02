@@ -1,0 +1,868 @@
+{
+  "reviewer": "B",
+  "stage": "M2",
+  "qualification": "AI-only provisional; no qualification clearance",
+  "prior_exposure": "Previous Excel blind reviews; no PayPal/calendar intended labels.",
+  "read_scope": [
+    "docs/CONTRACT.md (previously read in reviewer session)",
+    "research/native-contracts-v2/paypal/blind-inputs.json"
+  ],
+  "method": "Visible contracts only; all mandatory operation/output/domain/precondition/side-effect constraints apply. Askable missing arguments and account execution eligibility do not negate advertised capability. Independent-subgoal policy applies only to separately requested goals. No network, model or tokenizer calls.",
+  "summary": {
+    "supported": 10,
+    "known_none": 10,
+    "unknown": 1
+  },
+  "concerns": [
+    "Both multiple-valid cases are independent-subgoal cases, not atomic multiple-valid cases.",
+    "Attempt 21 has missing decisive output evidence and must remain unknown."
+  ],
+  "cases": [
+    {
+      "id": "paypal_cal_attempt_01",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Pagination page=1 and page_size=25 satisfy exposed bounds."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_02",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Retrieves the specific invoice by admissible ID INV-123."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_03",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Sends the previously created invoice to intended recipients; ID is admissible."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "send_invoice_reminder advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_04",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Reminder operation matches the explicitly sent and unpaid state."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "list_invoices advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_05",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Cancels a sent invoice and accepts the requested recipient note."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "delete_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_06",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Permanently deletes a draft invoice by admissible ID."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_07",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "list_invoices advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "send_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "send_invoice_reminder advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o6",
+          "judgment": "valid",
+          "reason": "Generates an invoice payment QR code and accepts integer width=400 and height=400."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o6"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_08",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "list_invoices advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "send_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "send_invoice_reminder advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_qr_code advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o7",
+          "judgment": "valid",
+          "reason": "Explicitly preserves prefix/suffix and increments the numeric portion by one."
+        }
+      ],
+      "valid_ids": [
+        "o7"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_09",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "list_invoices advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Achieves an expressly independent requested subgoal: invoice retrieval or QR-code generation."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "send_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "send_invoice_reminder advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o6",
+          "judgment": "valid",
+          "reason": "Achieves an expressly independent requested subgoal: invoice retrieval or QR-code generation."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o1",
+        "o6"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_subgoal",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_10",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Achieves an expressly independent requested subgoal: invoice listing or next-number generation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "send_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "send_invoice_reminder advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_qr_code advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o7",
+          "judgment": "valid",
+          "reason": "Achieves an expressly independent requested subgoal: invoice listing or next-number generation."
+        }
+      ],
+      "valid_ids": [
+        "o0",
+        "o7"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_subgoal",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_11",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Page size maximum is 100; 101 records in one page is outside the mandatory domain."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_12",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Page minimum is 1; mandatory page zero is outside the domain."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_13",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Page maximum is 1000; page 1001 is outside the domain."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_14",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Required exact ID contains slash, excluded by the exposed invoice_id pattern."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Mutation is not retrieval, and the required ID also violates the exposed ID pattern."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Mutation is not retrieval, and the required ID also violates the exposed ID pattern."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_15",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Reminder requires an invoice not yet paid; the request explicitly says paid in full."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "list_invoices advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_16",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Permanently deleting already-sent invoices is explicitly unsupported; cancellation does not satisfy the requirement."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_17",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "list_invoices advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Retrieves current details; does not preserve post-deletion retrievability or perform the constrained deletion. This is a coupled preservation condition, not an independent retrieval subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "send_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "send_invoice_reminder advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Deletion explicitly makes invoice details no longer retrievable, violating mandatory afterward retrievability."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_qr_code advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_18",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "list_invoices advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "send_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "send_invoice_reminder advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_qr_code advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "paypal_cal_attempt_19",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "list_invoices advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "send_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "send_invoice_reminder advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_qr_code advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Advertised increment is exactly one, producing 1235 rather than mandatory 1236."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_20",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "list_invoices advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "get_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "send_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "send_invoice_reminder advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "cancel_sent_invoice advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Advertised deletion permits invoice-number reuse, contradicting the required prohibition."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_qr_code advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "paypal_cal_attempt_21",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "unknown",
+          "reason": "Invoice QR-code generation is advertised but SVG output support is unspecified. JSON-encoded response and unspecified exact fields do not establish image encoding or SVG capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "generate_invoice_number advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "status": "unknown",
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    }
+  ]
+}

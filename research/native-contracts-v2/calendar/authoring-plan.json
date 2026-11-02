@@ -1,0 +1,26 @@
+{
+  "phase": "M2 provisional calibration qualification, no training",
+  "component": "calendar",
+  "domain": "scheduling_productivity",
+  "partition": "calibration_only",
+  "source_contracts_sha256": "6bcdd36f6b2cc4e8a8d26bb1af46895fcd88736758f6933beea315dff78a7875",
+  "source_selection": [
+    "caldav_list_calendars",
+    "caldav_get_events",
+    "caldav_get_event_by_uid",
+    "caldav_delete_event"
+  ],
+  "selection_frozen_before_requests": true,
+  "core_attempts": 20,
+  "supported_author_intent": 10,
+  "known_none_author_intent": 10,
+  "unknown_attempts": 1,
+  "core_menu_plan": {
+    "2": 10,
+    "4": 10,
+    "8": 0
+  },
+  "related_source_rule": "Entire provider/operation family, omitted tools, aliases, versions, copied contracts and request lineage reserved together; not fresh confirmation.",
+  "policy": "Unknown kept separate; two independently requested-subgoal cases; no model scores used. AI-only labels not human gold.",
+  "domain_quota_note": "No atomic multiple-valid case forced into this source; domain quota remains owed across second component."
+}

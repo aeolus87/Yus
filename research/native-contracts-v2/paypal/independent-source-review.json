@@ -1,0 +1,62 @@
+{
+  "review_kind": "independent_source_only",
+  "reviewer": "native_source_verifier",
+  "date": "2026-11-03",
+  "decision": "source_fidelity_clear_all_eight_after_qr_correction",
+  "scope": "Pinned native Python source/schema/prompts/handlers; no requests, labels, upstream execution, network, models or evaluations.",
+  "integrity": {
+    "source_files_verified": 7,
+    "checks": "All source byte lengths/SHA256/Git blob SHA1 match manifest and revision pins. Exact local extractor replay and every input-fit text hash/length and contracts commitment pass. No normalized collisions.",
+    "license": "Preserved root Apache-2.0 LICENSE, copyright 2025 PayPal, and derivative ATTRIBUTION. Selected native schema classes and prompts are defined directly in this repository, with no dependency-owned nested schema definitions required.",
+    "limits": "Manifest says no NOTICE in recursive tree; selected-file revision evidence does not independently establish complete-tree absence offline. Remote commit/tree authenticity not independently verified. No contrary selected-source notice found.",
+    "input_fit": "All eight fit root pinned tokenizer evidence, including corrected QR contract. Counts not independently recomputed."
+  },
+  "native_fidelity": {
+    "descriptions": "Complete registered prompts retained, including sent/unpaid reminder precondition, draft/scheduled deletion restriction and next invoice number semantics. Native method/schema/prompt/handler mappings agree.",
+    "fields": "All selected Pydantic fields/types/nullability/defaults/descriptions and numeric/regex bounds retained. Invoice pattern ^[A-Za-z0-9_-]{1,127}$; list page1..1000/page_size1..100; QR integer width/height default300 with no declared positive limits.",
+    "defaults": "List omitted page_size100 differs from explicit null fallback10. Page null fallback1; total_required null or false maps to true. These are visible. Other nullable values pass through model_dump; remote defaults are unknown.",
+    "adapter": "Generic source contract, not captured runtime schema. OpenAI adapter additionalProperties false and removal of serialized defaults disclosed in fidelity notes. Generic semantic text cannot label adapter-specific extra-key behavior.",
+    "outputs": "Handler response serialization/fallbacks match after QR correction. Reminder, cancel and QR return a plain success dictionary on None; delete returns JSON success on falsy response. Native remote payload schema and image encoding remain unspecified.",
+    "side_effects": "Native send/remind/cancel/delete operation descriptions and lifecycle preconditions retained; no invented read-only/destructive/idempotence annotations."
+  },
+  "resolved_findings": [
+    {
+      "id": "qr_missing_none_dictionary_fallback",
+      "original_fact": "Initial rendering falsely implied JSON-encoded output for every QR handler response.",
+      "resolution": "Root revised extractor to include QR with reminder/cancel None-response plain-dictionary branch before authoring; latest contracts and token commitment reverified.",
+      "status": "resolved",
+      "preservation_verification": "All three before-source-review artifact hashes match source-correction-plan. Extractor diff changes only QR membership in existing fallback branch; seven other records identical; QR native fields unchanged."
+    }
+  ],
+  "blocking_source_defects": [],
+  "remaining_label_holds": [
+    {
+      "topic": "output",
+      "rule": "No exact remote fields/container/count or QR PNG/SVG/base64/binary guarantee. JSON serialization is not a specific payload schema. Number generation does not establish persistence/reservation absent explicit evidence."
+    },
+    {
+      "topic": "null behavior",
+      "rule": "Do not infer remote effects/defaults for nullable send_to_recipient, notes or additional recipients. Handlers pass nulls; missing caller IDs remain askable arguments. No undeclared email validation/count/note limits."
+    },
+    {
+      "topic": "listing",
+      "rule": "Page size is maximum records per page, not exact result count or all invoices. No declared filtering/sorting fields. Missing decisive evidence stays unknown rather than known-none."
+    },
+    {
+      "topic": "execution",
+      "rule": "Claims concern described capability, not credentials/account access/live API success. Do not invent remote business validation constraints or success guarantees."
+    }
+  ],
+  "grouping": "One calibration-only connected PayPal invoice-operation family. Preserve omitted invoice lifecycle/recurring and Python/TypeScript aliases/versions/copied contracts in same partition. Prior fitting overlap inventory remains required; no confirmation novelty claim.",
+  "authoring_clearance": "All eight complete contracts source-cleared for provisional calibration authoring after source-group/menu reservation. Two fresh answer-blinded reviewers must derive complete per-option judgments and adjudicate. AI-only labels remain provisional; no model clearance.",
+  "earlier_commerce_license_hold": "Not retroactively cleared. Directly licensed native Python contract evidence is separate from earlier dependency-owned TypeScript/npm schema snapshot.",
+  "artifact_sha256": {
+    "source-manifest.json": "ca85746b9fa153ed2f7f6aa984ac98f4b6afefcff344029f1eccbd087de9d092",
+    "revision-evidence.json": "4e8094a570ae192bbc1baf7910e08d13acf6430d00f20301ef53d604f38204ff",
+    "extract_contracts.py": "8279c3e342da5d26605f922aa3f28beb2396f31b73ed42a712797bf4d6b13e4d",
+    "contracts.json": "43c6afe51c0069de5c54e48c0f9656da7b7ca0741d738796e898746abe9b47e5",
+    "input-fit.json": "0d5d7ff95406634ce4482292a1147fa5611826e6741edf7bfcd5103eb6a2b2bd",
+    "ATTRIBUTION.md": "0325ac5eaccaf92bc4b221230ba198fe1d8ab069998c99ade39d5f00594a1b4c",
+    "source-correction-plan.json": "98d656d7fa14e75c73c69f2bb47808129ee58e5061efc845def1c6def1cc215e"
+  }
+}

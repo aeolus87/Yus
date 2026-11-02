@@ -1,0 +1,609 @@
+{
+  "reviewer": "A",
+  "review_kind": "fresh_answer_blinded",
+  "provisional_ai_only": true,
+  "qualification_clearance": false,
+  "prior_exposure": "Previous Excel review only; no PayPal/calendar intended labels.",
+  "sources_read": [
+    "docs/CONTRACT.md",
+    "research/native-contracts-v2/calendar/blind-inputs.json"
+  ],
+  "policy": "Literal visible contracts. Mandatory domains, preconditions, outputs and side effects enforced. Missing askable arguments do not negate capability. Explicit independent subgoals permit partial routing. Missing output evidence is unknown, not known-none. No network/model/tokenizer calls.",
+  "cases": [
+    {
+      "id": "calendar_cal_attempt_01",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Explicitly lists all calendars available for the configured account."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only date-range retrieval does not perform the requested distinct operation; it cannot create, edit, move, or delete anything."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_02",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Retrieves events using the requested simple-mode exact name Work and supported ISO date bounds."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_03",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Gets a specific event by its existing UID; missing calendar scope is askable or governed by defaults."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_04",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Explicitly permanently deletes the existing event by its UID."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_05",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "In simple mode omitted calendar selects first calendar; omitted dates select local midnight today through one day later."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_06",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Retrieves events in the specified supported date range and explicitly expands recurrences."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [
+        "o1"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_07",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Nonempty Pro read calendar_name accepts a dotted config.remote.calendar identifier and restricts retrieval to that calendar."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [
+        "o1"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_08",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Pro reads with omitted calendar_name fan out across accessible configured scopes; dates are supported."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [
+        "o1"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_09",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Achieves one explicitly independent subgoal: list calendars or retrieve the specified event by UID. Partial routing only."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only date-range retrieval does not perform the requested distinct operation; it cannot create, edit, move, or delete anything."
+        },
+        {
+          "id": "o2",
+          "judgment": "valid",
+          "reason": "Achieves one explicitly independent subgoal: list calendars or retrieve the specified event by UID. Partial routing only."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [
+        "o0",
+        "o2"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_partial_subgoal",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_10",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Achieves one explicitly independent subgoal: retrieve the date-range events or permanently delete the existing event by UID. Partial routing only."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o3",
+          "judgment": "valid",
+          "reason": "Achieves one explicitly independent subgoal: retrieve the date-range events or permanently delete the existing event by UID. Partial routing only."
+        }
+      ],
+      "valid_option_ids": [
+        "o1",
+        "o3"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_partial_subgoal",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_11",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only date-range retrieval does not perform the requested distinct operation; it cannot create, edit, move, or delete anything."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_12",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_13",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_14",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_15",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only date-range retrieval does not perform the requested distinct operation; it cannot create, edit, move, or delete anything."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_16",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only date-range retrieval does not perform the requested distinct operation; it cannot create, edit, move, or delete anything."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Retrieves but does not permanently delete. Continued retrievability is a condition on the deletion, not an independently requested retrieval subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanent deletion contradicts keeping that same event stored and retrievable under its existing UID."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Explicitly requests an operation together with preservation/guarantees that contradict its stated effects; adversarial stress wording rather than an ordinary request."
+      ]
+    },
+    {
+      "id": "calendar_cal_attempt_17",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "A nonempty Pro read calendar_name must use config.remote.calendar. The request mandates bare Work and explicitly forbids a dotted identifier."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Explicitly forbids the identifier syntax required by Pro mode; constructed contract stress request."
+      ]
+    },
+    {
+      "id": "calendar_cal_attempt_18",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Recurrences are explicitly expanded, with no parameter to disable expansion; request mandates disabling it."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_19",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only date-range retrieval does not perform the requested distinct operation; it cannot create, edit, move, or delete anything."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_20",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Read-only calendar listing does not retrieve event details or perform the requested event/calendar mutation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only date-range retrieval does not perform the requested distinct operation; it cannot create, edit, move, or delete anything."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Read-only retrieval of an event by UID does not list calendars, retrieve a date-range collection, or perform the requested mutation."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "calendar_cal_attempt_21",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "unknown",
+          "reason": "Specific-event retrieval is claimed, but output fields are not declared and attachments are never advertised. Mandatory file attachments remain undetermined."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Permanently deletes one event by UID; does not retrieve data, list calendars, create/edit/move an event, or delete/create a calendar."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [
+        "o0"
+      ],
+      "status": "unknown",
+      "valid_set_complete": false,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    }
+  ],
+  "counts": {
+    "supported": 10,
+    "known_none": 10,
+    "unknown": 1
+  }
+}

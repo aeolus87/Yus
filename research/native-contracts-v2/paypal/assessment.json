@@ -1,0 +1,41 @@
+{
+  "component": "paypal-agent-toolkit-invoices",
+  "domain": "support_commerce",
+  "partition_candidate": "calibration_only",
+  "status": "native_source_candidate_pending_independent_review_and_token_fit",
+  "repository": "paypal/agent-toolkit",
+  "revision": "a3aa963960caf32912691a759879a8ce7a6018b2",
+  "license": "Apache-2.0; native schemas/prompts in same licensed repository",
+  "selection": "Exactly eight native invoice lifecycle/lookup/QR/number tools selected source-first before any requests or labels. No task-specific wrappers or distractor fabrication.",
+  "selected_tool_ids": [
+    "list_invoices",
+    "get_invoice",
+    "send_invoice",
+    "send_invoice_reminder",
+    "cancel_sent_invoice",
+    "delete_invoice",
+    "generate_invoice_qr_code",
+    "generate_invoice_number"
+  ],
+  "character_overflows": 0,
+  "token_fit": "pending pinned baseline tokenizer, no calls in this work",
+  "rendering": "Full registered prompt plus all declared Pydantic fields, types, required/default/nullability, descriptions and numeric/regex limits. Handler output/fallback facts explicitly visible. No truncation or summary substitution.",
+  "source_fidelity_holds": [
+    "Independent static AST/rendering review required; actual exported JSON schema not instantiated.",
+    "Generic Python-toolkit schema chosen. OpenAI adapter separately forbids extra properties and removes serialized field defaults, although Pydantic handler defaults still operate; do not pretend one captured tools/list schema was obtained.",
+    "Remote response payload schemas absent. Exact QR format/encoding and complete output object fields remain unknown.",
+    "List handler conflicts with intuitive schema default/nullability: page_size null falls back to 10 despite default 100, and total_required=false is coerced by or to true. These behaviors are exposed, not repaired.",
+    "QR width and height declare integer defaults 300 without positive bounds. Do not invent maximums/minimums from external API expectations.",
+    "Public source/code license is clear, but permission to execute PayPal services is separate; no credentials or live API actions performed."
+  ],
+  "source_grouping": "One connected PayPal invoice-operation family. Shared invoice IDs, lifecycle contracts, derivatives and Python/TypeScript aliases must stay in same source partition. Eight tools do not count as eight independent components.",
+  "prior_exposure_overlap": "Not yet audited against old local fitting/protected benchmark contract lineage. No pretraining novelty claim. Only calibration candidate; cannot become fresh confirmation.",
+  "representativeness": "Official real-provider invoice tools match commerce workflows. Source metadata does not establish human-gold labels, response correctness, real-traffic prevalence or runtime reliability.",
+  "provisional_labels": 0,
+  "requests_authored": 0,
+  "qualified_components": 0,
+  "model_calls": 0,
+  "tokenizer_calls": 0,
+  "upstream_execution": false,
+  "next_required_step": "Independent source-fidelity review and exact tokenizer budget check. If complete text overflows, preserve failure and do not trim; only prospectively eligible native subset may proceed to reviewed calibration requests."
+}

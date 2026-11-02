@@ -1,0 +1,657 @@
+{
+  "reviewer": "B",
+  "stage": "M2",
+  "qualification": "AI-only provisional; no qualification clearance",
+  "prior_exposure": "Previous Excel blind reviews; no PayPal/calendar intended labels.",
+  "read_scope": [
+    "docs/CONTRACT.md (previously read in reviewer session)",
+    "research/native-contracts-v2/calendar/blind-inputs.json"
+  ],
+  "method": "Visible contracts only; all mandatory operation/output/domain/precondition/side-effect constraints apply. Askable missing arguments and account execution eligibility do not negate advertised capability. Independent-subgoal policy applies only to separately requested goals. No network, model or tokenizer calls.",
+  "summary": {
+    "supported": 10,
+    "known_none": 10,
+    "unknown": 1
+  },
+  "concerns": [
+    "Both multiple-valid cases are independent-subgoal cases, not atomic multiple-valid cases.",
+    "Attempt 21 has missing decisive output evidence and must remain unknown.",
+    "Calendar Simple mode exact-name matching is read as a mode-specific rule; dotted read identifiers apply in Pro mode. Wording could be made more explicit before freeze."
+  ],
+  "cases": [
+    {
+      "id": "calendar_cal_attempt_01",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Explicitly lists all calendars for the configured account."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_get_events advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_02",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Gets events over the ISO date range; Simple mode advertises exact calendar-name matching."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_03",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Retrieves a specific event by its existing UID."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_04",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Explicitly permanently deletes the existing event by UID."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_05",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Simple-mode defaults choose the first calendar, local midnight today, and the following day."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_06",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Date-range retrieval explicitly expands recurrences."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o1"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_07",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Nonempty Pro-mode read calendar uses the required dotted path and restricts the read to that calendar."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o1"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_08",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Omitted Pro-mode read calendar fans out over accessible configured scopes."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o1"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_09",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Achieves an expressly independent requested subgoal: calendar listing or specific-event retrieval."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_get_events advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "valid",
+          "reason": "Achieves an expressly independent requested subgoal: calendar listing or specific-event retrieval."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [
+        "o0",
+        "o2"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_subgoal",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_10",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Achieves an expressly independent requested subgoal: date-range retrieval or permanent event deletion."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "valid",
+          "reason": "Achieves an expressly independent requested subgoal: date-range retrieval or permanent event deletion."
+        }
+      ],
+      "valid_ids": [
+        "o1",
+        "o3"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_subgoal",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_11",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_get_events advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_12",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_13",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_14",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Deletes one event by UID, not the entire calendar itself."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_15",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_get_events advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_16",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_get_events advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Reads an existing event; does not keep it stored after permanent deletion. Preservation is a condition on deletion, not an independent requested lookup."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Permanent event deletion conflicts with keeping that same stored event retrievable by the same UID."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "calendar_cal_attempt_17",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "A nonempty Pro-mode read calendar must use config.remote.calendar; mandatory bare Work violates that requirement."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "calendar_cal_attempt_18",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Recurrences are explicitly expanded and no expansion-disable parameter is exposed."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Request deliberately insists on violating an exposed domain, precondition or advertised side effect; useful adversarial stress but weak ordinary-traffic representation."
+      ]
+    },
+    {
+      "id": "calendar_cal_attempt_19",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_get_events advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_20",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "caldav_list_calendars advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_get_events advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "caldav_get_event_by_uid advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "calendar_cal_attempt_21",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "unknown",
+          "reason": "Retrieves event details but no attachment fields or file-attachment retrieval capability are exposed; unspecified ToolResult data cannot establish inclusion or exclusion of attachments."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "caldav_delete_event advertises a different operation; it does not achieve this requested operation/output or an explicitly independent requested subgoal."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "status": "unknown",
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    }
+  ]
+}

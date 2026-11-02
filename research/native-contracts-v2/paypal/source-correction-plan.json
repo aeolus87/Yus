@@ -1,0 +1,11 @@
+{
+  "reason": "Independent source reviewer found QR handler None response returns plain success dictionary, not unconditional JSON string.",
+  "changed_tool": "generate_invoice_qr_code",
+  "change": "Expose the same None fallback already documented for reminder/cancel. All native prompts/fields and other tools unchanged.",
+  "preserved_pre_review_artifacts": {
+    "before-source-review-contracts.json": "26d68bea69f8044528b3f1232b022bdf9b407b3404e88e1bafbd073a6157d66b",
+    "before-source-review-extract_contracts.py": "9ea0cb20eba941f1fc19db0a5e1a669489d0df16b1427c61c6e5a4f529e44ccd",
+    "before-source-review-input-fit.json": "633a421a522ef3052b32ff80f5194c33894981b04b3bf64ec0e7697837bf4aa4"
+  },
+  "before_any_requests_labels_or_model_scores": true
+}
