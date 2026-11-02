@@ -1,0 +1,648 @@
+{
+  "source": "independently agreed complete sets, pending verifier adjudication",
+  "cases": [
+    {
+      "id": "jp-01-01",
+      "request": "Turn these raw image bytes into standard Base64-encoded bytes.",
+      "category": "direction",
+      "menu_id": "menu-02bf1b38",
+      "family": "python:base64",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-e39aa6605c",
+          "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+        },
+        {
+          "id": "action-f79baa9535",
+          "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+        }
+      ],
+      "valid_option_ids": [
+        "action-e39aa6605c"
+      ]
+    },
+    {
+      "id": "jp-01-02",
+      "request": "Recover the original bytes from this standard Base64 ASCII string.",
+      "category": "direction",
+      "menu_id": "menu-02bf1b38",
+      "family": "python:base64",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-e39aa6605c",
+          "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+        },
+        {
+          "id": "action-f79baa9535",
+          "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+        }
+      ],
+      "valid_option_ids": [
+        "action-f79baa9535"
+      ]
+    },
+    {
+      "id": "jp-01-03",
+      "request": "I have a binary payload; encode it with the standard Base64 alphabet. Return bytes.",
+      "category": "output_shape",
+      "menu_id": "menu-02bf1b38",
+      "family": "python:base64",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-e39aa6605c",
+          "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+        },
+        {
+          "id": "action-f79baa9535",
+          "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+        }
+      ],
+      "valid_option_ids": [
+        "action-e39aa6605c"
+      ]
+    },
+    {
+      "id": "jp-01-04",
+      "request": "Decode these valid standard Base64 bytes into the original binary payload.",
+      "category": "direction",
+      "menu_id": "menu-02bf1b38",
+      "family": "python:base64",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-e39aa6605c",
+          "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+        },
+        {
+          "id": "action-f79baa9535",
+          "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+        }
+      ],
+      "valid_option_ids": [
+        "action-f79baa9535"
+      ]
+    },
+    {
+      "id": "jp-01-05",
+      "request": "Convert this binary payload into hexadecimal bytes.",
+      "category": "unrelated_control",
+      "menu_id": "menu-02bf1b38",
+      "family": "python:base64",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-e39aa6605c",
+          "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+        },
+        {
+          "id": "action-f79baa9535",
+          "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-01-06",
+      "request": "Calculate the SHA-256 digest of these bytes.",
+      "category": "unrelated_control",
+      "menu_id": "menu-02bf1b38",
+      "family": "python:base64",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-e39aa6605c",
+          "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+        },
+        {
+          "id": "action-f79baa9535",
+          "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-01-07",
+      "request": "Compress these bytes with gzip.",
+      "category": "unrelated_control",
+      "menu_id": "menu-02bf1b38",
+      "family": "python:base64",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-e39aa6605c",
+          "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+        },
+        {
+          "id": "action-f79baa9535",
+          "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-01-08",
+      "request": "Encode this binary payload as Base64 and return a text string rather than bytes.",
+      "category": "output_shape",
+      "menu_id": "menu-02bf1b38",
+      "family": "python:base64",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-e39aa6605c",
+          "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+        },
+        {
+          "id": "action-f79baa9535",
+          "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-02-01",
+      "request": "Convert this binary payload to hexadecimal bytes.",
+      "category": "direction",
+      "menu_id": "menu-3cf2fccc",
+      "family": "python:hex",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-80e347c217",
+          "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+        },
+        {
+          "id": "action-da1c6a2e8b",
+          "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+        }
+      ],
+      "valid_option_ids": [
+        "action-80e347c217"
+      ]
+    },
+    {
+      "id": "jp-02-02",
+      "request": "Recover binary data from this even-length uppercase hexadecimal string.",
+      "category": "direction",
+      "menu_id": "menu-3cf2fccc",
+      "family": "python:hex",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-80e347c217",
+          "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+        },
+        {
+          "id": "action-da1c6a2e8b",
+          "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+        }
+      ],
+      "valid_option_ids": [
+        "action-da1c6a2e8b"
+      ]
+    },
+    {
+      "id": "jp-02-03",
+      "request": "Make hexadecimal bytes with a colon separator after each input byte.",
+      "category": "optional_arguments",
+      "menu_id": "menu-3cf2fccc",
+      "family": "python:hex",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-80e347c217",
+          "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+        },
+        {
+          "id": "action-da1c6a2e8b",
+          "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+        }
+      ],
+      "valid_option_ids": [
+        "action-80e347c217"
+      ]
+    },
+    {
+      "id": "jp-02-04",
+      "request": "Decode this valid even-length lowercase hexadecimal string into binary data.",
+      "category": "direction",
+      "menu_id": "menu-3cf2fccc",
+      "family": "python:hex",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-80e347c217",
+          "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+        },
+        {
+          "id": "action-da1c6a2e8b",
+          "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+        }
+      ],
+      "valid_option_ids": [
+        "action-da1c6a2e8b"
+      ]
+    },
+    {
+      "id": "jp-02-05",
+      "request": "Encode these bytes using the standard Base64 alphabet.",
+      "category": "unrelated_control",
+      "menu_id": "menu-3cf2fccc",
+      "family": "python:hex",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-80e347c217",
+          "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+        },
+        {
+          "id": "action-da1c6a2e8b",
+          "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-02-06",
+      "request": "Compute a cryptographic SHA-256 hash of this binary payload.",
+      "category": "unrelated_control",
+      "menu_id": "menu-3cf2fccc",
+      "family": "python:hex",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-80e347c217",
+          "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+        },
+        {
+          "id": "action-da1c6a2e8b",
+          "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-02-07",
+      "request": "Compress the binary payload using gzip.",
+      "category": "unrelated_control",
+      "menu_id": "menu-3cf2fccc",
+      "family": "python:hex",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-80e347c217",
+          "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+        },
+        {
+          "id": "action-da1c6a2e8b",
+          "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-02-08",
+      "request": "Convert binary data to hexadecimal and return a text string, not bytes.",
+      "category": "output_shape",
+      "menu_id": "menu-3cf2fccc",
+      "family": "python:hex",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-80e347c217",
+          "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+        },
+        {
+          "id": "action-da1c6a2e8b",
+          "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-03-01",
+      "request": "Return the first position where this substring occurs, or negative one if absent.",
+      "category": "return_role",
+      "menu_id": "menu-a40e7424",
+      "family": "go:substring_search",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-d2d996179f",
+          "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+        },
+        {
+          "id": "action-02c0153336",
+          "text": "Report a boolean indicating whether a substring is within a string."
+        }
+      ],
+      "valid_option_ids": [
+        "action-d2d996179f"
+      ]
+    },
+    {
+      "id": "jp-03-02",
+      "request": "Return a boolean saying whether this substring appears in the string.",
+      "category": "return_role",
+      "menu_id": "menu-a40e7424",
+      "family": "go:substring_search",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-d2d996179f",
+          "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+        },
+        {
+          "id": "action-02c0153336",
+          "text": "Report a boolean indicating whether a substring is within a string."
+        }
+      ],
+      "valid_option_ids": [
+        "action-02c0153336"
+      ]
+    },
+    {
+      "id": "jp-03-03",
+      "request": "Find the location of the first occurrence of needle inside haystack.",
+      "category": "return_role",
+      "menu_id": "menu-a40e7424",
+      "family": "go:substring_search",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-d2d996179f",
+          "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+        },
+        {
+          "id": "action-02c0153336",
+          "text": "Report a boolean indicating whether a substring is within a string."
+        }
+      ],
+      "valid_option_ids": [
+        "action-d2d996179f"
+      ]
+    },
+    {
+      "id": "jp-03-04",
+      "request": "Tell me if the substring occurs. Either a presence boolean or a position with negative one for absence is acceptable.",
+      "category": "multiple_valid",
+      "menu_id": "menu-a40e7424",
+      "family": "go:substring_search",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-d2d996179f",
+          "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+        },
+        {
+          "id": "action-02c0153336",
+          "text": "Report a boolean indicating whether a substring is within a string."
+        }
+      ],
+      "valid_option_ids": [
+        "action-d2d996179f",
+        "action-02c0153336"
+      ]
+    },
+    {
+      "id": "jp-03-05",
+      "request": "Return every position where the substring occurs.",
+      "category": "cardinality",
+      "menu_id": "menu-a40e7424",
+      "family": "go:substring_search",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-d2d996179f",
+          "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+        },
+        {
+          "id": "action-02c0153336",
+          "text": "Report a boolean indicating whether a substring is within a string."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-03-06",
+      "request": "Return the position of the last occurrence of the substring.",
+      "category": "return_role",
+      "menu_id": "menu-a40e7424",
+      "family": "go:substring_search",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-d2d996179f",
+          "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+        },
+        {
+          "id": "action-02c0153336",
+          "text": "Report a boolean indicating whether a substring is within a string."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-03-07",
+      "request": "Return the matching substring itself rather than its position or a boolean.",
+      "category": "return_role",
+      "menu_id": "menu-a40e7424",
+      "family": "go:substring_search",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-d2d996179f",
+          "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+        },
+        {
+          "id": "action-02c0153336",
+          "text": "Report a boolean indicating whether a substring is within a string."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-03-08",
+      "request": "Replace every occurrence of the substring with new text.",
+      "category": "unrelated_control",
+      "menu_id": "menu-a40e7424",
+      "family": "go:substring_search",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-d2d996179f",
+          "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+        },
+        {
+          "id": "action-02c0153336",
+          "text": "Report a boolean indicating whether a substring is within a string."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-04-01",
+      "request": "Split this string at every comma and return all substrings without the commas.",
+      "category": "multiple_valid",
+      "menu_id": "menu-ebe2ea76",
+      "family": "go:string_splitting",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-25ca0da0e8",
+          "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+        },
+        {
+          "id": "action-9744ab106c",
+          "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+        }
+      ],
+      "valid_option_ids": [
+        "action-25ca0da0e8",
+        "action-9744ab106c"
+      ]
+    },
+    {
+      "id": "jp-04-02",
+      "request": "Split this string on commas into at most three parts, keeping the unsplit remainder in the last part.",
+      "category": "cardinality",
+      "menu_id": "menu-ebe2ea76",
+      "family": "go:string_splitting",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-25ca0da0e8",
+          "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+        },
+        {
+          "id": "action-9744ab106c",
+          "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+        }
+      ],
+      "valid_option_ids": [
+        "action-9744ab106c"
+      ]
+    },
+    {
+      "id": "jp-04-03",
+      "request": "Split this string with count zero and return nil with zero substrings.",
+      "category": "optional_arguments",
+      "menu_id": "menu-ebe2ea76",
+      "family": "go:string_splitting",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-25ca0da0e8",
+          "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+        },
+        {
+          "id": "action-9744ab106c",
+          "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+        }
+      ],
+      "valid_option_ids": [
+        "action-9744ab106c"
+      ]
+    },
+    {
+      "id": "jp-04-04",
+      "request": "Split this string at every vertical bar and return the complete list of resulting substrings.",
+      "category": "multiple_valid",
+      "menu_id": "menu-ebe2ea76",
+      "family": "go:string_splitting",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-25ca0da0e8",
+          "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+        },
+        {
+          "id": "action-9744ab106c",
+          "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+        }
+      ],
+      "valid_option_ids": [
+        "action-25ca0da0e8",
+        "action-9744ab106c"
+      ]
+    },
+    {
+      "id": "jp-04-05",
+      "request": "Join these string parts with a comma between them.",
+      "category": "direction",
+      "menu_id": "menu-ebe2ea76",
+      "family": "go:string_splitting",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-25ca0da0e8",
+          "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+        },
+        {
+          "id": "action-9744ab106c",
+          "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-04-06",
+      "request": "Split on commas while retaining every comma inside the returned pieces.",
+      "category": "output_shape",
+      "menu_id": "menu-ebe2ea76",
+      "family": "go:string_splitting",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-25ca0da0e8",
+          "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+        },
+        {
+          "id": "action-9744ab106c",
+          "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-04-07",
+      "request": "Split on commas and return the first piece as a scalar string rather than a slice.",
+      "category": "output_shape",
+      "menu_id": "menu-ebe2ea76",
+      "family": "go:string_splitting",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-25ca0da0e8",
+          "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+        },
+        {
+          "id": "action-9744ab106c",
+          "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-04-08",
+      "request": "Parse this JSON object into structured data.",
+      "category": "unrelated_control",
+      "menu_id": "menu-ebe2ea76",
+      "family": "go:string_splitting",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-25ca0da0e8",
+          "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+        },
+        {
+          "id": "action-9744ab106c",
+          "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+        }
+      ],
+      "valid_option_ids": []
+    }
+  ]
+}

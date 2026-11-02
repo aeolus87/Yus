@@ -1,0 +1,91 @@
+{
+  "schema": "joint-pair-v1",
+  "status": "prospective_before_sources_and_queries_no_execution_clearance",
+  "candidate": {
+    "model": "cross-encoder/ms-marco-TinyBERT-L2-v2",
+    "revision": "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+    "input": "tokenizer(text=request,text_pair=complete_tool_prose,add_special_tokens=True,truncation=False); no prompts",
+    "score": "single raw relevance logit; not probability",
+    "max_pair_tokens": 512,
+    "per_text_limits": "request<=128tokens and tool<=256tokens including individual special tokens; pair<=512including pair special tokens, complete text no truncation"
+  },
+  "baseline": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "interface": "whole-prose-256-v1",
+    "max_request_tokens": 128,
+    "max_option_tokens": 256,
+    "same_information": true
+  },
+  "character_limit_per_text": 2048,
+  "selection": {
+    "ranking": "maximum raw score; exact ties refuse",
+    "acceptance": "top >= nextafter(max designated calibration known-none top score, +infinity); each model separately, no threshold search",
+    "calibration_failure": "if fewer than16 independently known-none cal cases or source counts differ, stop before inference",
+    "ties": "exact tied maximum always refuse and count supported forced choice incorrect"
+  },
+  "data": {
+    "menus": 8,
+    "options_per_menu": 2,
+    "ecosystems_minimum": 4,
+    "calibration_menus": 4,
+    "development_menus": 4,
+    "requests_per_menu": 8,
+    "intended_supported_per_menu": 4,
+    "intended_known_none_per_menu": 4,
+    "unknowns": "retain explicitly; author must flag, never count unknown as none; if exact qualified counts unavailable stop before inference",
+    "partition": "source and operation family disjoint calibration versus development; freeze before query authoring",
+    "independence": "separate request author, two answer-blinded complete-valid-set reviewers, verifier adjudication",
+    "prior_data": "previous observed examples diagnostic only; original24heldout never read",
+    "disjointness_limit": "new operations relative to fresh25624 required; cannot promise unknown to pretraining"
+  },
+  "quality_gates": {
+    "dev_supported": 16,
+    "dev_known_none": 16,
+    "forced_correct_min": 15,
+    "correct_accepted_min": 14,
+    "wrong_supported_accepted_max": 0,
+    "known_none_accepted_max": 0,
+    "ties_max": 0,
+    "errors_max": 0,
+    "per_category_family_report": true,
+    "relative": "candidate must pass absolute gates and not lose forced/useful counts or increase wrong/noneacceptance versus matched baseline"
+  },
+  "cost": {
+    "device": "Apple M4 MPS FP32",
+    "threads": 1,
+    "inter_op_threads": 1,
+    "batch_size": 8,
+    "menus": [
+      2,
+      4,
+      8
+    ],
+    "repetitions_per_steady_condition": 30,
+    "fresh_processes_per_menu": 3,
+    "conditions": [
+      "fresh model-ready first",
+      "launch-to-first",
+      "resident empty menu cache",
+      "repeated request",
+      "one changed tool",
+      "all changed tools",
+      "cache pressure then revisit"
+    ],
+    "candidate_cache": "no result cache; joint scoring every option; report not-applicable embeddingcache honestly",
+    "fixtures": "Normal2/4/8 fixtures use complete CALmenu unions and fixed first CALrequest; separate pressure16 tooltexts in canonical order may include devSOURCEtexts ONLY, no devqueries/targets; baselinecapacity8 experimental and not production capacity",
+    "handler": "tokenization pairconstruction scoring sync selection serialization validation; no HTTP claim",
+    "gates": {
+      "deployed_weights_bytes_max": 100000000,
+      "peak_process_rss_bytes_max": 1000000000,
+      "repeated_handler_p95_ms_max": 20,
+      "fresh_model_ready_first_p95_ms_max": 100,
+      "resident_uncached_p95_ms_max": 100
+    },
+    "phase_wall_seconds_max": 3600,
+    "quality_failure": "no retune/relabel/train/heldout; fixed calibration-only cost diagnostics may still run once to answer user speed question",
+    "baseline_cache_capacity": 8
+  },
+  "execution": "requires independent exact inputs/code/assets/package/resource review; no forwards authorized by this file alone",
+  "created_before_source_fetch": true
+}

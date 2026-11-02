@@ -1,0 +1,647 @@
+{
+  "source": "independently agreed complete sets, pending verifier adjudication",
+  "cases": [
+    {
+      "id": "jp-05-01",
+      "request": "Return the first user object whose active field is true, not its array position.",
+      "category": "return_role",
+      "menu_id": "menu-6b5e7c56",
+      "family": "lodash:predicate_search",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-32c95f69e6",
+          "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. A negative fromIndex starts relative to the array end, clamped at zero."
+        },
+        {
+          "id": "action-e1ec9359aa",
+          "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. The predicate receives value, index, and array."
+        }
+      ],
+      "valid_option_ids": [
+        "action-32c95f69e6"
+      ]
+    },
+    {
+      "id": "jp-05-02",
+      "request": "Return the array index of the first object matching this predicate.",
+      "category": "return_role",
+      "menu_id": "menu-6b5e7c56",
+      "family": "lodash:predicate_search",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-32c95f69e6",
+          "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. A negative fromIndex starts relative to the array end, clamped at zero."
+        },
+        {
+          "id": "action-e1ec9359aa",
+          "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. The predicate receives value, index, and array."
+        }
+      ],
+      "valid_option_ids": [
+        "action-e1ec9359aa"
+      ]
+    },
+    {
+      "id": "jp-05-03",
+      "request": "Find the first matching value starting the search at array index three.",
+      "category": "optional_arguments",
+      "menu_id": "menu-6b5e7c56",
+      "family": "lodash:predicate_search",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-32c95f69e6",
+          "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. A negative fromIndex starts relative to the array end, clamped at zero."
+        },
+        {
+          "id": "action-e1ec9359aa",
+          "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. The predicate receives value, index, and array."
+        }
+      ],
+      "valid_option_ids": [
+        "action-32c95f69e6"
+      ]
+    },
+    {
+      "id": "jp-05-04",
+      "request": "Locate the first matching array entry; either its value or its index is an acceptable result.",
+      "category": "multiple_valid",
+      "menu_id": "menu-6b5e7c56",
+      "family": "lodash:predicate_search",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-32c95f69e6",
+          "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. A negative fromIndex starts relative to the array end, clamped at zero."
+        },
+        {
+          "id": "action-e1ec9359aa",
+          "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. The predicate receives value, index, and array."
+        }
+      ],
+      "valid_option_ids": [
+        "action-32c95f69e6",
+        "action-e1ec9359aa"
+      ]
+    },
+    {
+      "id": "jp-05-05",
+      "request": "Return an array containing every value that matches this predicate.",
+      "category": "cardinality",
+      "menu_id": "menu-6b5e7c56",
+      "family": "lodash:predicate_search",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-32c95f69e6",
+          "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. A negative fromIndex starts relative to the array end, clamped at zero."
+        },
+        {
+          "id": "action-e1ec9359aa",
+          "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. The predicate receives value, index, and array."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-05-06",
+      "request": "Return the last matching array element instead of the first.",
+      "category": "return_role",
+      "menu_id": "menu-6b5e7c56",
+      "family": "lodash:predicate_search",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-32c95f69e6",
+          "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. A negative fromIndex starts relative to the array end, clamped at zero."
+        },
+        {
+          "id": "action-e1ec9359aa",
+          "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. The predicate receives value, index, and array."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-05-07",
+      "request": "Sort the array by the users age field.",
+      "category": "unrelated_control",
+      "menu_id": "menu-6b5e7c56",
+      "family": "lodash:predicate_search",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-32c95f69e6",
+          "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. A negative fromIndex starts relative to the array end, clamped at zero."
+        },
+        {
+          "id": "action-e1ec9359aa",
+          "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. The predicate receives value, index, and array."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-05-08",
+      "request": "Return a uniformly random element of this array.",
+      "category": "unrelated_control",
+      "menu_id": "menu-6b5e7c56",
+      "family": "lodash:predicate_search",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-32c95f69e6",
+          "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. A negative fromIndex starts relative to the array end, clamped at zero."
+        },
+        {
+          "id": "action-e1ec9359aa",
+          "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. The predicate receives value, index, and array."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-06-01",
+      "request": "Return an array containing the first three elements of this ten-element array.",
+      "category": "cardinality",
+      "menu_id": "menu-fa757683",
+      "family": "lodash:prefix_slice",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-8a355d1c5f",
+          "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map. If fewer than n elements exist, return only the available elements."
+        },
+        {
+          "id": "action-b0379e9e2b",
+          "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map."
+        }
+      ],
+      "valid_option_ids": [
+        "action-8a355d1c5f"
+      ]
+    },
+    {
+      "id": "jp-06-02",
+      "request": "Discard the first three elements and return the remaining suffix as an array.",
+      "category": "direction",
+      "menu_id": "menu-fa757683",
+      "family": "lodash:prefix_slice",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-8a355d1c5f",
+          "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map. If fewer than n elements exist, return only the available elements."
+        },
+        {
+          "id": "action-b0379e9e2b",
+          "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map."
+        }
+      ],
+      "valid_option_ids": [
+        "action-b0379e9e2b"
+      ]
+    },
+    {
+      "id": "jp-06-03",
+      "request": "Take one element from the beginning using the default count, keeping the result as an array.",
+      "category": "output_shape",
+      "menu_id": "menu-fa757683",
+      "family": "lodash:prefix_slice",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-8a355d1c5f",
+          "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map. If fewer than n elements exist, return only the available elements."
+        },
+        {
+          "id": "action-b0379e9e2b",
+          "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map."
+        }
+      ],
+      "valid_option_ids": [
+        "action-8a355d1c5f"
+      ]
+    },
+    {
+      "id": "jp-06-04",
+      "request": "Drop one element from the beginning using the default count and return the rest.",
+      "category": "optional_arguments",
+      "menu_id": "menu-fa757683",
+      "family": "lodash:prefix_slice",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-8a355d1c5f",
+          "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map. If fewer than n elements exist, return only the available elements."
+        },
+        {
+          "id": "action-b0379e9e2b",
+          "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map."
+        }
+      ],
+      "valid_option_ids": [
+        "action-b0379e9e2b"
+      ]
+    },
+    {
+      "id": "jp-06-05",
+      "request": "Return the first array element itself, not an array containing it.",
+      "category": "output_shape",
+      "menu_id": "menu-fa757683",
+      "family": "lodash:prefix_slice",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-8a355d1c5f",
+          "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map. If fewer than n elements exist, return only the available elements."
+        },
+        {
+          "id": "action-b0379e9e2b",
+          "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-06-06",
+      "request": "Choose three random elements from this array.",
+      "category": "cardinality",
+      "menu_id": "menu-fa757683",
+      "family": "lodash:prefix_slice",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-8a355d1c5f",
+          "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map. If fewer than n elements exist, return only the available elements."
+        },
+        {
+          "id": "action-b0379e9e2b",
+          "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-06-07",
+      "request": "Sort all elements in ascending order.",
+      "category": "unrelated_control",
+      "menu_id": "menu-fa757683",
+      "family": "lodash:prefix_slice",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-8a355d1c5f",
+          "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map. If fewer than n elements exist, return only the available elements."
+        },
+        {
+          "id": "action-b0379e9e2b",
+          "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-06-08",
+      "request": "Return all elements in reverse order.",
+      "category": "direction",
+      "menu_id": "menu-fa757683",
+      "family": "lodash:prefix_slice",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-8a355d1c5f",
+          "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map. If fewer than n elements exist, return only the available elements."
+        },
+        {
+          "id": "action-b0379e9e2b",
+          "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-07-01",
+      "request": "Iterate over this valid UTF-8 string and yield each Unicode scalar value alone.",
+      "category": "output_shape",
+      "menu_id": "menu-39a8cf88",
+      "family": "rust:unicode_iteration",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-4390be6cff",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration."
+        },
+        {
+          "id": "action-fd6db2b30c",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts."
+        }
+      ],
+      "valid_option_ids": [
+        "action-4390be6cff"
+      ]
+    },
+    {
+      "id": "jp-07-02",
+      "request": "Yield each Unicode scalar value paired with its byte position, position first.",
+      "category": "return_role",
+      "menu_id": "menu-39a8cf88",
+      "family": "rust:unicode_iteration",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-4390be6cff",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration."
+        },
+        {
+          "id": "action-fd6db2b30c",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts."
+        }
+      ],
+      "valid_option_ids": [
+        "action-fd6db2b30c"
+      ]
+    },
+    {
+      "id": "jp-07-03",
+      "request": "For every scalar value yield a tuple containing its byte offset and the character.",
+      "category": "output_shape",
+      "menu_id": "menu-39a8cf88",
+      "family": "rust:unicode_iteration",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-4390be6cff",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration."
+        },
+        {
+          "id": "action-fd6db2b30c",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts."
+        }
+      ],
+      "valid_option_ids": [
+        "action-fd6db2b30c"
+      ]
+    },
+    {
+      "id": "jp-07-04",
+      "request": "Enumerate the Unicode scalar values; either characters alone or byte-position/character pairs are acceptable.",
+      "category": "multiple_valid",
+      "menu_id": "menu-39a8cf88",
+      "family": "rust:unicode_iteration",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-4390be6cff",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration."
+        },
+        {
+          "id": "action-fd6db2b30c",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts."
+        }
+      ],
+      "valid_option_ids": [
+        "action-4390be6cff",
+        "action-fd6db2b30c"
+      ]
+    },
+    {
+      "id": "jp-07-05",
+      "request": "Iterate over user-perceived grapheme clusters rather than Unicode scalar values.",
+      "category": "return_role",
+      "menu_id": "menu-39a8cf88",
+      "family": "rust:unicode_iteration",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-4390be6cff",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration."
+        },
+        {
+          "id": "action-fd6db2b30c",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-07-06",
+      "request": "Yield each raw UTF-8 byte as an integer instead of characters.",
+      "category": "output_shape",
+      "menu_id": "menu-39a8cf88",
+      "family": "rust:unicode_iteration",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-4390be6cff",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration."
+        },
+        {
+          "id": "action-fd6db2b30c",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-07-07",
+      "request": "Return a new string with all Unicode scalar values reversed.",
+      "category": "unrelated_control",
+      "menu_id": "menu-39a8cf88",
+      "family": "rust:unicode_iteration",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-4390be6cff",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration."
+        },
+        {
+          "id": "action-fd6db2b30c",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-07-08",
+      "request": "Yield a tuple for each character with a Unicode-scalar ordinal position, not a byte offset; the string contains multibyte characters.",
+      "category": "return_role",
+      "menu_id": "menu-39a8cf88",
+      "family": "rust:unicode_iteration",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-4390be6cff",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration."
+        },
+        {
+          "id": "action-fd6db2b30c",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-08-01",
+      "request": "Return an iterator yielding only the first three values of this ten-value iterator.",
+      "category": "cardinality",
+      "menu_id": "menu-ba81b794",
+      "family": "rust:iterator_prefix",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-2137cfd400",
+          "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        },
+        {
+          "id": "action-ea259fc54d",
+          "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        }
+      ],
+      "valid_option_ids": [
+        "action-2137cfd400"
+      ]
+    },
+    {
+      "id": "jp-08-02",
+      "request": "Skip the first three values and yield all remaining values through an iterator.",
+      "category": "direction",
+      "menu_id": "menu-ba81b794",
+      "family": "rust:iterator_prefix",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-2137cfd400",
+          "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        },
+        {
+          "id": "action-ea259fc54d",
+          "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        }
+      ],
+      "valid_option_ids": [
+        "action-ea259fc54d"
+      ]
+    },
+    {
+      "id": "jp-08-03",
+      "request": "Limit the iterator to at most five yielded values; fewer is fine if it ends sooner.",
+      "category": "cardinality",
+      "menu_id": "menu-ba81b794",
+      "family": "rust:iterator_prefix",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-2137cfd400",
+          "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        },
+        {
+          "id": "action-ea259fc54d",
+          "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        }
+      ],
+      "valid_option_ids": [
+        "action-2137cfd400"
+      ]
+    },
+    {
+      "id": "jp-08-04",
+      "request": "Ignore the initial five values and then yield the entire remainder.",
+      "category": "direction",
+      "menu_id": "menu-ba81b794",
+      "family": "rust:iterator_prefix",
+      "label_state": "supported",
+      "options": [
+        {
+          "id": "action-2137cfd400",
+          "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        },
+        {
+          "id": "action-ea259fc54d",
+          "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        }
+      ],
+      "valid_option_ids": [
+        "action-ea259fc54d"
+      ]
+    },
+    {
+      "id": "jp-08-05",
+      "request": "Eagerly collect the first three values into a materialized vector instead of an iterator.",
+      "category": "output_shape",
+      "menu_id": "menu-ba81b794",
+      "family": "rust:iterator_prefix",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-2137cfd400",
+          "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        },
+        {
+          "id": "action-ea259fc54d",
+          "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-08-06",
+      "request": "Add all iterator values and return their numeric sum.",
+      "category": "unrelated_control",
+      "menu_id": "menu-ba81b794",
+      "family": "rust:iterator_prefix",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-2137cfd400",
+          "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        },
+        {
+          "id": "action-ea259fc54d",
+          "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-08-07",
+      "request": "Yield three randomly chosen values from the iterator.",
+      "category": "cardinality",
+      "menu_id": "menu-ba81b794",
+      "family": "rust:iterator_prefix",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-2137cfd400",
+          "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        },
+        {
+          "id": "action-ea259fc54d",
+          "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "jp-08-08",
+      "request": "Sort all iterator values and return them in ascending order.",
+      "category": "unrelated_control",
+      "menu_id": "menu-ba81b794",
+      "family": "rust:iterator_prefix",
+      "label_state": "known_none",
+      "options": [
+        {
+          "id": "action-2137cfd400",
+          "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        },
+        {
+          "id": "action-ea259fc54d",
+          "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+        }
+      ],
+      "valid_option_ids": []
+    }
+  ]
+}

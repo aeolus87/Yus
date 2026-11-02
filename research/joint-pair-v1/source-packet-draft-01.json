@@ -1,0 +1,409 @@
+{
+  "status": "source_semantics_reviewed_before_requests",
+  "scope": "Complete fixed source-grounded operation descriptions within listed boundaries, not arbitrary language API capabilities",
+  "menus": [
+    {
+      "id": "menu-02bf1b38",
+      "split": "calibration",
+      "ecosystem": "python",
+      "family": "base64",
+      "options": [
+        {
+          "id": "action-e39aa6605c",
+          "ecosystem": "python",
+          "family": "base64",
+          "split": "calibration",
+          "operation": "standard_b64encode",
+          "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes.",
+          "unknown_boundaries": "Malformed input error details and alternate alphabets are not exposed by this operation.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/python-Doc_library_base64.rst",
+              "start_line": 87,
+              "end_line": 90,
+              "text": ".. function:: standard_b64encode(s)\n\n   Encode :term:`bytes-like object` *s* using the standard Base64 alphabet\n   and return the encoded :class:`bytes`.",
+              "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/base64.rst",
+              "source_sha256": "04e9a9d0b348b6f8995840e895bd4032a86192258e8e4290c7035ee0b091104b"
+            }
+          ]
+        },
+        {
+          "id": "action-f79baa9535",
+          "ecosystem": "python",
+          "family": "base64",
+          "split": "calibration",
+          "operation": "standard_b64decode",
+          "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes.",
+          "unknown_boundaries": "Validation/error details for malformed input are not specified in this section; do not infer strict rejection or permissive acceptance.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/python-Doc_library_base64.rst",
+              "start_line": 93,
+              "end_line": 96,
+              "text": ".. function:: standard_b64decode(s)\n\n   Decode :term:`bytes-like object` or ASCII string *s* using the standard\n   Base64 alphabet and return the decoded :class:`bytes`.",
+              "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/base64.rst",
+              "source_sha256": "04e9a9d0b348b6f8995840e895bd4032a86192258e8e4290c7035ee0b091104b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu-3cf2fccc",
+      "split": "calibration",
+      "ecosystem": "python",
+      "family": "hex",
+      "options": [
+        {
+          "id": "action-80e347c217",
+          "ecosystem": "python",
+          "family": "hex",
+          "split": "calibration",
+          "operation": "hexlify",
+          "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left.",
+          "unknown_boundaries": "This returns bytes, not a text string; other encodings and custom digit alphabets are not promised.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/python-Doc_library_binascii.rst",
+              "start_line": 125,
+              "end_line": 151,
+              "text": ".. function:: b2a_hex(data[, sep[, bytes_per_sep=1]])\n              hexlify(data[, sep[, bytes_per_sep=1]])\n\n   Return the hexadecimal representation of the binary *data*.  Every byte of\n   *data* is converted into the corresponding 2-digit hex representation.  The\n   returned bytes object is therefore twice as long as the length of *data*.\n\n   Similar functionality (but returning a text string) is also conveniently\n   accessible using the :meth:`bytes.hex` method.\n\n   If *sep* is specified, it must be a single character str or bytes object.\n   It will be inserted in the output after every *bytes_per_sep* input bytes.\n   Separator placement is counted from the right end of the output by default,\n   if you wish to count from the left, supply a negative *bytes_per_sep* value.\n\n      >>> import binascii\n      >>> binascii.b2a_hex(b'\\xb9\\x01\\xef')\n      b'b901ef'\n      >>> binascii.hexlify(b'\\xb9\\x01\\xef', '-')\n      b'b9-01-ef'\n      >>> binascii.b2a_hex(b'\\xb9\\x01\\xef', b'_', 2)\n      b'b9_01ef'\n      >>> binascii.b2a_hex(b'\\xb9\\x01\\xef', b' ', -2)\n      b'b901 ef'\n\n   .. versionchanged:: 3.8\n      The *sep* and *bytes_per_sep* parameters were added.",
+              "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/binascii.rst",
+              "source_sha256": "425a243373c7f7c16b242f8a32ad25405a146dcb832abc9b00e60d958293e935"
+            }
+          ]
+        },
+        {
+          "id": "action-da1c6a2e8b",
+          "ecosystem": "python",
+          "family": "hex",
+          "split": "calibration",
+          "operation": "unhexlify",
+          "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes.",
+          "unknown_boundaries": "Whitespace tolerance beyond hexadecimal digits is not promised; separator removal is not promised.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/python-Doc_library_binascii.rst",
+              "start_line": 153,
+              "end_line": 163,
+              "text": ".. function:: a2b_hex(hexstr)\n              unhexlify(hexstr)\n\n   Return the binary data represented by the hexadecimal string *hexstr*.  This\n   function is the inverse of :func:`b2a_hex`. *hexstr* must contain an even number\n   of hexadecimal digits (which can be upper or lower case), otherwise an\n   :exc:`Error` exception is raised.\n\n   Similar functionality (accepting only text string arguments, but more\n   liberal towards whitespace) is also accessible using the\n   :meth:`bytes.fromhex` class method.",
+              "source_url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/library/binascii.rst",
+              "source_sha256": "425a243373c7f7c16b242f8a32ad25405a146dcb832abc9b00e60d958293e935"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu-a40e7424",
+      "split": "calibration",
+      "ecosystem": "go",
+      "family": "substring_search",
+      "options": [
+        {
+          "id": "action-d2d996179f",
+          "ecosystem": "go",
+          "family": "substring_search",
+          "split": "calibration",
+          "operation": "Index",
+          "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present.",
+          "unknown_boundaries": "Only first-instance location is returned, not the substring or all positions; missing edge cases must not become known-none labels. Byte versus Unicode-character indexing is not distinguished by this excerpt; requests depending on that distinction are undetermined under this supplied contract.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/go-src_strings_strings.go",
+              "start_line": 1219,
+              "end_line": 1222,
+              "text": "// Index returns the index of the first instance of substr in s, or -1 if substr is not present in s.\nfunc Index(s, substr string) int {\n\treturn stringslite.Index(s, substr)\n}",
+              "source_url": "https://raw.githubusercontent.com/golang/go/6885bad7dd86880be6929c02085e5c7a67ff2887/src/strings/strings.go",
+              "source_sha256": "829f0b0af2869d7158d59f5a5d7946273d01fe4952c04b623b65c7b6e0563993"
+            }
+          ]
+        },
+        {
+          "id": "action-02c0153336",
+          "ecosystem": "go",
+          "family": "substring_search",
+          "split": "calibration",
+          "operation": "Contains",
+          "text": "Report a boolean indicating whether a substring is within a string.",
+          "unknown_boundaries": "Returns presence, not a position or matched substring.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/go-src_strings_strings.go",
+              "start_line": 60,
+              "end_line": 63,
+              "text": "// Contains reports whether substr is within s.\nfunc Contains(s, substr string) bool {\n\treturn Index(s, substr) >= 0\n}",
+              "source_url": "https://raw.githubusercontent.com/golang/go/6885bad7dd86880be6929c02085e5c7a67ff2887/src/strings/strings.go",
+              "source_sha256": "829f0b0af2869d7158d59f5a5d7946273d01fe4952c04b623b65c7b6e0563993"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu-ebe2ea76",
+      "split": "calibration",
+      "ecosystem": "go",
+      "family": "string_splitting",
+      "options": [
+        {
+          "id": "action-25ca0da0e8",
+          "ecosystem": "go",
+          "family": "string_splitting",
+          "split": "calibration",
+          "operation": "Split",
+          "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one.",
+          "unknown_boundaries": "Does not offer a positive maximum-result count; no output concatenation or parsing beyond splitting is promised.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/go-src_strings_strings.go",
+              "start_line": 294,
+              "end_line": 306,
+              "text": "// Split slices s into all substrings separated by sep and returns a slice of\n// the substrings between those separators.\n//\n// If s does not contain sep and sep is not empty, Split returns a\n// slice of length 1 whose only element is s.\n//\n// If sep is empty, Split splits after each UTF-8 sequence. If both s\n// and sep are empty, Split returns an empty slice.\n//\n// It is equivalent to [SplitN] with a count of -1.\n//\n// To split around the first instance of a separator, see [Cut].\nfunc Split(s, sep string) []string { return genSplit(s, sep, 0, -1) }",
+              "source_url": "https://raw.githubusercontent.com/golang/go/6885bad7dd86880be6929c02085e5c7a67ff2887/src/strings/strings.go",
+              "source_sha256": "829f0b0af2869d7158d59f5a5d7946273d01fe4952c04b623b65c7b6e0563993"
+            }
+          ]
+        },
+        {
+          "id": "action-9744ab106c",
+          "ecosystem": "go",
+          "family": "string_splitting",
+          "split": "calibration",
+          "operation": "SplitN",
+          "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice.",
+          "unknown_boundaries": "Count-zero rule overrides ordinary one-element behavior. Do not infer separator-preserving output.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/go-src_strings_strings.go",
+              "start_line": 266,
+              "end_line": 278,
+              "text": "// SplitN slices s into substrings separated by sep and returns a slice of\n// the substrings between those separators.\n//\n// The count determines the number of substrings to return:\n//   - n > 0: at most n substrings; the last substring will be the unsplit remainder;\n//   - n == 0: the result is nil (zero substrings);\n//   - n < 0: all substrings.\n//\n// Edge cases for s and sep (for example, empty strings) are handled\n// as described in the documentation for [Split].\n//\n// To split around the first instance of a separator, see [Cut].\nfunc SplitN(s, sep string, n int) []string { return genSplit(s, sep, 0, n) }",
+              "source_url": "https://raw.githubusercontent.com/golang/go/6885bad7dd86880be6929c02085e5c7a67ff2887/src/strings/strings.go",
+              "source_sha256": "829f0b0af2869d7158d59f5a5d7946273d01fe4952c04b623b65c7b6e0563993"
+            },
+            {
+              "snapshot": "research/joint-pair-v1/sources/go-src_strings_strings.go",
+              "start_line": 294,
+              "end_line": 306,
+              "text": "// Split slices s into all substrings separated by sep and returns a slice of\n// the substrings between those separators.\n//\n// If s does not contain sep and sep is not empty, Split returns a\n// slice of length 1 whose only element is s.\n//\n// If sep is empty, Split splits after each UTF-8 sequence. If both s\n// and sep are empty, Split returns an empty slice.\n//\n// It is equivalent to [SplitN] with a count of -1.\n//\n// To split around the first instance of a separator, see [Cut].\nfunc Split(s, sep string) []string { return genSplit(s, sep, 0, -1) }",
+              "source_url": "https://raw.githubusercontent.com/golang/go/6885bad7dd86880be6929c02085e5c7a67ff2887/src/strings/strings.go",
+              "source_sha256": "829f0b0af2869d7158d59f5a5d7946273d01fe4952c04b623b65c7b6e0563993"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu-6b5e7c56",
+      "split": "development",
+      "ecosystem": "lodash",
+      "family": "predicate_search",
+      "options": [
+        {
+          "id": "action-32c95f69e6",
+          "ecosystem": "lodash",
+          "family": "predicate_search",
+          "split": "development",
+          "operation": "find",
+          "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name.",
+          "unknown_boundaries": "No all-matches, sorting, randomization or last-match result is promised; exact coercion details beyond source anchors are outside this description.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/lodash-lodash.js",
+              "start_line": 9242,
+              "end_line": 9257,
+              "text": "    }\n\n    /**\n     * Iterates over elements of `collection`, returning the first element\n     * `predicate` returns truthy for. The predicate is invoked with three\n     * arguments: (value, index|key, collection).\n     *\n     * @static\n     * @memberOf _\n     * @since 0.1.0\n     * @category Collection\n     * @param {Array|Object} collection The collection to inspect.\n     * @param {Function} [predicate=_.identity] The function invoked per iteration.\n     * @param {number} [fromIndex=0] The index to search from.\n     * @returns {*} Returns the matched element, else `undefined`.\n     * @example",
+              "source_url": "https://raw.githubusercontent.com/lodash/lodash/f299b52f39486275a9e6483b60a410e06520c538/lodash.js",
+              "source_sha256": "4c04561befdf653aef017a42ac5addf68ea943cdfca6bdee5ce04e04e8139f54"
+            },
+            {
+              "snapshot": "research/joint-pair-v1/sources/lodash-lodash.js",
+              "start_line": 9258,
+              "end_line": 9280,
+              "text": "     *\n     * var users = [\n     *   { 'user': 'barney',  'age': 36, 'active': true },\n     *   { 'user': 'fred',    'age': 40, 'active': false },\n     *   { 'user': 'pebbles', 'age': 1,  'active': true }\n     * ];\n     *\n     * _.find(users, function(o) { return o.age < 40; });\n     * // => object for 'barney'\n     *\n     * // The `_.matches` iteratee shorthand.\n     * _.find(users, { 'age': 1, 'active': true });\n     * // => object for 'pebbles'\n     *\n     * // The `_.matchesProperty` iteratee shorthand.\n     * _.find(users, ['active', false]);\n     * // => object for 'fred'\n     *\n     * // The `_.property` iteratee shorthand.\n     * _.find(users, 'active');\n     * // => object for 'barney'\n     */\n    var find = createFind(findIndex);",
+              "source_url": "https://raw.githubusercontent.com/lodash/lodash/f299b52f39486275a9e6483b60a410e06520c538/lodash.js",
+              "source_sha256": "4c04561befdf653aef017a42ac5addf68ea943cdfca6bdee5ce04e04e8139f54"
+            },
+            {
+              "snapshot": "research/joint-pair-v1/sources/lodash-lodash.js",
+              "start_line": 5113,
+              "end_line": 5123,
+              "text": "    function createFind(findIndexFunc) {\n      return function(collection, predicate, fromIndex) {\n        var iterable = Object(collection);\n        if (!isArrayLike(collection)) {\n          var iteratee = getIteratee(predicate, 3);\n          collection = keys(collection);\n          predicate = function(key) { return iteratee(iterable[key], key, iterable); };\n        }\n        var index = findIndexFunc(collection, predicate, fromIndex);\n        return index > -1 ? iterable[iteratee ? collection[index] : index] : undefined;\n      };",
+              "source_url": "https://raw.githubusercontent.com/lodash/lodash/f299b52f39486275a9e6483b60a410e06520c538/lodash.js",
+              "source_sha256": "4c04561befdf653aef017a42ac5addf68ea943cdfca6bdee5ce04e04e8139f54"
+            }
+          ]
+        },
+        {
+          "id": "action-e1ec9359aa",
+          "ecosystem": "lodash",
+          "family": "predicate_search",
+          "split": "development",
+          "operation": "findIndex",
+          "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name.",
+          "unknown_boundaries": "This returns a position, not the matching element. Exact exotic predicate/coercion behavior is outside this description.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/lodash-lodash.js",
+              "start_line": 7279,
+              "end_line": 7322,
+              "text": "     * This method is like `_.find` except that it returns the index of the first\n     * element `predicate` returns truthy for instead of the element itself.\n     *\n     * @static\n     * @memberOf _\n     * @since 1.1.0\n     * @category Array\n     * @param {Array} array The array to inspect.\n     * @param {Function} [predicate=_.identity] The function invoked per iteration.\n     * @param {number} [fromIndex=0] The index to search from.\n     * @returns {number} Returns the index of the found element, else `-1`.\n     * @example\n     *\n     * var users = [\n     *   { 'user': 'barney',  'active': false },\n     *   { 'user': 'fred',    'active': false },\n     *   { 'user': 'pebbles', 'active': true }\n     * ];\n     *\n     * _.findIndex(users, function(o) { return o.user == 'barney'; });\n     * // => 0\n     *\n     * // The `_.matches` iteratee shorthand.\n     * _.findIndex(users, { 'user': 'fred', 'active': false });\n     * // => 1\n     *\n     * // The `_.matchesProperty` iteratee shorthand.\n     * _.findIndex(users, ['active', false]);\n     * // => 0\n     *\n     * // The `_.property` iteratee shorthand.\n     * _.findIndex(users, 'active');\n     * // => 2\n     */\n    function findIndex(array, predicate, fromIndex) {\n      var length = array == null ? 0 : array.length;\n      if (!length) {\n        return -1;\n      }\n      var index = fromIndex == null ? 0 : toInteger(fromIndex);\n      if (index < 0) {\n        index = nativeMax(length + index, 0);\n      }\n      return baseFindIndex(array, getIteratee(predicate, 3), index);",
+              "source_url": "https://raw.githubusercontent.com/lodash/lodash/f299b52f39486275a9e6483b60a410e06520c538/lodash.js",
+              "source_sha256": "4c04561befdf653aef017a42ac5addf68ea943cdfca6bdee5ce04e04e8139f54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu-fa757683",
+      "split": "development",
+      "ecosystem": "lodash",
+      "family": "prefix_slice",
+      "options": [
+        {
+          "id": "action-8a355d1c5f",
+          "ecosystem": "lodash",
+          "family": "prefix_slice",
+          "split": "development",
+          "operation": "take",
+          "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map.",
+          "unknown_boundaries": "Returns an array slice even when taking one element; no random sampling, sorting or mutation is promised.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/lodash-lodash.js",
+              "start_line": 8209,
+              "end_line": 8239,
+              "text": "     * Creates a slice of `array` with `n` elements taken from the beginning.\n     *\n     * @static\n     * @memberOf _\n     * @since 0.1.0\n     * @category Array\n     * @param {Array} array The array to query.\n     * @param {number} [n=1] The number of elements to take.\n     * @param- {Object} [guard] Enables use as an iteratee for methods like `_.map`.\n     * @returns {Array} Returns the slice of `array`.\n     * @example\n     *\n     * _.take([1, 2, 3]);\n     * // => [1]\n     *\n     * _.take([1, 2, 3], 2);\n     * // => [1, 2]\n     *\n     * _.take([1, 2, 3], 5);\n     * // => [1, 2, 3]\n     *\n     * _.take([1, 2, 3], 0);\n     * // => []\n     */\n    function take(array, n, guard) {\n      if (!(array && array.length)) {\n        return [];\n      }\n      n = (guard || n === undefined) ? 1 : toInteger(n);\n      return baseSlice(array, 0, n < 0 ? 0 : n);\n    }",
+              "source_url": "https://raw.githubusercontent.com/lodash/lodash/f299b52f39486275a9e6483b60a410e06520c538/lodash.js",
+              "source_sha256": "4c04561befdf653aef017a42ac5addf68ea943cdfca6bdee5ce04e04e8139f54"
+            }
+          ]
+        },
+        {
+          "id": "action-b0379e9e2b",
+          "ecosystem": "lodash",
+          "family": "prefix_slice",
+          "split": "development",
+          "operation": "drop",
+          "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map.",
+          "unknown_boundaries": "Returns the remaining suffix as an array, not the dropped prefix; no mutation, randomization or sorting is promised.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/lodash-lodash.js",
+              "start_line": 7086,
+              "end_line": 7118,
+              "text": "    /**\n     * Creates a slice of `array` with `n` elements dropped from the beginning.\n     *\n     * @static\n     * @memberOf _\n     * @since 0.5.0\n     * @category Array\n     * @param {Array} array The array to query.\n     * @param {number} [n=1] The number of elements to drop.\n     * @param- {Object} [guard] Enables use as an iteratee for methods like `_.map`.\n     * @returns {Array} Returns the slice of `array`.\n     * @example\n     *\n     * _.drop([1, 2, 3]);\n     * // => [2, 3]\n     *\n     * _.drop([1, 2, 3], 2);\n     * // => [3]\n     *\n     * _.drop([1, 2, 3], 5);\n     * // => []\n     *\n     * _.drop([1, 2, 3], 0);\n     * // => [1, 2, 3]\n     */\n    function drop(array, n, guard) {\n      var length = array == null ? 0 : array.length;\n      if (!length) {\n        return [];\n      }\n      n = (guard || n === undefined) ? 1 : toInteger(n);\n      return baseSlice(array, n < 0 ? 0 : n, length);\n    }",
+              "source_url": "https://raw.githubusercontent.com/lodash/lodash/f299b52f39486275a9e6483b60a410e06520c538/lodash.js",
+              "source_sha256": "4c04561befdf653aef017a42ac5addf68ea943cdfca6bdee5ce04e04e8139f54"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu-39a8cf88",
+      "split": "development",
+      "ecosystem": "rust",
+      "family": "unicode_iteration",
+      "options": [
+        {
+          "id": "action-4390be6cff",
+          "ecosystem": "rust",
+          "family": "unicode_iteration",
+          "split": "development",
+          "operation": "str::chars",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration.",
+          "unknown_boundaries": "No byte-position pairs, raw-byte iteration or grapheme segmentation is promised.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/rust-library_core_src_str_mod.rs",
+              "start_line": 999,
+              "end_line": 1052,
+              "text": "\n    /// Returns an iterator over the [`char`]s of a string slice.\n    ///\n    /// As a string slice consists of valid UTF-8, we can iterate through a\n    /// string slice by [`char`]. This method returns such an iterator.\n    ///\n    /// It's important to remember that [`char`] represents a Unicode Scalar\n    /// Value, and might not match your idea of what a 'character' is. Iteration\n    /// over grapheme clusters may be what you actually want. This functionality\n    /// is not provided by Rust's standard library, check crates.io instead.\n    ///\n    /// # Examples\n    ///\n    /// Basic usage:\n    ///\n    /// ```\n    /// let word = \"goodbye\";\n    ///\n    /// let count = word.chars().count();\n    /// assert_eq!(7, count);\n    ///\n    /// let mut chars = word.chars();\n    ///\n    /// assert_eq!(Some('g'), chars.next());\n    /// assert_eq!(Some('o'), chars.next());\n    /// assert_eq!(Some('o'), chars.next());\n    /// assert_eq!(Some('d'), chars.next());\n    /// assert_eq!(Some('b'), chars.next());\n    /// assert_eq!(Some('y'), chars.next());\n    /// assert_eq!(Some('e'), chars.next());\n    ///\n    /// assert_eq!(None, chars.next());\n    /// ```\n    ///\n    /// Remember, [`char`]s might not match your intuition about characters:\n    ///\n    /// [`char`]: prim@char\n    ///\n    /// ```\n    /// let y = \"y\u0306\";\n    ///\n    /// let mut chars = y.chars();\n    ///\n    /// assert_eq!(Some('y'), chars.next()); // not 'y\u0306'\n    /// assert_eq!(Some('\\u{0306}'), chars.next());\n    ///\n    /// assert_eq!(None, chars.next());\n    /// ```\n    #[stable(feature = \"rust1\", since = \"1.0.0\")]\n    #[inline]\n    #[rustc_diagnostic_item = \"str_chars\"]\n    pub fn chars(&self) -> Chars<'_> {\n        Chars { iter: self.as_bytes().iter() }\n    }",
+              "source_url": "https://raw.githubusercontent.com/rust-lang/rust/1159e78c4747b02ef996e55082b704c09b970588/library/core/src/str/mod.rs",
+              "source_sha256": "27e5268c0e4d586cca103b77bbb967f791726605ac142d3b51e452849ce28c53"
+            }
+          ]
+        },
+        {
+          "id": "action-fd6db2b30c",
+          "ecosystem": "rust",
+          "family": "unicode_iteration",
+          "split": "development",
+          "operation": "str::char_indices",
+          "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts.",
+          "unknown_boundaries": "No grapheme segmentation, standalone-character-only item shape or code-point-index positions are promised.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/rust-library_core_src_str_mod.rs",
+              "start_line": 1054,
+              "end_line": 1109,
+              "text": "    /// Returns an iterator over the [`char`]s of a string slice, and their\n    /// positions.\n    ///\n    /// As a string slice consists of valid UTF-8, we can iterate through a\n    /// string slice by [`char`]. This method returns an iterator of both\n    /// these [`char`]s, as well as their byte positions.\n    ///\n    /// The iterator yields tuples. The position is first, the [`char`] is\n    /// second.\n    ///\n    /// # Examples\n    ///\n    /// Basic usage:\n    ///\n    /// ```\n    /// let word = \"goodbye\";\n    ///\n    /// let count = word.char_indices().count();\n    /// assert_eq!(7, count);\n    ///\n    /// let mut char_indices = word.char_indices();\n    ///\n    /// assert_eq!(Some((0, 'g')), char_indices.next());\n    /// assert_eq!(Some((1, 'o')), char_indices.next());\n    /// assert_eq!(Some((2, 'o')), char_indices.next());\n    /// assert_eq!(Some((3, 'd')), char_indices.next());\n    /// assert_eq!(Some((4, 'b')), char_indices.next());\n    /// assert_eq!(Some((5, 'y')), char_indices.next());\n    /// assert_eq!(Some((6, 'e')), char_indices.next());\n    ///\n    /// assert_eq!(None, char_indices.next());\n    /// ```\n    ///\n    /// Remember, [`char`]s might not match your intuition about characters:\n    ///\n    /// [`char`]: prim@char\n    ///\n    /// ```\n    /// let yes = \"y\u0306es\";\n    ///\n    /// let mut char_indices = yes.char_indices();\n    ///\n    /// assert_eq!(Some((0, 'y')), char_indices.next()); // not (0, 'y\u0306')\n    /// assert_eq!(Some((1, '\\u{0306}')), char_indices.next());\n    ///\n    /// // note the 3 here - the previous character took up two bytes\n    /// assert_eq!(Some((3, 'e')), char_indices.next());\n    /// assert_eq!(Some((4, 's')), char_indices.next());\n    ///\n    /// assert_eq!(None, char_indices.next());\n    /// ```\n    #[stable(feature = \"rust1\", since = \"1.0.0\")]\n    #[inline]\n    pub fn char_indices(&self) -> CharIndices<'_> {\n        CharIndices { front_offset: 0, iter: self.chars() }\n    }",
+              "source_url": "https://raw.githubusercontent.com/rust-lang/rust/1159e78c4747b02ef996e55082b704c09b970588/library/core/src/str/mod.rs",
+              "source_sha256": "27e5268c0e4d586cca103b77bbb967f791726605ac142d3b51e452849ce28c53"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "menu-ba81b794",
+      "split": "development",
+      "ecosystem": "rust",
+      "family": "iterator_prefix",
+      "options": [
+        {
+          "id": "action-2137cfd400",
+          "ecosystem": "rust",
+          "family": "iterator_prefix",
+          "split": "development",
+          "operation": "Iterator::take",
+          "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer.",
+          "unknown_boundaries": "Returns an iterator adapter, not an eagerly materialized collection, and does not skip the prefix.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/rust-library_core_src_iter_traits_iterator.rs",
+              "start_line": 1322,
+              "end_line": 1392,
+              "text": "    /// Creates an iterator that yields the first `n` elements, or fewer\n    /// if the underlying iterator ends sooner.\n    ///\n    /// `take(n)` yields elements until `n` elements are yielded or the end of\n    /// the iterator is reached (whichever happens first).\n    /// The returned iterator is a prefix of length `n` if the original iterator\n    /// contains at least `n` elements, otherwise it contains all of the\n    /// (fewer than `n`) elements of the original iterator.\n    ///\n    /// # Examples\n    ///\n    /// Basic usage:\n    ///\n    /// ```\n    /// let a = [1, 2, 3];\n    ///\n    /// let mut iter = a.into_iter().take(2);\n    ///\n    /// assert_eq!(iter.next(), Some(1));\n    /// assert_eq!(iter.next(), Some(2));\n    /// assert_eq!(iter.next(), None);\n    /// ```\n    ///\n    /// `take()` is often used with an infinite iterator, to make it finite:\n    ///\n    /// ```\n    /// let mut iter = (0..).take(3);\n    ///\n    /// assert_eq!(iter.next(), Some(0));\n    /// assert_eq!(iter.next(), Some(1));\n    /// assert_eq!(iter.next(), Some(2));\n    /// assert_eq!(iter.next(), None);\n    /// ```\n    ///\n    /// If less than `n` elements are available,\n    /// `take` will limit itself to the size of the underlying iterator:\n    ///\n    /// ```\n    /// let v = [1, 2];\n    /// let mut iter = v.into_iter().take(5);\n    /// assert_eq!(iter.next(), Some(1));\n    /// assert_eq!(iter.next(), Some(2));\n    /// assert_eq!(iter.next(), None);\n    /// ```\n    ///\n    /// Use [`by_ref`] to take from the iterator without consuming it, and then\n    /// continue using the original iterator:\n    ///\n    /// ```\n    /// let mut words = [\"hello\", \"world\", \"of\", \"Rust\"].into_iter();\n    ///\n    /// // Take the first two words.\n    /// let hello_world: Vec<_> = words.by_ref().take(2).collect();\n    /// assert_eq!(hello_world, vec![\"hello\", \"world\"]);\n    ///\n    /// // Collect the rest of the words.\n    /// // We can only do this because we used `by_ref` earlier.\n    /// let of_rust: Vec<_> = words.collect();\n    /// assert_eq!(of_rust, vec![\"of\", \"Rust\"]);\n    /// ```\n    ///\n    /// [`by_ref`]: Iterator::by_ref\n    #[doc(alias = \"limit\")]\n    #[inline]\n    #[stable(feature = \"rust1\", since = \"1.0.0\")]\n    fn take(self, n: usize) -> Take<Self>\n    where\n        Self: Sized,\n    {\n        Take::new(self, n)\n    }",
+              "source_url": "https://raw.githubusercontent.com/rust-lang/rust/1159e78c4747b02ef996e55082b704c09b970588/library/core/src/iter/traits/iterator.rs",
+              "source_sha256": "cb1976c3f6b02b3c79d40d4460493452cfcdb5e58002fc196d90d2a6b9793196"
+            }
+          ]
+        },
+        {
+          "id": "action-ea259fc54d",
+          "ecosystem": "rust",
+          "family": "iterator_prefix",
+          "split": "development",
+          "operation": "Iterator::skip",
+          "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer.",
+          "unknown_boundaries": "Returns an iterator adapter, not an eagerly materialized collection, and does not return the removed prefix.",
+          "anchors": [
+            {
+              "snapshot": "research/joint-pair-v1/sources/rust-library_core_src_iter_traits_iterator.rs",
+              "start_line": 1294,
+              "end_line": 1320,
+              "text": "    /// Creates an iterator that skips the first `n` elements.\n    ///\n    /// `skip(n)` skips elements until `n` elements are skipped or the end of the\n    /// iterator is reached (whichever happens first). After that, all the remaining\n    /// elements are yielded. In particular, if the original iterator is too short,\n    /// then the returned iterator is empty.\n    ///\n    /// Rather than overriding this method directly, instead override the `nth` method.\n    ///\n    /// # Examples\n    ///\n    /// ```\n    /// let a = [1, 2, 3];\n    ///\n    /// let mut iter = a.into_iter().skip(2);\n    ///\n    /// assert_eq!(iter.next(), Some(3));\n    /// assert_eq!(iter.next(), None);\n    /// ```\n    #[inline]\n    #[stable(feature = \"rust1\", since = \"1.0.0\")]\n    fn skip(self, n: usize) -> Skip<Self>\n    where\n        Self: Sized,\n    {\n        Skip::new(self, n)\n    }",
+              "source_url": "https://raw.githubusercontent.com/rust-lang/rust/1159e78c4747b02ef996e55082b704c09b970588/library/core/src/iter/traits/iterator.rs",
+              "source_sha256": "cb1976c3f6b02b3c79d40d4460493452cfcdb5e58002fc196d90d2a6b9793196"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prior_disjointness": "All16 operation names differ from fresh25624; no claim of pretraining novelty or global historical corpus disjointness",
+  "selection_notes": [
+    "Python json considered then not selected because complete serialization interface cannot be faithfully bounded within256tokens without hidden defaults. No queries or model scores existed.",
+    "Python standard_b64 variants selected instead of parameterized variants to retain complete public interface without omitting alternatealphabet or validation modes."
+  ],
+  "limitations": [
+    "Direction/inversion examples occur only in calibration, not development; development quality cannot establish unseen-family encode/decode generalization.",
+    "Four ecosystems across total cohort, only two ecosystems per partition; family-disjoint split not sufficient for universal generalization.",
+    "Canonical prose is constructed without query targets or model scores; source references contain API names and are not perfect linguistic blinding.",
+    "Base64 malformed-input behavior and unusual coercion cases remain unknown unless source explicitly resolves them."
+  ]
+}

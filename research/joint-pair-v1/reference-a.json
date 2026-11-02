@@ -1,0 +1,529 @@
+{
+  "packet_sha256": "cbd8d95d8c59bd3aace502c49eedfb71002ee762b1a56d5a4e97198a88cb1298",
+  "judgments": [
+    {
+      "id": "jp-01-01",
+      "valid_option_ids": [
+        "action-e39aa6605c"
+      ],
+      "label_state": "supported",
+      "reason": "Encoder returns standard Base64 bytes from raw bytes.",
+      "flags": []
+    },
+    {
+      "id": "jp-01-02",
+      "valid_option_ids": [
+        "action-f79baa9535"
+      ],
+      "label_state": "supported",
+      "reason": "Decoder accepts a standard Base64 ASCII string and returns decoded bytes.",
+      "flags": []
+    },
+    {
+      "id": "jp-01-03",
+      "valid_option_ids": [
+        "action-e39aa6605c"
+      ],
+      "label_state": "supported",
+      "reason": "Encoder uses the standard alphabet and returns bytes.",
+      "flags": []
+    },
+    {
+      "id": "jp-01-04",
+      "valid_option_ids": [
+        "action-f79baa9535"
+      ],
+      "label_state": "supported",
+      "reason": "Decoder accepts valid Base64 bytes and returns the original bytes.",
+      "flags": []
+    },
+    {
+      "id": "jp-01-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither Base64 operation produces hexadecimal bytes.",
+      "flags": []
+    },
+    {
+      "id": "jp-01-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation computes a cryptographic digest.",
+      "flags": []
+    },
+    {
+      "id": "jp-01-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation compresses data.",
+      "flags": []
+    },
+    {
+      "id": "jp-01-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "The encoder returns bytes; no option returns Base64 text.",
+      "flags": []
+    },
+    {
+      "id": "jp-02-01",
+      "valid_option_ids": [
+        "action-80e347c217"
+      ],
+      "label_state": "supported",
+      "reason": "Hex encoder returns hexadecimal bytes from binary data.",
+      "flags": []
+    },
+    {
+      "id": "jp-02-02",
+      "valid_option_ids": [
+        "action-da1c6a2e8b"
+      ],
+      "label_state": "supported",
+      "reason": "Hex decoder accepts even-length uppercase digits and returns binary data.",
+      "flags": []
+    },
+    {
+      "id": "jp-02-03",
+      "valid_option_ids": [
+        "action-80e347c217"
+      ],
+      "label_state": "supported",
+      "reason": "Hex encoder supports a single-character colon separator after each input byte.",
+      "flags": []
+    },
+    {
+      "id": "jp-02-04",
+      "valid_option_ids": [
+        "action-da1c6a2e8b"
+      ],
+      "label_state": "supported",
+      "reason": "Hex decoder accepts even-length lowercase digits and returns binary data.",
+      "flags": []
+    },
+    {
+      "id": "jp-02-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither hexadecimal operation performs Base64 encoding.",
+      "flags": []
+    },
+    {
+      "id": "jp-02-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation computes a SHA-256 hash.",
+      "flags": []
+    },
+    {
+      "id": "jp-02-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation performs gzip compression.",
+      "flags": []
+    },
+    {
+      "id": "jp-02-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Hex encoding explicitly returns bytes; no option returns hexadecimal text.",
+      "flags": []
+    },
+    {
+      "id": "jp-03-01",
+      "valid_option_ids": [
+        "action-d2d996179f"
+      ],
+      "label_state": "supported",
+      "reason": "First-instance index operation returns the position or negative one.",
+      "flags": []
+    },
+    {
+      "id": "jp-03-02",
+      "valid_option_ids": [
+        "action-02c0153336"
+      ],
+      "label_state": "supported",
+      "reason": "Presence operation returns the requested boolean.",
+      "flags": []
+    },
+    {
+      "id": "jp-03-03",
+      "valid_option_ids": [
+        "action-d2d996179f"
+      ],
+      "label_state": "supported",
+      "reason": "First-instance index operation supplies the first location.",
+      "flags": []
+    },
+    {
+      "id": "jp-03-04",
+      "valid_option_ids": [
+        "action-d2d996179f",
+        "action-02c0153336"
+      ],
+      "label_state": "supported",
+      "reason": "Both the presence boolean and the first position with negative one are explicitly acceptable.",
+      "flags": []
+    },
+    {
+      "id": "jp-03-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "The options return a single first position or a boolean, not all positions.",
+      "flags": []
+    },
+    {
+      "id": "jp-03-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "First-instance index cannot return the last occurrence as requested.",
+      "flags": []
+    },
+    {
+      "id": "jp-03-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither option returns the matching substring.",
+      "flags": []
+    },
+    {
+      "id": "jp-03-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither option replaces string contents.",
+      "flags": []
+    },
+    {
+      "id": "jp-04-01",
+      "valid_option_ids": [
+        "action-25ca0da0e8",
+        "action-9744ab106c"
+      ],
+      "label_state": "supported",
+      "reason": "Both splitting operations can return every comma-separated substring; the counted operation uses a negative count.",
+      "flags": []
+    },
+    {
+      "id": "jp-04-02",
+      "valid_option_ids": [
+        "action-9744ab106c"
+      ],
+      "label_state": "supported",
+      "reason": "Counted split with count three returns at most three parts and keeps the remainder last.",
+      "flags": []
+    },
+    {
+      "id": "jp-04-03",
+      "valid_option_ids": [
+        "action-9744ab106c"
+      ],
+      "label_state": "supported",
+      "reason": "Counted split explicitly returns nil with zero substrings for count zero.",
+      "flags": []
+    },
+    {
+      "id": "jp-04-04",
+      "valid_option_ids": [
+        "action-25ca0da0e8",
+        "action-9744ab106c"
+      ],
+      "label_state": "supported",
+      "reason": "Both operations can return all vertical-bar-separated substrings; the counted operation uses a negative count.",
+      "flags": []
+    },
+    {
+      "id": "jp-04-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both operations split a string; neither joins parts.",
+      "flags": []
+    },
+    {
+      "id": "jp-04-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both return substrings between separators and provide no separator-preserving output.",
+      "flags": []
+    },
+    {
+      "id": "jp-04-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both return slices; neither returns the first piece as a scalar.",
+      "flags": []
+    },
+    {
+      "id": "jp-04-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither splitting operation parses JSON.",
+      "flags": []
+    },
+    {
+      "id": "jp-05-01",
+      "valid_option_ids": [
+        "action-32c95f69e6"
+      ],
+      "label_state": "supported",
+      "reason": "Element search returns the first user object satisfying the predicate.",
+      "flags": []
+    },
+    {
+      "id": "jp-05-02",
+      "valid_option_ids": [
+        "action-e1ec9359aa"
+      ],
+      "label_state": "supported",
+      "reason": "Index search returns the first matching array position.",
+      "flags": []
+    },
+    {
+      "id": "jp-05-03",
+      "valid_option_ids": [
+        "action-32c95f69e6"
+      ],
+      "label_state": "supported",
+      "reason": "Element search supports fromIndex three and returns the matching value.",
+      "flags": []
+    },
+    {
+      "id": "jp-05-04",
+      "valid_option_ids": [
+        "action-32c95f69e6",
+        "action-e1ec9359aa"
+      ],
+      "label_state": "supported",
+      "reason": "The request expressly accepts either first matching value or index.",
+      "flags": []
+    },
+    {
+      "id": "jp-05-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both searches return a first match or its index, not an array of all matches.",
+      "flags": []
+    },
+    {
+      "id": "jp-05-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation promises a last-match result.",
+      "flags": []
+    },
+    {
+      "id": "jp-05-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither search sorts the array.",
+      "flags": []
+    },
+    {
+      "id": "jp-05-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither search chooses a uniformly random element.",
+      "flags": []
+    },
+    {
+      "id": "jp-06-01",
+      "valid_option_ids": [
+        "action-8a355d1c5f"
+      ],
+      "label_state": "supported",
+      "reason": "Prefix take with count three returns the first three elements as an array.",
+      "flags": []
+    },
+    {
+      "id": "jp-06-02",
+      "valid_option_ids": [
+        "action-b0379e9e2b"
+      ],
+      "label_state": "supported",
+      "reason": "Prefix drop with count three returns the remaining suffix array.",
+      "flags": []
+    },
+    {
+      "id": "jp-06-03",
+      "valid_option_ids": [
+        "action-8a355d1c5f"
+      ],
+      "label_state": "supported",
+      "reason": "Take defaults to one and preserves the array container.",
+      "flags": []
+    },
+    {
+      "id": "jp-06-04",
+      "valid_option_ids": [
+        "action-b0379e9e2b"
+      ],
+      "label_state": "supported",
+      "reason": "Drop defaults to one and returns the remaining array.",
+      "flags": []
+    },
+    {
+      "id": "jp-06-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both operations return arrays, never the first element as a scalar.",
+      "flags": []
+    },
+    {
+      "id": "jp-06-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation randomly selects elements.",
+      "flags": []
+    },
+    {
+      "id": "jp-06-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation sorts elements.",
+      "flags": []
+    },
+    {
+      "id": "jp-06-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both preserve source order in a prefix or suffix; neither reverses all elements.",
+      "flags": []
+    },
+    {
+      "id": "jp-07-01",
+      "valid_option_ids": [
+        "action-4390be6cff"
+      ],
+      "label_state": "supported",
+      "reason": "Scalar iterator yields each character value alone.",
+      "flags": []
+    },
+    {
+      "id": "jp-07-02",
+      "valid_option_ids": [
+        "action-fd6db2b30c"
+      ],
+      "label_state": "supported",
+      "reason": "Positioned scalar iterator yields byte position first and character second.",
+      "flags": []
+    },
+    {
+      "id": "jp-07-03",
+      "valid_option_ids": [
+        "action-fd6db2b30c"
+      ],
+      "label_state": "supported",
+      "reason": "Positioned scalar iterator yields the requested byte-offset/character tuples.",
+      "flags": []
+    },
+    {
+      "id": "jp-07-04",
+      "valid_option_ids": [
+        "action-4390be6cff",
+        "action-fd6db2b30c"
+      ],
+      "label_state": "supported",
+      "reason": "Both iterator item shapes are explicitly accepted by the request.",
+      "flags": []
+    },
+    {
+      "id": "jp-07-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both operations iterate Unicode scalar values, not grapheme clusters.",
+      "flags": []
+    },
+    {
+      "id": "jp-07-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation yields raw bytes as integers.",
+      "flags": []
+    },
+    {
+      "id": "jp-07-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation returns a newly reversed string.",
+      "flags": []
+    },
+    {
+      "id": "jp-07-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "The tuple operation uses byte offsets, not scalar ordinal positions; the other yields no tuples.",
+      "flags": []
+    },
+    {
+      "id": "jp-08-01",
+      "valid_option_ids": [
+        "action-2137cfd400"
+      ],
+      "label_state": "supported",
+      "reason": "Take iterator with count three yields only the first three values.",
+      "flags": []
+    },
+    {
+      "id": "jp-08-02",
+      "valid_option_ids": [
+        "action-ea259fc54d"
+      ],
+      "label_state": "supported",
+      "reason": "Skip iterator with count three yields the entire remaining suffix.",
+      "flags": []
+    },
+    {
+      "id": "jp-08-03",
+      "valid_option_ids": [
+        "action-2137cfd400"
+      ],
+      "label_state": "supported",
+      "reason": "Take iterator with count five yields at most five values.",
+      "flags": []
+    },
+    {
+      "id": "jp-08-04",
+      "valid_option_ids": [
+        "action-ea259fc54d"
+      ],
+      "label_state": "supported",
+      "reason": "Skip iterator with count five yields the entire remainder.",
+      "flags": []
+    },
+    {
+      "id": "jp-08-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both return iterator adapters, not an eagerly materialized vector.",
+      "flags": []
+    },
+    {
+      "id": "jp-08-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither iterator adapter computes a numeric sum.",
+      "flags": []
+    },
+    {
+      "id": "jp-08-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation performs random selection.",
+      "flags": []
+    },
+    {
+      "id": "jp-08-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither operation sorts iterator values.",
+      "flags": []
+    }
+  ],
+  "counts": {
+    "supported": 32,
+    "known_none": 32,
+    "undetermined": 0,
+    "total": 64,
+    "multiple_valid": 5
+  }
+}

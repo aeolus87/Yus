@@ -1,0 +1,103 @@
+{
+  "options": [
+    {
+      "id": "action-e39aa6605c",
+      "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+    },
+    {
+      "id": "action-f79baa9535",
+      "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+    },
+    {
+      "id": "action-80e347c217",
+      "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+    },
+    {
+      "id": "action-da1c6a2e8b",
+      "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+    },
+    {
+      "id": "action-d2d996179f",
+      "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+    },
+    {
+      "id": "action-02c0153336",
+      "text": "Report a boolean indicating whether a substring is within a string."
+    },
+    {
+      "id": "action-25ca0da0e8",
+      "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+    },
+    {
+      "id": "action-9744ab106c",
+      "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+    },
+    {
+      "id": "action-32c95f69e6",
+      "text": "Iterate over an array or object and return the first element for which a predicate returns truthy; return undefined if none matches. The predicate receives value, index or key, and collection. Predicate defaults to identity; fromIndex defaults to zero; a negative fromIndex starts relative to the collection length, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. A negative fromIndex starts relative to the array end, clamped at zero."
+    },
+    {
+      "id": "action-e1ec9359aa",
+      "text": "Inspect an array and return the index of the first element for which a predicate returns truthy, or negative one if none matches. The predicate receives value, index, and array. Predicate defaults to identity; fromIndex defaults to zero. A negative fromIndex starts relative to the array end, clamped at zero. Predicate shorthands include matching object properties, a property-value pair, and a property name. The predicate receives value, index, and array."
+    },
+    {
+      "id": "action-8a355d1c5f",
+      "text": "Create and return an array slice with at most the first n elements taken from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts take zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map. If fewer than n elements exist, return only the available elements."
+    },
+    {
+      "id": "action-b0379e9e2b",
+      "text": "Create and return an array slice with n elements dropped from the beginning of an array. The count n defaults to one. Empty or absent arrays return an empty array; negative counts drop zero elements; counts are converted to integers. An internal guard enables use as an iteratee in methods such as map."
+    },
+    {
+      "id": "action-4390be6cff",
+      "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice. Each yielded item is a character value. Unicode scalar values may differ from user-perceived characters; this is not grapheme-cluster iteration."
+    },
+    {
+      "id": "action-fd6db2b30c",
+      "text": "Return an iterator over the Unicode scalar values of a valid UTF-8 string slice together with their byte positions. Each yielded item is a tuple with the byte position first and the character second. Unicode scalar values may differ from user-perceived characters; byte positions need not equal character counts."
+    },
+    {
+      "id": "action-2137cfd400",
+      "text": "Create an iterator that yields the first n elements of an underlying iterator, or fewer if it ends sooner. It stops when n elements have been yielded or the underlying iterator ends, whichever happens first. The result is a prefix of length n when enough elements exist, otherwise all the original elements. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+    },
+    {
+      "id": "action-ea259fc54d",
+      "text": "Create an iterator that skips the first n elements of an underlying iterator and then yields all remaining elements. It skips until n elements have been skipped or the underlying iterator ends, whichever happens first. If the underlying iterator is too short, the returned iterator is empty. The count n is a nonnegative integer. The count n is a nonnegative usize integer."
+    }
+  ],
+  "calibration_options": [
+    {
+      "id": "action-e39aa6605c",
+      "text": "Encode a bytes-like object using the standard Base64 alphabet and return the encoded bytes."
+    },
+    {
+      "id": "action-f79baa9535",
+      "text": "Decode a Base64-encoded bytes-like object or ASCII string using the standard Base64 alphabet and return decoded bytes."
+    },
+    {
+      "id": "action-80e347c217",
+      "text": "Return hexadecimal bytes representing binary data, with two hexadecimal digits per input byte. Optionally insert a single-character string or bytes separator after every bytes_per_sep input bytes, default one. Separator placement counts from the right by default; a negative bytes_per_sep counts from the left."
+    },
+    {
+      "id": "action-da1c6a2e8b",
+      "text": "Return the binary data represented by a hexadecimal string. Input must contain an even number of hexadecimal digits, uppercase or lowercase; otherwise raise an Error exception. This is the inverse of converting binary data to hexadecimal bytes."
+    },
+    {
+      "id": "action-d2d996179f",
+      "text": "Return the index of the first instance of a substring within a string, or negative one if the substring is not present."
+    },
+    {
+      "id": "action-02c0153336",
+      "text": "Report a boolean indicating whether a substring is within a string."
+    },
+    {
+      "id": "action-25ca0da0e8",
+      "text": "Split a string into all substrings separated by a separator and return a slice of the substrings between separators. If a nonempty separator is absent, return a one-element slice containing the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice. Equivalent to splitting with count negative one."
+    },
+    {
+      "id": "action-9744ab106c",
+      "text": "Split a string into substrings separated by a separator and return a slice of the substrings between separators. A positive count returns at most that many substrings, with the unsplit remainder last; zero returns nil with zero substrings; a negative count returns all substrings. If a nonempty separator is absent, return a one-element slice with the original string. An empty separator splits after each UTF-8 sequence; if both strings are empty, return an empty slice."
+    }
+  ],
+  "source_text_only": true
+}

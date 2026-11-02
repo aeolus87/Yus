@@ -1,0 +1,21 @@
+{
+  "status": "verified_saved_token_audit_no_tokenizer_rerun",
+  "plan_sha256": "8fcc8d394a0a540ba2a6fc7b7c0c474a835d258902316d9db7b9078d5c7849e6",
+  "audit_sha256": "b611cf731ce222033ab266e3ae558494f22474ae1e857b1427e9cf7e5ead1163",
+  "reviewer": "joint_verifier",
+  "summary": {
+    "joint": {
+      "requests": 64,
+      "max_request_tokens": 33,
+      "max_tool_tokens": 120,
+      "max_pair_tokens": 144
+    },
+    "cosine": {
+      "requests": 64,
+      "max_request_tokens": 33,
+      "max_tool_tokens": 120,
+      "max_pair_tokens": 144
+    }
+  },
+  "limits": "Verified saved audit row coverage, arithmetic and exact inputs/code/assets; did not independently recompute token IDs. Tokenizers were approved separately, no model load in token path."
+}
