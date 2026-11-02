@@ -1,0 +1,30 @@
+{
+  "status": "approved_satisfaction_tokenizers_only",
+  "reviewer": "training_run_verifier",
+  "plan_sha256": "64ca676adbd6f784b9c039b38fd921965c3b1c6e9e9b33ab88b93d1fceca4d45",
+  "code_sha256": {
+    "src/yus/satisfaction_training.py": "187467b4ba1643420ea989516738ef9eb26c9c23d5fded921ac0fe5f0b7125c2",
+    "src/yus/joint_pair_pilot.py": "055b9319f1e2f61d34f478c1d354f7aa14b526135890cf4795cc529097c3ec93",
+    "src/yus/fresh256_runtime.py": "6b5f025a275ab9cff6e9c8521f5f15c6ae45b05f743d497408262ebf0bb9b190",
+    "src/yus/runtime.py": "f78331fb9f077a29060024f2abe2b1b1ef22788bccf9acdd25363c6b7cf2cad0",
+    "src/yus/models.py": "12b4b8b792bd3dfaed9ab13fcdb177c2ad0dc2413bb92478bb2e4679bf95bca0",
+    "tests/test_satisfaction_training.py": "c32048e6153ec29c3475e2a265f5f13c71298495623ae9e1e7a2da6ef53a2621"
+  },
+  "final_recipe_sha256": "fdec7201aeb5e916a5505a1a91d0447805b581ed3fb042e1241dc08169ef36ac",
+  "scope": "One complete96request tokenizer-only audit using exact local pretrained tokenizer, no model class/weights/forward/optimizer.",
+  "output": "research/satisfaction-training-v1/token-audit.json",
+  "attempt_limit": 1,
+  "verified": [
+    "All17inputfiles/6codefiles/10modelassets and6package versions independentlyreplayed, exacthashes unchanged",
+    "Qualified64train16CAL16DEV inputs exactlyrequest+twoid/text options; IDsnotsemanticfeatures; no probesdecoded bytokenpath",
+    "Source-only20toolpool equals4CAL+16TRAINcomplete native tool union; noDEVtext forcost",
+    "TokenizertruncationFalse, request128/tool256/character2048limits including specialtokens, all96completeinputs covered",
+    "Finalrecipe fdec7201 supersedes earlier443fd183historicaldesignreview only by declaredsave/reload probe calls, baselineDEV ordering and31worker clarification; centralobjective/init/stepsunchanged",
+    "Fakecontrols inspected: deterministicbalanced128batch schedule, loss analyticgradient signs,cutoffknownnoneonly,multiplepositive preservation,inputoracle/unknown rejection"
+  ],
+  "machine_observed": {
+    "platform": "macOS26.6.2 arm64",
+    "chip": "Apple M4"
+  },
+  "execution_clearance": "TOKENIZER ONLY; optimizer/model execution NOT CLEARED"
+}

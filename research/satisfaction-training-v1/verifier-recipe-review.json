@@ -1,0 +1,30 @@
+{
+  "status": "approved_scientific_recipe_and_initial_harness_design_only_no_execution",
+  "reviewer": "training_run_verifier",
+  "recipe_sha256": "443fd183f254df57024673e2e510050f365632013fda596463bb9d61f4d864c2",
+  "one_choice": "Stock all-MiniLM-L6-v2 revision1110a243fdf4706b3f48f1d95db1a4f5529b4d41, one new satisfaction fine-tune, not banking continuation. Earlier banking-init discussion was unexecuted preliminary research, not another arm.",
+  "verified_recipe": [
+    "Train64=32supported32knownnone;128offeredpairs=34positive94negative. Fullvalidsets retain bothpositiveoptions where applicable; no cross-menu mined negatives.",
+    "One class-balanced per-batch loss0.5mean_pos(1-cos)+0.5mean_neg(relu(cos-0.2)); absolute negative supervision includes both offered tools of NONE requests.",
+    "16epochs8batches each=128optimizersteps,4supported+4none requests/batch; continuing Random87 independentlyshuffles source-positive/source-none lists thenconcatenates slices, no replacement.",
+    "24rawsequencepositions8queries+16tools, no deduplication; existing train-mode dropout preserved. Only raw request/tool text is encoded.",
+    "One AdamW lr2e-5 weightdecay0.01 fixedLR gradclip1 FP32 MPS allencoderparameters; final128step checkpoint only.",
+    "Baseline and candidate each oneFIT64worker; whole-fit loss computed from saved128eval scores withoutextra forwards. Minibatchdropoutloss and globalfitloss distinguished.",
+    "CAL16 own8none cutoff each arm once, DEV16 complete-set metrics once. >=7/8forced and>=7/8useful,0wrong,0noneaccepted,0ties/errors; noninferiority plus strict useful-count gain beforeadvance.",
+    "31prospectiveworkers:3baselinequality,1training,3candidatequality,24fixedcost.20native pool4CAL+16TRAIN; noDEVtools/queries/probes forcost. Resource8toolmenus notsemantic8toolquality.",
+    "Same22,713,216encoderparameters and native256context; no extrahead/teacher/servingnetwork. TrainingRSS4GB separate from serving1GB. Wholephase3600s, trainingchild600s, otherchild180s pendingexactplanbinding."
+  ],
+  "pre_execution_fixes_resolved": [
+    "Research batchdedup wording conflicted with24position dropout semantics; drafts and clarification01 preserved, finalrecipe matches occurrence-based implementation.",
+    "Rootbatch extra rng.shuffle(batch) conflicted with prescribed RNGstream; removed before execution.",
+    "Fitdiagnostic forwardcount and strictuseful-gain criterion clarified before execution in clarification02."
+  ],
+  "remaining_before_execution": [
+    "Exact immutable plan/code/assets/packages/data and costfixture bindings",
+    "Meaningful fake loss, sampler, input-oracle and cutoff controls",
+    "Independent tokenizer-only clearance and complete96request input audit",
+    "Exact optimizer/evaluation/cost approval after saved token audit review"
+  ],
+  "execution_clearance": "NOT CLEARED. Scientific recipe review only.",
+  "not_done": ["No model/tokenizer/optimizer calls byverifier","No oldheldout access","No training or result improvement claim"]
+}

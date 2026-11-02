@@ -1,0 +1,10 @@
+{
+  "status": "prospective_before_any_model_forward_or_optimizer",
+  "initial_recipe_sha256": "3f596e153471b1c79c44f48bd89732fb0b67f383462649346914129ecd366c08",
+  "final_recipe_sha256": "7f3ae8233d0be6ab008100fd3796951c257b676f1e4f925d3518018a9b9b8ac9",
+  "change": "Root implementation uses24 raw sequence positions per8request batch, with repeated descriptions independently encoded; removed proposed within-batch unique-string deduplication before execution.",
+  "reason": "Dropout makes deduplicated and repeated document occurrences stochastically different. Use explicit simpler occurrence-based semantics, not claim equivalence.",
+  "no_scientific_arm_comparison": true,
+  "checkpoint_loss_steps_and_seed_unchanged": true,
+  "actual_training_runs": 0
+}

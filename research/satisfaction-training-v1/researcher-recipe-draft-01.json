@@ -1,0 +1,186 @@
+{
+  "status": "one_recipe_research_recommendation_frozen_before_training_pending_exact_execution_review",
+  "date": "2026-11-03",
+  "problem": "Existing similarity and generic relevance scorers rank some incompatible outputs highly; CAL none-excluding cutoff then refuses every supported development request. Ranking-only learning cannot explicitly teach both options invalid.",
+  "one_hypothesis": "Direct source-supported binary pair supervision with positive/negative class-balanced cosine loss can improve the separation of satisfiable and incompatible request/tool pairs while keeping one shared encoder and cached tool vectors. No improvement is established.",
+  "initialization": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "choice_reason": "Use one clean general pretrained initialization, avoiding additional banking-task bias. This is a new Yus satisfaction fine-tune, not continued training of the banking specialist. Choice fixed before new scores; no alternate initialization fallback.",
+    "parameters": 22713216,
+    "fp32_parameter_bytes": 90852864,
+    "native_wrapper_tokens": 256,
+    "matched_baseline": "Identical exact checkpoint left unchanged, same raw text, pooling, cache, scoring and independent fixed CAL rule."
+  },
+  "data_bindings": {
+    "qualification_sha256": "fc717b53ebfed47f397de3fe33ab6e9e7a959eee883fd3b112fff21f7d69eb18",
+    "export_manifest_sha256": "61c618ac98242001fb5fef29f505b7ae35a44a723ec5c07971c1ed1bcf05ef1a",
+    "files": {
+      "train.jsonl": "6d1cdc098b81a1ea30ef28a465cc0b11ff24ff2f7a27a3e59ab0746f22f10acd",
+      "calibration.jsonl": "3be709b0659829b4f464080e73b9602d37ec0c722c324009de70c455edff1e7f",
+      "development.jsonl": "654524fc62e24252904c236656e5b776076a2fada769fd87f647cc567df25786"
+    },
+    "excluded": "Do not deserialize probe_review.jsonl or original fresh256 held-out targets in the model experiment. Source/label provenance can be hash-checked without becoming model features."
+  },
+  "inputs": {
+    "encoder_features": [
+      "input.request",
+      "input.options[*].text"
+    ],
+    "not_features": [
+      "option IDs",
+      "target",
+      "metadata",
+      "source_refs",
+      "review_evidence",
+      "category",
+      "requirements",
+      "component",
+      "split"
+    ],
+    "prefixes": null,
+    "request_tokens_including_special_max": 128,
+    "tool_tokens_including_special_max": 256,
+    "characters_per_text_max": 2048,
+    "truncation": false,
+    "pooling": "Unchanged pretrained mean pooling; unit L2-normalized sentence embeddings; raw cosine score. No new head, token interaction, teacher or additional serving network."
+  },
+  "labels": {
+    "unit": "Every offered request/tool pair",
+    "positive": "Tool ID is in complete independently reviewed valid_option_ids, retaining every positive in multiple-valid menus.",
+    "negative": "Every other offered tool, including both tools in each known-none request. Do not synthesize other in-batch cross-menu negatives.",
+    "known_train_counts": {
+      "requests": 64,
+      "supported": 32,
+      "known_none": 32,
+      "within_menu_pairs": 128,
+      "positive_pairs": 34,
+      "negative_pairs": 94
+    },
+    "uncertainty": "No undetermined labels enter the objective."
+  },
+  "objective": {
+    "name": "class-balanced cosine embedding hinge",
+    "formula": "L = 0.5 * mean_{positive pairs}(1 - cosine(q,t)) + 0.5 * mean_{negative pairs}(max(0, cosine(q,t) - 0.2))",
+    "negative_margin": 0.2,
+    "positive_weight": 0.5,
+    "negative_weight": 0.5,
+    "reduction": "Compute two separate pair means within each batch, then fixed equal class weights. Do not average all128pairs unweighted, which would over-weight negatives.",
+    "why_not_rank_only": "Each known-none request contributes two supervised negative constraints even though no valid ranking winner exists.",
+    "why_not_negative_MSE_zero": "Do not penalize an already separated negative pair merely for having cosine below zero. Margin0.2 is an untuned engineering choice, not a demonstrated optimum.",
+    "no_extra_terms": [
+      "No triplet/ranking term",
+      "No SupCon root-label objective",
+      "No distillation or teacher pseudo-labels",
+      "No regression replay corpus",
+      "No KL or pretrained-embedding regularizer"
+    ]
+  },
+  "training": {
+    "seed": 87,
+    "epochs": 16,
+    "steps_per_epoch": 8,
+    "optimizer_steps": 128,
+    "requests_per_batch": 8,
+    "supported_requests_per_batch": 4,
+    "known_none_requests_per_batch": 4,
+    "pair_slots_per_batch": 16,
+    "optimizer": "AdamW",
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "gradient_norm_clip": 1.0,
+    "scheduler": "none; fixed learning rate",
+    "dtype": "float32",
+    "device": "mps",
+    "cpu_threads": 1,
+    "interop_threads": 1,
+    "all_encoder_parameters_trainable": true,
+    "shuffle": "Use Python Random(87), initialized once. At each epoch copy supported IDs and known-none IDs in stable exported order, independently shuffle both lists using that continuing RNG. For batch b concatenate supported[4b:4b+4] then none[4b:4b+4]. Every request appears exactly once per epoch; do not resample with replacement.",
+    "exposure": {
+      "request_slots": 1024,
+      "within_menu_pair_slots": 2048,
+      "note": "Only64unique requests. Repeated exposures are not extra data."
+    },
+    "batch_encoding": "Encode raw unique strings once per batch using exact-string identity; reuse their differentiable normalized embeddings to construct all16within-menu cosine pairs. No persistent embedding cache during training; preserve gradient contributions from every labeled pair.",
+    "mode": "Model train() with existing dropout during optimization; model eval() for all scoring and export. Seed Python, NumPy and Torch before initialization/training; MPS seed is not a bitwise-reproducibility promise.",
+    "checkpoint_selection": "Save only the final step128 checkpoint. No best-epoch selection, validation-based early stopping, retries, LR sweeps, margin sweeps or alternate recipe.",
+    "runtime_failures": "Stop on nonfinite loss/gradients, absent finite gradients, optimizer failure or invalid export/reload. Retain logs and attempted steps. Do not silently restart."
+  },
+  "evaluation": {
+    "fit_diagnostic": "Report initial and final training-only pair loss/separation and complete-set training ranking; never use these to extend training or select a checkpoint.",
+    "calibration": "For each model separately, one threshold=nextafter(max top raw cosine among its8designated known-none calibration requests,+infinity). Same rule, different score spaces; no threshold grid.",
+    "development": "Once final weights and per-model CAL profiles are frozen, score exactly16development requests,8supported+8known-none. Preserve per-case raw scores and full valid sets plus category/component counts.",
+    "metrics": [
+      "Forced supported correct",
+      "Useful correct accepted",
+      "Accepted wrong supported",
+      "Supported refused",
+      "Known-none accepted",
+      "Known-none refused",
+      "Ties/errors",
+      "Overall correct action-or-refusal count"
+    ],
+    "absolute_development_gates": {
+      "supported": 8,
+      "known_none": 8,
+      "forced_correct_min": 7,
+      "correct_accepted_min": 7,
+      "wrong_supported_accepted_max": 0,
+      "known_none_accepted_max": 0,
+      "ties_max": 0,
+      "errors_max": 0
+    },
+    "relative_development_gates": "Candidate must not lose forced-correct/useful-correct counts or increase wrong-supported/known-none acceptance versus the matched unchanged baseline.",
+    "candidate_scope": "A pass is a narrow exploratory development screen, not promotion or population reliability. If baseline also passes or gains are one case, report counts instead of declaring superiority.",
+    "failure": "Keep original models and failed trial. No training continuation, relabeling, cutoff rescue, model switch or old protected evaluation."
+  },
+  "cost_requirements": {
+    "same_deployment_shape": true,
+    "weights_max_bytes": 100000000,
+    "peak_process_rss_max_bytes": 1000000000,
+    "repeated_handler_p95_ms_max": 20,
+    "fresh_model_ready_first_p95_ms_max": 100,
+    "resource_plan": "Exact source-only2/4/8fixtures,3fresh processes permodel/menu,30repeated/change/pressure trials, cachecapacity/device/OS/assets/packages and timeouts must be frozen and independently reviewed before any forward. Report launch-to-first and load separately; no HTTP claim.",
+    "quality_failure": "One prospectively fixed resource diagnostic schedule may continue after quality failure to answer speed questions; exact execution approval must bind it. No post-failure resource optimization or rerun.",
+    "measurement_separation": "Optimizer/training RSS must not be substituted for fresh serving-process RSS. New weights do not establish faster startup; the native architecture and runtime remain unchanged."
+  },
+  "prerequisites": [
+    "Exact model/tokenizer asset hashes and package versions bound",
+    "Independent token-only audit of every complete request/tool, no truncation",
+    "Exact scientific/code review of data projection, batch memberships, loss math, optimizer trainability, final-checkpoint reload and CAL/DEV separation",
+    "Meaningful fake-loss/batch/leakage guard checks before real optimizer",
+    "Independent exact execution clearance with one-attempt exclusive output and hard resource budget",
+    "Independent saved-output replay after execution, no rerun"
+  ],
+  "primary_evidence": [
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/generated/torch.nn.CosineEmbeddingLoss.html",
+      "finding": "Official cosine embedding loss defines positive1-cos and negative hinge max(0,cos-margin).",
+      "limit": "Defines objective mechanics, not an empirical guarantee or support for this exact0.2margin, dataset, batch balance or step count; installed package version remains separately pinned."
+    },
+    {
+      "url": "https://sbert.net/docs/package_reference/sentence_transformer/losses.html",
+      "finding": "Official loss documentation distinguishes paired contrastive/cosine supervision from class-label triplet/SupCon-style data and warns there is no universally best loss.",
+      "limit": "Our pair labels are tool satisfaction, not sentence equivalence; a standard loss does not prove task alignment."
+    },
+    {
+      "url": "https://aclanthology.org/2024.eacl-long.139/",
+      "finding": "NevIR provides motivation for explicit semantic near-miss evaluation; generic retrieval can miss negation.",
+      "limit": "Operation direction, output role and cardinality are distinct from negation; no Yus result is imported."
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.16351",
+      "finding": "Compositional-sensitivity preprint reports retrieval regressions from targeted negative training, cautioning against assuming no tradeoffs.",
+      "limit": "Different corpora/architectures; does not prove our objective fails or succeeds."
+    }
+  ],
+  "limitations": [
+    "64fitting requests from8menus/2training ecosystems are extremely small for22.7Mparameters; repeated epochs can memorize source wording.",
+    "Cal/development each only8supported8none; zero observed failures cannot establish a low population false-acceptance rate.",
+    "Provisional AI-reviewed wrapper labels, not human-gold natural traffic. Related semantic patterns cross source partitions.",
+    "No general banking or prior task regression study is included, so no overallYusupgrade claim even if this small screen passes.",
+    "Independent symmetric pooled cosine remains the same modeling interface; direct pair training may fail to represent directed capability satisfaction.",
+    "This differs from prior failed root-label SupCon and generic relevance teachers by using full-menu satisfaction positives/negatives, but this distinction is only a falsifiable hypothesis.",
+    "No tokenizer/model/optimizer work performed by this research agent."
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "status": "independent_pre_optimizer_criteria_not_execution_clearance",
+  "date": "2026-11-03",
+  "reviewer": "training_run_verifier",
+  "authorization": "User explicitly requested go do it after a small controlled training experiment was described. Exact independent checks remain necessary; no repeated generic user approval is required.",
+  "data_scope": {
+    "fitting_requests": 64,
+    "calibration_requests": 16,
+    "development_requests": 16,
+    "separate_unknown_probes": 4,
+    "source": "Exact qualified satisfaction-data-v1 exports. Probes remain excluded and are not deserialized by training/evaluation workers.",
+    "semantic_features": "Only input.request and input.options[*].text. IDs are routing/target-mapping keys. No target, metadata, requirements, category, source_refs or reviewer explanation enters encoder text.",
+    "train_labels": "Complete valid-option set membership yields positive/negative request-tool pairs, preserving multiple positives and all-zero known-none menus. No label edits or mined negatives based on new outcomes.",
+    "partitions": "Only train64 may supply gradients or training schedule choices. Calibration16 chooses one frozen refusal cutoff after weights saved; development16 is scored once after cutoff. No adaptation or checkpoint selection on either.",
+    "old_reservations": "Original fresh25624 held-out requests, old official evaluations and unknown probes remain unread/unscored. No new general reliability claim."
+  },
+  "recipe_requirements": [
+    "One initialization chosen by provenance before model scores, with exact assets/hashes and parameter count. Compare to the same unchanged initialization under identical rawtext/interface; no unrelated stock baseline presented as a matched training control.",
+    "One fixed loss must include supported and known-none pair supervision, rather than only class/root or within-menu ranking. Exact formula, target encoding, reduction, class weights, sampler, seed, batch size, step count, learning rate, weight decay, gradient clipping and scheduler must freeze before optimizer.",
+    "Preserve same 22,713,216 encoder parameters, native256wrapper, raw independent embeddings/cosine and cache8 diagnostic unless separately explicit prospective interface amendment. No banking label head, extra serving scorer or teacher added silently.",
+    "One final fixed-step checkpoint; no best-development selection, learning-rate/model/loss sweep, early stopping on calibration/development, retune or automatic retry. Record every actual optimizer step and finite gradients/loss.",
+    "Save before calibration: weight hashes, training-only input IDs/labels, losses, gradient norms, parameter-change evidence, exact model/config/tokenizer files. Verify fresh reload equivalence against saved pre-reload scores on fixed training-only fixtures, not development selection."
+  ],
+  "input_qualification": [
+    "Separate exact tokenizer-only approval before model load/forward or optimizer. Same rawtext as future fitting/scoring; full descriptions retained, no silent truncation.",
+    "Token audit must cover all96 supervised requests and complete options with request<=128tokens, tool<=256tokens, each text<=2048characters including special tokens in relevant length. Report each row and maxima. Unknown probes need not be opened.",
+    "Exact local tokenizers/assets/packages/code/input hashes checked before approved tokenizer and training run; no remote code or implicit downloads. Record any overflow as blocked instead of editing descriptions to fit."
+  ],
+  "prospective_quality_screen": {
+    "development_supported": 8,
+    "development_known_none": 8,
+    "forced_correct_min": 7,
+    "correct_accepted_min": 7,
+    "wrong_supported_accepted_max": 0,
+    "known_none_accepted_max": 0,
+    "ties_max": 0,
+    "errors_max": 0,
+    "relative": "Candidate must not lose supported forced/correct-accepted counts or increase wrong/none acceptance versus the unchanged initialization. Report raw counts even when both fail.",
+    "cutoff": "Per arm once, nextafter(maximum of8 designated CAL known-none top scores,+infinity). Raw cosine not probability. No threshold search, shared old cutoff or rescue. Exact ties refuse.",
+    "report": "Training fit diagnostics, calibration and development counts separately: forced complete-set accuracy, correct accepted, wrong accepted, supported refused, unsupported accepted/refused, ties/errors. Show family/category denominators; not only accepted accuracy. Fit scores are training diagnostics, not validation."
+  },
+  "prospective_cost_screen": {
+    "device": "Apple M4 MPS FP32; exact observed machine/package versions bound in execution plan",
+    "cache_capacity": 8,
+    "batch": 8,
+    "threads": 1,
+    "inter_op_threads": 1,
+    "menu_sizes": [2,4,8],
+    "cold_trials_per_menu_size": 3,
+    "warm_repetitions_per_condition": 30,
+    "conditions": ["model_ready_fresh_first","launch_to_first","resident_empty_menu_cache","repeated","one_changed","all_changed","native_source_pressure_revisit"],
+    "fixtures": "Fixed query-independent source-only fixtures selected before scores; no padding or invented changed text. Native pool sufficient for actual8entry cache eviction; preserve source/development-query boundaries explicitly.",
+    "metrics": "All raw trials, n/p50/p95/max, synchronized whole handler including validation/tokenization/encoding/selection/serialization. Three-cold p95 is maximum of3. Launch includes research guards/imports and is not HTTP or pure production startup.",
+    "gates": {"weights_plus_profile_bytes_max":100000000,"peak_process_rss_bytes_max":1000000000,"repeated_p95_ms_max":20,"fresh_first_p95_ms_max":100,"uncached_changed_pressure_p95_ms_max":100},
+    "failure_exception": "If quality fails, only the prospectively fixed cost diagnostics may continue once to answer the user speed question. No held-out scoring or retuning follows.",
+    "budgets": "Hard phase wall and per-child timeout, exclusive output and started guards, durable errors/logs. Exact numerical budget/schedule must bind before execution."
+  },
+  "clearance_sequence": ["recipe and source scope review","exact tokenizer-only plan/code/assets review","single tokenizer audit and saved-output verification","exact optimizer/evaluation/cost harness approval","one bounded experiment","independent saved-output replay"],
+  "limitations": [
+    "64 fitting requests and12source/menu clusters do not establish general training adequacy; full-encoder overfitting is plausible.",
+    "AI-reviewed scoped pure wrappers and shared semantic templates are not natural-user or human-gold accuracy.",
+    "Zero false accepts among8development known-none cases does not substantiate a low population false-accept rate.",
+    "A pass is an exploratory learning-signal result, not default promotion, universal no-tradeoff guarantee or permission to open protected data."
+  ],
+  "not_done": ["No model/tokenizer import or forward","No optimizer","No protected data access","No execution clearance"]
+}

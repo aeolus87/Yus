@@ -1,0 +1,11 @@
+{
+  "status": "prospective_before_any_model_forward_or_optimizer",
+  "previous_recipe_sha256": "7f3ae8233d0be6ab008100fd3796951c257b676f1e4f925d3518018a9b9b8ac9",
+  "final_recipe_sha256": "443fd183f254df57024673e2e510050f365632013fda596463bb9d61f4d864c2",
+  "changes": [
+    "Bind exactlyoneFIT64scoreworkerperarm; deriveglobalfitlossfromsaved128pairs perarm instead of any extra diagnostic forward. Distinguish eval-mode globalfitloss from train-mode minibatch losses.",
+    "Requirestrictusefulacceptedcountgain in addition to absolute and relative gates beforeadvancement."
+  ],
+  "objective_init_steps_seed_unchanged": true,
+  "actual_training_runs": 0
+}

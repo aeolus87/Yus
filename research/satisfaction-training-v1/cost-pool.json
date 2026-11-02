@@ -1,0 +1,85 @@
+{
+  "scope": "Resource-only20nativefulltools; CAL4 thenTRAIN16, noDEV/probes",
+  "options": [
+    {
+      "id": "sd-action-09-1",
+      "text": "For an ASCII text string, return a text string with every lowercase ASCII letter changed to its uppercase equivalent. Preserve punctuation, digits, and length. Do not lowercase uppercase letters, return bytes, or change only the first letter."
+    },
+    {
+      "id": "sd-action-09-2",
+      "text": "For an ASCII text string, return a text string with every uppercase ASCII letter changed to its lowercase equivalent. Preserve punctuation, digits, and length. Do not uppercase lowercase letters, return bytes, or change only the first letter."
+    },
+    {
+      "id": "sd-action-10-1",
+      "text": "For an ASCII text string and a nonempty ASCII substring, return an integer count of non-overlapping occurrences of the substring. Return zero when it is absent. Do not return occurrence positions, matching text, a boolean, or a modified string."
+    },
+    {
+      "id": "sd-action-10-2",
+      "text": "For an ASCII text string, a nonempty ASCII substring, and an ASCII replacement, return a text string with all non-overlapping occurrences replaced. Preserve the original input. Do not return a replacement count or positions, and do not expose a replace-only-first mode."
+    },
+    {
+      "id": "sd-action-01-1",
+      "text": "For an ASCII text string, percent-encode it as a URL path and return a text string. Leave slash characters unescaped; encode spaces as %20. This operation only encodes; it does not decode existing percent escapes, and its result is not bytes."
+    },
+    {
+      "id": "sd-action-01-2",
+      "text": "For an ASCII text string, percent-encode it as a form component and return a text string. Encode spaces as plus signs and slash characters as %2F. This operation only encodes; it does not decode percent escapes or plus signs, and its result is not bytes."
+    },
+    {
+      "id": "sd-action-02-1",
+      "text": "For one JSON-compatible value with string object keys and finite numbers, return its compact JSON representation as a text string. Use no optional spaces after commas or colons, escape non-ASCII characters, preserve object insertion order, and do not sort keys. It serializes a value; it does not parse JSON, pretty-print, or return encoded bytes."
+    },
+    {
+      "id": "sd-action-02-2",
+      "text": "For one valid JSON text string with unique object keys and finite numeric values, deserialize the entire JSON document and return the represented JSON value: object, array, string, number, boolean, or null. Return the value itself, not its JSON text or encoded bytes. This operation parses one complete document and does not format or serialize a value."
+    },
+    {
+      "id": "sd-action-03-1",
+      "text": "For an ASCII text string, find the first run of one or more decimal digits 0 through 9 and return that run as a text string, preserving leading zeros. Return null when no digit run exists. Return only the first matched text, not its position, every run, or a numeric conversion."
+    },
+    {
+      "id": "sd-action-03-2",
+      "text": "For an ASCII text string, find the first run of one or more decimal digits 0 through 9 and return the zero-based start position as an integer. Return negative one when no digit run exists. Return only its start position, not the matched text, end position, or all match positions."
+    },
+    {
+      "id": "sd-action-04-1",
+      "text": "For a list of integers, return a new list with every original element sorted from smallest to largest. Preserve duplicate occurrences and the total element count; do not mutate the input. The result is always a list, not one scalar. No descending mode, deduplication, or selection of only a prefix is exposed."
+    },
+    {
+      "id": "sd-action-04-2",
+      "text": "For a list of integers, return a new list with every original element sorted from largest to smallest. Preserve duplicate occurrences and the total element count; do not mutate the input. The result is always a list, not one scalar. No ascending mode, deduplication, or selection of only a prefix is exposed."
+    },
+    {
+      "id": "sd-action-05-1",
+      "text": "For an ASCII text string, encode its UTF-8 bytes as lowercase hexadecimal and return the hexadecimal text string. Use two hexadecimal digits per byte and no separators. This operation only encodes text into hexadecimal; it does not decode hexadecimal, return a byte array, or encrypt the input."
+    },
+    {
+      "id": "sd-action-05-2",
+      "text": "For an ASCII text string, encode its UTF-8 bytes using the standard Base64 alphabet and return the Base64 text string, including padding when required. This operation only encodes text into Base64; it does not decode Base64, return a byte array, or encrypt the input."
+    },
+    {
+      "id": "sd-action-06-1",
+      "text": "For a plain JSON object, return an array of all its own enumerable string property names. Return names, not property values or name/value pairs. Do not mutate the object. No sorting or scalar-only output is exposed; property enumeration follows the native object rules."
+    },
+    {
+      "id": "sd-action-06-2",
+      "text": "For a plain JSON object, return an array of all its own enumerable string-keyed property values. Return values, not property names or name/value pairs. Do not mutate the object. No sorting or scalar-only output is exposed; property enumeration follows the native object rules."
+    },
+    {
+      "id": "sd-action-07-1",
+      "text": "For an array of safe integers, return the last element whose value is greater than zero. Return that element as an integer scalar, or null if no positive element exists. Do not return its position or an array, and do not expose first-match or custom-predicate modes."
+    },
+    {
+      "id": "sd-action-07-2",
+      "text": "For an array of safe integers, return the zero-based index of the last element whose value is greater than zero. Return an integer position, or negative one if no positive element exists. Do not return the matching element or an array, and do not expose first-match or custom-predicate modes."
+    },
+    {
+      "id": "sd-action-08-1",
+      "text": "For an array of safe integers and a nonnegative safe integer n, return a new array containing the first n elements, or all elements if n exceeds the array length. A zero count returns an empty array. Preserve order and duplicates without mutation. Return an array even when n is one; do not return the remaining suffix, sort, or sample randomly."
+    },
+    {
+      "id": "sd-action-08-2",
+      "text": "For an array of safe integers and a nonnegative safe integer n, return a new array containing all elements remaining after the first n elements are skipped. If n reaches or exceeds the length, return an empty array; zero skips nothing. Preserve order and duplicates without mutation. Do not return the removed prefix, sort, or sample randomly."
+    }
+  ]
+}
