@@ -1,0 +1,52 @@
+{
+  "status": "blocked",
+  "experiment_kind": "training_target_audit",
+  "reason": "Pilot complete: three schema-information omissions verified. Qualify compact tool inputs before another model run.",
+  "scope": "Purposive existing-TRAIN evidence feasibility, not model accuracy or API execution. Stage times verify saved records and guard tests, not original reviewer/native-inspection effort.",
+  "stages": [
+    {
+      "stage": "label_audit",
+      "status": "passed",
+      "seconds": 0.0011867080465890467
+    },
+    {
+      "stage": "lineage_audit",
+      "status": "passed",
+      "seconds": 0.04192966700065881
+    },
+    {
+      "stage": "coverage_audit",
+      "status": "passed",
+      "seconds": 0.000495875021442771
+    },
+    {
+      "stage": "contract_guard",
+      "status": "passed",
+      "seconds": 0.21169258398003876
+    },
+    {
+      "stage": "target_contract",
+      "status": "blocked",
+      "seconds": 8.241698378697038e-05
+    }
+  ],
+  "checks": {
+    "visible_reviews_verified": true,
+    "three_schema_omissions_verified": true,
+    "prototype_token_limits_verified": true,
+    "existing_labels_unchanged": true,
+    "compact_input_rule_qualified": false
+  },
+  "audit_summary": {
+    "training_cases": 36,
+    "reviewers_agree": 31,
+    "ambiguity_flagged": 21,
+    "schema_omission_witnesses": 3,
+    "native_matches": 81,
+    "runtime_options": 110,
+    "longest_prototype_tokens": 41
+  },
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "model_promoted": false
+}

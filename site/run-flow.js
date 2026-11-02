@@ -12,7 +12,7 @@ const definitions=[
  ['Check new examples',['development-baseline','development-candidate','calibration'],'Check examples that were not used to teach the model.'],
  ['Final test',['evaluation-baseline','evaluation-candidate'],'Measure the original and new models on the reserved final test.']
 ];
-function name(r){const n=r.name||'';if(n.startsWith('training-audit-'))return 'Training reliability audit';if(n.startsWith('frozen-picker-'))return `Refusal check · attempt ${Number(n.split('-').at(-1))}`;if(n.startsWith('applicability-bce-'))return `Model experiment #${Number(n.split('-').at(-1))}`;if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('seed-contract-repair-'))return 'Data check · repaired seed';if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
+function name(r){const n=r.name||'';if(n.startsWith('requirement-pilot-'))return 'Requirement evidence pilot';if(n.startsWith('training-audit-'))return 'Training reliability audit';if(n.startsWith('frozen-picker-'))return `Refusal check · attempt ${Number(n.split('-').at(-1))}`;if(n.startsWith('applicability-bce-'))return `Model experiment #${Number(n.split('-').at(-1))}`;if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('seed-contract-repair-'))return 'Data check · repaired seed';if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
 function state(stages){return stages.some(s=>s.status==='failed')?'failed':stages.some(s=>s.status==='blocked')?'blocked':stages.length&&stages.every(s=>s.status==='passed')?'passed':stages.length?'pending':'unreached';}
 function step(title,raw,description){return {title,raw,description,status:state(raw),seconds:raw.length&&raw.every(s=>typeof s.seconds==='number')?raw.reduce((a,s)=>a+s.seconds,0):null};}
 function flow(r){let nodes=[],note='Follow the arrows. Click a step for details. These are grouped phases; individual scoring jobs can be interleaved.';
@@ -21,7 +21,14 @@ function flow(r){let nodes=[],note='Follow the arrows. Click a step for details.
  if(r.stages.some(s=>s.name.startsWith('smoke-score')||s.name==='smoke-binding'))defs.push(['Remember the saved model',['smoke-binding'],'Record the saved model fingerprint so later checks use the same files.'],['Check the original model',['smoke-score-baseline'],'Load and score the original model in a fresh process.'],['Check the saved test model',['smoke-score-candidate'],'Load and score the saved practice model in a fresh process.']);
  nodes=defs.map(([t,keys,d])=>step(t,r.stages.filter(s=>keys.includes(s.name)),d));
  }else if(r.stages.some(s=>s.name==='label_audit')){
- const defs=[
+ const pilot=(r.name||'').startsWith('requirement-pilot-');
+ const defs=pilot?[
+ ['Check blind evidence',['label_audit'],'Verify independent requirement and capability judgments from requests and descriptions alone. These evidence states are not model predictions or gold labels.'],
+ ['Check native schemas',['lineage_audit'],'After sealing visible reviews, compare selected training contracts with the native schemas. Hidden schema details were not available to the model.'],
+ ['Check input sufficiency',['coverage_audit'],'Verify concrete omitted information and compact input prototypes. Parameter coverage does not guarantee a lossless full contract.'],
+ ['Test evidence records',['contract_guard'],'Check bindings, literal evidence and complete requirement accounting. These are software checks, not semantic or accuracy guarantees.'],
+ ['Check next experiment',['target_contract'],'Qualify a fixed, query-independent compact input rule before training or changing architecture. Preserve unknown and overflow cases.'],
+ ['Train the next model',[],'No model training belongs to this feasibility pilot. This step has not run.']]:[
  ['Check blind labels',['label_audit'],'Verify two isolated reviews of every training request, with existing answers and model scores hidden. Agreement is not proof of correctness.'],
  ['Trace source links',['lineage_audit'],'Verify why source records share a training group. Shared tool names and menus can join different capabilities.'],
  ['Check training coverage',['coverage_audit'],'Count distinct requests, descriptions and menus; inspect repeated situations and required conditions.'],

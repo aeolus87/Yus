@@ -1,0 +1,67 @@
+{
+  "status": "verified_visible_matrices_and_statistics_with_semantic_gaps",
+  "agreement": {
+    "all_option_states": 31,
+    "case_states": 32,
+    "intent": 35,
+    "individual_option_states": 104,
+    "total_options": 110
+  },
+  "per_review": {
+    "blind-review-a.json": {
+      "case_states": {
+        "needs_clarification": 4,
+        "incompatible": 7,
+        "supported": 8,
+        "undocumented": 17
+      },
+      "option_states": {
+        "undocumented": 27,
+        "incompatible": 68,
+        "supported": 15
+      },
+      "known_supported_action_available": 12,
+      "complete_description_sets": 15,
+      "missing_argument_values_flagged": 23
+    },
+    "blind-review-b.json": {
+      "case_states": {
+        "needs_clarification": 3,
+        "incompatible": 9,
+        "supported": 9,
+        "undocumented": 15
+      },
+      "option_states": {
+        "undocumented": 23,
+        "incompatible": 72,
+        "supported": 15
+      },
+      "known_supported_action_available": 12,
+      "complete_description_sets": 18,
+      "missing_argument_values_flagged": 26
+    }
+  },
+  "checks": {
+    "plan_packet_code_bindings_match": true,
+    "both_complete_review_hashes_match_prejoin_seal": true,
+    "all36exact_case_and_quote_matrices_validate": true,
+    "independent_option_aggregation_reproduced": true,
+    "published_counts_reproduced": true,
+    "all36_semantic_peer_review_completed_before_native_read": true
+  },
+  "bound_files_sha256": {
+    "research/requirement-pilot-v1/plan.json": "0be2aab87c2bf08f1658aeeddc21a05ccf5f237b4c631b7d585dc564a5125187",
+    "research/requirement-pilot-v1/rubric.json": "304413b9eedeb6c6508c5c1a72626c03fc275f8c29b1b92cd03d550e94d2e6b3",
+    "research/requirement-pilot-v1/blind-packet.json": "0ff3461dfce2f62242c56ce0bafbb17fb5014ceba24b35cd502c167440481cb8",
+    "research/requirement-pilot-v1/blind-review-a.json": "f7009280a7c9bc3d2a75b5b3a7592a3ebed83f3c86ffd941f5381922e05b1839",
+    "research/requirement-pilot-v1/blind-review-b.json": "0d3c0075f16505b7ebaa2918a6b5f998a08f4a6d766cad41b2b3abd63c2ea7d5",
+    "research/requirement-pilot-v1/reviews-seal.json": "7a386e71b20aca5f354d45ca2649a0c4c46b4a15ec8b1f8658d660e7083a4aba",
+    "research/requirement-pilot-v1/visible-results.json": "3f12d5f2e2efae5b8ab9e3bb8fbcea9a2f2ef31f8036268a6f0c2aaa3dc4a819",
+    "research/requirement-pilot-v1/semantic-peer-review.json": "7e630d940695f2e47fcc57e5bfcb584d9928e311c0d58d33177302c7522dc07f"
+  },
+  "limits": [
+    "Sealed hashes preserve bytes, not independently prove process chronological isolation.",
+    "Optionmap agreement ignores different decompositions/claim-level errors; not semantic correctness or populationrate.",
+    "No nativephase file read, models, reservedrequests, policy activation or dataset changes."
+  ]
+}

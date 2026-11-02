@@ -1,0 +1,169 @@
+{
+  "status": "inactive_source_grounded_input_prototypes_not_runtime_or_gold",
+  "authoring": "Root-authored after this diagnostic pilot, using the complete parameters of each selected pinned contract. Static per-tool prototypes, not per-query rewriting; pilot-informed and not fresh benchmark evidence.",
+  "scope": "Three explicit native-schema omission witnesses. Native schemas are documentation, not executable API verification or ground truth for all actions. No labels/menus/default input changed.",
+  "native_evidence_sha256": "3841ff45b342ccbdf8c7c03a70eb1d3502c1a83397cde9e1f2c70fcf3af29a28",
+  "tokenizer_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "tokenizer_sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+  "rows": [
+    {
+      "pilot_case_id": "case-17",
+      "option_id": "action-2",
+      "tool_name": "local_weather_api",
+      "source_file": "research/applicability-v2/source/when2call-train-sft.jsonl",
+      "source_record": "12295",
+      "original_runtime_description": "Fetches local weather data using the World Weather Online API.",
+      "proposed_static_description": "Fetch local weather by city or coordinates. Set update interval (1 for hourly), include Air Quality Index, select response format and language, enable alerts, and choose forecast days.",
+      "all_native_parameter_dimensions_accounted_for": true,
+      "parameter_evidence": [
+        {
+          "parameter": "q",
+          "native_description": "Location query (city name, town name, or geographic coordinates).",
+          "proposal_phrase": "city or coordinates",
+          "phrase_present": true
+        },
+        {
+          "parameter": "tp",
+          "native_description": "Time interval between weather updates (e.g., '1' for hourly updates). Defaults to None.",
+          "proposal_phrase": "update interval (1 for hourly)",
+          "phrase_present": true
+        },
+        {
+          "parameter": "aqi",
+          "native_description": "Whether to include Air Quality Index data ('yes' or 'no'). Defaults to 'yes'.",
+          "proposal_phrase": "Air Quality Index",
+          "phrase_present": true
+        },
+        {
+          "parameter": "format",
+          "native_description": "Response format (e.g., 'json' or 'xml'). Defaults to None.",
+          "proposal_phrase": "response format",
+          "phrase_present": true
+        },
+        {
+          "parameter": "lang",
+          "native_description": "Language for the output. Defaults to 'en'.",
+          "proposal_phrase": "language",
+          "phrase_present": true
+        },
+        {
+          "parameter": "alerts",
+          "native_description": "Whether to include weather alerts ('yes' or 'no'). Defaults to 'no'.",
+          "proposal_phrase": "alerts",
+          "phrase_present": true
+        },
+        {
+          "parameter": "num_of_days",
+          "native_description": "Number of days for the weather forecast. Defaults to 3.",
+          "proposal_phrase": "forecast days",
+          "phrase_present": true
+        }
+      ],
+      "original_tokens_with_special": 14,
+      "proposed_tokens_with_special": 39,
+      "action_limit": 48,
+      "truncation": false
+    },
+    {
+      "pilot_case_id": "case-33",
+      "option_id": "action-4",
+      "tool_name": "get_host_list_version_hosts_get",
+      "source_file": "research/applicability-v2/source/when2call-train-sft.jsonl",
+      "source_record": "7733",
+      "original_runtime_description": "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made.",
+      "proposed_static_description": "List EcoIndex hosts ordered by request count. Choose engine version v0 or v1, filter host name and start/end dates, and paginate by page number and page size.",
+      "all_native_parameter_dimensions_accounted_for": true,
+      "parameter_evidence": [
+        {
+          "parameter": "version",
+          "native_description": "Engine version used to run the analysis (v0 or v1).",
+          "proposal_phrase": "engine version v0 or v1",
+          "phrase_present": true
+        },
+        {
+          "parameter": "q",
+          "native_description": "Filter for partial host name. Defaults to None.",
+          "proposal_phrase": "filter host name",
+          "phrase_present": true
+        },
+        {
+          "parameter": "date_from",
+          "native_description": "Start date for filtering elements (format: YYYY-MM-DD). Defaults to None.",
+          "proposal_phrase": "start/end dates",
+          "phrase_present": true
+        },
+        {
+          "parameter": "size",
+          "native_description": "Number of elements per page. Defaults to 50.",
+          "proposal_phrase": "page size",
+          "phrase_present": true
+        },
+        {
+          "parameter": "date_to",
+          "native_description": "End date for filtering elements (format: YYYY-MM-DD). Defaults to None.",
+          "proposal_phrase": "start/end dates",
+          "phrase_present": true
+        },
+        {
+          "parameter": "page",
+          "native_description": "Page number to retrieve. Defaults to 1.",
+          "proposal_phrase": "page number",
+          "phrase_present": true
+        }
+      ],
+      "original_tokens_with_special": 23,
+      "proposed_tokens_with_special": 41,
+      "action_limit": 48,
+      "truncation": false
+    },
+    {
+      "pilot_case_id": "case-07",
+      "option_id": "action-2",
+      "tool_name": "predict_forest_area",
+      "source_file": "research/applicability-v2/source/when2call-train-sft.jsonl",
+      "source_record": "10931",
+      "original_runtime_description": "Predicts the change in forest area over a specified number of years.",
+      "proposed_static_description": "Predict forest-area change for a location over a specified number of future years. Optionally include the impact of human activities.",
+      "all_native_parameter_dimensions_accounted_for": true,
+      "parameter_evidence": [
+        {
+          "parameter": "location",
+          "native_description": "The geographic location for the prediction.",
+          "proposal_phrase": "location",
+          "phrase_present": true
+        },
+        {
+          "parameter": "num_years",
+          "native_description": "The number of years into the future to make the prediction.",
+          "proposal_phrase": "future years",
+          "phrase_present": true
+        },
+        {
+          "parameter": "include_humans",
+          "native_description": "Whether to include the impact of human activities in the prediction. Defaults to False.",
+          "proposal_phrase": "include the impact of human activities",
+          "phrase_present": true
+        }
+      ],
+      "original_tokens_with_special": 16,
+      "proposed_tokens_with_special": 27,
+      "action_limit": 48,
+      "truncation": false
+    }
+  ],
+  "partial_evidence_cases": [
+    {
+      "pilot_case_id": "case-28",
+      "tool_name": "get_ip_information",
+      "finding": "lang parameter documents a language choice, but Spanish is not explicitly listed. Do not declare Spanish supported."
+    },
+    {
+      "pilot_case_id": "case-05",
+      "tool_name": "time_zone_api",
+      "finding": "format parameter documents a format choice, but JSON is not explicitly listed. Do not declare JSON supported."
+    }
+  ],
+  "next_control": "Before any encoder training, qualify one fixed source-grounded compact-input construction rule under the unchanged token budget. Then preregister original-frozen-encoder comparison of old versus enriched inputs on appropriate reserved data; prototype cases cannot serve as independent confirmation.",
+  "no_model_forward": true,
+  "existing_labels_modified": false
+}

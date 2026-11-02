@@ -1,0 +1,75 @@
+{
+  "status": "feasibility_pilot_complete_input_information_loss_verified",
+  "selected_training_cases": 36,
+  "selection": "18previously flagged cases plus18source/menu-size/hash matched controls; purposive, not representative.",
+  "review_agreement": {
+    "all_option_states": 31,
+    "case_states": 32,
+    "intent": 35,
+    "individual_option_states": 104,
+    "total_options": 110
+  },
+  "cases_needing_documentation_or_intent_review": 21,
+  "known_supported_action_available_per_reviewer": 12,
+  "both_reviewers_full_description_set_determined": 15,
+  "interpretation": "Evidence-state agreement is AI-provisional, not accuracy. A known supported option can coexist with an undocumented alternative. Missing values do not themselves negate capability.",
+  "native_comparison": {
+    "runtime_options": 110,
+    "matched_to_selected_unit_native_contract": 81,
+    "unmatched_native_in_this_extraction": 29,
+    "unmatched_means": "Unknown here, including augmented/variant provenance; not capability absence.",
+    "verified_explicit_omissions": [
+      {
+        "case": "case-17",
+        "tool": "local_weather_api",
+        "omitted": "Hourly update interval and Air Quality Index controls"
+      },
+      {
+        "case": "case-33",
+        "tool": "get_host_list_version_hosts_get",
+        "omitted": "Date filters, page size and page number"
+      },
+      {
+        "case": "case-07",
+        "tool": "predict_forest_area",
+        "omitted": "Include the impact of human activities"
+      }
+    ],
+    "partial_only": [
+      {
+        "case": "case-28",
+        "detail": "Generic language parameter does not explicitly establish Spanish support."
+      },
+      {
+        "case": "case-05",
+        "detail": "Generic format parameter does not explicitly establish JSON support."
+      }
+    ]
+  },
+  "input_prototypes": {
+    "status": "Inactive source-grounded static per-tool drafts, authored after seeing pilot; not fresh performance evidence.",
+    "token_counts_with_special": [
+      39,
+      41,
+      27
+    ],
+    "action_limit": 48,
+    "all_native_parameter_dimensions_covered": true,
+    "not_lossless_full_contract": "Types, defaults, requiredness and restrictions may still be omitted.",
+    "no_truncation": true
+  },
+  "decision": "Qualify a fixed query-independent compact contract construction rule before another model fit. Check unknown/overflow/requiredness/type/range handling. Then preregister original frozen-encoder old-versus-enriched input comparison on appropriately reserved fresh sources.",
+  "not_claimed": [
+    "No model improvement or latency measured",
+    "No proof of live API behavior",
+    "No proof that information loss explains all earlier regressions",
+    "No fresh benchmark or population reliability certificate"
+  ],
+  "unchanged": [
+    "Existing labels/owner decisions",
+    "Existing split assignments",
+    "Default model and runtime input"
+  ],
+  "protected_confirmation_opened": false,
+  "research_evaluation_scored": false
+}

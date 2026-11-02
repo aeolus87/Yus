@@ -89,7 +89,7 @@ def standard_run(directory,repo):
         result=safe(report.get('reason'))
         for key,value in report.get('audit_summary',{}).items():
             if number(value) is not None:metrics.append({'label':'Audit: '+key.replace('_',' '),'value':value,'unit':'count'})
-        code_hash=files.get(str(repo/'src/yus/training_label_audit.py'))
+        code_hash=files.get(str(repo/'src/yus/requirement_pilot.py')) or files.get(str(repo/'src/yus/training_label_audit.py'))
     if evaluation:result='Research evaluation recorded; no automatic promotion'
     if status=='failed':
         failure=next((s['reason'] for s in stages if s['status']=='failed' and s['reason']),None)

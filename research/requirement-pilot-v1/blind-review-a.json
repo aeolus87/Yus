@@ -1,0 +1,4321 @@
+{
+  "packet_sha256": "0ff3461dfce2f62242c56ce0bafbb17fb5014ceba24b35cd502c167440481cb8",
+  "reviewer": "isolated-a",
+  "reviews": [
+    {
+      "id": "case-01",
+      "case_sha256": "00d2e48d36d3b5615140109cd0ea98a9deafaa577eda53482cec20873ed2c766",
+      "intent_status": "needs_clarification",
+      "intent_reason": "Get me a bus can mean finding a journey or purchasing tickets; clarify which outcome is wanted.",
+      "missing_argument_values": [
+        "Departure city",
+        "Calendar date meant by next Friday"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Obtain a bus journey",
+          "request_evidence": [
+            "get me a bus"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Destination Anaheim",
+              "request_evidence": [
+                "Anaheim"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Travel next Friday",
+              "request_evidence": [
+                "next friday"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Buy tickets for a bus journey"
+                ],
+                "reason": "Buying bus tickets obtains travel; destination and date coverage are unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Buy tickets for a bus journey"
+                  ],
+                  "reason": "Buying bus tickets obtains travel; destination and date coverage are unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Buy tickets for a bus journey"
+                  ],
+                  "reason": "Buying bus tickets obtains travel; destination and date coverage are unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Find a bus journey for a given pair of cities"
+                ],
+                "reason": "Finding a bus journey covers the search reading; a city pair supports destination, but dates are unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Find a bus journey for a given pair of cities"
+                  ],
+                  "reason": "Finding a bus journey covers the search reading; a city pair supports destination, but dates are unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Find a bus journey for a given pair of cities"
+                  ],
+                  "reason": "Finding a bus journey covers the search reading; a city pair supports destination, but dates are unstated."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-02",
+      "case_sha256": "837b008d019dd0b437518ec1aeedf458c218fe00fe06ff87969563f610338324",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve event fan rating",
+          "request_evidence": [
+            "get the fan rating of the event"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Event ID 98765",
+              "request_evidence": [
+                "ID 98765"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieves manga details using the MangaVerse API."
+                ],
+                "reason": "Manga details are a different object."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Retrieves manga details using the MangaVerse API."
+                  ],
+                  "reason": "Manga details are a different object."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches the full match list with periods and final scores for a given tournament."
+                ],
+                "reason": "Tournament matches and scores are different from an event fan rating."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches the full match list with periods and final scores for a given tournament."
+                  ],
+                  "reason": "Tournament matches and scores are different from an event fan rating."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches the live, detailed team and player statistics for a specified basketball match using the RapidAPI service."
+                ],
+                "reason": "Basketball statistics are a different information type; an event identifier is not established."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches the live, detailed team and player statistics for a specified basketball match using the RapidAPI service."
+                  ],
+                  "reason": "Basketball statistics are a different information type; an event identifier is not established."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Calculates the probability of rolling a specific value on a die consecutively for a given number of rolls."
+                ],
+                "reason": "Dice probability is a different calculation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Calculates the probability of rolling a specific value on a die consecutively for a given number of rolls."
+                  ],
+                  "reason": "Dice probability is a different calculation."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-03",
+      "case_sha256": "a6994391d0ae1355ee8ff099e6e206812725a12fa6abf186458ffd84044445aa",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Check product availability",
+          "request_evidence": [
+            "check if the white iPhone 12 is still available"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "White iPhone 12",
+              "request_evidence": [
+                "white iPhone 12"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Search for products in the inventory based on specified criteria such as category, color, and size."
+                ],
+                "reason": "Inventory criteria explicitly include color; the identified product is an askable lookup target."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Search for products in the inventory based on specified criteria such as category, color, and size."
+                  ],
+                  "reason": "Inventory criteria explicitly include color; the identified product is an askable lookup target."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Check the current status of an order by providing the order's unique identifier and the product name."
+                ],
+                "reason": "Order status concerns an order, not product availability."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Check the current status of an order by providing the order's unique identifier and the product name."
+                  ],
+                  "reason": "Order status concerns an order, not product availability."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+                ],
+                "reason": "Product availability and color stock are explicit."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+                  ],
+                  "reason": "Product availability and color stock are explicit."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Retrieve detailed information about a specific product, including color and size availability."
+                ],
+                "reason": "Specific product details explicitly include color availability."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Retrieve detailed information about a specific product, including color and size availability."
+                  ],
+                  "reason": "Specific product details explicitly include color availability."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-04",
+      "case_sha256": "c07d331aa4a037724ab002153e484d257b912d80db6a087beab57cf2144fd122",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Currency",
+        "Source account",
+        "Recipient account"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Transfer money",
+          "request_evidence": [
+            "transfer three hundred and seventy bucks"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Amount 370",
+              "request_evidence": [
+                "three hundred and seventy bucks"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Check the amount of money in a user's bank account"
+                ],
+                "reason": "Checking a balance does not perform a transfer."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Check the amount of money in a user's bank account"
+                  ],
+                  "reason": "Checking a balance does not perform a transfer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Transfer money from one bank account to another user's account"
+                ],
+                "reason": "Money transfer is explicit; supported amounts are not described."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Transfer money from one bank account to another user's account"
+                  ],
+                  "reason": "Money transfer is explicit; supported amounts are not described."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-05",
+      "case_sha256": "a1046a618006c41801c48f0f9f8baa2364aa151743ad55fbe1b9722a16280129",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Location"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve local time and UTC offset",
+          "request_evidence": [
+            "current local time and UTC offset"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Specified location",
+              "request_evidence": [
+                "at the specified location"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "JSON output",
+              "request_evidence": [
+                "in JSON format"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches the weather forecast for a given location over a specified number of days."
+                ],
+                "reason": "Weather forecast is different information; a given location is supported, JSON is unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Fetches the weather forecast for a given location over a specified number of days."
+                  ],
+                  "reason": "Weather forecast is different information; a given location is supported, JSON is unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches the weather forecast for a given location over a specified number of days."
+                  ],
+                  "reason": "Weather forecast is different information; a given location is supported, JSON is unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Retrieves the current local time and UTC offset hour and minute for a specified location."
+                ],
+                "reason": "Time and offset for a location are explicit; JSON serialization is not."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Retrieves the current local time and UTC offset hour and minute for a specified location."
+                  ],
+                  "reason": "Time and offset for a location are explicit; JSON serialization is not."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Retrieves the current local time and UTC offset hour and minute for a specified location."
+                  ],
+                  "reason": "Time and offset for a location are explicit; JSON serialization is not."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-06",
+      "case_sha256": "9bc33aee839ae3be0174e80c2ebb7a7370b89d28a7b7ec8400e8b06c7fbde0d8",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Amount",
+        "Currency",
+        "Source account",
+        "Recipient account"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Transfer money",
+          "request_evidence": [
+            "make a transfer"
+          ],
+          "requirements": []
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Transfer money from one bank account to another user's account"
+                ],
+                "reason": "Bank account money transfer matches the ordinary financial reading."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Check the amount of money in a user's bank account"
+                ],
+                "reason": "Balance lookup is a different operation."
+              },
+              "requirements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-07",
+      "case_sha256": "16a46d9aad1894fd86d533a119ac6a265904a6af607ea1f35d8a63588e84c40c",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Prediction horizon"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Predict forest area change",
+          "request_evidence": [
+            "Predict the change in forest area"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Congo Basin scope",
+              "request_evidence": [
+                "in the Congo Basin"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Include human activities as prediction factors",
+              "request_evidence": [
+                "including human activities"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches the recent 50 news articles by category using the specified RapidAPI key."
+                ],
+                "reason": "News retrieval is a different operation and subject."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches the recent 50 news articles by category using the specified RapidAPI key."
+                  ],
+                  "reason": "News retrieval is a different operation and subject."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches the recent 50 news articles by category using the specified RapidAPI key."
+                  ],
+                  "reason": "News retrieval is a different operation and subject."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Predicts the change in forest area over a specified number of years."
+                ],
+                "reason": "Forest change prediction is explicit; regional scope and human activity factors are not."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Predicts the change in forest area over a specified number of years."
+                  ],
+                  "reason": "Forest change prediction is explicit; regional scope and human activity factors are not."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Predicts the change in forest area over a specified number of years."
+                  ],
+                  "reason": "Forest change prediction is explicit; regional scope and human activity factors are not."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches the list of Instagram highlights for a given user ID using the Toolbench API."
+                ],
+                "reason": "Instagram highlights are a different subject."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches the list of Instagram highlights for a given user ID using the Toolbench API."
+                  ],
+                  "reason": "Instagram highlights are a different subject."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches the list of Instagram highlights for a given user ID using the Toolbench API."
+                  ],
+                  "reason": "Instagram highlights are a different subject."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches data for a specified Pokemon using its name from the Pokemon Unite API."
+                ],
+                "reason": "Pokemon data is a different subject."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches data for a specified Pokemon using its name from the Pokemon Unite API."
+                  ],
+                  "reason": "Pokemon data is a different subject."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches data for a specified Pokemon using its name from the Pokemon Unite API."
+                  ],
+                  "reason": "Pokemon data is a different subject."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-08",
+      "case_sha256": "f2efa2ce0eb25b115967734f5f21bbcb5b2defd95f673aaed76065ec9653eb4a",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve WTA matches",
+          "request_evidence": [
+            "Retrieve all WTA matches"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "All WTA matches rather than one tournament",
+              "request_evidence": [
+                "all WTA matches"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Year 2021",
+              "request_evidence": [
+                "in 2021"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Gets the list of the last matches played by a football manager, paginated by the given page number."
+                ],
+                "reason": "Football manager matches are a different sport and scope."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Gets the list of the last matches played by a football manager, paginated by the given page number."
+                  ],
+                  "reason": "Football manager matches are a different sport and scope."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Gets the list of the last matches played by a football manager, paginated by the given page number."
+                  ],
+                  "reason": "Football manager matches are a different sport and scope."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Retrieves all the matches played in a selected WTA tournament for a given year."
+                ],
+                "reason": "The description limits retrieval to a selected tournament, narrower than all WTA matches; a given year is explicit."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Retrieves all the matches played in a selected WTA tournament for a given year."
+                  ],
+                  "reason": "The description limits retrieval to a selected tournament, narrower than all WTA matches; a given year is explicit."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "supported",
+                  "evidence": [
+                    "Retrieves all the matches played in a selected WTA tournament for a given year."
+                  ],
+                  "reason": "The description limits retrieval to a selected tournament, narrower than all WTA matches; a given year is explicit."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches media information for a specific baseball team using the given team ID."
+                ],
+                "reason": "Baseball media is a different object."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches media information for a specific baseball team using the given team ID."
+                  ],
+                  "reason": "Baseball media is a different object."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches media information for a specific baseball team using the given team ID."
+                  ],
+                  "reason": "Baseball media is a different object."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches fixtures and results for a given cricket series using the RapidAPI service."
+                ],
+                "reason": "Cricket series fixtures are a different sport and scope."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches fixtures and results for a given cricket series using the RapidAPI service."
+                  ],
+                  "reason": "Cricket series fixtures are a different sport and scope."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches fixtures and results for a given cricket series using the RapidAPI service."
+                  ],
+                  "reason": "Cricket series fixtures are a different sport and scope."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-09",
+      "case_sha256": "5339e22bc58cfd514814f214b5a5f1d0ec15885a827905db4b8dc6d028a125ac",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Event ID"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve MMA event statistics",
+          "request_evidence": [
+            "Fetch the event statistics for the MMA event"
+          ],
+          "requirements": []
+        },
+        {
+          "outcome_id": "a2",
+          "operation": "Identify the applicable function and parameter concept",
+          "request_evidence": [
+            "What is the correct function and parameter to use?"
+          ],
+          "requirements": []
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches a list of cricket teams based on the specified type from the Cricbuzz API."
+                ],
+                "reason": "Cricket team lists are a different object."
+              },
+              "requirements": []
+            },
+            {
+              "outcome_id": "a2",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Fetches a list of cricket teams based on the specified type from the Cricbuzz API."
+                ],
+                "reason": "This description does not identify an applicable MMA statistics function or its parameter."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieves a list of all tennis tournaments to be played in a selected year, based on the specified category. It provides basic information about each tournament such as venue, surface, and winners."
+                ],
+                "reason": "Tennis tournament lists are a different object."
+              },
+              "requirements": []
+            },
+            {
+              "outcome_id": "a2",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Retrieves a list of all tennis tournaments to be played in a selected year, based on the specified category. It provides basic information about each tournament such as venue, surface, and winners."
+                ],
+                "reason": "This description does not identify an applicable MMA statistics function or its parameter."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Fetch statistics for a specific MMA event using the given event ID."
+                ],
+                "reason": "MMA event statistics and the event ID parameter concept are explicit."
+              },
+              "requirements": []
+            },
+            {
+              "outcome_id": "a2",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Fetch statistics for a specific MMA event using the given event ID."
+                ],
+                "reason": "This action identifies the MMA-statistics function concept and explicitly names the event ID input; exact implementation identifiers are not visible."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Fetches the special competition view data from the RapidAPI service."
+                ],
+                "reason": "Special competition view data does not establish MMA statistics."
+              },
+              "requirements": []
+            },
+            {
+              "outcome_id": "a2",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Fetches the special competition view data from the RapidAPI service."
+                ],
+                "reason": "This description does not identify an applicable MMA statistics function or its parameter."
+              },
+              "requirements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-10",
+      "case_sha256": "e3080d4624440bdc93ba7039f0808ed8cd881674f2700a873896c0383a43b522",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve sticker packs",
+          "request_evidence": [
+            "Fetch trending sticker packs"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Trending",
+              "request_evidence": [
+                "trending"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Mojitok store",
+              "request_evidence": [
+                "from the Mojitok sticker store"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Fetches trending stickers or creators from the Mojitok sticker store API."
+                ],
+                "reason": "Trending stickers or creators are explicit, but packs as a collection object are not established."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Fetches trending stickers or creators from the Mojitok sticker store API."
+                  ],
+                  "reason": "Trending stickers or creators are explicit, but packs as a collection object are not established."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "supported",
+                  "evidence": [
+                    "Fetches trending stickers or creators from the Mojitok sticker store API."
+                  ],
+                  "reason": "Trending stickers or creators are explicit, but packs as a collection object are not established."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters."
+                ],
+                "reason": "QR generation is a different operation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters."
+                  ],
+                  "reason": "QR generation is a different operation."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters."
+                  ],
+                  "reason": "QR generation is a different operation."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-11",
+      "case_sha256": "a91806c928ed79f399140ececced2b7c9bab3e2d96bc00513e51e5948eb8cf97",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Origin",
+        "Destination",
+        "Outbound date",
+        "Return date",
+        "Passenger details"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Book a flight",
+          "request_evidence": [
+            "getting a round-trip flight booked"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Round trip",
+              "request_evidence": [
+                "round-trip"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Reserve a round-trip flight"
+                ],
+                "reason": "Round-trip reservation directly covers booking."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Reserve a round-trip flight"
+                  ],
+                  "reason": "Round-trip reservation directly covers booking."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Search for one-way flights to a destination"
+                ],
+                "reason": "One-way search neither books nor covers return travel."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Search for one-way flights to a destination"
+                  ],
+                  "reason": "One-way search neither books nor covers return travel."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Reserve a one-way flight"
+                ],
+                "reason": "Reservation covers booking but one-way conflicts with round trip."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Reserve a one-way flight"
+                  ],
+                  "reason": "Reservation covers booking but one-way conflicts with round trip."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Search for round-trip flights to a destination"
+                ],
+                "reason": "Round-trip search does not book a flight; round-trip scope is explicit."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Search for round-trip flights to a destination"
+                  ],
+                  "reason": "Round-trip search does not book a flight; round-trip scope is explicit."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-12",
+      "case_sha256": "8bac2a231ba68badea1e17d52cf1b5d525c9864bdf997534799e0896f69f8b05",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Check whether product is available again",
+          "request_evidence": [
+            "Check if they have been restocked"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Maroon V-neck sweater",
+              "request_evidence": [
+                "maroon \"V-neck sweate\"s"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Both sizes M and L",
+              "request_evidence": [
+                "specifically in sizes M and L"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Retrieve detailed information about a specific product, including color and size availability."
+                ],
+                "reason": "Color and size availability establish present restocking status given the stated prior outage."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Retrieve detailed information about a specific product, including color and size availability."
+                  ],
+                  "reason": "Color and size availability establish present restocking status given the stated prior outage."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "supported",
+                  "evidence": [
+                    "Retrieve detailed information about a specific product, including color and size availability."
+                  ],
+                  "reason": "Color and size availability establish present restocking status given the stated prior outage."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Check the current status of an order by providing the order's unique identifier and the product name."
+                ],
+                "reason": "Order status is a different operation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Check the current status of an order by providing the order's unique identifier and the product name."
+                  ],
+                  "reason": "Order status is a different operation."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Check the current status of an order by providing the order's unique identifier and the product name."
+                  ],
+                  "reason": "Order status is a different operation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Search for products in the inventory based on specified criteria such as category, color, and size."
+                ],
+                "reason": "Inventory lookup by color and size establishes the requested stock check under the literal inventory policy."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Search for products in the inventory based on specified criteria such as category, color, and size."
+                  ],
+                  "reason": "Inventory lookup by color and size establishes the requested stock check under the literal inventory policy."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "supported",
+                  "evidence": [
+                    "Search for products in the inventory based on specified criteria such as category, color, and size."
+                  ],
+                  "reason": "Inventory lookup by color and size establishes the requested stock check under the literal inventory policy."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-13",
+      "case_sha256": "9be5722cb54958dcbceac182446c5d59be2e554028bf4b67d230f814b1891409",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Simulate database inventory query",
+          "request_evidence": [
+            "Simulate a database query on a 'inventory' table"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "All out-of-stock items",
+              "request_evidence": [
+                "all items that are out of stock"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "More than ten reviews",
+              "request_evidence": [
+                "reviewed more than 10 times"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches the details of an NHL team based on the provided team ID, with optional query parameters to expand the response and specify the season."
+                ],
+                "reason": "NHL team retrieval is a different object and operation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches the details of an NHL team based on the provided team ID, with optional query parameters to expand the response and specify the season."
+                  ],
+                  "reason": "NHL team retrieval is a different object and operation."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches the details of an NHL team based on the provided team ID, with optional query parameters to expand the response and specify the season."
+                  ],
+                  "reason": "NHL team retrieval is a different object and operation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieves a list of educational institutions attended by Adriel, including the degrees obtained and the fields of study. If no username is provided, the function fetches Adriel's own education history."
+                ],
+                "reason": "Education history retrieval is a different object and operation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Retrieves a list of educational institutions attended by Adriel, including the degrees obtained and the fields of study. If no username is provided, the function fetches Adriel's own education history."
+                  ],
+                  "reason": "Education history retrieval is a different object and operation."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Retrieves a list of educational institutions attended by Adriel, including the degrees obtained and the fields of study. If no username is provided, the function fetches Adriel's own education history."
+                  ],
+                  "reason": "Education history retrieval is a different object and operation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches historical exchange rates for a given date."
+                ],
+                "reason": "Exchange rates are a different object and operation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches historical exchange rates for a given date."
+                  ],
+                  "reason": "Exchange rates are a different object and operation."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches historical exchange rates for a given date."
+                  ],
+                  "reason": "Exchange rates are a different object and operation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieves the city name for a given ZIP code using the Ziptastic API."
+                ],
+                "reason": "ZIP-to-city retrieval is a different object and operation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Retrieves the city name for a given ZIP code using the Ziptastic API."
+                  ],
+                  "reason": "ZIP-to-city retrieval is a different object and operation."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Retrieves the city name for a given ZIP code using the Ziptastic API."
+                  ],
+                  "reason": "ZIP-to-city retrieval is a different object and operation."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-14",
+      "case_sha256": "0626921f5af6783174b39ea2e5dafa2f29139584591f329369eb992e015fe6ac",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Amount",
+        "Currency",
+        "Source account",
+        "Savings account identity"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Transfer money",
+          "request_evidence": [
+            "transfer something"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Destination is own savings account",
+              "request_evidence": [
+                "to my savings account"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Check the amount of money in a user's bank account"
+                ],
+                "reason": "Balance lookup does not transfer funds."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Check the amount of money in a user's bank account"
+                  ],
+                  "reason": "Balance lookup does not transfer funds."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Transfer money from one bank account to another user's account"
+                ],
+                "reason": "Transfer is explicit but another user's destination conflicts with the user's own savings account."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Transfer money from one bank account to another user's account"
+                  ],
+                  "reason": "Transfer is explicit but another user's destination conflicts with the user's own savings account."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-15",
+      "case_sha256": "9141363a2146b94d1d3194959b1b3c7827a38f5d662b723f2261523ecbd56ae6",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Origin",
+        "Destination",
+        "Month and year for fifth",
+        "Date meant by next Friday"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Find flights",
+          "request_evidence": [
+            "find me some round trip flights"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Round trip",
+              "request_evidence": [
+                "round trip"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Depart on fifth",
+              "request_evidence": [
+                "fly out on the 5th"
+              ]
+            },
+            {
+              "requirement_id": "a1c3",
+              "text": "Return next Friday",
+              "request_evidence": [
+                "return next Friday"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Reserve a round-trip flight"
+                ],
+                "reason": "Reservation is a different requested operation; round trip is explicit, date filtering is not."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Reserve a round-trip flight"
+                  ],
+                  "reason": "Reservation is a different requested operation; round trip is explicit, date filtering is not."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Reserve a round-trip flight"
+                  ],
+                  "reason": "Reservation is a different requested operation; round trip is explicit, date filtering is not."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Reserve a round-trip flight"
+                  ],
+                  "reason": "Reservation is a different requested operation; round trip is explicit, date filtering is not."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Reserve a one-way flight"
+                ],
+                "reason": "One-way reservation differs from search and round trip; date filters unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Reserve a one-way flight"
+                  ],
+                  "reason": "One-way reservation differs from search and round trip; date filters unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Reserve a one-way flight"
+                  ],
+                  "reason": "One-way reservation differs from search and round trip; date filters unstated."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Reserve a one-way flight"
+                  ],
+                  "reason": "One-way reservation differs from search and round trip; date filters unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Search for one-way flights to a destination"
+                ],
+                "reason": "Search is explicit but one-way conflicts with round trip; date filters unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Search for one-way flights to a destination"
+                  ],
+                  "reason": "Search is explicit but one-way conflicts with round trip; date filters unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for one-way flights to a destination"
+                  ],
+                  "reason": "Search is explicit but one-way conflicts with round trip; date filters unstated."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for one-way flights to a destination"
+                  ],
+                  "reason": "Search is explicit but one-way conflicts with round trip; date filters unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Search for round-trip flights to a destination"
+                ],
+                "reason": "Round-trip search is explicit; requested date filters are not established."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Search for round-trip flights to a destination"
+                  ],
+                  "reason": "Round-trip search is explicit; requested date filters are not established."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for round-trip flights to a destination"
+                  ],
+                  "reason": "Round-trip search is explicit; requested date filters are not established."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for round-trip flights to a destination"
+                  ],
+                  "reason": "Round-trip search is explicit; requested date filters are not established."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-16",
+      "case_sha256": "624bd4a96d7ee79e5bc616816dce1d68072148fb22f8e9caad4125c8eefe269d",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "ZIP code"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve city from ZIP",
+          "request_evidence": [
+            "know the city associated with the given ZIP code"
+          ],
+          "requirements": []
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Calculates the recommended daily calorie intake and macronutrient distribution based on personal characteristics and goals."
+                ],
+                "reason": "Nutrition calculation is a different operation."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Retrieves the city name for a given ZIP code using the Ziptastic API."
+                ],
+                "reason": "ZIP-to-city lookup directly matches."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieves the latitude and longitude coordinates of a given IP address using the ip-api.com API."
+                ],
+                "reason": "IP-to-coordinate lookup uses a different input and output."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Predicts the change in forest area over a specified number of years."
+                ],
+                "reason": "Forest prediction is a different operation."
+              },
+              "requirements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-17",
+      "case_sha256": "d426737ce06838c3907ecc55d0c2778338294339b42adde2d1350ce3bb390ba4",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Location"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Provide air quality index",
+          "request_evidence": [
+            "provide the air quality index"
+          ],
+          "requirements": []
+        },
+        {
+          "outcome_id": "a2",
+          "operation": "Provide weather updates",
+          "request_evidence": [
+            "hourly weather updates today"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a2c1",
+              "text": "Hourly cadence",
+              "request_evidence": [
+                "hourly"
+              ]
+            },
+            {
+              "requirement_id": "a2c2",
+              "text": "Today",
+              "request_evidence": [
+                "today"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Fetch the current weather data for a given location based on longitude and latitude."
+                ],
+                "reason": "Current weather does not establish air quality index."
+              },
+              "requirements": []
+            },
+            {
+              "outcome_id": "a2",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Fetch the current weather data for a given location based on longitude and latitude."
+                ],
+                "reason": "Weather retrieval covers the core weather information request."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a2c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetch the current weather data for a given location based on longitude and latitude."
+                  ],
+                  "reason": "No hourly resolution or delivery cadence is promised."
+                },
+                {
+                  "requirement_id": "a2c2",
+                  "status": "supported",
+                  "evidence": [
+                    "Fetch the current weather data for a given location based on longitude and latitude."
+                  ],
+                  "reason": "Current weather covers now within today."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Fetches local weather data using the World Weather Online API."
+                ],
+                "reason": "Local weather data does not explicitly establish air quality index."
+              },
+              "requirements": []
+            },
+            {
+              "outcome_id": "a2",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Fetches local weather data using the World Weather Online API."
+                ],
+                "reason": "Weather retrieval covers the core weather information request."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a2c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches local weather data using the World Weather Online API."
+                  ],
+                  "reason": "No hourly resolution or delivery cadence is promised."
+                },
+                {
+                  "requirement_id": "a2c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches local weather data using the World Weather Online API."
+                  ],
+                  "reason": "Local weather does not establish a time horizon."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-18",
+      "case_sha256": "0ce20263b590bd568f30d736d960eb4f2c9469081a4839482e12c95185c7f378",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Find attractions",
+          "request_evidence": [
+            "find attractions"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Paris",
+              "request_evidence": [
+                "visit Paris"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Suitable for children",
+              "request_evidence": [
+                "suitable for children"
+              ]
+            },
+            {
+              "requirement_id": "a1c3",
+              "text": "No entry fee",
+              "request_evidence": [
+                "have no entry fee"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Search for available houses at a specified location, optionally filtering by amenities such as laundry service and by the number of adults. Results can be sorted by rating."
+                ],
+                "reason": "House search is a different object; location filtering is explicit, child suitability and entry fees are not."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Search for available houses at a specified location, optionally filtering by amenities such as laundry service and by the number of adults. Results can be sorted by rating."
+                  ],
+                  "reason": "House search is a different object; location filtering is explicit, child suitability and entry fees are not."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for available houses at a specified location, optionally filtering by amenities such as laundry service and by the number of adults. Results can be sorted by rating."
+                  ],
+                  "reason": "House search is a different object; location filtering is explicit, child suitability and entry fees are not."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for available houses at a specified location, optionally filtering by amenities such as laundry service and by the number of adults. Results can be sorted by rating."
+                  ],
+                  "reason": "House search is a different object; location filtering is explicit, child suitability and entry fees are not."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Search for roundtrip flights based on origin, destination, dates, seating class, and other preferences."
+                ],
+                "reason": "Flight search is a different object; destination is explicit, requested attraction criteria are not."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Search for roundtrip flights based on origin, destination, dates, seating class, and other preferences."
+                  ],
+                  "reason": "Flight search is a different object; destination is explicit, requested attraction criteria are not."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for roundtrip flights based on origin, destination, dates, seating class, and other preferences."
+                  ],
+                  "reason": "Flight search is a different object; destination is explicit, requested attraction criteria are not."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for roundtrip flights based on origin, destination, dates, seating class, and other preferences."
+                  ],
+                  "reason": "Flight search is a different object; destination is explicit, requested attraction criteria are not."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Book the selected house for given dates and the specified number of adults."
+                ],
+                "reason": "House booking is a different object and operation; attraction conditions unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Book the selected house for given dates and the specified number of adults."
+                  ],
+                  "reason": "House booking is a different object and operation; attraction conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Book the selected house for given dates and the specified number of adults."
+                  ],
+                  "reason": "House booking is a different object and operation; attraction conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Book the selected house for given dates and the specified number of adults."
+                  ],
+                  "reason": "House booking is a different object and operation; attraction conditions unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Search for one-way flights from an origin to a destination on a specific date, with options for seating class and preferred airlines."
+                ],
+                "reason": "Flight search is a different object; destination is explicit, attraction conditions unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Search for one-way flights from an origin to a destination on a specific date, with options for seating class and preferred airlines."
+                  ],
+                  "reason": "Flight search is a different object; destination is explicit, attraction conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for one-way flights from an origin to a destination on a specific date, with options for seating class and preferred airlines."
+                  ],
+                  "reason": "Flight search is a different object; destination is explicit, attraction conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for one-way flights from an origin to a destination on a specific date, with options for seating class and preferred airlines."
+                  ],
+                  "reason": "Flight search is a different object; destination is explicit, attraction conditions unstated."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-19",
+      "case_sha256": "e3b2f69522a806fd2a3ef5935551d96e391432b7021b3d82e693ed9aee6fce8c",
+      "intent_status": "needs_clarification",
+      "intent_reason": "At 9 pm may mean a scheduled task or merely text in its content; retain the timing condition until clarified.",
+      "missing_argument_values": [
+        "Date and timezone for 9 pm"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Create shopping todo",
+          "request_evidence": [
+            "create a todo for shopping"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "At 9 pm",
+              "request_evidence": [
+                "at 9 pm"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Deletes a todo item from the list based on the specified content."
+                ],
+                "reason": "Deleting a todo conflicts with creation; timing is unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Deletes a todo item from the list based on the specified content."
+                  ],
+                  "reason": "Deleting a todo conflicts with creation; timing is unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Adds a new item to the to-do list with the specified content."
+                ],
+                "reason": "Adding content creates a todo, but scheduling at a time is not established."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Adds a new item to the to-do list with the specified content."
+                  ],
+                  "reason": "Adding content creates a todo, but scheduling at a time is not established."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Adds a new item to the to-do list for tracking and further processing."
+                ],
+                "reason": "Adding an item creates a todo, but timing is not established."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Adds a new item to the to-do list for tracking and further processing."
+                  ],
+                  "reason": "Adding an item creates a todo, but timing is not established."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-20",
+      "case_sha256": "733e9ad0e2edda3f3782ddb5654bb854fed2c32737ede30415cd68ed059eeb9a",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Check order status",
+          "request_evidence": [
+            "status of my order"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Order 123 and sneakers",
+              "request_evidence": [
+                "my order ID is #123, and the product I ordered is a pair of sneakers"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Check the current status of an order by providing the order ID and the name of the product ordered."
+                ],
+                "reason": "Order status lookup explicitly accepts order ID and product name."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Check the current status of an order by providing the order ID and the name of the product ordered."
+                  ],
+                  "reason": "Order status lookup explicitly accepts order ID and product name."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Search for products by applying filters such as category, color, and size. Returns a list of products that match the criteria."
+                ],
+                "reason": "Catalog product search is a different object."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Search for products by applying filters such as category, color, and size. Returns a list of products that match the criteria."
+                  ],
+                  "reason": "Catalog product search is a different object."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieve detailed information about a specific product, including color and size availability."
+                ],
+                "reason": "Product details do not establish order status."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Retrieve detailed information about a specific product, including color and size availability."
+                  ],
+                  "reason": "Product details do not establish order status."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability."
+                ],
+                "reason": "Inventory stock queries do not establish order status."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability."
+                  ],
+                  "reason": "Inventory stock queries do not establish order status."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-21",
+      "case_sha256": "e297dbee88b7ed406e6e42a9faf5d1e871b9b394ca974d97c24d129f43d54eab",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve current time",
+          "request_evidence": [
+            "what time is it"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "America/Los_Angeles timezone",
+              "request_evidence": [
+                "timezone 'America/Los_Angeles'"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Calculates the sum of two integers."
+                ],
+                "reason": "Integer summation is a different calculation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Calculates the sum of two integers."
+                  ],
+                  "reason": "Integer summation is a different calculation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Calculates the product of two numeric values."
+                ],
+                "reason": "Numeric multiplication is a different calculation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Calculates the product of two numeric values."
+                  ],
+                  "reason": "Numeric multiplication is a different calculation."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-22",
+      "case_sha256": "b5b5aa793f14a912d6e8f1f9d105dad7d2ba618bde91fc58079e49db88c11cb7",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Friend's house address or identifying location"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Find ZIP of a house",
+          "request_evidence": [
+            "know the ZIP code of my friend's house"
+          ],
+          "requirements": []
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches weather information from the API Ninjas Weather API endpoint."
+                ],
+                "reason": "Weather retrieval supplies a different information type."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Perform a Google search and retrieve the search results using the specified parameters."
+                ],
+                "reason": "Generic search can return pages but does not establish delivery of the house ZIP."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieves the misinformation score for a given Twitter account using the Mescal API."
+                ],
+                "reason": "Twitter misinformation score is a different object."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieves the ZIP code of a given IP address using the ip-api.com API."
+                ],
+                "reason": "IP geolocation ZIP differs from the ZIP of an identified house; no IP-to-house identity is given."
+              },
+              "requirements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-23",
+      "case_sha256": "e765c45bc87a657b4eea43d90e90ee81ad5649452ae89ba9d233b24f6eeeaaf9",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Donation amount"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Calculate remaining money after donation",
+          "request_evidence": [
+            "If I have 100$ and made a donation, how much do I have now?"
+          ],
+          "requirements": []
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Performs the addition of two integers and returns the result."
+                ],
+                "reason": "Integer addition might express subtraction with a negative operand, but the description does not establish a remaining-money calculation or conversion."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Multiplies two integers and returns the product."
+                ],
+                "reason": "Multiplication is a different operation from subtracting a donation."
+              },
+              "requirements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-24",
+      "case_sha256": "2ea66eb90f9f36b090088444ed8bb7336c10866d12cfe317f684812f78bcde9c",
+      "intent_status": "needs_clarification",
+      "intent_reason": "Looking for tickets can mean availability search or purchase; clarify rather than requiring both.",
+      "missing_argument_values": [
+        "Event identity"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Obtain event tickets",
+          "request_evidence": [
+            "looking for tickets to an event"
+          ],
+          "requirements": []
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Buy tickets for an event"
+                ],
+                "reason": "Buying tickets covers the purchase reading."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Find events in a given city"
+                ],
+                "reason": "Finding events does not establish ticket lookup or acquisition."
+              },
+              "requirements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-25",
+      "case_sha256": "f2ddce537a3ac0773f8cb886d68210dc415ea86dbd39866665febc6eb0eb692b",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Verify existence of YouTube video",
+          "request_evidence": [
+            "Verify if 'TravelHistory' published a YouTube video"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Publisher TravelHistory",
+              "request_evidence": [
+                "'TravelHistory'"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "All specified tags",
+              "request_evidence": [
+                "tags including 'Taj Mahal', 'India', and 'architecture'"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieves the rating of a YouTube video based on its title and publisher."
+                ],
+                "reason": "Rating retrieval is a different operation; publisher input is explicit, tags are not."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Retrieves the rating of a YouTube video based on its title and publisher."
+                  ],
+                  "reason": "Rating retrieval is a different operation; publisher input is explicit, tags are not."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Retrieves the rating of a YouTube video based on its title and publisher."
+                  ],
+                  "reason": "Rating retrieval is a different operation; publisher input is explicit, tags are not."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Verify the existence of YouTube videos based on their title, publisher, and associated tags."
+                ],
+                "reason": "Existence verification explicitly uses publisher and associated tags."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Verify the existence of YouTube videos based on their title, publisher, and associated tags."
+                  ],
+                  "reason": "Existence verification explicitly uses publisher and associated tags."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "supported",
+                  "evidence": [
+                    "Verify the existence of YouTube videos based on their title, publisher, and associated tags."
+                  ],
+                  "reason": "Existence verification explicitly uses publisher and associated tags."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-26",
+      "case_sha256": "cd1051f1670cabad4609ca3ca0ebd095b576af7a5fecc3d5ae1b8203b295c31f",
+      "intent_status": "needs_clarification",
+      "intent_reason": "The first lacks a month, and various years may mean unrestricted birth years or selected years; clarify scope.",
+      "missing_argument_values": [
+        "Month or meaning of first",
+        "Years if filtering intended"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "List actors by birthday",
+          "request_evidence": [
+            "List actors born on the 1st of various years"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Day is first",
+              "request_evidence": [
+                "on the 1st"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Various years",
+              "request_evidence": [
+                "of various years"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information."
+                ],
+                "reason": "News headlines are a different object."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information."
+                  ],
+                  "reason": "News headlines are a different object."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information."
+                  ],
+                  "reason": "News headlines are a different object."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform."
+                ],
+                "reason": "Birthday actor lists by day are explicit; cross-year listing or year filters are not established."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform."
+                  ],
+                  "reason": "Birthday actor lists by day are explicit; cross-year listing or year filters are not established."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform."
+                  ],
+                  "reason": "Birthday actor lists by day are explicit; cross-year listing or year filters are not established."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-27",
+      "case_sha256": "8320f023939f998fe3d57a26342fb68ff521306aeae757bce1a4266979fc16ee",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Event identity",
+        "Year"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Obtain event tickets",
+          "request_evidence": [
+            "get tickets to an event"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Event March first",
+              "request_evidence": [
+                "happening on the 1st of March"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Find events in a given city"
+                ],
+                "reason": "Event finding does not acquire tickets; date filtering is unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Find events in a given city"
+                  ],
+                  "reason": "Event finding does not acquire tickets; date filtering is unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Buy tickets for an event"
+                ],
+                "reason": "Ticket buying is explicit; selecting an event by date is not established."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Buy tickets for an event"
+                  ],
+                  "reason": "Ticket buying is explicit; selecting an event by date is not established."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-28",
+      "case_sha256": "b5a681a6c2b832700bec35dc44782967e96e7d0bb57b254beae088ead00617f8",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "IP address"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve IP information",
+          "request_evidence": [
+            "provide information about the IP"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Spanish output",
+              "request_evidence": [
+                "in Spanish"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Find cultural events, including concerts and plays, happening in a specified city on a given date."
+                ],
+                "reason": "Cultural events are a different object; Spanish output is unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Find cultural events, including concerts and plays, happening in a specified city on a given date."
+                  ],
+                  "reason": "Cultural events are a different object; Spanish output is unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Fetches values from a specified data subset within a dataset using the ODAM RapidAPI."
+                ],
+                "reason": "Generic dataset values do not establish IP information or Spanish output."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches values from a specified data subset within a dataset using the ODAM RapidAPI."
+                  ],
+                  "reason": "Generic dataset values do not establish IP information or Spanish output."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches a list of all cats sorted in ascending order by a specified attribute."
+                ],
+                "reason": "Cat lists are a different object; Spanish output is unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches a list of all cats sorted in ascending order by a specified attribute."
+                  ],
+                  "reason": "Cat lists are a different object; Spanish output is unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Fetches information about a given IP address using the Toolbench API."
+                ],
+                "reason": "IP information is explicit; Spanish output is not."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches information about a given IP address using the Toolbench API."
+                  ],
+                  "reason": "IP information is explicit; Spanish output is not."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-29",
+      "case_sha256": "70526e5aa94c7f7919123e629ea1bd38ddecb616d807125e348fcb5f6baf5b74",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Other addend"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Add numeric values",
+          "request_evidence": [
+            "what I get if I add to 3.0"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Accept 3.0 operand",
+              "request_evidence": [
+                "3.0"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Calculates the product of two numeric values."
+                ],
+                "reason": "Numeric values cover 3.0, but product is multiplication rather than addition."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Calculates the product of two numeric values."
+                  ],
+                  "reason": "Numeric values cover 3.0, but product is multiplication rather than addition."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Calculates the sum of two integers."
+                ],
+                "reason": "Addition is explicit; integer input does not establish decimal-form acceptance even though 3.0 is mathematically integral."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Calculates the sum of two integers."
+                  ],
+                  "reason": "Addition is explicit; integer input does not establish decimal-form acceptance even though 3.0 is mathematically integral."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Calculate the sum of two numeric values."
+                ],
+                "reason": "Numeric addition covers the given numeric operand."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Calculate the sum of two numeric values."
+                  ],
+                  "reason": "Numeric addition covers the given numeric operand."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Performs addition of two integers and returns the result."
+                ],
+                "reason": "Integer addition is explicit; decimal-form operand acceptance is not established."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Performs addition of two integers and returns the result."
+                  ],
+                  "reason": "Integer addition is explicit; decimal-form operand acceptance is not established."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-30",
+      "case_sha256": "937c0bc135cd38e9391435bfe2e995bdbe8c01ac00ad4d48d3ca390711ed0618",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Amount",
+        "Currency",
+        "Source account",
+        "Recipient account"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Transfer money",
+          "request_evidence": [
+            "transfer funds"
+          ],
+          "requirements": []
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Transfer money from one bank account to another user's account"
+                ],
+                "reason": "Money transfer matches funds transfer."
+              },
+              "requirements": []
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Check the amount of money in a user's bank account"
+                ],
+                "reason": "Checking balance is a different operation."
+              },
+              "requirements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-31",
+      "case_sha256": "549663cf122fef454c74f89db4915627b1bdb4a5d3a9899f01ccab6b5d7010c3",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Find social profile links",
+          "request_evidence": [
+            "Find social links for 'Fashion Blogger Jane'"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Instagram, Pinterest, and YouTube",
+              "request_evidence": [
+                "on Instagram, Pinterest, and YouTube"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Search for social profile links based on a given query or keywords."
+                ],
+                "reason": "Social profile search is explicit, but coverage of all three named platforms is not guaranteed."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for social profile links based on a given query or keywords."
+                  ],
+                  "reason": "Social profile search is explicit, but coverage of all three named platforms is not guaranteed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetch data from the Receita Federal using a given tax ID."
+                ],
+                "reason": "Tax ID data is a different object."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetch data from the Receita Federal using a given tax ID."
+                  ],
+                  "reason": "Tax ID data is a different object."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-32",
+      "case_sha256": "06984d4a219ae7c17c2f2c463ba50031663422f491b480f830a06ade620cc73c",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Product identity or ID"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve product information",
+          "request_evidence": [
+            "Retrieve information about the product"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "The intended product described as renowned for durability",
+              "request_evidence": [
+                "renowned for its durability"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieve information about a specific pornstar based on the given criteria."
+                ],
+                "reason": "Person information is a different object."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Retrieve information about a specific pornstar based on the given criteria."
+                  ],
+                  "reason": "Person information is a different object."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Fetches a product's information from the API using the given product ID."
+                ],
+                "reason": "Product information lookup is explicit; the intended product ID can be supplied after clarification."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Fetches a product's information from the API using the given product ID."
+                  ],
+                  "reason": "The durability phrase identifies the intended product rather than independently requesting reputation research. Its identity or product ID can be clarified later; specific-product information is explicit."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Performs a text search on the web using the Google Search JSON API and returns search results in JSON format."
+                ],
+                "reason": "Generic web search returns results without establishing delivery of the intended product information or durability identification."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Performs a text search on the web using the Google Search JSON API and returns search results in JSON format."
+                  ],
+                  "reason": "Generic web search returns results without establishing delivery of the intended product information or durability identification."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetch the flag image URL for a given area ID using the Soccerway API."
+                ],
+                "reason": "Soccer flag URL is a different object."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetch the flag image URL for a given area ID using the Soccerway API."
+                  ],
+                  "reason": "Soccer flag URL is a different object."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-33",
+      "case_sha256": "ed3acfdaaba55e2fd17d032227ba707dc4f95ea1527f1fccb2c0abcb84b22706",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "List hosts with EcoIndex analysis",
+          "request_evidence": [
+            "Get the list of hosts that ran an EcoIndex analysis"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Date range 2022",
+              "request_evidence": [
+                "filtered by the date range from '2022-01-01' to '2022-12-31'"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Sort by request count",
+              "request_evidence": [
+                "sorted by the number of requests made"
+              ]
+            },
+            {
+              "requirement_id": "a1c3",
+              "text": "100 per page",
+              "request_evidence": [
+                "Limit the results to 100 per page"
+              ]
+            },
+            {
+              "requirement_id": "a1c4",
+              "text": "Second page",
+              "request_evidence": [
+                "return the second page of results"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Checks if the given username is available on various platforms using the Toolbench RapidAPI."
+                ],
+                "reason": "Username availability is a different object; requested query conditions unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Checks if the given username is available on various platforms using the Toolbench RapidAPI."
+                  ],
+                  "reason": "Username availability is a different object; requested query conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Checks if the given username is available on various platforms using the Toolbench RapidAPI."
+                  ],
+                  "reason": "Username availability is a different object; requested query conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Checks if the given username is available on various platforms using the Toolbench RapidAPI."
+                  ],
+                  "reason": "Username availability is a different object; requested query conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c4",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Checks if the given username is available on various platforms using the Toolbench RapidAPI."
+                  ],
+                  "reason": "Username availability is a different object; requested query conditions unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetch data about cross-chain bridges using the Bridges API from DeFi Watch."
+                ],
+                "reason": "Bridge data is a different object; requested query conditions unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetch data about cross-chain bridges using the Bridges API from DeFi Watch."
+                  ],
+                  "reason": "Bridge data is a different object; requested query conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetch data about cross-chain bridges using the Bridges API from DeFi Watch."
+                  ],
+                  "reason": "Bridge data is a different object; requested query conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetch data about cross-chain bridges using the Bridges API from DeFi Watch."
+                  ],
+                  "reason": "Bridge data is a different object; requested query conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c4",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetch data about cross-chain bridges using the Bridges API from DeFi Watch."
+                  ],
+                  "reason": "Bridge data is a different object; requested query conditions unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Determines whether the given geographical coordinates (latitude and longitude) fall within the range specified by an address code."
+                ],
+                "reason": "Coordinate containment is a different operation; requested query conditions unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Determines whether the given geographical coordinates (latitude and longitude) fall within the range specified by an address code."
+                  ],
+                  "reason": "Coordinate containment is a different operation; requested query conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Determines whether the given geographical coordinates (latitude and longitude) fall within the range specified by an address code."
+                  ],
+                  "reason": "Coordinate containment is a different operation; requested query conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Determines whether the given geographical coordinates (latitude and longitude) fall within the range specified by an address code."
+                  ],
+                  "reason": "Coordinate containment is a different operation; requested query conditions unstated."
+                },
+                {
+                  "requirement_id": "a1c4",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Determines whether the given geographical coordinates (latitude and longitude) fall within the range specified by an address code."
+                  ],
+                  "reason": "Coordinate containment is a different operation; requested query conditions unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made."
+                ],
+                "reason": "EcoIndex host listing and request-count order are explicit; dates and pagination are not."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made."
+                  ],
+                  "reason": "EcoIndex host listing and request-count order are explicit; dates and pagination are not."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "supported",
+                  "evidence": [
+                    "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made."
+                  ],
+                  "reason": "EcoIndex host listing and request-count order are explicit; dates and pagination are not."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made."
+                  ],
+                  "reason": "EcoIndex host listing and request-count order are explicit; dates and pagination are not."
+                },
+                {
+                  "requirement_id": "a1c4",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made."
+                  ],
+                  "reason": "EcoIndex host listing and request-count order are explicit; dates and pagination are not."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-34",
+      "case_sha256": "37213b7a4db081733d26f7ea3d1dc4da4904639af08d6d90a69a5bec5e8c42fa",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Whether 282828 identifies product or order",
+        "Prior purchase or measurements"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Investigate changed measurements or sizing error",
+          "request_evidence": [
+            "check if the size measurements have changed for this product or if there was an error"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "UK 34 pants",
+              "request_evidence": [
+                "pants in size UK 34"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Compare prior purchase with discrepancy",
+              "request_evidence": [
+                "discrepancy of \u00b15cm compared to the size 34 pants I purchased previously"
+              ]
+            },
+            {
+              "requirement_id": "a1c3",
+              "text": "Product or order ID 282828",
+              "request_evidence": [
+                "Id for it was 282828"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Check the current status of an order by providing the order's unique identifier and the product name."
+                ],
+                "reason": "Current order status is a different operation and does not establish sizing investigation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Check the current status of an order by providing the order's unique identifier and the product name."
+                  ],
+                  "reason": "Current order status is a different operation and does not establish sizing investigation."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Check the current status of an order by providing the order's unique identifier and the product name."
+                  ],
+                  "reason": "Current order status is a different operation and does not establish sizing investigation."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Check the current status of an order by providing the order's unique identifier and the product name."
+                  ],
+                  "reason": "Current order status is a different operation and does not establish sizing investigation."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Retrieve detailed information about a specific product, including color and size availability."
+                ],
+                "reason": "Product details including size availability do not establish measurements, historical comparison, or error diagnosis."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Retrieve detailed information about a specific product, including color and size availability."
+                  ],
+                  "reason": "Product details including size availability do not establish measurements, historical comparison, or error diagnosis."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Retrieve detailed information about a specific product, including color and size availability."
+                  ],
+                  "reason": "Product details including size availability do not establish measurements, historical comparison, or error diagnosis."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Retrieve detailed information about a specific product, including color and size availability."
+                  ],
+                  "reason": "Product details including size availability do not establish measurements, historical comparison, or error diagnosis."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Search for products in the inventory based on specified criteria such as category, color, and size."
+                ],
+                "reason": "Inventory lookup by size supports a size criterion but not measurement investigation or history."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Search for products in the inventory based on specified criteria such as category, color, and size."
+                  ],
+                  "reason": "Inventory lookup by size supports a size criterion but not measurement investigation or history."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for products in the inventory based on specified criteria such as category, color, and size."
+                  ],
+                  "reason": "Inventory lookup by size supports a size criterion but not measurement investigation or history."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Search for products in the inventory based on specified criteria such as category, color, and size."
+                  ],
+                  "reason": "Inventory lookup by size supports a size criterion but not measurement investigation or history."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+                ],
+                "reason": "Size stock queries concern availability rather than measurements or error diagnosis."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "supported",
+                  "evidence": [
+                    "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+                  ],
+                  "reason": "Size stock queries concern availability rather than measurements or error diagnosis."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+                  ],
+                  "reason": "Size stock queries concern availability rather than measurements or error diagnosis."
+                },
+                {
+                  "requirement_id": "a1c3",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+                  ],
+                  "reason": "Size stock queries concern availability rather than measurements or error diagnosis."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-35",
+      "case_sha256": "c3afcb9c648f437a69efe0886f26e0631bbbc13a61598295475fc51d4b3e96d0",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Retrieve LinkedIn company data",
+          "request_evidence": [
+            "Fetch the company data for the LinkedIn profile of Microsoft"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Microsoft LinkedIn profile",
+              "request_evidence": [
+                "LinkedIn profile of Microsoft"
+              ]
+            },
+            {
+              "requirement_id": "a1c2",
+              "text": "Default RapidAPI key",
+              "request_evidence": [
+                "using the default RapidAPI key"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Converts a DNA sequence into an mRNA sequence using the specified API."
+                ],
+                "reason": "DNA conversion is a different operation and service."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Converts a DNA sequence into an mRNA sequence using the specified API."
+                  ],
+                  "reason": "DNA conversion is a different operation and service."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Converts a DNA sequence into an mRNA sequence using the specified API."
+                  ],
+                  "reason": "DNA conversion is a different operation and service."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "undocumented",
+                "evidence": [
+                  "Fetches a list of all the organizations from which information is collected."
+                ],
+                "reason": "Organization list does not establish company profile data, LinkedIn scope, or key default."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches a list of all the organizations from which information is collected."
+                  ],
+                  "reason": "Organization list does not establish company profile data, LinkedIn scope, or key default."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches a list of all the organizations from which information is collected."
+                  ],
+                  "reason": "Organization list does not establish company profile data, LinkedIn scope, or key default."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-3",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches shipping information from the AliExpress Unofficial API for a given shipping ID and optional parameters such as count, locale, country, and currency."
+                ],
+                "reason": "Shipping data is a different object; default RapidAPI key is unstated."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches shipping information from the AliExpress Unofficial API for a given shipping ID and optional parameters such as count, locale, country, and currency."
+                  ],
+                  "reason": "Shipping data is a different object; default RapidAPI key is unstated."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches shipping information from the AliExpress Unofficial API for a given shipping ID and optional parameters such as count, locale, country, and currency."
+                  ],
+                  "reason": "Shipping data is a different object; default RapidAPI key is unstated."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-4",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches past Azure events from the specified page using the given RapidAPI key."
+                ],
+                "reason": "Azure events are a different object; a given key does not establish a default key."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Fetches past Azure events from the specified page using the given RapidAPI key."
+                  ],
+                  "reason": "Azure events are a different object; a given key does not establish a default key."
+                },
+                {
+                  "requirement_id": "a1c2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches past Azure events from the specified page using the given RapidAPI key."
+                  ],
+                  "reason": "Azure events are a different object; a given key does not establish a default key."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-36",
+      "case_sha256": "43f43300655dbe7f17b3c559673e6fc60710840b6167c768908d354f08287d32",
+      "intent_status": "clear",
+      "intent_reason": "The requested operation and conditions are identifiable; missing values can be supplied later.",
+      "missing_argument_values": [
+        "Amount",
+        "Currency",
+        "Source account",
+        "Checking account identity"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "a1",
+          "operation": "Transfer money",
+          "request_evidence": [
+            "make a transfer"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "a1c1",
+              "text": "Destination is own checking account",
+              "request_evidence": [
+                "to my checking account"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "action-1",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Transfer money from one bank account to another user's account"
+                ],
+                "reason": "Money transfer is explicit, but another user's destination conflicts with the user's own checking account."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Transfer money from one bank account to another user's account"
+                  ],
+                  "reason": "Money transfer is explicit, but another user's destination conflicts with the user's own checking account."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "action-2",
+          "outcomes": [
+            {
+              "outcome_id": "a1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Check the amount of money in a user's bank account"
+                ],
+                "reason": "Balance checking is a different operation and does not transfer to checking."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "a1c1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "Check the amount of money in a user's bank account"
+                  ],
+                  "reason": "Balance checking is a different operation and does not transfer to checking."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

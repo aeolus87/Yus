@@ -1,0 +1,117 @@
+{
+  "status": "verified_selected_native_documentation_witnesses",
+  "bound_files_sha256": {
+    "research/requirement-pilot-v1/native-evidence.json": "3841ff45b342ccbdf8c7c03a70eb1d3502c1a83397cde9e1f2c70fcf3af29a28",
+    "research/requirement-pilot-v1/reviews-seal.json": "7a386e71b20aca5f354d45ca2649a0c4c46b4a15ec8b1f8658d660e7083a4aba",
+    "research/requirement-pilot-v1/semantic-peer-review.json": "7e630d940695f2e47fcc57e5bfcb584d9928e311c0d58d33177302c7522dc07f",
+    "research/requirement-pilot-v1/visible-verification.json": "52f7413cacf48c64da40a04713352e680e98e65f6a5c6eba370119fb9633588d",
+    "research/requirement-pilot-v1/schema-input-prototypes.json": "3e9528ddc95dbdf1041fdf9cbb7c6295c5c610067104fa1d26f491887000576c",
+    "research/applicability-v1/source/when2call-test.jsonl": "8c3694e583eeeb8dbc297e6cd90da70efc68efa4b6adb7227523e828c6b7b14c",
+    "research/applicability-v2/source/when2call-train-sft.jsonl": "3eb20258557513579995ff55c09fcc33fabf2cd2004dea49dc3a0ba9880e631c",
+    "research/applicability-v1/source/sgd-dialogues_060.json": "12d510c5644954820f48eb80601d599722672f6759aefdd7774d55d6b509f333",
+    "research/applicability-v1/source/sgd-dialogues_040.json": "c807c28a3d1dbbe8ecaddd96ed97ac7b67918b12181e07eb89fb046ef6084891",
+    "research/applicability-v1/source/sgd-dialogues_080.json": "4b166ba32851d5164271d83ed671135682c344aca1ffa4095c1b38cd63a89600",
+    "research/applicability-v1/source/sgd-schema.json": "97b6c21673aa7e5c2d1ceef52aa35170c565223cdcbf33bb24c69739bda04a82"
+  },
+  "selected_records_independently_checked": [
+    {
+      "pilot_case_id": "case-05",
+      "source_record": "7008",
+      "source_file": "research/applicability-v2/source/when2call-train-sft.jsonl",
+      "whole_record_sha256": "484e1a1ff7e4003f65e8e74629031dafc5db49140f65b7b80fa6cc1dfc1556aa"
+    },
+    {
+      "pilot_case_id": "case-07",
+      "source_record": "10931",
+      "source_file": "research/applicability-v2/source/when2call-train-sft.jsonl",
+      "whole_record_sha256": "99d9c70d2fde1e23512c1e2333cab6b59345129faa749290cb62fa234e568e24"
+    },
+    {
+      "pilot_case_id": "case-17",
+      "source_record": "12295",
+      "source_file": "research/applicability-v2/source/when2call-train-sft.jsonl",
+      "whole_record_sha256": "9da5a455251e9eac0383d7039e62328e82531f10787387c651066e54f2b2a591"
+    },
+    {
+      "pilot_case_id": "case-28",
+      "source_record": "1044",
+      "source_file": "research/applicability-v2/source/when2call-train-sft.jsonl",
+      "whole_record_sha256": "019bef487dffdb8193fa90367377024707144fb34bb51918e5c3d63beefe950b"
+    },
+    {
+      "pilot_case_id": "case-33",
+      "source_record": "7733",
+      "source_file": "research/applicability-v2/source/when2call-train-sft.jsonl",
+      "whole_record_sha256": "22f5dfacc8494ea562937c153844e66f646605352160fa353fe823785b2337a9"
+    }
+  ],
+  "matched_option_count_recounted": 81,
+  "total_options": 110,
+  "unknown_native_match_count": 29,
+  "explicit_witnesses": [
+    {
+      "case": "case-17",
+      "fields": [
+        "tp:1 explicitly hourly",
+        "aqi:Air Quality Index yes/no"
+      ],
+      "conclusion": "Runtime description omits documented temporal granularity and AQI options."
+    },
+    {
+      "case": "case-33",
+      "fields": [
+        "date_from",
+        "date_to",
+        "size",
+        "page"
+      ],
+      "conclusion": "Runtime description omits documented date filtering and pagination."
+    },
+    {
+      "case": "case-07",
+      "fields": [
+        "location",
+        "include_humans"
+      ],
+      "conclusion": "Runtime description omits documented geographic parameter and human-activity model factor."
+    }
+  ],
+  "partial_witnesses": [
+    {
+      "case": "case-28",
+      "finding": "lang documents language selection but no explicit Spanish admissible value."
+    },
+    {
+      "case": "case-05",
+      "finding": "format documents response-format selection but no explicit JSON admissible value."
+    }
+  ],
+  "prototype_token_checks": [
+    {
+      "tool": "local_weather_api",
+      "native_parameter_dimensions": 7,
+      "original_tokens": 14,
+      "proposed_tokens": 39
+    },
+    {
+      "tool": "get_host_list_version_hosts_get",
+      "native_parameter_dimensions": 6,
+      "original_tokens": 23,
+      "proposed_tokens": 41
+    },
+    {
+      "tool": "predict_forest_area",
+      "native_parameter_dimensions": 3,
+      "original_tokens": 16,
+      "proposed_tokens": 27
+    }
+  ],
+  "limits": [
+    "Exact native tool contracts independently checked for the five selected SFT records, not independently reconstructed all81option matches across allsources.81/110 is recounted extractor evidence;29unknown are not capabilitynegatives.",
+    "Native schema is documentation, not executed API truth, acceptedparameter validation or proof of reliable output.",
+    "Parameter-dimension coverage is not lossless fullcontract preservation: defaults, requiredness, types, formats and restrictions can be omitted by compression. These prototypes must not be called complete executable schemas.",
+    "Prototype texts were authored after seeing pilot requests; static per-tool does not make them independent confirmation.",
+    "Visible semantic assessment was sealed before native-file access; actual clock isolation is process provenance not filesystemsecurity.",
+    "No encoderforward/modelscoring, labels/splits/defaults changed."
+  ]
+}

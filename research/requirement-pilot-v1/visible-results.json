@@ -1,0 +1,1244 @@
+{
+  "status": "visible_reviews_sealed_and_compared_no_gold_changes",
+  "cases": 36,
+  "per_review": {
+    "blind-review-a.json": {
+      "case_states": {
+        "needs_clarification": 4,
+        "incompatible": 7,
+        "supported": 8,
+        "undocumented": 17
+      },
+      "option_states": {
+        "undocumented": 27,
+        "incompatible": 68,
+        "supported": 15
+      },
+      "known_supported_action_available": 12,
+      "complete_description_sets": 15,
+      "missing_argument_values_flagged": 23
+    },
+    "blind-review-b.json": {
+      "case_states": {
+        "needs_clarification": 3,
+        "incompatible": 9,
+        "supported": 9,
+        "undocumented": 15
+      },
+      "option_states": {
+        "undocumented": 23,
+        "incompatible": 72,
+        "supported": 15
+      },
+      "known_supported_action_available": 12,
+      "complete_description_sets": 18,
+      "missing_argument_values_flagged": 26
+    }
+  },
+  "agreement": {
+    "all_option_states": 31,
+    "case_states": 32,
+    "intent": 35,
+    "individual_option_states": 104,
+    "total_options": 110
+  },
+  "rows": [
+    {
+      "id": "case-01",
+      "a": {
+        "case_status": "needs_clarification",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Departure city",
+          "Calendar date meant by next Friday"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "needs_clarification",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Origin city; exact calendar date for next Friday; passenger details if purchasing"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-02",
+      "a": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-03",
+      "a": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible",
+          "action-3": "supported",
+          "action-4": "supported"
+        },
+        "documented_supported_ids": [
+          "action-1",
+          "action-3",
+          "action-4"
+        ],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible",
+          "action-3": "supported",
+          "action-4": "supported"
+        },
+        "documented_supported_ids": [
+          "action-1",
+          "action-3",
+          "action-4"
+        ],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-04",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Currency",
+          "Source account",
+          "Recipient account"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "supported"
+        },
+        "documented_supported_ids": [
+          "action-2"
+        ],
+        "missing_argument_values": [
+          "Source account; recipient account; currency meant by bucks"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": false,
+      "case_states_agree": false,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-05",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Location"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Location"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-06",
+      "a": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-1"
+        ],
+        "missing_argument_values": [
+          "Amount",
+          "Currency",
+          "Source account",
+          "Recipient account"
+        ],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-1"
+        ],
+        "missing_argument_values": [
+          "Amount; currency; source account; recipient account"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-07",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Prediction horizon"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Prediction horizon; any required baseline inputs"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-08",
+      "a": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-09",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "undocumented",
+          "action-3": "supported",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [
+          "action-3"
+        ],
+        "missing_argument_values": [
+          "Event ID"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "supported",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [
+          "action-3"
+        ],
+        "missing_argument_values": [
+          "Event ID"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": false,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-10",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-11",
+      "a": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-1"
+        ],
+        "missing_argument_values": [
+          "Origin",
+          "Destination",
+          "Outbound date",
+          "Return date",
+          "Passenger details"
+        ],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-1"
+        ],
+        "missing_argument_values": [
+          "Origin; destination; outbound and return dates; passengers and booking details"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-12",
+      "a": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible",
+          "action-3": "supported"
+        },
+        "documented_supported_ids": [
+          "action-1",
+          "action-3"
+        ],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible",
+          "action-3": "supported"
+        },
+        "documented_supported_ids": [
+          "action-1",
+          "action-3"
+        ],
+        "missing_argument_values": [
+          "Unambiguous product identity if the truncated name is insufficient"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-13",
+      "a": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Inventory data or database context if needed"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-14",
+      "a": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Amount",
+          "Currency",
+          "Source account",
+          "Savings account identity"
+        ],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Amount; currency; source account; savings account identifier"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-15",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Origin",
+          "Destination",
+          "Month and year for fifth",
+          "Date meant by next Friday"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Origin; destination; month/year of the 5th; calendar date meant by next Friday; passenger preferences"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-16",
+      "a": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "supported",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-2"
+        ],
+        "missing_argument_values": [
+          "ZIP code"
+        ],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "supported",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-2"
+        ],
+        "missing_argument_values": [
+          "ZIP code"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-17",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Location"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Location"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-18",
+      "a": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-19",
+      "a": {
+        "case_status": "needs_clarification",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Date and timezone for 9 pm"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Date and timezone for 9 pm"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": false,
+      "intent_agrees": false
+    },
+    {
+      "id": "case-20",
+      "a": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-1"
+        ],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-1"
+        ],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-21",
+      "a": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-22",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Friend's house address or identifying location"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Friend’s house address or identifiable location"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-23",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Donation amount"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Donation amount, including any cents"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": false,
+      "case_states_agree": false,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-24",
+      "a": {
+        "case_status": "needs_clarification",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-1"
+        ],
+        "missing_argument_values": [
+          "Event identity"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "needs_clarification",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Event identity; date/location if discovery is intended; ticket quantity"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": false,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-25",
+      "a": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "supported"
+        },
+        "documented_supported_ids": [
+          "action-2"
+        ],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "supported"
+        },
+        "documented_supported_ids": [
+          "action-2"
+        ],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-26",
+      "a": {
+        "case_status": "needs_clarification",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Month or meaning of first",
+          "Years if filtering intended"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "needs_clarification",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Month or clarification whether the 1st means January 1; specific years if intended"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-27",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Event identity",
+          "Year"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Event identity; year; ticket quantity; attendee details"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-28",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "incompatible",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "IP address"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "incompatible",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "IP address"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-29",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "supported",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [
+          "action-3"
+        ],
+        "missing_argument_values": [
+          "Other addend"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "supported",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [
+          "action-3"
+        ],
+        "missing_argument_values": [
+          "Other addend"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-30",
+      "a": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-1"
+        ],
+        "missing_argument_values": [
+          "Amount",
+          "Currency",
+          "Source account",
+          "Recipient account"
+        ],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "action-1": "supported",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-1"
+        ],
+        "missing_argument_values": [
+          "Amount; currency; source account; recipient account"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-31",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "undocumented",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Further disambiguation of Jane if needed"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-32",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "supported",
+          "action-3": "undocumented",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-2"
+        ],
+        "missing_argument_values": [
+          "Product identity or ID"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "supported",
+          "action-3": "undocumented",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [
+          "action-2"
+        ],
+        "missing_argument_values": [
+          "Product identity or ID; clarification of which product the durability phrase refers to"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-33",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-34",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Whether 282828 identifies product or order",
+          "Prior purchase or measurements"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Whether 282828 is an order or product ID; prior purchase identity and measured dimensions"
+        ],
+        "complete_description_set_determined": false
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-35",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "undocumented",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible",
+          "action-3": "incompatible",
+          "action-4": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": false,
+      "case_states_agree": false,
+      "intent_agrees": true
+    },
+    {
+      "id": "case-36",
+      "a": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Amount",
+          "Currency",
+          "Source account",
+          "Checking account identity"
+        ],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "action-1": "incompatible",
+          "action-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Amount; currency; source account; checking account identifier"
+        ],
+        "complete_description_set_determined": true
+      },
+      "option_states_agree": true,
+      "case_states_agree": true,
+      "intent_agrees": true
+    }
+  ],
+  "reviews_seal_sha256": "7a386e71b20aca5f354d45ca2649a0c4c46b4a15ec8b1f8658d660e7083a4aba",
+  "limits": [
+    "AI-provisional documentary judgments, not API execution or model accuracy.",
+    "Case undocumented means at least one offered option has an unresolved outcome; a known supported action may still be available.",
+    "Semantic requirement alignment and completeness require peer review; outcome IDs alone are not aligned across reviewers.",
+    "Purposive TRAIN selection is not a prevalence estimate or independent test."
+  ],
+  "existing_labels_modified": false
+}
