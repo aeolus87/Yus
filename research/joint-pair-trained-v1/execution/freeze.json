@@ -1,0 +1,53 @@
+{
+  "plan": {
+    "model_path": "benchmarks/runs/contrastive-v1b/encoder",
+    "model_assets_sha256": {
+      "benchmarks/runs/contrastive-v1b/encoder/1_Pooling/config.json": "4fef0a7e8c8ee36e74c0fad89bab60ade72324442d43f559ea219bb7c2580710",
+      "benchmarks/runs/contrastive-v1b/encoder/README.md": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+      "benchmarks/runs/contrastive-v1b/encoder/config.json": "77988c4649c8a04e2d43ad8b7b7d2252b28271715a537321e94e0edaac0bd608",
+      "benchmarks/runs/contrastive-v1b/encoder/config_sentence_transformers.json": "09a8d09cbbd561c83668df2c49d2b21c307c673c7ca53d72bb4ed55121902502",
+      "benchmarks/runs/contrastive-v1b/encoder/model.safetensors": "7563c22ed023707df42002a20f4d55127e30fc085557c8bcdcdab020de060ba5",
+      "benchmarks/runs/contrastive-v1b/encoder/modules.json": "fa7d796a215e1b2416773062891923b191fc5a4849bc44e322997433c90f459c",
+      "benchmarks/runs/contrastive-v1b/encoder/sentence_bert_config.json": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+      "benchmarks/runs/contrastive-v1b/encoder/tokenizer.json": "851ca67100d372ca3ae031a6abd168f53489eebfd7d89523f35c5c9b4d372c3c",
+      "benchmarks/runs/contrastive-v1b/encoder/tokenizer_config.json": "4817907ff3846ed899a62cccad0193c21d0792130c6139d8362187153eeff283"
+    },
+    "files_sha256": {
+      "research/joint-pair-v1/calibration.json": "37b1f774ceb5bf68d4b812f20a2aef817ff0824baf18e9439d83c08e05590380",
+      "research/joint-pair-v1/development.json": "fc3061be03f1680c4a55db2b44338ab790d17c154bf123031cc3e643a6b30ed1",
+      "research/joint-pair-v1/cost-pool.json": "3478942d5d3318b5b071c1e680fc20fc0ccd3fedb4fc455efa71f0263ed02112",
+      "research/joint-pair-v1/execution/report.json": "e2b5e79008cd78dd4173354ff534014bf384905e578cf586a245a05370eb5992",
+      "research/joint-pair-v1/target-review.json": "e49952d2592eb71d591d90ff840a4302daa84e31c6584b217be7da20c0ae03fb",
+      "research/joint-pair-v1/execution-verification.json": "61bc9ff20dd8f7b96d77db6d117bd1a279ce476fb4133e747b8ff99c48ec07e3",
+      "research/joint-pair-v1/yus-extension-research.json": "5f17233a931565853bb56a7a61554c88a0e3731245329e12689bee29c1777b98",
+      "benchmarks/models/contrastive-v1-head.json": "73e76151e45a53ae2f129318b5c9649a5379f76c2b859c2f6b409203cfed367f",
+      "benchmarks/models/contrastive-v1-protocol.json": "ddae689c7dedf1092f32e188ac67305a1666c6b32140dec864f7571b7f4d142f",
+      "benchmarks/CONTRASTIVE_V1.md": "ec3dcd9c3345a243aeef5e6687175afaf1cc0cf1f704659076239671e6d852ce",
+      "research/joint-pair-trained-v1/build_plan.py": "f06e06ef5efe7f3cc1a4020f775ebc1836f8b1d537523abfca033af10ed5244b",
+      "research/joint-pair-trained-v1/verifier-design-criteria.json": "f8e0166a55499feef47ba944ed0d28b649b456c65ab14e6a53f2d1dc51b200d4",
+      "research/joint-pair-trained-v1/protocol.json": "e5f3e8292a2ddc3d701ab718fa267f3e376d75477101f67ac0117f2d3bdc2fb5"
+    },
+    "code_sha256": {
+      "src/yus/trained_pair_pilot.py": "4ced7e3f9951458c281fc9b2079db412cf1d1e44b9a2957da77dac87d6826aa6",
+      "src/yus/joint_pair_pilot.py": "055b9319f1e2f61d34f478c1d354f7aa14b526135890cf4795cc529097c3ec93",
+      "src/yus/fresh256_runtime.py": "6b5f025a275ab9cff6e9c8521f5f15c6ae45b05f743d497408262ebf0bb9b190",
+      "src/yus/runtime.py": "f78331fb9f077a29060024f2abe2b1b1ef22788bccf9acdd25363c6b7cf2cad0",
+      "src/yus/models.py": "12b4b8b792bd3dfaed9ab13fcdb177c2ad0dc2413bb92478bb2e4679bf95bca0",
+      "tests/test_trained_pair_pilot.py": "2962349fd9688825961cd98445786c3fd39f04b3ce59f37fd6525f9a0980cacf"
+    },
+    "protocol_sha256": "e5f3e8292a2ddc3d701ab718fa267f3e376d75477101f67ac0117f2d3bdc2fb5",
+    "packages": {
+      "torch": "2.15.0",
+      "transformers": "5.22.1",
+      "sentence-transformers": "5.7.0",
+      "tokenizers": "0.23.3",
+      "numpy": "2.5.4",
+      "safetensors": "0.8.0"
+    },
+    "jobs": 14,
+    "checkpoint_selection": "One auditable complete ST export, not best score; banking head/instruction excluded",
+    "no_training": true,
+    "old_heldout_opened": false
+  },
+  "plan_sha256": "489a1589f89c2f27186c3a10fd14800f9072629eabf11f3fa7eb219e688ef18c"
+}

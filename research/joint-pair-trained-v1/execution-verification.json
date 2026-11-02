@@ -1,0 +1,55 @@
+{
+  "status": "verified_trained_transfer_rejected_saved_output_replay_no_rerun",
+  "reviewer": "joint_verifier",
+  "report_sha256": "846549de55fb07706a9f5bda7f13f197004a862a776e2f53dc68578e55c2ac29",
+  "plan_sha256": "489a1589f89c2f27186c3a10fd14800f9072629eabf11f3fa7eb219e688ef18c",
+  "approval_sha256": "31481e7d598720606794787e39a35ddc72eda6ca255bd5e8c98e0da8689af563",
+  "jobs_verified": 14,
+  "elapsed_seconds": 67.32461458398029,
+  "summary": {
+    "development_counts": {
+      "total": 32,
+      "supported": 16,
+      "known_none": 16,
+      "forced_correct": 10,
+      "correct_accepted": 0,
+      "wrong_supported_accepted": 0,
+      "supported_refused": 16,
+      "known_none_refused": 16,
+      "known_none_accepted": 0,
+      "ties": 0,
+      "errors": 0
+    },
+    "threshold": 0.8568944637157823,
+    "peak_process_rss_bytes": 562331648,
+    "checkpoint_bytes": 90864192,
+    "artifact_bytes": 91588720,
+    "fresh_first_ms_range": [
+      115.641583,
+      138.191083
+    ],
+    "launch_first_ms_range": [
+      2327.352916,
+      2931.670958
+    ],
+    "repeated_p95_by_options": {
+      "2": 9.945125,
+      "4": 10.528625,
+      "8": 12.713209
+    }
+  },
+  "verified": [
+    "IndependentlyrecomputedownCALcutoff,completevalidsetrank/accept/refusal/tiecountsandstrata/gatesfromsavedrows.",
+    "Replayed3coldquantilesand30warmtimingsperconditionat2/4/8tools,allcostgatearithmetic,RSS,profile/checkpointandbundlebytes.",
+    "All14exclusivejobmarkers/results,2quality+12cost, profilecalibrationhash and thresholds agree.",
+    "Frozenplaninput/code/assets/packages unchanged; originaltwoarmsread-onlycopiesexact, no reruns.",
+    "No oldheldoutpath,training,thresholdsweep,checkpointselectionbycurrentresults or runtimepromotion."
+  ],
+  "limits": [
+    "Posthoc inspecteddiagnostic64AIreviewedcases,notfreshconfirmation.",
+    "TrainedencoderrawprosetransferexcludesnativeBankingprompt/77classhead/gate;notoriginalspecialistend-to-end.",
+    "Learnedreader10of16versusstock9andTiny11; smallcountsnooverallmodelranking.",
+    "Allthree0usefulacceptedandallDEVrequestsrefused; lowercutoffnotapplied.",
+    "3coldtrialp95max3, baselinecapacity8,launchresearchoverhead andsequentialtimingcomparisons."
+  ]
+}

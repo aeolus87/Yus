@@ -1,0 +1,116 @@
+{
+  "status": "read_only_trained_transfer_saved_quality_no_rerun",
+  "cutoff": 0.8568944637157823,
+  "highest_calibration_known_none": {
+    "id": "jp-02-08",
+    "request": "Convert binary data to hexadecimal and return a text string, not bytes.",
+    "score": 0.8568944637157822
+  },
+  "correct_ids": [
+    "jp-05-01",
+    "jp-05-02",
+    "jp-05-04",
+    "jp-06-01",
+    "jp-06-02",
+    "jp-06-04",
+    "jp-07-02",
+    "jp-07-03",
+    "jp-07-04",
+    "jp-08-02"
+  ],
+  "misses": [
+    {
+      "id": "jp-05-03",
+      "request": "Find the first matching value starting the search at array index three.",
+      "forced_choice": "action-e1ec9359aa",
+      "valid_option_ids": [
+        "action-32c95f69e6"
+      ],
+      "scores": {
+        "action-32c95f69e6": 0.4336489003476599,
+        "action-e1ec9359aa": 0.46776314172571637
+      }
+    },
+    {
+      "id": "jp-06-03",
+      "request": "Take one element from the beginning using the default count, keeping the result as an array.",
+      "forced_choice": "action-b0379e9e2b",
+      "valid_option_ids": [
+        "action-8a355d1c5f"
+      ],
+      "scores": {
+        "action-8a355d1c5f": 0.6154289098619343,
+        "action-b0379e9e2b": 0.6354514924168176
+      }
+    },
+    {
+      "id": "jp-07-01",
+      "request": "Iterate over this valid UTF-8 string and yield each Unicode scalar value alone.",
+      "forced_choice": "action-fd6db2b30c",
+      "valid_option_ids": [
+        "action-4390be6cff"
+      ],
+      "scores": {
+        "action-4390be6cff": 0.6779979818857149,
+        "action-fd6db2b30c": 0.7733472457884506
+      }
+    },
+    {
+      "id": "jp-08-01",
+      "request": "Return an iterator yielding only the first three values of this ten-value iterator.",
+      "forced_choice": "action-ea259fc54d",
+      "valid_option_ids": [
+        "action-2137cfd400"
+      ],
+      "scores": {
+        "action-2137cfd400": 0.4358625346967787,
+        "action-ea259fc54d": 0.4944463577651986
+      }
+    },
+    {
+      "id": "jp-08-03",
+      "request": "Limit the iterator to at most five yielded values; fewer is fine if it ends sooner.",
+      "forced_choice": "action-ea259fc54d",
+      "valid_option_ids": [
+        "action-2137cfd400"
+      ],
+      "scores": {
+        "action-2137cfd400": 0.5015712599198119,
+        "action-ea259fc54d": 0.5189993540792766
+      }
+    },
+    {
+      "id": "jp-08-04",
+      "request": "Ignore the initial five values and then yield the entire remainder.",
+      "forced_choice": "action-2137cfd400",
+      "valid_option_ids": [
+        "action-ea259fc54d"
+      ],
+      "scores": {
+        "action-2137cfd400": 0.3133535071035571,
+        "action-ea259fc54d": 0.3081520666315154
+      }
+    }
+  ],
+  "comparisons": {
+    "cosine": {
+      "fixed_by_trained": [
+        "jp-05-02"
+      ],
+      "broken_by_trained": [],
+      "both_correct": 9
+    },
+    "joint": {
+      "fixed_by_trained": [
+        "jp-05-01",
+        "jp-06-02"
+      ],
+      "broken_by_trained": [
+        "jp-06-03",
+        "jp-07-01",
+        "jp-08-03"
+      ],
+      "both_correct": 8
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "status": "candidate_rejected",
+  "scope": "Existing trained banking reader encoder-only raw-text transfer on inspected tool-routing examples, not native trained classifier",
+  "report_sha256": "846549de55fb07706a9f5bda7f13f197004a862a776e2f53dc68578e55c2ac29",
+  "one_attempt": true,
+  "workers": 14,
+  "elapsed_seconds": 67.32461458398029,
+  "three_way_counts": {
+    "cosine": {
+      "total": 32,
+      "supported": 16,
+      "known_none": 16,
+      "forced_correct": 9,
+      "correct_accepted": 0,
+      "wrong_supported_accepted": 0,
+      "supported_refused": 16,
+      "known_none_refused": 16,
+      "known_none_accepted": 0,
+      "ties": 0,
+      "errors": 0
+    },
+    "joint": {
+      "total": 32,
+      "supported": 16,
+      "known_none": 16,
+      "forced_correct": 11,
+      "correct_accepted": 0,
+      "wrong_supported_accepted": 0,
+      "supported_refused": 16,
+      "known_none_refused": 16,
+      "known_none_accepted": 0,
+      "ties": 0,
+      "errors": 0
+    },
+    "yus": {
+      "total": 32,
+      "supported": 16,
+      "known_none": 16,
+      "forced_correct": 10,
+      "correct_accepted": 0,
+      "wrong_supported_accepted": 0,
+      "supported_refused": 16,
+      "known_none_refused": 16,
+      "known_none_accepted": 0,
+      "ties": 0,
+      "errors": 0
+    }
+  },
+  "yus": {
+    "calibration": {
+      "counts": {
+        "total": 32,
+        "supported": 16,
+        "known_none": 16,
+        "forced_correct": 15,
+        "correct_accepted": 2,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 14,
+        "known_none_refused": 16,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "category": {
+        "cardinality": {
+          "total": 2,
+          "supported": 1,
+          "known_none": 1,
+          "forced_correct": 1,
+          "correct_accepted": 0,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 1,
+          "known_none_refused": 1,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        },
+        "direction": {
+          "total": 7,
+          "supported": 6,
+          "known_none": 1,
+          "forced_correct": 5,
+          "correct_accepted": 0,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 6,
+          "known_none_refused": 1,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        },
+        "multiple_valid": {
+          "total": 3,
+          "supported": 3,
+          "known_none": 0,
+          "forced_correct": 3,
+          "correct_accepted": 0,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 3,
+          "known_none_refused": 0,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        },
+        "optional_arguments": {
+          "total": 2,
+          "supported": 2,
+          "known_none": 0,
+          "forced_correct": 2,
+          "correct_accepted": 0,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 2,
+          "known_none_refused": 0,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        },
+        "output_shape": {
+          "total": 5,
+          "supported": 1,
+          "known_none": 4,
+          "forced_correct": 1,
+          "correct_accepted": 1,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 0,
+          "known_none_refused": 4,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        },
+        "return_role": {
+          "total": 5,
+          "supported": 3,
+          "known_none": 2,
+          "forced_correct": 3,
+          "correct_accepted": 1,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 2,
+          "known_none_refused": 2,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        },
+        "unrelated_control": {
+          "total": 8,
+          "supported": 0,
+          "known_none": 8,
+          "forced_correct": 0,
+          "correct_accepted": 0,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 0,
+          "known_none_refused": 8,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        }
+      },
+      "family": {
+        "go:string_splitting": {
+          "total": 8,
+          "supported": 4,
+          "known_none": 4,
+          "forced_correct": 4,
+          "correct_accepted": 0,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 4,
+          "known_none_refused": 4,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        },
+        "go:substring_search": {
+          "total": 8,
+          "supported": 4,
+          "known_none": 4,
+          "forced_correct": 4,
+          "correct_accepted": 1,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 3,
+          "known_none_refused": 4,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        },
+        "python:base64": {
+          "total": 8,
+          "supported": 4,
+          "known_none": 4,
+          "forced_correct": 4,
+          "correct_accepted": 1,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 3,
+          "known_none_refused": 4,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        },
+        "python:hex": {
+          "total": 8,
+          "supported": 4,
+          "known_none": 4,
+          "forced_correct": 3,
+          "correct_accepted": 0,
+          "wrong_supported_accepted": 0,
+          "supported_refused": 4,
+          "known_none_refused": 4,
+          "known_none_accepted": 0,
+          "ties": 0,
+          "errors": 0
+        }
+      }
+    },
+    "threshold": 0.8568944637157823,
+    "checkpoint_bytes": 90864192,
+    "artifact_bytes": 91588720,
+    "peak_process_rss_bytes": 562331648,
+    "cost_gates": {
+      "weights100MB": true,
+      "rss1GB": true,
+      "fresh_first100ms": false,
+      "repeated20ms": true,
+      "warm_empty_menu100ms": true,
+      "one_changed100ms": true,
+      "all_changed100ms": true,
+      "pressure_revisit100ms": true
+    },
+    "cost": {
+      "2": {
+        "fresh_first_p95_ms": 127.307083,
+        "launch_first_p95_ms": 2752.92825,
+        "repeated_p95_ms": 9.945125
+      },
+      "4": {
+        "fresh_first_p95_ms": 130.80025,
+        "launch_first_p95_ms": 2931.670958,
+        "repeated_p95_ms": 10.528625
+      },
+      "8": {
+        "fresh_first_p95_ms": 138.191083,
+        "launch_first_p95_ms": 2878.621375,
+        "repeated_p95_ms": 12.713209
+      }
+    }
+  },
+  "old_heldout_opened": false,
+  "no_training": true,
+  "no_retuning": true,
+  "prior_two_arms_reused_not_rerun": true
+}

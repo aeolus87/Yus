@@ -25,6 +25,19 @@ def test_joint_pair_import_publishes_counts_without_private_scores(tmp_path):
     assert 'DO NOT PUBLISH' not in json.dumps(detail) and '9.03' not in json.dumps(detail)
     assert detail['protected_confirmation_opened'] is False
 
+def test_trained_extension_history_identifies_encoder_transfer_and_reused_arms(tmp_path):
+    counts=dict(supported=16,forced_correct=10,correct_accepted=0,supported_refused=16,known_none_refused=16,known_none_accepted=0)
+    arm={'quality':{'counts':counts},'quality_gates':{'useful14of16':False},'cost_gates':{'size':True},'checkpoint_bytes':90864192,
+         'cost':{'2':{'fresh_first_ms':{'p95':125},'warm':{'summary_ms':{'repeated':{'p95':7}}}}}}
+    save(tmp_path/'research/joint-pair-v1/execution/report.json',{'results':{'cosine':arm,'joint':arm}})
+    d=tmp_path/'benchmarks/runs/joint-pair-trained-v1/qualification-01'
+    save(d/'report.json',{**arm,'status':'candidate_rejected','prior_two_arms':{},'elapsed_seconds':42,'stages':['yus-calibration','yus-development']})
+    history=History(tmp_path/'history.sqlite3',repo=tmp_path);history.sync(force=True)
+    detail=history.detail(history.list()['runs'][0]['id'])
+    assert 'Trained Yus reader: 10/16' in detail['outcome']
+    assert 'banking head/instruction excluded' in detail['scope'] and 'prior two arms reused' in detail['scope']
+    assert len(detail['metrics'])==27
+
 def save(path,data):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(data))
 
 def fixture(tmp_path,status='blocked'):
