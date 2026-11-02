@@ -1,0 +1,236 @@
+[
+  {
+    "id": "diagnostic-01",
+    "pilot_case_id": "case-21",
+    "old": {
+      "id": "diagnostic-01",
+      "request": "what time is it for the timezone 'America/Los_Angeles'?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Calculates the sum of two integers."
+        },
+        {
+          "id": "option-2",
+          "text": "Calculates the product of two numeric values."
+        }
+      ]
+    },
+    "enriched": {
+      "id": "diagnostic-01",
+      "request": "what time is it for the timezone 'America/Los_Angeles'?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Calculates the sum of two integers; First integer addend (integer); Second integer addend (integer)."
+        },
+        {
+          "id": "option-2",
+          "text": "Calculates the product of two numeric values; First integer multiplicand (integer); Second integer multiplicand (integer)."
+        }
+      ]
+    },
+    "contract_ids": {
+      "option-1": "contract-032",
+      "option-2": "contract-013"
+    }
+  },
+  {
+    "id": "diagnostic-02",
+    "pilot_case_id": "case-25",
+    "old": {
+      "id": "diagnostic-02",
+      "request": "Verify if 'TravelHistory' published a YouTube video with tags including 'Taj Mahal', 'India', and 'architecture'?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Retrieves the rating of a YouTube video based on its title and publisher."
+        },
+        {
+          "id": "option-2",
+          "text": "Verify the existence of YouTube videos based on their title, publisher, and associated tags."
+        }
+      ]
+    },
+    "enriched": {
+      "id": "diagnostic-02",
+      "request": "Verify if 'TravelHistory' published a YouTube video with tags including 'Taj Mahal', 'India', and 'architecture'?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Retrieves the rating of a YouTube video based on its title and publisher; Video publisher; Video title."
+        },
+        {
+          "id": "option-2",
+          "text": "Verify the existence of YouTube videos based on their title, publisher, and associated tags; Publisher channel or individual; Video hashtags as a list of strings (list of string values); Exact YouTube video title."
+        }
+      ]
+    },
+    "contract_ids": {
+      "option-1": "contract-047",
+      "option-2": "contract-020"
+    }
+  },
+  {
+    "id": "diagnostic-03",
+    "pilot_case_id": "case-31",
+    "old": {
+      "id": "diagnostic-03",
+      "request": "Find social links for 'Fashion Blogger Jane' on Instagram, Pinterest, and YouTube.",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Search for social profile links based on a given query or keywords."
+        },
+        {
+          "id": "option-2",
+          "text": "Fetch data from the Receita Federal using a given tax ID."
+        }
+      ]
+    },
+    "enriched": {
+      "id": "diagnostic-03",
+      "request": "Find social links for 'Fashion Blogger Jane' on Instagram, Pinterest, and YouTube.",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Search for social profile links based on a given query or keywords; Search query or keywords; Choose social networks with a comma-delimited list."
+        },
+        {
+          "id": "option-2",
+          "text": "Fetch data from the Receita Federal using a given tax ID; Maximum age of fetched data (integer); Receita Federal tax ID."
+        }
+      ]
+    },
+    "contract_ids": {
+      "option-1": "contract-005",
+      "option-2": "contract-024"
+    }
+  },
+  {
+    "id": "diagnostic-04",
+    "pilot_case_id": "case-08",
+    "old": {
+      "id": "diagnostic-04",
+      "request": "Retrieve all WTA matches in 2021.",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Gets the list of the last matches played by a football manager, paginated by the given page number."
+        },
+        {
+          "id": "option-2",
+          "text": "Fetches fixtures and results for a given cricket series using the RapidAPI service."
+        },
+        {
+          "id": "option-3",
+          "text": "Fetches media information for a specific baseball team using the given team ID."
+        },
+        {
+          "id": "option-4",
+          "text": "Retrieves all the matches played in a selected WTA tournament for a given year."
+        }
+      ]
+    },
+    "enriched": {
+      "id": "diagnostic-04",
+      "request": "Retrieve all WTA matches in 2021.",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Gets the list of the last matches played by a football manager, paginated by the given page number; Football-manager ID (integer); Zero-based results page (integer)."
+        },
+        {
+          "id": "option-2",
+          "text": "Fetches fixtures and results for a given cricket series using the RapidAPI service; Cricket-series ID (integer)."
+        },
+        {
+          "id": "option-3",
+          "text": "Fetches media information for a specific baseball team using the given team ID; Baseball-team ID (integer)."
+        },
+        {
+          "id": "option-4",
+          "text": "Retrieves all the matches played in a selected WTA tournament for a given year; Tournament ID from the WTA endpoint; Tournament year; not every tournament is held every year (integer)."
+        }
+      ]
+    },
+    "contract_ids": {
+      "option-1": "contract-018",
+      "option-2": "contract-027",
+      "option-3": "contract-010",
+      "option-4": "contract-002"
+    }
+  },
+  {
+    "id": "diagnostic-05",
+    "pilot_case_id": "case-05",
+    "old": {
+      "id": "diagnostic-05",
+      "request": "What is the current local time and UTC offset at the specified location in JSON format?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Fetches the weather forecast for a given location over a specified number of days."
+        },
+        {
+          "id": "option-2",
+          "text": "Retrieves the current local time and UTC offset hour and minute for a specified location."
+        }
+      ]
+    },
+    "enriched": {
+      "id": "diagnostic-05",
+      "request": "What is the current local time and UTC offset at the specified location in JSON format?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Fetches the weather forecast for a given location over a specified number of days; Forecast duration of 1–16 days (integer); City or location."
+        },
+        {
+          "id": "option-2",
+          "text": "Retrieves the current local time and UTC offset hour and minute for a specified location; Choose response format; Location by city name, coordinates, or IP address."
+        }
+      ]
+    },
+    "contract_ids": {
+      "option-1": "contract-016",
+      "option-2": "contract-012"
+    }
+  },
+  {
+    "id": "diagnostic-06",
+    "pilot_case_id": "case-23",
+    "old": {
+      "id": "diagnostic-06",
+      "request": "If I have 100$ and made a donation, how much do I have now?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Multiplies two integers and returns the product."
+        },
+        {
+          "id": "option-2",
+          "text": "Performs the addition of two integers and returns the result."
+        }
+      ]
+    },
+    "enriched": {
+      "id": "diagnostic-06",
+      "request": "If I have 100$ and made a donation, how much do I have now?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Multiplies two integers and returns the product; First integer multiplicand (integer); Second integer multiplicand (integer)."
+        },
+        {
+          "id": "option-2",
+          "text": "Performs the addition of two integers and returns the result; First integer addend (integer); Second integer addend (integer)."
+        }
+      ]
+    },
+    "contract_ids": {
+      "option-1": "contract-052",
+      "option-2": "contract-001"
+    }
+  }
+]

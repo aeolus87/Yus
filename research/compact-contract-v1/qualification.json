@@ -1,0 +1,1481 @@
+{
+  "status": "source_only_rule_feasibility_review_complete",
+  "contracts": [
+    {
+      "id": "contract-001",
+      "text": "Performs the addition of two integers and returns the result; First integer addend (integer); Second integer addend (integer).",
+      "tokens_with_special": 29,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-002",
+      "text": "Retrieves all the matches played in a selected WTA tournament for a given year; Tournament ID from the WTA endpoint; Tournament year; not every tournament is held every year (integer).",
+      "tokens_with_special": 40,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-003",
+      "text": "Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information; Country filter using ISO 3166-1 alpha-2 codes; experimental, best combined with language; Specifies the language of the search. Allowed values include 'af', 'ar', 'bg', 'bn', 'ca', 'cn', 'cs', 'cy', 'da', 'de', 'el', 'en', 'es', 'et', 'fa', 'fi', 'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'kn', 'ko', 'lt', 'lv', 'mk', 'ml', 'mr', 'ne', 'nl', 'no', 'pa', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'so', 'sq', 'sv', 'sw', 'ta', 'te', 'th', 'tl', 'tr', 'tw', 'uk', 'ur', 'vi'; Enable media output with True: main image and comma-separated list of all article images; The topic to which you want to restrict the articles. Accepted values are 'news', 'sport', 'tech', 'world', 'finance', 'politics', 'business', 'economics', 'entertainment', 'beauty', 'travel', 'music', 'food', 'science'. This parameter is experimental and not all articles may have a topic assigned.",
+      "tokens_with_special": 384,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-004",
+      "text": "Fetches past Azure events from the specified page using the given RapidAPI key; Past-events page number (integer).",
+      "tokens_with_special": 28,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-005",
+      "text": "Search for social profile links based on a given query or keywords; Search query or keywords; Choose social networks with a comma-delimited list.",
+      "tokens_with_special": 35,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-006",
+      "text": "Search for products by applying filters such as category, color, and size. Returns a list of products that match the criteria; Mandatory product-category filter; allowed values: electronics, clothing, books, home, toys; Optional product-color filter; Optional product-size filter.",
+      "tokens_with_special": 58,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-007",
+      "text": "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability; Check stock for a specific color; Product identifier; Check stock for a list of sizes (list of string values).",
+      "tokens_with_special": 52,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-008",
+      "text": "Search for one-way flights to a destination; Optional input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class.",
+      "tokens_with_special": 222,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-009",
+      "text": "Calculates the recommended daily calorie intake and macronutrient distribution based on personal characteristics and goals; Activity level 1–5, from sedentary to extremely active (integer); Age in years (integer); Fitness goal: lose, maintain, or gain; Height in centimeters (floating-point number); Biological sex: male or female; Body weight in kilograms (floating-point number).",
+      "tokens_with_special": 86,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-010",
+      "text": "Fetches media information for a specific baseball team using the given team ID; Baseball-team ID (integer).",
+      "tokens_with_special": 25,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-011",
+      "text": "Fetch statistics for a specific MMA event using the given event ID; MMA-event ID (integer).",
+      "tokens_with_special": 23,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-012",
+      "text": "Retrieves the current local time and UTC offset hour and minute for a specified location; Choose response format; Location by city name, coordinates, or IP address.",
+      "tokens_with_special": 34,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-013",
+      "text": "Calculates the product of two numeric values; First integer multiplicand (integer); Second integer multiplicand (integer).",
+      "tokens_with_special": 32,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-014",
+      "text": "Reserve a round-trip flight; Input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Arrival time for the return leg flight; Input and output: Departure time for the return leg flight; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Input and output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Input and output: Date of the return flight; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class.",
+      "tokens_with_special": 252,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-015",
+      "text": "Fetches a product's information from the API using the given product ID; Product ID (integer).",
+      "tokens_with_special": 24,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-016",
+      "text": "Fetches the weather forecast for a given location over a specified number of days; Forecast duration of 1–16 days (integer); City or location.",
+      "tokens_with_special": 33,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-017",
+      "text": "Fetch the current weather data for a given location based on longitude and latitude; Latitude; Longitude.",
+      "tokens_with_special": 21,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-018",
+      "text": "Gets the list of the last matches played by a football manager, paginated by the given page number; Football-manager ID (integer); Zero-based results page (integer).",
+      "tokens_with_special": 41,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-019",
+      "text": "Transfer money from one bank account to another user's account; Input and output: The account type of the user; categorical values: checking, savings; Input and output: The amount of money to transfer; Input and output: The account name of the recipient who is to receive the transfered money; Optional input and output: The account type of the recipient whom the user is transfering money to; categorical values: checking, savings.",
+      "tokens_with_special": 92,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-020",
+      "text": "Verify the existence of YouTube videos based on their title, publisher, and associated tags; Publisher channel or individual; Video hashtags as a list of strings (list of string values); Exact YouTube video title.",
+      "tokens_with_special": 45,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-021",
+      "text": "Search for available houses at a specified location, optionally filtering by amenities such as laundry service and by the number of adults. Results can be sorted by rating; Laundry-service requirement; allowed values: True, False, dontcare; Number of adults to accommodate (integer); Minimum review rating of 1–5 stars; dontcare means no preference; allowed values: 1, 2, 3, 4, 5, dontcare; House location as City, State or City, Country.",
+      "tokens_with_special": 103,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-022",
+      "text": "Find a bus journey for a given pair of cities; Output: Fare per ticket for journey; Input and output: City where bus is leaving from; Output: Station where bus is leaving from; Input and output: Date of bus leaving for journey; Output: Time of bus leaving for journey; Input and output: City where bus is going to; Output: Station where bus is going to; Output: Number of transfers in journey; categorical values: 0, 1; Optional input and output: Number of travelers for journey; categorical values: 1, 2, 3, 4, 5.",
+      "tokens_with_special": 122,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-023",
+      "text": "Check the current status of an order by providing the order's unique identifier and the product name; Order identifier, typically alphanumeric; Ordered product name.",
+      "tokens_with_special": 38,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-024",
+      "text": "Fetch data from the Receita Federal using a given tax ID; Maximum age of fetched data (integer); Receita Federal tax ID.",
+      "tokens_with_special": 33,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-025",
+      "text": "Adds a new item to the to-do list for tracking and further processing; To-do item text.",
+      "tokens_with_special": 24,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-026",
+      "text": "Search for round-trip flights to a destination; Optional input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Arrival time for the return leg flight; Output: Departure time for the return leg flight; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Input and output: Date of the return flight; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class.",
+      "tokens_with_special": 252,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-027",
+      "text": "Fetches fixtures and results for a given cricket series using the RapidAPI service; Cricket-series ID (integer).",
+      "tokens_with_special": 27,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-028",
+      "text": "Retrieves a list of all tennis tournaments to be played in a selected year, based on the specified category. It provides basic information about each tournament such as venue, surface, and winners; Tournament-category filter; options are not supplied; Tournament year.",
+      "tokens_with_special": 53,
+      "status": "unresolved",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "unresolved",
+      "semantic_review": "unresolved"
+    },
+    {
+      "id": "contract-029",
+      "text": "Check the current status of an order by providing the order ID and the name of the product ordered; Order identifier; Ordered product name.",
+      "tokens_with_special": 31,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-030",
+      "text": "Retrieves the city name for a given ZIP code using the Ziptastic API; ZIP code.",
+      "tokens_with_special": 22,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-031",
+      "text": "Find events in a given city; Output: Street address of event location; Input and output: Type of event; categorical values: Music, Sports; Input and output: City where event is happening; Optional input and output: Date of occurrence of event; Output: Name of event location; Output: Name of event; Optional input and output: Subcategory of event, either a music genre or sport name; Output: Time when the event is scheduled to start.",
+      "tokens_with_special": 98,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-032",
+      "text": "Calculates the sum of two integers; First integer addend (integer); Second integer addend (integer).",
+      "tokens_with_special": 26,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-033",
+      "text": "Fetches the live, detailed team and player statistics for a specified basketball match using the RapidAPI service; Basketball-match ID (integer).",
+      "tokens_with_special": 32,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-034",
+      "text": "Predicts the change in forest area over a specified number of years; Optionally include human-activity impacts (Boolean); Geographic prediction location; Forecast horizon in years (integer).",
+      "tokens_with_special": 40,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-035",
+      "text": "Fetches local weather data using the World Weather Online API; Include weather alerts: yes or no; Include Air Quality Index data: yes or no; Choose response format, for example json or xml; Choose output language; Forecast duration in days (integer); Location by city, town, or coordinates; Choose update interval; for example 1 means hourly.",
+      "tokens_with_special": 75,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-036",
+      "text": "Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters; QR background color as six hexadecimal digits; Data to encode; QR foreground color as six hexadecimal digits; Output image format: png, jpg, jpeg, eps, or svg; Square image dimensions: size by size (integer).",
+      "tokens_with_special": 87,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-037",
+      "text": "Buy tickets for a bus journey; Output: Fare per ticket for journey; Input and output: City where bus is leaving from; Output: Station where bus is leaving from; Input and output: Date of bus leaving for journey; Input and output: Time of bus leaving for journey; Input and output: City where bus is going to; Output: Station where bus is going to; Output: Number of transfers in journey; categorical values: 0, 1; Input and output: Number of travelers for journey; categorical values: 1, 2, 3, 4, 5.",
+      "tokens_with_special": 119,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-038",
+      "text": "Search for one-way flights from an origin to a destination on a specific date, with options for seating class and preferred airlines; Preferred airline; dontcare means no preference; allowed values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France, South African Airways, LOT Polish Airlines, LATAM Brasil, dontcare; Departure date as YYYY-MM-DD; Destination by IATA code, airport name, or city name; Number of flight tickets (integer); Origin by IATA code, airport name, or city name; Cabin seating class; allowed values: Economy, Premium Economy, Business.",
+      "tokens_with_special": 139,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-039",
+      "text": "Retrieves the ZIP code of a given IP address using the ip-api.com API; IP address.",
+      "tokens_with_special": 24,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-040",
+      "text": "Fetches the special competition view data from the RapidAPI service.",
+      "tokens_with_special": 16,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-041",
+      "text": "Retrieve detailed information about a specific product, including color and size availability; Product color variation; Product identifier; Product size variation.",
+      "tokens_with_special": 29,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-042",
+      "text": "Check the amount of money in a user's bank account; Input and output: The account type of the user; categorical values: checking, savings; Output: The amount of money held in a bank account at a given time.",
+      "tokens_with_special": 50,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-043",
+      "text": "Fetches trending stickers or creators from the Mojitok sticker store API; Include STICKER_PACK or CREATOR information.",
+      "tokens_with_special": 29,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-044",
+      "text": "Calculate the sum of two numeric values; First floating-point addend (floating-point number); Second floating-point addend (floating-point number).",
+      "tokens_with_special": 37,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-045",
+      "text": "Search for products in the inventory based on specified criteria such as category, color, and size; Product-category filter; allowed values: electronics, clothing, books, home appliances, toys; Product-color filter; allowed values: red, blue, green, black, white, yellow; Product-size filter, typically clothing or shoes; allowed values: small, medium, large, XL.",
+      "tokens_with_special": 81,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-046",
+      "text": "Buy tickets for an event; Output: Street address of event location; Input and output: City where event is happening; Input and output: Date of occurrence of event; Output: Name of event location; Input and output: Name of event; Input and output: Number of seats to find event tickets for; categorical values: 1, 2, 3, 4, 5, 6, 7, 8, 9; Output: Time when the event is scheduled to start.",
+      "tokens_with_special": 97,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-047",
+      "text": "Retrieves the rating of a YouTube video based on its title and publisher; Video publisher; Video title.",
+      "tokens_with_special": 23,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-048",
+      "text": "Reserve a one-way flight; Input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class.",
+      "tokens_with_special": 218,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-049",
+      "text": "Search for roundtrip flights based on origin, destination, dates, seating class, and other preferences; Preferred airline; dontcare means no preference; allowed values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France, South African Airways, LOT Polish Airlines, LATAM Brasil, dontcare; Departure date as YYYY-MM-DD; omission searches departures today; Destination by IATA airport code or city name; Number of flight tickets (integer); Origin by IATA airport code or city name; Return date as YYYY-MM-DD; omission searches returns seven days from today; Cabin seating class; allowed values: Economy, Premium Economy, Business.",
+      "tokens_with_special": 157,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-050",
+      "text": "Fetches information about a given IP address using the Toolbench API; Choose response language; IP address.",
+      "tokens_with_special": 24,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-051",
+      "text": "Book the selected house for given dates and the specified number of adults; Reservation start date as YYYY-MM-DD; Reservation end date as YYYY-MM-DD; Number of adults (integer); House location as City, State.",
+      "tokens_with_special": 56,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-052",
+      "text": "Multiplies two integers and returns the product; First integer multiplicand (integer); Second integer multiplicand (integer).",
+      "tokens_with_special": 32,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-053",
+      "text": "Fetches a list of cricket teams based on the specified type from the Cricbuzz API; Team type: international, league, domestic, or women.",
+      "tokens_with_special": 34,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-054",
+      "text": "Retrieve detailed information about a specific product, including color and size availability; Specific product color variant; Product identifier; Product size; all sizes requests every size.",
+      "tokens_with_special": 35,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-055",
+      "text": "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made; Filter by start date as YYYY-MM-DD; Filter by end date as YYYY-MM-DD; Results page (integer); Filter by partial host name; Number of elements per page (integer); Analysis engine version: v0 or v1.",
+      "tokens_with_special": 82,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-056",
+      "text": "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform; Birth day (integer); Birth month (integer).",
+      "tokens_with_special": 41,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-057",
+      "text": "Retrieves the latitude and longitude coordinates of a given IP address using the ip-api.com API; IP address.",
+      "tokens_with_special": 26,
+      "status": "review_pending",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "qualified",
+      "semantic_review": "pass"
+    },
+    {
+      "id": "contract-058",
+      "text": "Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability; Check stock updates for a specific color; Product identifier; Quantity for bulk-availability checks (integer); Check stock updates for a list of sizes (list of string values).",
+      "tokens_with_special": 65,
+      "status": "overflow",
+      "truncation": false,
+      "native_sidecar_preserved": true,
+      "qualification_status": "overflow",
+      "semantic_review": "pass"
+    }
+  ],
+  "contract_counts": {
+    "qualified": 34,
+    "overflow": 23,
+    "unresolved": 1
+  },
+  "semantic_counts": {
+    "pass": 57,
+    "unresolved": 1
+  },
+  "all_contracts": 58,
+  "matched_occurrences": 81,
+  "all_options": 110,
+  "qualified_occurrences": 40,
+  "menus": [
+    {
+      "case_id": "case-01",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-037",
+          "status": "overflow",
+          "text": "Buy tickets for a bus journey; Output: Fare per ticket for journey; Input and output: City where bus is leaving from; Output: Station where bus is leaving from; Input and output: Date of bus leaving for journey; Input and output: Time of bus leaving for journey; Input and output: City where bus is going to; Output: Station where bus is going to; Output: Number of transfers in journey; categorical values: 0, 1; Input and output: Number of travelers for journey; categorical values: 1, 2, 3, 4, 5."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-022",
+          "status": "overflow",
+          "text": "Find a bus journey for a given pair of cities; Output: Fare per ticket for journey; Input and output: City where bus is leaving from; Output: Station where bus is leaving from; Input and output: Date of bus leaving for journey; Output: Time of bus leaving for journey; Input and output: City where bus is going to; Output: Station where bus is going to; Output: Number of transfers in journey; categorical values: 0, 1; Optional input and output: Number of travelers for journey; categorical values: 1, 2, 3, 4, 5."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-02",
+      "options": [
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-033",
+          "status": "qualified",
+          "text": "Fetches the live, detailed team and player statistics for a specified basketball match using the RapidAPI service; Basketball-match ID (integer)."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-03",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-045",
+          "status": "overflow",
+          "text": "Search for products in the inventory based on specified criteria such as category, color, and size; Product-category filter; allowed values: electronics, clothing, books, home appliances, toys; Product-color filter; allowed values: red, blue, green, black, white, yellow; Product-size filter, typically clothing or shoes; allowed values: small, medium, large, XL."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-023",
+          "status": "qualified",
+          "text": "Check the current status of an order by providing the order's unique identifier and the product name; Order identifier, typically alphanumeric; Ordered product name."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-007",
+          "status": "overflow",
+          "text": "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability; Check stock for a specific color; Product identifier; Check stock for a list of sizes (list of string values)."
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-054",
+          "status": "qualified",
+          "text": "Retrieve detailed information about a specific product, including color and size availability; Specific product color variant; Product identifier; Product size; all sizes requests every size."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-04",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-042",
+          "status": "overflow",
+          "text": "Check the amount of money in a user's bank account; Input and output: The account type of the user; categorical values: checking, savings; Output: The amount of money held in a bank account at a given time."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-019",
+          "status": "overflow",
+          "text": "Transfer money from one bank account to another user's account; Input and output: The account type of the user; categorical values: checking, savings; Input and output: The amount of money to transfer; Input and output: The account name of the recipient who is to receive the transfered money; Optional input and output: The account type of the recipient whom the user is transfering money to; categorical values: checking, savings."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-05",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-016",
+          "status": "qualified",
+          "text": "Fetches the weather forecast for a given location over a specified number of days; Forecast duration of 1–16 days (integer); City or location."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-012",
+          "status": "qualified",
+          "text": "Retrieves the current local time and UTC offset hour and minute for a specified location; Choose response format; Location by city name, coordinates, or IP address."
+        }
+      ],
+      "fully_qualified": true
+    },
+    {
+      "case_id": "case-06",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-019",
+          "status": "overflow",
+          "text": "Transfer money from one bank account to another user's account; Input and output: The account type of the user; categorical values: checking, savings; Input and output: The amount of money to transfer; Input and output: The account name of the recipient who is to receive the transfered money; Optional input and output: The account type of the recipient whom the user is transfering money to; categorical values: checking, savings."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-042",
+          "status": "overflow",
+          "text": "Check the amount of money in a user's bank account; Input and output: The account type of the user; categorical values: checking, savings; Output: The amount of money held in a bank account at a given time."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-07",
+      "options": [
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-034",
+          "status": "qualified",
+          "text": "Predicts the change in forest area over a specified number of years; Optionally include human-activity impacts (Boolean); Geographic prediction location; Forecast horizon in years (integer)."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-08",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-018",
+          "status": "qualified",
+          "text": "Gets the list of the last matches played by a football manager, paginated by the given page number; Football-manager ID (integer); Zero-based results page (integer)."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-002",
+          "status": "qualified",
+          "text": "Retrieves all the matches played in a selected WTA tournament for a given year; Tournament ID from the WTA endpoint; Tournament year; not every tournament is held every year (integer)."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-010",
+          "status": "qualified",
+          "text": "Fetches media information for a specific baseball team using the given team ID; Baseball-team ID (integer)."
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-027",
+          "status": "qualified",
+          "text": "Fetches fixtures and results for a given cricket series using the RapidAPI service; Cricket-series ID (integer)."
+        }
+      ],
+      "fully_qualified": true
+    },
+    {
+      "case_id": "case-09",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-053",
+          "status": "qualified",
+          "text": "Fetches a list of cricket teams based on the specified type from the Cricbuzz API; Team type: international, league, domestic, or women."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-028",
+          "status": "unresolved",
+          "text": "Retrieves a list of all tennis tournaments to be played in a selected year, based on the specified category. It provides basic information about each tournament such as venue, surface, and winners; Tournament-category filter; options are not supplied; Tournament year."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-011",
+          "status": "qualified",
+          "text": "Fetch statistics for a specific MMA event using the given event ID; MMA-event ID (integer)."
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-040",
+          "status": "qualified",
+          "text": "Fetches the special competition view data from the RapidAPI service."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-10",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-043",
+          "status": "qualified",
+          "text": "Fetches trending stickers or creators from the Mojitok sticker store API; Include STICKER_PACK or CREATOR information."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-036",
+          "status": "overflow",
+          "text": "Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters; QR background color as six hexadecimal digits; Data to encode; QR foreground color as six hexadecimal digits; Output image format: png, jpg, jpeg, eps, or svg; Square image dimensions: size by size (integer)."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-11",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-014",
+          "status": "overflow",
+          "text": "Reserve a round-trip flight; Input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Arrival time for the return leg flight; Input and output: Departure time for the return leg flight; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Input and output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Input and output: Date of the return flight; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-008",
+          "status": "overflow",
+          "text": "Search for one-way flights to a destination; Optional input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-048",
+          "status": "overflow",
+          "text": "Reserve a one-way flight; Input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class."
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-026",
+          "status": "overflow",
+          "text": "Search for round-trip flights to a destination; Optional input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Arrival time for the return leg flight; Output: Departure time for the return leg flight; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Input and output: Date of the return flight; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-12",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-054",
+          "status": "qualified",
+          "text": "Retrieve detailed information about a specific product, including color and size availability; Specific product color variant; Product identifier; Product size; all sizes requests every size."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-023",
+          "status": "qualified",
+          "text": "Check the current status of an order by providing the order's unique identifier and the product name; Order identifier, typically alphanumeric; Ordered product name."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-045",
+          "status": "overflow",
+          "text": "Search for products in the inventory based on specified criteria such as category, color, and size; Product-category filter; allowed values: electronics, clothing, books, home appliances, toys; Product-color filter; allowed values: red, blue, green, black, white, yellow; Product-size filter, typically clothing or shoes; allowed values: small, medium, large, XL."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-13",
+      "options": [
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-030",
+          "status": "qualified",
+          "text": "Retrieves the city name for a given ZIP code using the Ziptastic API; ZIP code."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-14",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-042",
+          "status": "overflow",
+          "text": "Check the amount of money in a user's bank account; Input and output: The account type of the user; categorical values: checking, savings; Output: The amount of money held in a bank account at a given time."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-019",
+          "status": "overflow",
+          "text": "Transfer money from one bank account to another user's account; Input and output: The account type of the user; categorical values: checking, savings; Input and output: The amount of money to transfer; Input and output: The account name of the recipient who is to receive the transfered money; Optional input and output: The account type of the recipient whom the user is transfering money to; categorical values: checking, savings."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-15",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-014",
+          "status": "overflow",
+          "text": "Reserve a round-trip flight; Input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Arrival time for the return leg flight; Input and output: Departure time for the return leg flight; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Input and output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Input and output: Date of the return flight; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-048",
+          "status": "overflow",
+          "text": "Reserve a one-way flight; Input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-008",
+          "status": "overflow",
+          "text": "Search for one-way flights to a destination; Optional input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class."
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-026",
+          "status": "overflow",
+          "text": "Search for round-trip flights to a destination; Optional input and output: Name of airline; categorical values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France; Input and output: Start date for the trip; Output: Airport at the ending city for the trip; Input and output: Ending city for the trip; Output: Arrival time for the return leg flight; Output: Departure time for the return leg flight; Output: Number of layovers in the flight; categorical values: 0, 1; Output: Airport at the starting city for the trip; Input and output: Starting city for the trip; Output: Arrival time for the outbound leg flight; Output: Departure time for the outbound leg flight; Optional input and output: Number of passengers in the booking; categorical values: 1, 2, 3, 4; Output: Price of the booking per passenger; Optional input and output: Whether the booking is refundable or not; categorical values: True, False; Input and output: Date of the return flight; Optional input and output: Seating class for the booking; categorical values: Economy, Premium Economy, Business, First Class."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-16",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-009",
+          "status": "overflow",
+          "text": "Calculates the recommended daily calorie intake and macronutrient distribution based on personal characteristics and goals; Activity level 1–5, from sedentary to extremely active (integer); Age in years (integer); Fitness goal: lose, maintain, or gain; Height in centimeters (floating-point number); Biological sex: male or female; Body weight in kilograms (floating-point number)."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-030",
+          "status": "qualified",
+          "text": "Retrieves the city name for a given ZIP code using the Ziptastic API; ZIP code."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-057",
+          "status": "qualified",
+          "text": "Retrieves the latitude and longitude coordinates of a given IP address using the ip-api.com API; IP address."
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-034",
+          "status": "qualified",
+          "text": "Predicts the change in forest area over a specified number of years; Optionally include human-activity impacts (Boolean); Geographic prediction location; Forecast horizon in years (integer)."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-17",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-017",
+          "status": "qualified",
+          "text": "Fetch the current weather data for a given location based on longitude and latitude; Latitude; Longitude."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-035",
+          "status": "overflow",
+          "text": "Fetches local weather data using the World Weather Online API; Include weather alerts: yes or no; Include Air Quality Index data: yes or no; Choose response format, for example json or xml; Choose output language; Forecast duration in days (integer); Location by city, town, or coordinates; Choose update interval; for example 1 means hourly."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-18",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-021",
+          "status": "overflow",
+          "text": "Search for available houses at a specified location, optionally filtering by amenities such as laundry service and by the number of adults. Results can be sorted by rating; Laundry-service requirement; allowed values: True, False, dontcare; Number of adults to accommodate (integer); Minimum review rating of 1–5 stars; dontcare means no preference; allowed values: 1, 2, 3, 4, 5, dontcare; House location as City, State or City, Country."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-049",
+          "status": "overflow",
+          "text": "Search for roundtrip flights based on origin, destination, dates, seating class, and other preferences; Preferred airline; dontcare means no preference; allowed values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France, South African Airways, LOT Polish Airlines, LATAM Brasil, dontcare; Departure date as YYYY-MM-DD; omission searches departures today; Destination by IATA airport code or city name; Number of flight tickets (integer); Origin by IATA airport code or city name; Return date as YYYY-MM-DD; omission searches returns seven days from today; Cabin seating class; allowed values: Economy, Premium Economy, Business."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-051",
+          "status": "overflow",
+          "text": "Book the selected house for given dates and the specified number of adults; Reservation start date as YYYY-MM-DD; Reservation end date as YYYY-MM-DD; Number of adults (integer); House location as City, State."
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-038",
+          "status": "overflow",
+          "text": "Search for one-way flights from an origin to a destination on a specific date, with options for seating class and preferred airlines; Preferred airline; dontcare means no preference; allowed values: United Airlines, American Airlines, Delta Airlines, Southwest Airlines, Alaska Airlines, British Airways, Air Canada, Air France, South African Airways, LOT Polish Airlines, LATAM Brasil, dontcare; Departure date as YYYY-MM-DD; Destination by IATA code, airport name, or city name; Number of flight tickets (integer); Origin by IATA code, airport name, or city name; Cabin seating class; allowed values: Economy, Premium Economy, Business."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-19",
+      "options": [
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-025",
+          "status": "qualified",
+          "text": "Adds a new item to the to-do list for tracking and further processing; To-do item text."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-20",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-029",
+          "status": "qualified",
+          "text": "Check the current status of an order by providing the order ID and the name of the product ordered; Order identifier; Ordered product name."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-006",
+          "status": "overflow",
+          "text": "Search for products by applying filters such as category, color, and size. Returns a list of products that match the criteria; Mandatory product-category filter; allowed values: electronics, clothing, books, home, toys; Optional product-color filter; Optional product-size filter."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-041",
+          "status": "qualified",
+          "text": "Retrieve detailed information about a specific product, including color and size availability; Product color variation; Product identifier; Product size variation."
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-058",
+          "status": "overflow",
+          "text": "Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability; Check stock updates for a specific color; Product identifier; Quantity for bulk-availability checks (integer); Check stock updates for a list of sizes (list of string values)."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-21",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-032",
+          "status": "qualified",
+          "text": "Calculates the sum of two integers; First integer addend (integer); Second integer addend (integer)."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-013",
+          "status": "qualified",
+          "text": "Calculates the product of two numeric values; First integer multiplicand (integer); Second integer multiplicand (integer)."
+        }
+      ],
+      "fully_qualified": true
+    },
+    {
+      "case_id": "case-22",
+      "options": [
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-039",
+          "status": "qualified",
+          "text": "Retrieves the ZIP code of a given IP address using the ip-api.com API; IP address."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-23",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-001",
+          "status": "qualified",
+          "text": "Performs the addition of two integers and returns the result; First integer addend (integer); Second integer addend (integer)."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-052",
+          "status": "qualified",
+          "text": "Multiplies two integers and returns the product; First integer multiplicand (integer); Second integer multiplicand (integer)."
+        }
+      ],
+      "fully_qualified": true
+    },
+    {
+      "case_id": "case-24",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-046",
+          "status": "overflow",
+          "text": "Buy tickets for an event; Output: Street address of event location; Input and output: City where event is happening; Input and output: Date of occurrence of event; Output: Name of event location; Input and output: Name of event; Input and output: Number of seats to find event tickets for; categorical values: 1, 2, 3, 4, 5, 6, 7, 8, 9; Output: Time when the event is scheduled to start."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-031",
+          "status": "overflow",
+          "text": "Find events in a given city; Output: Street address of event location; Input and output: Type of event; categorical values: Music, Sports; Input and output: City where event is happening; Optional input and output: Date of occurrence of event; Output: Name of event location; Output: Name of event; Optional input and output: Subcategory of event, either a music genre or sport name; Output: Time when the event is scheduled to start."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-25",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-047",
+          "status": "qualified",
+          "text": "Retrieves the rating of a YouTube video based on its title and publisher; Video publisher; Video title."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-020",
+          "status": "qualified",
+          "text": "Verify the existence of YouTube videos based on their title, publisher, and associated tags; Publisher channel or individual; Video hashtags as a list of strings (list of string values); Exact YouTube video title."
+        }
+      ],
+      "fully_qualified": true
+    },
+    {
+      "case_id": "case-26",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-003",
+          "status": "overflow",
+          "text": "Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information; Country filter using ISO 3166-1 alpha-2 codes; experimental, best combined with language; Specifies the language of the search. Allowed values include 'af', 'ar', 'bg', 'bn', 'ca', 'cn', 'cs', 'cy', 'da', 'de', 'el', 'en', 'es', 'et', 'fa', 'fi', 'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'kn', 'ko', 'lt', 'lv', 'mk', 'ml', 'mr', 'ne', 'nl', 'no', 'pa', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'so', 'sq', 'sv', 'sw', 'ta', 'te', 'th', 'tl', 'tr', 'tw', 'uk', 'ur', 'vi'; Enable media output with True: main image and comma-separated list of all article images; The topic to which you want to restrict the articles. Accepted values are 'news', 'sport', 'tech', 'world', 'finance', 'politics', 'business', 'economics', 'entertainment', 'beauty', 'travel', 'music', 'food', 'science'. This parameter is experimental and not all articles may have a topic assigned."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-056",
+          "status": "qualified",
+          "text": "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform; Birth day (integer); Birth month (integer)."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-27",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-031",
+          "status": "overflow",
+          "text": "Find events in a given city; Output: Street address of event location; Input and output: Type of event; categorical values: Music, Sports; Input and output: City where event is happening; Optional input and output: Date of occurrence of event; Output: Name of event location; Output: Name of event; Optional input and output: Subcategory of event, either a music genre or sport name; Output: Time when the event is scheduled to start."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-046",
+          "status": "overflow",
+          "text": "Buy tickets for an event; Output: Street address of event location; Input and output: City where event is happening; Input and output: Date of occurrence of event; Output: Name of event location; Input and output: Name of event; Input and output: Number of seats to find event tickets for; categorical values: 1, 2, 3, 4, 5, 6, 7, 8, 9; Output: Time when the event is scheduled to start."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-28",
+      "options": [
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-050",
+          "status": "qualified",
+          "text": "Fetches information about a given IP address using the Toolbench API; Choose response language; IP address."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-29",
+      "options": [
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-044",
+          "status": "qualified",
+          "text": "Calculate the sum of two numeric values; First floating-point addend (floating-point number); Second floating-point addend (floating-point number)."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-30",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-019",
+          "status": "overflow",
+          "text": "Transfer money from one bank account to another user's account; Input and output: The account type of the user; categorical values: checking, savings; Input and output: The amount of money to transfer; Input and output: The account name of the recipient who is to receive the transfered money; Optional input and output: The account type of the recipient whom the user is transfering money to; categorical values: checking, savings."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-042",
+          "status": "overflow",
+          "text": "Check the amount of money in a user's bank account; Input and output: The account type of the user; categorical values: checking, savings; Output: The amount of money held in a bank account at a given time."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-31",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-005",
+          "status": "qualified",
+          "text": "Search for social profile links based on a given query or keywords; Search query or keywords; Choose social networks with a comma-delimited list."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-024",
+          "status": "qualified",
+          "text": "Fetch data from the Receita Federal using a given tax ID; Maximum age of fetched data (integer); Receita Federal tax ID."
+        }
+      ],
+      "fully_qualified": true
+    },
+    {
+      "case_id": "case-32",
+      "options": [
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-015",
+          "status": "qualified",
+          "text": "Fetches a product's information from the API using the given product ID; Product ID (integer)."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-33",
+      "options": [
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-055",
+          "status": "overflow",
+          "text": "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made; Filter by start date as YYYY-MM-DD; Filter by end date as YYYY-MM-DD; Results page (integer); Filter by partial host name; Number of elements per page (integer); Analysis engine version: v0 or v1."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-34",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-023",
+          "status": "qualified",
+          "text": "Check the current status of an order by providing the order's unique identifier and the product name; Order identifier, typically alphanumeric; Ordered product name."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-054",
+          "status": "qualified",
+          "text": "Retrieve detailed information about a specific product, including color and size availability; Specific product color variant; Product identifier; Product size; all sizes requests every size."
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": "contract-045",
+          "status": "overflow",
+          "text": "Search for products in the inventory based on specified criteria such as category, color, and size; Product-category filter; allowed values: electronics, clothing, books, home appliances, toys; Product-color filter; allowed values: red, blue, green, black, white, yellow; Product-size filter, typically clothing or shoes; allowed values: small, medium, large, XL."
+        },
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-007",
+          "status": "overflow",
+          "text": "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability; Check stock for a specific color; Product identifier; Check stock for a list of sizes (list of string values)."
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-35",
+      "options": [
+        {
+          "option_id": "action-4",
+          "contract_id": "contract-004",
+          "status": "qualified",
+          "text": "Fetches past Azure events from the specified page using the given RapidAPI key; Past-events page number (integer)."
+        },
+        {
+          "option_id": "action-1",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        },
+        {
+          "option_id": "action-3",
+          "contract_id": null,
+          "status": "native_unknown",
+          "text": null
+        }
+      ],
+      "fully_qualified": false
+    },
+    {
+      "case_id": "case-36",
+      "options": [
+        {
+          "option_id": "action-1",
+          "contract_id": "contract-019",
+          "status": "overflow",
+          "text": "Transfer money from one bank account to another user's account; Input and output: The account type of the user; categorical values: checking, savings; Input and output: The amount of money to transfer; Input and output: The account name of the recipient who is to receive the transfered money; Optional input and output: The account type of the recipient whom the user is transfering money to; categorical values: checking, savings."
+        },
+        {
+          "option_id": "action-2",
+          "contract_id": "contract-042",
+          "status": "overflow",
+          "text": "Check the amount of money in a user's bank account; Input and output: The account type of the user; categorical values: checking, savings; Output: The amount of money held in a bank account at a given time."
+        }
+      ],
+      "fully_qualified": false
+    }
+  ],
+  "full_menu_coverage": 6,
+  "all_menus": 36,
+  "scope": "Offline curated static text and deterministic renderer, not an automatic universally lossless semantic compressor or fresh-source accuracy claim. Unknown/overflow options retained; no input truncation.",
+  "correction_round_used": false,
+  "phase_A_seal_sha256": "8dda7f8a5adf4e907212ed66caac9059eb92672b79a76dc309ca1d433780c0c2"
+}

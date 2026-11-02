@@ -1,0 +1,100 @@
+[
+  {
+    "id": "diagnostic-01",
+    "request": "what time is it for the timezone 'America/Los_Angeles'?",
+    "options": [
+      {
+        "id": "option-1",
+        "text": "Calculates the sum of two integers; First integer addend (integer); Second integer addend (integer)."
+      },
+      {
+        "id": "option-2",
+        "text": "Calculates the product of two numeric values; First integer multiplicand (integer); Second integer multiplicand (integer)."
+      }
+    ],
+    "case_sha256": "c4fda6daf91d4351e5333f230ea5e8c2d085a62723a2a782bd7ca40b8c68f2e4"
+  },
+  {
+    "id": "diagnostic-02",
+    "request": "Verify if 'TravelHistory' published a YouTube video with tags including 'Taj Mahal', 'India', and 'architecture'?",
+    "options": [
+      {
+        "id": "option-1",
+        "text": "Retrieves the rating of a YouTube video based on its title and publisher; Video publisher; Video title."
+      },
+      {
+        "id": "option-2",
+        "text": "Verify the existence of YouTube videos based on their title, publisher, and associated tags; Publisher channel or individual; Video hashtags as a list of strings (list of string values); Exact YouTube video title."
+      }
+    ],
+    "case_sha256": "a108a1bb42b77fbd45be4e4b25475868a2556d319fe6066ca157ddab0d04a38d"
+  },
+  {
+    "id": "diagnostic-03",
+    "request": "Find social links for 'Fashion Blogger Jane' on Instagram, Pinterest, and YouTube.",
+    "options": [
+      {
+        "id": "option-1",
+        "text": "Search for social profile links based on a given query or keywords; Search query or keywords; Choose social networks with a comma-delimited list."
+      },
+      {
+        "id": "option-2",
+        "text": "Fetch data from the Receita Federal using a given tax ID; Maximum age of fetched data (integer); Receita Federal tax ID."
+      }
+    ],
+    "case_sha256": "3abf81e1b64dda90ec597d341b94c2bf91544a87cf84e1252c609723d146f847"
+  },
+  {
+    "id": "diagnostic-04",
+    "request": "Retrieve all WTA matches in 2021.",
+    "options": [
+      {
+        "id": "option-1",
+        "text": "Gets the list of the last matches played by a football manager, paginated by the given page number; Football-manager ID (integer); Zero-based results page (integer)."
+      },
+      {
+        "id": "option-2",
+        "text": "Fetches fixtures and results for a given cricket series using the RapidAPI service; Cricket-series ID (integer)."
+      },
+      {
+        "id": "option-3",
+        "text": "Fetches media information for a specific baseball team using the given team ID; Baseball-team ID (integer)."
+      },
+      {
+        "id": "option-4",
+        "text": "Retrieves all the matches played in a selected WTA tournament for a given year; Tournament ID from the WTA endpoint; Tournament year; not every tournament is held every year (integer)."
+      }
+    ],
+    "case_sha256": "faf895ad360c94a5589aeb6d70f09130a52aa8a7c90c58eedc5f9bb359b1b23d"
+  },
+  {
+    "id": "diagnostic-05",
+    "request": "What is the current local time and UTC offset at the specified location in JSON format?",
+    "options": [
+      {
+        "id": "option-1",
+        "text": "Fetches the weather forecast for a given location over a specified number of days; Forecast duration of 1–16 days (integer); City or location."
+      },
+      {
+        "id": "option-2",
+        "text": "Retrieves the current local time and UTC offset hour and minute for a specified location; Choose response format; Location by city name, coordinates, or IP address."
+      }
+    ],
+    "case_sha256": "ab980b6629e61ec5b78c6003724925d9d85863a82212afe5ee469e69c4d067c5"
+  },
+  {
+    "id": "diagnostic-06",
+    "request": "If I have 100$ and made a donation, how much do I have now?",
+    "options": [
+      {
+        "id": "option-1",
+        "text": "Multiplies two integers and returns the product; First integer multiplicand (integer); Second integer multiplicand (integer)."
+      },
+      {
+        "id": "option-2",
+        "text": "Performs the addition of two integers and returns the result; First integer addend (integer); Second integer addend (integer)."
+      }
+    ],
+    "case_sha256": "bd32985f655aa0039c923d4a1132f24d4931c9e4391b62c02e604fcc1da002d0"
+  }
+]

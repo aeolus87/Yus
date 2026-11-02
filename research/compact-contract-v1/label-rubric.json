@@ -1,0 +1,84 @@
+{
+  "name": "Enriched-contract reference feasibility labels",
+  "scope": "Only these6requests and static enriched action descriptions. Judge description-supported capability after clarifying missing values; no access to old descriptions, labels, source schemas or model outputs. Provisional reference targets, not API execution gold.",
+  "independence": "Read ONLY this label-rubric.json and label-packet.json. No other files, parentcontext, schema/native/source maps, old labels/scores or other reviews. Do your own semantic review; no inference tools/models.",
+  "contract": "Judge description-supported capability after clarifying missing argument values. Do not judge immediate executability or assume access to undocumented capabilities/caller adapters.",
+  "states": {
+    "supported": "Visible wording establishes the requested operation/object and this required condition. Evidence can be semantically equivalent, not necessarily identical words.",
+    "incompatible": "Visible wording establishes a different operation/object or a conflicting restriction. A mere absence of a feature is NOT an explicit incompatibility. Quote the actual conflicting/different capability.",
+    "undocumented": "The text does not establish a required capability, scope, format or condition, or evidence is insufficient. This is NOT proof the real API lacks it."
+  },
+  "intent": "Use clear or needs_clarification, with reason. Mutually exclusive plausible interpretations are not independently requested parts; do not silently union interpretations as complete gold.",
+  "outcomes": "Independently extract every independently requested operation/outcome. Qualifiers such as hourly, Spanish, JSON, date filtering, prediction factors and numeric domain stay attached to their outcome; do not split them off as dispensable outcomes. Missing values are a separate list and do not themselves negate capability.",
+  "literal_policy": [
+    "Missing product/location/date/amount values can be asked for later if the operation is covered.",
+    "Do not select unrequested prerequisites (searching before booking).",
+    "Broad descriptions do not silently guarantee narrow requested conditions; retain undocumented when evidence is absent.",
+    "Treat search for products IN THE INVENTORY by size/color as inventory lookup under the existing owner literal policy. Catalog criteria alone do not establish availability. Product details explicitly covering size/color availability can provide availability; item identity is askable later.",
+    "No caller language/serialization adapter is declared. Unpromised Spanish/JSON output is undocumented, not automatically supported by a matching core operation.",
+    "For explicit multipart requests, an action may independently satisfy one actual requested outcome; every condition of that outcome must still be covered.",
+    "Generic web search versus guaranteed delivery is not silently resolved. Where text cannot establish independent delivery, preserve undocumented and explain."
+  ],
+  "evidence": "All operation/requirement claims need nonempty exact substring quotes from that action description, including the closest relevant wording when the required feature is undocumented. Request outcome/requirement evidence must quote the request exactly. Quotes anchor judgments but do not prove semantics.",
+  "format": {
+    "packet_sha256": "ed27e35881d55aeaa9decadd7e7dd0385a60d9688722566f26da5a7ba17d284b",
+    "reviewer": "isolated-a or isolated-b",
+    "reviews": [
+      {
+        "id": "opaque case ID",
+        "case_sha256": "copy supplied case hash",
+        "intent_status": "clear | needs_clarification",
+        "intent_reason": "short explanation",
+        "missing_argument_values": [
+          "descriptive missing values, empty if none apparent; actual required API parameters are hidden"
+        ],
+        "outcomes": [
+          {
+            "outcome_id": "o1",
+            "operation": "requested operation and object",
+            "request_evidence": [
+              "literal request quote"
+            ],
+            "requirements": [
+              {
+                "requirement_id": "r1",
+                "text": "mandatory qualifier, empty list if no additional qualifier",
+                "request_evidence": [
+                  "literal request quote"
+                ]
+              }
+            ]
+          }
+        ],
+        "judgments": [
+          {
+            "option_id": "every offered action ID once",
+            "outcomes": [
+              {
+                "outcome_id": "every requested outcome ID",
+                "operation": {
+                  "status": "supported | incompatible | undocumented",
+                  "evidence": [
+                    "exact quote from THIS action"
+                  ],
+                  "reason": "semantic justification"
+                },
+                "requirements": [
+                  {
+                    "requirement_id": "every declared requirement ID for this outcome",
+                    "status": "supported | incompatible | undocumented",
+                    "evidence": [
+                      "exact quote from THIS action"
+                    ],
+                    "reason": "why the condition is established, conflicting or undocumented"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "reviewer_instructions": "Exactly6cases with everyofferedaction/outcome/mandatorycondition judged. Preserveunknown and ambiguousintents. Do notforce a complete target. Use fullstructuredformat as specified. No alternativeinterpretationunion ascompletegold."
+}

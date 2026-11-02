@@ -1,0 +1,28 @@
+{
+  "status": "approved_for_blind_reference_labeling",
+  "plan_sha256": "2b3423ef5ad01a912ec81a6ad9ade07057e92f59d53623e48aac14141e76c269",
+  "checks": {
+    "all_phaseB_bindings_match": true,
+    "exact_six_fullmenu_cohort_no_option_removal": true,
+    "newpacket_exact_qualified_text_and_case_hashes": true,
+    "old_enriched_requests_ids_optionorder_equal": true,
+    "oldtexts_match_native_runtime_projection": true,
+    "same_newreference_target_scoped_explicitly": true,
+    "unknown_disputed_intentcases_excluded_prescore": true,
+    "separate_scoring_approval_required": true
+  },
+  "bound_files_sha256": {
+    "research/compact-contract-v1/label-packet.json": "ed27e35881d55aeaa9decadd7e7dd0385a60d9688722566f26da5a7ba17d284b",
+    "research/compact-contract-v1/comparison-pairs.json": "2a1acd5ae6a3e5a042f2621d6310bb246b48cb10b6c8cc274570bb2d30b6c8e0",
+    "research/compact-contract-v1/label-rubric.json": "255dfdb2f52b9527c07bacffab683f4f05684aed937481a4b34f2c63ec9c2c60",
+    "research/compact-contract-v1/qualification.json": "485e8114527dd7e91f69b602d7dfaa3eb68a9090db04c343f874ad300b7a37c0",
+    "research/compact-contract-v1/phase-A-verification.json": "54e155e0e58eb42699987115a23d2e73b6d3119a5ab07df091f440d9f676c93d"
+  },
+  "caveats": [
+    "Labels-only approval. No encoderforward, scoring or implicit PhaseBexecution.",
+    "Reference labels describe enrichedinput; oldarm reference-choice hits are not oldliteralpolicyaccuracy.",
+    "Frozenagreement alone insufficient; retain full requirement matrix/semantics and exclude remaining ambiguity before scoring.",
+    "Numeric-type/caller-arithmetic scope and social-platform coverage are possible unresolved cases; do not force empty or supported gold.",
+    "Six selectedTRAINmenus do not support sourcegeneralization/reliability claims; no threshold or refusalquality interpretation."
+  ]
+}
