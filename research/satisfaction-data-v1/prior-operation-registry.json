@@ -1,0 +1,210 @@
+{
+  "status": "operation_metadata_only_no_heldout_request_or_label_files_opened",
+  "source_sha256": {
+    "research/fresh256-v1/source-ledger-02.json": "76800a250a25c4291eb29ca37fcff1ee9ba92aba7f42e3baae35dafc9695cae1",
+    "research/joint-pair-v1/source-packet.json": "ccfffbc63e22470cf1f4eca6cc0008cfbd6f82813788d21b202cfae3bc1eccc9"
+  },
+  "operations": [
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "python",
+      "operation": "chain"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "python",
+      "operation": "chain.from_iterable"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "python",
+      "operation": "permutations"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "python",
+      "operation": "combinations"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "node",
+      "operation": "resolve4"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "node",
+      "operation": "resolve6"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "node",
+      "operation": "lookup"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "node",
+      "operation": "lookupService"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "rust",
+      "operation": "metadata"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "rust",
+      "operation": "symlink_metadata"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "rust",
+      "operation": "rename"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "rust",
+      "operation": "copy"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "go",
+      "operation": "QueryEscape"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "go",
+      "operation": "PathEscape"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "go",
+      "operation": "Parse"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "go",
+      "operation": "ParseRequestURI"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "ruby",
+      "operation": "sample"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "ruby",
+      "operation": "shuffle"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "ruby",
+      "operation": "bsearch"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "ruby",
+      "operation": "bsearch_index"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "dotnet",
+      "operation": "NewGuid"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "dotnet",
+      "operation": "CreateVersion7"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "dotnet",
+      "operation": "ParseExact"
+    },
+    {
+      "origin": "fresh256-source-metadata-only",
+      "family": "dotnet",
+      "operation": "TryParseExact"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "python:base64",
+      "operation": "standard_b64encode"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "python:base64",
+      "operation": "standard_b64decode"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "python:hex",
+      "operation": "hexlify"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "python:hex",
+      "operation": "unhexlify"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "go:substring_search",
+      "operation": "Index"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "go:substring_search",
+      "operation": "Contains"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "go:string_splitting",
+      "operation": "Split"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "go:string_splitting",
+      "operation": "SplitN"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "lodash:predicate_search",
+      "operation": "find"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "lodash:predicate_search",
+      "operation": "findIndex"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "lodash:prefix_slice",
+      "operation": "take"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "lodash:prefix_slice",
+      "operation": "drop"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "rust:unicode_iteration",
+      "operation": "str::chars"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "rust:unicode_iteration",
+      "operation": "str::char_indices"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "rust:iterator_prefix",
+      "operation": "Iterator::take"
+    },
+    {
+      "origin": "joint-pair-source-metadata-only",
+      "family": "rust:iterator_prefix",
+      "operation": "Iterator::skip"
+    }
+  ],
+  "scope": "Disclose reused operations and closely related wrappers. Names alone do not detect all semantic or training-pretraining overlap."
+}

@@ -1,0 +1,78 @@
+{
+  "status": "source_research_only_no_training_no_model_or_tokenizer_calls",
+  "date": "2026-11-02",
+  "researcher": "training_source_research",
+  "question": "Which data can teach source-supported request-to-tool satisfaction, rather than repeating topical similarity or assuming one called API is the only valid tool?",
+  "scope": "A bounded qualification seed, not a claim to have found the universally best training corpus or enough data to train a general router.",
+  "prior_evidence": [
+    {"path": "research/training-audit-v1/next-step-decision.json", "lesson": "Qualifier interpretation and missing source fields must be stabilized before fitting; AI agreement is not human gold or a measured error rate."},
+    {"path": "research/applicability-v1/independent-verdict.json", "lesson": "Prior SGD/When2Call conversion found only29/33 exact complete-set agreement on eligible examples and failed its qualification screen. Native call labels do not automatically equal capability labels."},
+    {"path": "research/requirement-pilot-v1/final-assessment.json", "lesson": "A learner cannot recover decisive capabilities omitted from its supplied description. Include constraints before requests and report overflow honestly."},
+    {"path": "research/joint-pair-v1/README.md", "lesson": "Joint relevance scoring still rated a bytes-versus-text mismatch highly; a larger set of generic tool-call traces alone is not a demonstrated fix."}
+  ],
+  "primary_sources_checked": [
+    {
+      "name": "Salesforce xLAM function-calling60k / APIGen",
+      "paper_url": "https://arxiv.org/abs/2406.18518",
+      "metadata_url": "https://huggingface.co/api/datasets/Salesforce/xlam-function-calling-60k",
+      "dataset_url": "https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k",
+      "revision": "26d14ebfe18b1f7b524bd39b404b50af5dc97866",
+      "declared_license": "cc-by-4.0",
+      "access": "Metadata public, automatic gate requires license acknowledgment and identity fields. Raw card request returned401. No acknowledgment submitted and no dataset downloaded.",
+      "supported_findings": "Authors report60,000 generated entries,3,673 executable APIs,21categories and format/execution/semantic checks. This is the strongest explicit execution-verification design among these three candidates.",
+      "remaining_gap": "A successful recorded call does not establish that every other supplied tool is invalid, that all request clauses are satisfied, or that unsupported-output cases are represented. Semantic verification is still a separate stage.",
+      "use_now": "Study its verification design; do not bulk import or convert called IDs into complete valid sets. A later licensed training-only sample could be separately audited."
+    },
+    {
+      "name": "Team-ACE ToolACE",
+      "paper_url": "https://arxiv.org/abs/2409.00920",
+      "dataset_card_url": "https://huggingface.co/datasets/Team-ACE/ToolACE/raw/6bda777c88d21e5a204703c1ee45597a8fa4f734/README.md",
+      "metadata_url": "https://huggingface.co/api/datasets/Team-ACE/ToolACE",
+      "revision": "6bda777c88d21e5a204703c1ee45597a8fa4f734",
+      "declared_license": "apache-2.0",
+      "access": "Public metadata/card, not gated. No dialogue corpus downloaded.",
+      "supported_findings": "The official card describes a synthetic API pool of26,507 and multi-agent dialogue generation with rule-based and model-based verification.",
+      "remaining_gap": "Generated API descriptions and model-verified dialogue correctness are not independently demonstrated real implementation guarantees. The card does not establish complete capability-valid sets or the exact hard output contradictions we need.",
+      "use_now": "Possible future diversity source after row-level provenance/contract audit, not label authority or automatic gold seed."
+    },
+    {
+      "name": "API-Bank",
+      "paper_url": "https://arxiv.org/abs/2304.08244",
+      "repository_url": "https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/api-bank",
+      "pinned_readme_url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/f30ccf22b4e2617fab32958d4c03f5c1f2e7dfcf/api-bank/README.md",
+      "pinned_license_url": "https://raw.githubusercontent.com/AlibabaResearch/DAMO-ConvAI/f30ccf22b4e2617fab32958d4c03f5c1f2e7dfcf/api-bank/LICENSE",
+      "revision": "f30ccf22b4e2617fab32958d4c03f5c1f2e7dfcf",
+      "declared_license": "api-bank subtree has Apache2.0; top-level DAMO-ConvAI license is MIT. Do not substitute the top-level license for a subtree, or infer that every external dataset mirror has identical terms.",
+      "access": "Read small public README/license only. No training or evaluation dialogue rows downloaded.",
+      "supported_findings": "The paper distinguishes a73-tool runnable evaluation from training data spanning2,138APIs. Its benchmark dialogue context and state can affect which action is valid.",
+      "remaining_gap": "Do not assume the full training API inventory has the same executable checking as the73-tool evaluation. Flattening conversations can discard required context. Evaluation rows must not be repurposed as training examples.",
+      "use_now": "Useful architecture and dataset-separation reference; not the immediate seed."
+    }
+  ],
+  "selected_approach": {
+    "name": "Pinned native executable-contract qualification seed",
+    "reason": "For the observed failures, a small source-backed seed with independently checked output roles, direction, container and count offers auditable labels. Broad synthetic corpora are attractive for later scale but currently add an unqualified conversion problem.",
+    "not_claimed": "Execution of a few examples proves those concrete outputs, not universal language entailment or absence of every undocumented capability. This is the most defensible immediate construction among reviewed paths, not a proven best dataset.",
+    "construction": [
+      "Freeze operation contracts, documented constraints, source revision, license, executable entry point and source/operation-component splits before authoring requests.",
+      "Use deterministic pure operations with actual runtime outputs and known return types. If a wrapper narrows an underlying API, expose the wrapper as the tool contract explicitly; do not pretend the full native API lacks capabilities it has.",
+      "Include near-identical positive/negative requests differing only in requested direction, output role, container or count, plus ordinary controls. Include inverse-only menus so the previous missing test is actually covered.",
+      "For each supported option retain a concrete invocation/output witness and source anchors. For each known-invalid option cite an explicit contradiction or closed declared contract, not merely a failed guessed call or missing documentation.",
+      "Use full valid-option sets, not a single selected API as gold. Retain multiple valid options. Keep source-unknown cases distinct and out of binary known-none training labels.",
+      "Keep the first seed atomic single-operation requests. Historical owner labeling allows a tool to fulfill one explicitly requested subtask; do not silently replace that with an all-conjunct policy for multi-goal requests. Qualify such policy separately.",
+      "Two isolated answer-blinded AI reviews plus independent adjudication can qualify provisional labels; they do not create human-certified gold. Preserve failed attempts and disagreements.",
+      "Freeze near-duplicate/template/component leakage checks and group-level reservations before fitting. Keep all original held-out assets unopened. Related semantic templates across partitions must be disclosed even when function names differ.",
+      "A96-case seed is a data-pipeline feasibility milestone. It cannot establish that millions of model parameters can be reliably fine-tuned or that arbitrary real-world tools are covered. Training needs a separate reviewed learning and exposure plan."
+    ],
+    "environment": "Use a separately named local uv environment or controlled Python process for pure deterministic fixtures, with exact Python/dependency lock and no model or paid service required. Record source checksums and execution outputs. Do not import untrusted third-party repositories or execute network/filesystem-mutating API code merely to obtain labels.",
+    "qualification_stop_conditions": [
+      "Source text omits a decisive requirement or overflows input budget",
+      "A known-none label depends on undocumented behavior or unsupported inference",
+      "Reviews disagree without source-supported adjudication",
+      "Shared source/operation components cross proposed fitting and evaluation reservations",
+      "A concrete witness contradicts the stated contract",
+      "License or trace provenance is unresolved"
+    ]
+  },
+  "not_done": ["No model or tokenizer loaded", "No model scores or training", "No bulk corpus download", "No dataset access-gate acknowledgment", "No old held-out requests read", "No user credentials or real API side effects"]
+}

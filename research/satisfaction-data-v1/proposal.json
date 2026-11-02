@@ -1,0 +1,241 @@
+{
+  "status": "prospective_before_source_fetch_and_query_authoring",
+  "purpose": "Qualify a finite96-case source-grounded satisfaction seed, not certify enough data for general model training",
+  "construction": "Versioned local PURE wrapper contracts with explicit domain, input/output roles and constraints; pinned upstream nativeAPI references. Wrapper source is the executable specification, so the description does not pretend to cover every optional behavior of a full upstream API.",
+  "menus": [
+    {
+      "id": "sd-menu-01",
+      "split": "train",
+      "ecosystem": "python",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "operations": [
+        "encode_url_path_ascii",
+        "encode_form_component_ascii"
+      ],
+      "native": [
+        "urllib.parse.quote",
+        "urllib.parse.quote_plus"
+      ],
+      "phenomenon": "inverse-only menu: encoders without decoder; slash/space handling"
+    },
+    {
+      "id": "sd-menu-02",
+      "split": "train",
+      "ecosystem": "python",
+      "family": "json_conversion",
+      "component": "python-json",
+      "operations": [
+        "serialize_json_compact",
+        "parse_json_value"
+      ],
+      "native": [
+        "json.dumps",
+        "json.loads"
+      ],
+      "phenomenon": "inverse ranking; object versus JSON string"
+    },
+    {
+      "id": "sd-menu-03",
+      "split": "train",
+      "ecosystem": "python",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "operations": [
+        "first_digit_text",
+        "first_digit_position"
+      ],
+      "native": [
+        "re.search",
+        "Match.group",
+        "Match.start"
+      ],
+      "phenomenon": "return matched value versus position, explicit scalar output"
+    },
+    {
+      "id": "sd-menu-04",
+      "split": "train",
+      "ecosystem": "python",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "operations": [
+        "sort_numbers_ascending",
+        "sort_numbers_descending"
+      ],
+      "native": [
+        "sorted"
+      ],
+      "phenomenon": "whole collection ordering; preserves every item and repeats"
+    },
+    {
+      "id": "sd-menu-05",
+      "split": "train",
+      "ecosystem": "javascript",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "operations": [
+        "utf8_text_to_hex",
+        "utf8_text_to_base64"
+      ],
+      "native": [
+        "Buffer.from",
+        "Buffer.toString"
+      ],
+      "phenomenon": "inverse-only menu encoders; both return text not bytes"
+    },
+    {
+      "id": "sd-menu-06",
+      "split": "train",
+      "ecosystem": "javascript",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "operations": [
+        "object_own_keys",
+        "object_own_values"
+      ],
+      "native": [
+        "Object.keys",
+        "Object.values"
+      ],
+      "phenomenon": "key versus value role, arrays versus scalar; own enumerable string properties"
+    },
+    {
+      "id": "sd-menu-07",
+      "split": "train",
+      "ecosystem": "javascript",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "operations": [
+        "last_positive_value",
+        "last_positive_position"
+      ],
+      "native": [
+        "Array.prototype.findLast",
+        "Array.prototype.findLastIndex"
+      ],
+      "phenomenon": "value versus position; last versus first and explicit non-match sentinel"
+    },
+    {
+      "id": "sd-menu-08",
+      "split": "train",
+      "ecosystem": "javascript",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "operations": [
+        "array_prefix",
+        "array_suffix_after"
+      ],
+      "native": [
+        "Array.prototype.slice"
+      ],
+      "phenomenon": "first n versus skipping n; array container and exact count"
+    },
+    {
+      "id": "sd-menu-09",
+      "split": "calibration",
+      "ecosystem": "go",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "operations": [
+        "ascii_uppercase",
+        "ascii_lowercase"
+      ],
+      "native": [
+        "strings.ToUpper",
+        "strings.ToLower"
+      ],
+      "phenomenon": "opposite direction transform, same string output"
+    },
+    {
+      "id": "sd-menu-10",
+      "split": "calibration",
+      "ecosystem": "go",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "operations": [
+        "count_substring",
+        "replace_substring_all"
+      ],
+      "native": [
+        "strings.Count",
+        "strings.ReplaceAll"
+      ],
+      "phenomenon": "integer count versus changed string; all matches not first only"
+    },
+    {
+      "id": "sd-menu-11",
+      "split": "development",
+      "ecosystem": "rust",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "operations": [
+        "utf8_byte_values",
+        "utf8_byte_count"
+      ],
+      "native": [
+        "str::as_bytes",
+        "str::len"
+      ],
+      "phenomenon": "byte vector versus byte count; UTF8 bytes not Unicode scalar count"
+    },
+    {
+      "id": "sd-menu-12",
+      "split": "development",
+      "ecosystem": "rust",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "operations": [
+        "split_first_separator",
+        "split_last_separator"
+      ],
+      "native": [
+        "str::split_once",
+        "str::rsplit_once"
+      ],
+      "phenomenon": "first versus last separator, exactly two strings as tuple/array representation, not arbitrary split count"
+    }
+  ],
+  "counts": {
+    "menus": 12,
+    "requests_per_menu": 8,
+    "intended_supported_per_menu": 4,
+    "intended_known_none_per_menu": 4,
+    "train": 64,
+    "calibration": 16,
+    "development": 16,
+    "separate_uncertainty_probes": 4,
+    "total_first_author_attempt": 100
+  },
+  "split_rule": "Entire ecosystem and component disjoint partitions; train Python/JavaScript, calibration Go, development Rust. No menu/operation/component repeats across splits. This is a structural generalization stress test, not an IID sampling claim.",
+  "label_rubric": [
+    "Use literal complete wrapper contract; a valid option independently produces an acceptable requested output within its declared domain. Do not infer composition, extra transformations, or external capabilities.",
+    "Primary seed requests are atomic. Follow owner literal-subgoal policy: when a request explicitly asks multiple independent outcomes, an option delivering one explicitly requested outcome may count. Do not impose universal all-goals satisfaction. Ambiguous multi-goal examples stay separate unknown; output type/count constraints on one requested action are mandatory.",
+    "Missing call arguments that may be asked for later do not make a capability unsupported. Requests outside stated input domain are unknown, not known-none, unless explicit incompatible operation/output is itself decisive.",
+    "Known-none requires a per-option explicit output/role/direction/cardinality contradiction, not merely absent documentation or a single failed execution.",
+    "Retain all valid options; requests permitting either result must keep multiple valid options. Keep unresolved cases undetermined and fail qualification rather than force desired counts.",
+    "At least3 of4 intended negatives per menu must be near-miss semantic contradictions in the same domain; at most1 may be an unrelated control. Do not train on unrelated negatives alone.",
+    "Every request carries requirement fields and source-backed reasoning for independent review, but reviewer packet hides author intended answers. Structured author fields are supervision/audit only, not free inference-time oracle inputs.",
+    "At least2 supported requests across different menus explicitly allow more than one documented output; all valid options must survive review.",
+    "Add exactly4 separate uncertainty probes, one per ecosystem, outside96intendedknown-labelseed. These test requirements dependent on unresolved source/environment evidence, such as verified latency or side-channel guarantees. Never force undetermined if source actually proves support or incompatibility; retain reviewers verdict and report uncertainty-probe outcome.",
+    "Owned wrapper contract source defines only specified callable behavior, not every capability of underlying native API. Native execution must run each required language or be reported unavailable; no simulated-language pass."
+  ],
+  "sequence": [
+    "independent prospective contract approval",
+    "pinned upstream source and local wrapper description review",
+    "freeze sourcepacket hash",
+    "author exactly100 initial requests:96 intended known-label seed plus4 separate uncertainty probes, and separate hypotheses",
+    "two fresh answer-blind complete-valid-set reviewers",
+    "independent adjudication and leakage audit",
+    "reviewed deterministic execution evidence and reproducible environment",
+    "qualified seed decision before any tokenizer/model training"
+  ],
+  "limits": [
+    "AI reviewers are not human gold",
+    "Executable finite fixtures support witnesses, not universal proofs of non-capability",
+    "No old held-out request reads",
+    "No model/tokenizer/optimizer",
+    "No bulk synthetic labels imported as gold",
+    "Seed size alone does not justify general22.7Mencoder training",
+    "Repeated high-level first/last, return-role and container templates may span ecosystems; component separation is not independence of semantic phenomena."
+  ]
+}

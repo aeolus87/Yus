@@ -1,0 +1,27 @@
+{
+  "status": "independently_verified_model_free_environment_initial",
+  "script_sha256": "09ef5756f017362ad88e2d244d24a22c36c7738f0c26afa813dc20fe91cc8f61",
+  "environment_sha256": "c74c8b98343430885885629e69f5a3455b3bccc10f1bcca470b8827270b242f4",
+  "observed_python": "3.14.6",
+  "installed_python_packages": [],
+  "native_runtime_versions": {
+    "uv": "uv 0.12.1 (329541a50 2026-07-31 aarch64-apple-darwin)",
+    "node": "v22.23.1",
+    "go": "go version go1.24.5 darwin/arm64",
+    "rust": "rustc 1.98.0 (88d9e12ae 2026-08-18)"
+  },
+  "verified": [
+    "Doctor rerun in isolated.venv-data-review andexactenvironmentrecordmatched",
+    "Scriptimportsstandardlibraryonly; no torch/transformers/model/optimizer or networkAPI",
+    "Doctorrecordsversions only; nosecretvalues collected",
+    "Audit rejects unknowninsupervised, duplicateexactrequests/IDs, inconsistentvalidsets and exactoperation/componentsplitoverlap",
+    "Audittraining_readyFalsealways, no trainingclearance"
+  ],
+  "remaining": [
+    "Actualsourcehash/anchorcheck and semanticreview notperformed bygenericmechanicalaudit",
+    "Nearclone/templateoverlap requires separate disclosedaudit",
+    "Nativefixturecode stillrequiresreview beforeexecution",
+    "Finaldataexport must independentlymatch adjudicatedlabels"
+  ],
+  "execution_clearance": "Environmentandmechanicalaudit only, no models or training"
+}

@@ -1,0 +1,50 @@
+{
+  "status": "independent_design_criteria_before_new_sources_requests_or_labels",
+  "date": "2026-11-02",
+  "role": "Independent verifier; neither source/request author nor final model scorer",
+  "goal": "Qualify a finite96case source-grounded satisfaction training seed and reproducible preparation environment. Not permission to train a model or declare best corpus.",
+  "task": "Given a request and a complete menu of caller-supplied tool descriptions, identify every tool that independently delivers an explicitly requested result, or known-none, preserving undetermined cases separately.",
+  "literal_satisfaction_rubric": [
+    "Use complete frozen description and cited source evidence. Topic similarity is insufficient. Do not infer an unclaimed transformation, return type, role, count, domain or additional action.",
+    "A missing call argument (date, amount, exact item) is askable later if the required capability is literally supported. Argument readiness is separate from capability.",
+    "Each option is judged independently. A tool requiring an extra unpromised operation does not independently satisfy an atomic requested output. Prior owner policy allows a tool that independently delivers one explicitly requested part of a multi-part request; do not silently replace that policy with universal all-parts satisfaction. This seed should use atomic requests and hold ambiguous multi-goal/composition cases for explicit adjudication.",
+    "Preserve all valid options, including acceptable alternate return forms expressly permitted by the request. A single chosen source-native target is not necessarily the complete valid set.",
+    "For encode/decode, retain directed input-to-output transformation. For item/index retain semantic role even when primitive types match. Preserve container shape, cardinality, optional modes, negation scope and side effects.",
+    "Known-none requires source-backed incompatibility or clearly different task; absence of decisive evidence, ambiguous scope, undocumented coercion and unsupported source conversion remain undetermined. Unknown is neither negative nor training evidence.",
+    "Definitions must preserve facts before requests exist. Do not add a constraint to fit a later request. Do not reword examples after model scores. No model scores will be generated in this qualification."
+  ],
+  "source_and_license": [
+    "Pin version/commit, original URL, local bytes hash, retrieval record and license attribution for every source. Dataset license must cover actual reused descriptions/data, not only repository code.",
+    "Prefer native executable contracts and primary documentation with literal anchors; execution witnesses validate the actual fixture only, not arbitrary natural-language semantics or universal impossibility.",
+    "Public synthetic function-call data is provisional: executable-format validity and accepted calls do not prove full-menu satisfaction labels, unknown rejection or natural user distribution.",
+    "Do not use benchmark test/evaluation splits as training. If a source supplies no credible training partition or compatible rights, retain as research comparison or exclude, not silently repurpose."
+  ],
+  "partition_and_leakage": [
+    "Freeze operation/source-family connected components and group-disjoint fitting/calibration/development assignments before request authoring. Same wrapper, inverse pair and near-identical operations stay in one component unless a documented generalization stress test explicitly says otherwise.",
+    "Check normalized exact request/text duplicates, description/menu repeats, lexical near-clones and shared templates across partitions. Do not treat different ecosystem names as independent when the operation template is identical.",
+    "Use prior current64 joint-pair requests only for disclosed overlap checking. Check old fresh256 operation NAMES/metadata only; do not open original24 held-out requests or labels. Unknown-to-pretraining is not promised.",
+    "Previously inspected model errors are development witnesses, not new confirmation targets. New seeds may target the same semantic distinctions but must disclose task-template overlap.",
+    "No silent quota repair: intended counts are construction targets, not permission to force unknown into known-none. Preserve every authored attempt, corrections, exclusions and source denominator."
+  ],
+  "coverage_before_acceptance": [
+    "Need both directions of operation and inverse-only menus, not merely choosing when both are offered.",
+    "Need output role, container, count, optional argument and negation-scope contrasts, plus ordinary positive controls and unrelated negatives. Conjunctive/composed outputs require explicit distinction from independent multi-part goals; hold them out of supervised training until the label contract is settled.",
+    "Hard negatives must differ in decisive capability while sharing vocabulary; unrelated negatives alone do not qualify reliability training.",
+    "At least some multiple-valid menus and explicit undetermined/ambiguous probes are required. Unknown probes remain separate from supervised labels.",
+    "Report raw per-source, per-component, per-category, supported/known-none/unknown, pair-label and complete-menu denominators; do not inflate96requests into independent hundreds of pair examples."
+  ],
+  "independent_review": [
+    "Two fresh answer-blinded reviewers, neither source curator nor request author, derive complete valid sets from frozen prose plus source evidence. Strip author hypotheses, split mapping and any scores; acknowledge API identity may be inferable.",
+    "Preserve each reviewer output/hash and all reasons/flags. Agreement is provisional AI consistency, not human-gold accuracy. Verifier adjudicates every disagreement and substantive flag with source evidence.",
+    "Compiled training exports must match adjudicated sets and never include unknowns, calibration/development examples or hidden answer metadata as model input.",
+    "Any unresolved semantic issue blocks qualification for affected data. Predeclared corrected pass may fix factual clarity before scores, preserving originals; no iterative model-guided curation."
+  ],
+  "environment": [
+    "Isolated study directory and deterministic CLI; pinned Python/uv lock/packages, no paid API, model load, forward, optimizer or training in data preparation.",
+    "Validate schema, hashes, provenance anchors, split connectivity, labels and source fixture tests; deterministic outputs, exclusive artifact writes, clear unknown/exclusion reports.",
+    "Executable witnesses must run in a bounded local process with no network, external mutation or user files; only fixture data and required standard-library/dependency code. Report errors instead of fabricating evidence.",
+    "A passing data/environment check establishes preparation integrity only. No parameter, speed, accuracy or population reliability improvement follows."
+  ],
+  "execution_clearance": "DATA DESIGN ONLY. No model/tokenizer calls, training or old held-out access authorized.",
+  "policy_clarification_before_queries": "Historical owner #27 permits independently delivering one explicitly requested subgoal. Atomic seed avoids silently changing that rule; compositional requests remain reviewed probes, not automatically unsupported."
+}
