@@ -1,0 +1,63 @@
+{
+  "status": "bounded_input_rule_study_and_trace_complete_no_improvement_qualified",
+  "rule_scope": "Source-only curated static facts with deterministic rendering; not an automatic universally optimal compressor. Full native sidecars retained.",
+  "source_counts": {
+    "unique_contracts": 58,
+    "matched_occurrences": 81,
+    "all_options": 110,
+    "parent_menus": 36
+  },
+  "input_qualification": {
+    "source_peer_pass": 57,
+    "source_unresolved": 1,
+    "within_budget_and_peer_qualified": 34,
+    "overflow": 23,
+    "unresolved": 1,
+    "full_qualified_menus": 6,
+    "qualified_occurrences": 40,
+    "correction_round_used": false,
+    "no_truncation_or_option_removal": true
+  },
+  "reference_qualification": {
+    "eligible_menus": 3,
+    "supported_references": 1,
+    "no_match_references": 2,
+    "excluded_reference_menus": 3,
+    "all_strong_omission_witnesses_in_scored_cohort": false,
+    "new_reference_not_legacy_policy_accuracy": true
+  },
+  "trace": {
+    "supported_reference_choice_old": true,
+    "supported_reference_choice_enriched": true,
+    "observed_corrected_choice": false,
+    "supported_reference_margin_old": 0.22285103797912598,
+    "supported_reference_margin_enriched": 0.09609952569007874,
+    "none_raw_top_old": [
+      0.055277906358242035,
+      0.274580180644989
+    ],
+    "none_raw_top_enriched": [
+      0.022169586271047592,
+      0.22152858972549438
+    ],
+    "repeat_score_error": {
+      "old_score_max_abs_replay_error": 0.0,
+      "enriched_score_max_abs_replay_error": 0.0
+    },
+    "interpretation": "Single supported choice stayed correct; lower raw no-match scores do not establish better refusal without qualified calibration. No accuracy or reliability estimate."
+  },
+  "resource_limit": "Fresh-process first-handler p95 observations varied from94to779ms across the three-case workloads; cached~5ms/empty-cache~8–10ms. All measurements retained. Tiny startup-dominated samples are not a20ms resource qualification or comparative speed claim.",
+  "decision": "Close this microcohort. Before another model experiment, compare source-only compact text versus explicit structured capability facts on the same complete contracts for preservation, ambiguity, overflow and full-menu coverage. This rule is too verbose for many actions, not proof that all48token representations are impossible.",
+  "not_claimed": [
+    "No accuracy/rejection/speed improvement",
+    "No generalization or live API guarantee",
+    "No test of whether enrichment fixes the three strong schema omissions",
+    "No default model, policy, labels or split change"
+  ],
+  "model_trained": false,
+  "threshold_fitted": false,
+  "model_promoted": false,
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "verification": "trace-verification.json"
+}

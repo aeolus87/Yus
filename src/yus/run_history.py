@@ -90,6 +90,25 @@ def standard_run(directory,repo):
         for key,value in report.get('audit_summary',{}).items():
             if number(value) is not None:metrics.append({'label':'Audit: '+key.replace('_',' '),'value':value,'unit':'count'})
         code_hash=files.get(str(repo/'src/yus/requirement_pilot.py')) or files.get(str(repo/'src/yus/training_label_audit.py'))
+    trace_rows=[]
+    if (report or {}).get('experiment_kind')=='compact_input_sensitivity':
+        result=safe(report.get('reason'))
+        diagnostic=report.get('diagnostic',{})
+        for key in ['reference_cases','supported_reference_cases']:
+            value=diagnostic.get(key)
+            if number(value) is not None:metrics.append({'label':'Trace: '+key.replace('_',' '),'value':value,'unit':'count'})
+        entries=diagnostic.get('results',[])
+        old=next((r for r in entries if isinstance(r,dict) and r.get('arm')=='old'),{})
+        enriched=next((r for r in entries if isinstance(r,dict) and r.get('arm')=='enriched'),{})
+        new_by={r.get('id'):r for r in enriched.get('traces',[]) if isinstance(r,dict)}
+        for row in old.get('traces',[]):
+            if not isinstance(row,dict) or row.get('id') not in new_by:continue
+            new=new_by[row['id']]
+            trace_rows.append({'id':safe(row['id']),'reference_kind':safe(row.get('reference_kind')),
+                'old_choice':safe(row.get('forced_choice_id')),'enriched_choice':safe(new.get('forced_choice_id')),
+                'old_reference_hit':row.get('strict_reference_choice_hit') if type(row.get('strict_reference_choice_hit')) is bool else None,
+                'enriched_reference_hit':new.get('strict_reference_choice_hit') if type(new.get('strict_reference_choice_hit')) is bool else None})
+        code_hash=files.get(str(repo/'src/yus/compact_input_diagnostic.py'))
     if evaluation:result='Research evaluation recorded; no automatic promotion'
     if status=='failed':
         failure=next((s['reason'] for s in stages if s['status']=='failed' and s['reason']),None)
@@ -102,7 +121,7 @@ def standard_run(directory,repo):
             'model':freeze.get('model','Not recorded'),'revision':freeze.get('revision'),
             'synthetic':bool(synthetic),'evaluation_scored':(report or {}).get('evaluation_scored'),
             'protected_confirmation_opened':(report or {}).get('protected_confirmation_opened'),
-            'stages':stages,'checks':checks,'issues':issues,'metrics':metrics,'practice_summary':practice_summary,
+            'stages':stages,'checks':checks,'issues':issues,'metrics':metrics,'practice_summary':practice_summary,'trace_rows':trace_rows,
             'scope':safe((report or {}).get('scope') or (report or {}).get('limitations')),
             'origin':'Reusable pipeline','source_label':str(directory.relative_to(repo))}
 

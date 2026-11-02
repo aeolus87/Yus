@@ -1,0 +1,201 @@
+{
+  "status": "verified_saved_trace_only_no_quality_qualification",
+  "checks": {
+    "all_frozen_inputs_code_original_weight_assets_match": true,
+    "four_originalraw_scoreonly_fresh_worker_records": true,
+    "three_paired_fullmenus_same_references_reproduced": true,
+    "all_choices_margins_ties_and_supported_hit_recomputed": true,
+    "repeat_scores_exact_zero": true,
+    "raw_handler_quantiles_resources_reproduced": true,
+    "no_training_cutoff_evaluation_promotion": true,
+    "frozen_package_versions_match_current_environment": true
+  },
+  "results": [
+    {
+      "arm": "old",
+      "order": 1,
+      "traces": [
+        {
+          "id": "diagnostic-01",
+          "forced_choice": "option-1",
+          "top": 0.055277906358242035,
+          "margin": 0.007604487240314484,
+          "supported_hit": null,
+          "tie": false
+        },
+        {
+          "id": "diagnostic-02",
+          "forced_choice": "option-2",
+          "top": 0.6049519181251526,
+          "margin": 0.22285103797912598,
+          "supported_hit": true,
+          "tie": false
+        },
+        {
+          "id": "diagnostic-06",
+          "forced_choice": "option-1",
+          "top": 0.274580180644989,
+          "margin": 0.04978053271770477,
+          "supported_hit": null,
+          "tie": false
+        }
+      ],
+      "p95_ms_observed_only": {
+        "first": 778.7267709150909,
+        "cached": 5.1061784906778485,
+        "changed": 9.717083600116894
+      },
+      "rss_bytes": 547487744
+    },
+    {
+      "arm": "enriched",
+      "order": 2,
+      "traces": [
+        {
+          "id": "diagnostic-01",
+          "forced_choice": "option-2",
+          "top": 0.022169586271047592,
+          "margin": 0.013093806803226471,
+          "supported_hit": null,
+          "tie": false
+        },
+        {
+          "id": "diagnostic-02",
+          "forced_choice": "option-2",
+          "top": 0.4766857326030731,
+          "margin": 0.09609952569007874,
+          "supported_hit": true,
+          "tie": false
+        },
+        {
+          "id": "diagnostic-06",
+          "forced_choice": "option-1",
+          "top": 0.22152858972549438,
+          "margin": 0.03751842677593231,
+          "supported_hit": null,
+          "tie": false
+        }
+      ],
+      "p95_ms_observed_only": {
+        "first": 98.64134142990223,
+        "cached": 5.427549924934283,
+        "changed": 8.090749982511625
+      },
+      "rss_bytes": 469073920
+    },
+    {
+      "arm": "enriched",
+      "order": 3,
+      "traces": [
+        {
+          "id": "diagnostic-01",
+          "forced_choice": "option-2",
+          "top": 0.022169586271047592,
+          "margin": 0.013093806803226471,
+          "supported_hit": null,
+          "tie": false
+        },
+        {
+          "id": "diagnostic-02",
+          "forced_choice": "option-2",
+          "top": 0.4766857326030731,
+          "margin": 0.09609952569007874,
+          "supported_hit": true,
+          "tie": false
+        },
+        {
+          "id": "diagnostic-06",
+          "forced_choice": "option-1",
+          "top": 0.22152858972549438,
+          "margin": 0.03751842677593231,
+          "supported_hit": null,
+          "tie": false
+        }
+      ],
+      "p95_ms_observed_only": {
+        "first": 97.40380002767778,
+        "cached": 5.178146401885897,
+        "changed": 9.79931658366695
+      },
+      "rss_bytes": 469483520
+    },
+    {
+      "arm": "old",
+      "order": 4,
+      "traces": [
+        {
+          "id": "diagnostic-01",
+          "forced_choice": "option-1",
+          "top": 0.055277906358242035,
+          "margin": 0.007604487240314484,
+          "supported_hit": null,
+          "tie": false
+        },
+        {
+          "id": "diagnostic-02",
+          "forced_choice": "option-2",
+          "top": 0.6049519181251526,
+          "margin": 0.22285103797912598,
+          "supported_hit": true,
+          "tie": false
+        },
+        {
+          "id": "diagnostic-06",
+          "forced_choice": "option-1",
+          "top": 0.274580180644989,
+          "margin": 0.04978053271770477,
+          "supported_hit": null,
+          "tie": false
+        }
+      ],
+      "p95_ms_observed_only": {
+        "first": 94.17450449545866,
+        "cached": 5.047058826312423,
+        "changed": 9.010225324891508
+      },
+      "rss_bytes": 469630976
+    }
+  ],
+  "bound_files_sha256": {
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/3-enriched.started.json": "03c7768cf93b597412d5f57eb516bd9c8207c2375f41471ff61034fc50d0f0ee",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/2-enriched.json": "e1dc3dff03805156ebca43a2e76b240a2b43aa074e7870c1f495c3b4d66d7cfc",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/3-enriched.worker.json": "2e7f7c6605529595d0f7bab1dee1b96e527a33c64e44a595966476296953c09d",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/report.json": "db0b324f8c49e21a85f2ff80bac6cd0801365e1644b609e16644ab988daa5fc2",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/1-old.job.json": "9c4c46cde304b2d1454800832b8e2ffff7ca187d2d0f894333a6729888cd965b",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/comparison.started.json": "467e6db5f210adc73056e2cfa3b91e709c4b002f2883512725db58c9c114ddc4",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/reference_qualification.json": "6d5ed967b3711310fe3c881e01919a4f62fd68c570de9433b527e0fdd896b536",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/4-old.json": "e1bcee654d0128c82e0ef05d0ea310913ca37244f2a7c9d37226f2633bb76719",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/config.json": "2806acd17a9de69ce0f8ab17e197ec802f9871f049ee10957a0dc0a6a252133d",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/1-old.worker.json": "d7fec015e4e84301ca5974059605baa46f81e0557305c272cb0e38fab0128327",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/input_qualification.started.json": "487f8c5f167a563f91fe64801e4c483425548fed7ecd4951d2b74753f20994e6",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/comparison.json": "406052022bfe815b9c4d7d2b1b19ef3e00ced2d2b568161fbd3788348fb92e29",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/2-enriched.worker.json": "e1dc3dff03805156ebca43a2e76b240a2b43aa074e7870c1f495c3b4d66d7cfc",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/1-old.started.json": "186f61b7b111a67b11ed7afb10fe584b9a1e9b0eb7553fa3ef50043b5b277eb6",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/confirmation_readiness.json": "411aeaf043c89417fb3a575c994d709bec6cc45d11aee1d45ea0786448aa496e",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/2-enriched.started.json": "1fe495d3a171064f2b1c7bcb1bcd1e57749604cf2993703e96e38feda536aa28",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/reference_qualification.started.json": "48b00efaea70c6a52ac31b3c69d65d6c5e7944b62bd6b5f686f37b22009f98f0",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/diagnostic.json": "c7ee46ea8c2c0cbc9789cb264984eda9bb101610c9bdd7e5efa7325c9546894a",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/4-old.worker.json": "e1bcee654d0128c82e0ef05d0ea310913ca37244f2a7c9d37226f2633bb76719",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/confirmation_readiness.started.json": "5e15be28184f96362c9abd3bad6bd713064addb9f7b49e9800071525c4272d7d",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/3-enriched.json": "2e7f7c6605529595d0f7bab1dee1b96e527a33c64e44a595966476296953c09d",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/input_qualification.json": "b8967ed360b2b3dc6cb959d7edc4ad173d1672cf5f9d360bd866f6d771eebe4b",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/2-enriched.job.json": "13285125a584007794009dc7c16325b2e9f94f880ebf7191343699ef345e1036",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/4-old.job.json": "22e5b03a531954663f48d07a15218b0a70b59492dc5c1b82644fdb694b151e3c",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/1-old.json": "d7fec015e4e84301ca5974059605baa46f81e0557305c272cb0e38fab0128327",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/freeze.json": "f9a88d39eedfc8976c6e3cb6a44bb84b4dc7ae5338d8ce855377979133cba71d",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/4-old.started.json": "91bb07ee7044cad8aa2b40c623596de808b97a941869b305d6489dbba1f00470",
+    "benchmarks/runs/compact-input-v1/input-diagnostic-01/3-enriched.job.json": "e2a16ce8de4fc973794a8f196b80dca5d2fa68b6c31f89133c92fab64abf09e0",
+    "research/compact-contract-v1/scoring-plan.json": "f1b2647bb8f0552b5dfe06aad8e51c6cc9636ac47125092eb4181eb162dc55ea",
+    "research/compact-contract-v1/scoring-review.json": "c51a6485b90050b4584ce4e72094fe98d68af8e6e4cc411a5e6127b8b1139882",
+    "research/compact-contract-v1/label-freeze.json": "e9d7d14956e8f44911c0a9e387ca5233dd3c5e8f16ef1cd7ca7186b6adec5b28",
+    "research/compact-contract-v1/reference-peer-review.json": "e87fad89619f460747217826fd6abed8fc920b7af05eb862e8ffbe456657c859"
+  },
+  "interpretation": "Single supportedcase alreadycorrect inbotharms; no observed correctedchoice. TwoNone cases supplyrawscoresonly. Cannot infer no broaderbenefit, improvedrejection orfixof3omissionwitnesses (nonepresent).",
+  "limits": [
+    "Savedoutputs audited; no independent modelforward or timingrerun.",
+    "Extreme firsthandlerp95old778.73/94.17ms and enriched98.64/97.40ms preserved; threecases/freshprocessstartups are not20msresourcequalification.",
+    "34/58contracts and6/36fullmenus reveal feasibility bottleneck of thisONEverbose projection rule, not impossibility of meaningful48tokenrepresentations.",
+    "AIprovisional enrichedreferences, selectedTRAIN and pilot-informed curation preclude independentaccuracyclaims."
+  ],
+  "next_recommendation": "Close thismicrocohort without rerun/training. Next boundedsource-onlydesign comparison should use samecompletecontracts: one concise semantic shorttext projection versus explicit structured operation/qualifier metadata with fullnative sidecar. Freeze two inputrules and preservation/overflow review before editing; independently check all sourcefields withoutqueries/scores, report fullmenu coverage. Structuredmetadata is a changedSDKinputcontract and needs extraction/readiness/unknown semantics, not assumed free or universally interpretable. Only after coverage/target qualification consider a separately approved freshsource modelcomparison."
+}

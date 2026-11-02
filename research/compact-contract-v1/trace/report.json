@@ -1,0 +1,363 @@
+{
+  "status": "blocked",
+  "experiment_kind": "compact_input_sensitivity",
+  "reason": "Retrospective trace completed; this tiny cohort cannot qualify accuracy, refusal or deployment resources.",
+  "scope": "Retrospective input-sensitivity traces on three selected TRAIN cases with one supported enriched-contract reference and two no-action-supported references. New qualified enriched reference held fixed across both input versions; old arm has less information by design. Not old-policy accuracy, model ranking, refusal calibration, fresh-source reliability or a test of the three strong omission witnesses (none survive this cohort).",
+  "stages": [
+    {
+      "stage": "input_qualification",
+      "status": "passed",
+      "seconds": 0.00019820797024294734
+    },
+    {
+      "stage": "reference_qualification",
+      "status": "passed",
+      "seconds": 0.00018550001550465822
+    },
+    {
+      "stage": "1-old",
+      "status": "passed",
+      "seconds": 5.341549665958155
+    },
+    {
+      "stage": "2-enriched",
+      "status": "passed",
+      "seconds": 3.0643915419932455
+    },
+    {
+      "stage": "3-enriched",
+      "status": "passed",
+      "seconds": 2.9622892499901354
+    },
+    {
+      "stage": "4-old",
+      "status": "passed",
+      "seconds": 3.0799036249518394
+    },
+    {
+      "stage": "comparison",
+      "status": "passed",
+      "seconds": 8.504197467118502e-05
+    },
+    {
+      "stage": "confirmation_readiness",
+      "status": "blocked",
+      "seconds": 0.0001719159772619605
+    }
+  ],
+  "diagnostic": {
+    "status": "completed_trace_not_benchmark",
+    "scope": "Retrospective input-sensitivity traces on three selected TRAIN cases with one supported enriched-contract reference and two no-action-supported references. New qualified enriched reference held fixed across both input versions; old arm has less information by design. Not old-policy accuracy, model ranking, refusal calibration, fresh-source reliability or a test of the three strong omission witnesses (none survive this cohort).",
+    "results": [
+      {
+        "arm": "old",
+        "order": 1,
+        "traces": [
+          {
+            "id": "diagnostic-01",
+            "reference_ids": [],
+            "reference_kind": "no_action_supported",
+            "forced_choice_id": "option-1",
+            "top_cosine": 0.055277906358242035,
+            "margin": 0.007604487240314484,
+            "tie": false,
+            "strict_reference_choice_hit": null,
+            "no_match_note": "Raw top score only; no refusal cutoff, probability or acceptance claim."
+          },
+          {
+            "id": "diagnostic-02",
+            "reference_ids": [
+              "option-2"
+            ],
+            "reference_kind": "supported",
+            "forced_choice_id": "option-2",
+            "top_cosine": 0.6049519181251526,
+            "margin": 0.22285103797912598,
+            "tie": false,
+            "strict_reference_choice_hit": true,
+            "no_match_note": null
+          },
+          {
+            "id": "diagnostic-06",
+            "reference_ids": [],
+            "reference_kind": "no_action_supported",
+            "forced_choice_id": "option-1",
+            "top_cosine": 0.274580180644989,
+            "margin": 0.04978053271770477,
+            "tie": false,
+            "strict_reference_choice_hit": null,
+            "no_match_note": "Raw top score only; no refusal cutoff, probability or acceptance claim."
+          }
+        ],
+        "scores": [
+          {
+            "id": "diagnostic-01",
+            "scores": {
+              "option-1": 0.055277906358242035,
+              "option-2": 0.04767341911792755
+            }
+          },
+          {
+            "id": "diagnostic-02",
+            "scores": {
+              "option-1": 0.3821008801460266,
+              "option-2": 0.6049519181251526
+            }
+          },
+          {
+            "id": "diagnostic-06",
+            "scores": {
+              "option-1": 0.274580180644989,
+              "option-2": 0.22479964792728424
+            }
+          }
+        ],
+        "parameters": 22713216,
+        "serialized_weights_bytes": 90868376,
+        "rss_bytes": 547487744,
+        "observed_handler_p95_ms": {
+          "first": 778.7267709150909,
+          "cached": 5.1061784906778485,
+          "changed": 9.717083600116894
+        }
+      },
+      {
+        "arm": "enriched",
+        "order": 2,
+        "traces": [
+          {
+            "id": "diagnostic-01",
+            "reference_ids": [],
+            "reference_kind": "no_action_supported",
+            "forced_choice_id": "option-2",
+            "top_cosine": 0.022169586271047592,
+            "margin": 0.013093806803226471,
+            "tie": false,
+            "strict_reference_choice_hit": null,
+            "no_match_note": "Raw top score only; no refusal cutoff, probability or acceptance claim."
+          },
+          {
+            "id": "diagnostic-02",
+            "reference_ids": [
+              "option-2"
+            ],
+            "reference_kind": "supported",
+            "forced_choice_id": "option-2",
+            "top_cosine": 0.4766857326030731,
+            "margin": 0.09609952569007874,
+            "tie": false,
+            "strict_reference_choice_hit": true,
+            "no_match_note": null
+          },
+          {
+            "id": "diagnostic-06",
+            "reference_ids": [],
+            "reference_kind": "no_action_supported",
+            "forced_choice_id": "option-1",
+            "top_cosine": 0.22152858972549438,
+            "margin": 0.03751842677593231,
+            "tie": false,
+            "strict_reference_choice_hit": null,
+            "no_match_note": "Raw top score only; no refusal cutoff, probability or acceptance claim."
+          }
+        ],
+        "scores": [
+          {
+            "id": "diagnostic-01",
+            "scores": {
+              "option-1": 0.009075779467821121,
+              "option-2": 0.022169586271047592
+            }
+          },
+          {
+            "id": "diagnostic-02",
+            "scores": {
+              "option-1": 0.3805862069129944,
+              "option-2": 0.4766857326030731
+            }
+          },
+          {
+            "id": "diagnostic-06",
+            "scores": {
+              "option-1": 0.22152858972549438,
+              "option-2": 0.18401016294956207
+            }
+          }
+        ],
+        "parameters": 22713216,
+        "serialized_weights_bytes": 90868376,
+        "rss_bytes": 469073920,
+        "observed_handler_p95_ms": {
+          "first": 98.64134142990223,
+          "cached": 5.427549924934283,
+          "changed": 8.090749982511625
+        }
+      },
+      {
+        "arm": "enriched",
+        "order": 3,
+        "traces": [
+          {
+            "id": "diagnostic-01",
+            "reference_ids": [],
+            "reference_kind": "no_action_supported",
+            "forced_choice_id": "option-2",
+            "top_cosine": 0.022169586271047592,
+            "margin": 0.013093806803226471,
+            "tie": false,
+            "strict_reference_choice_hit": null,
+            "no_match_note": "Raw top score only; no refusal cutoff, probability or acceptance claim."
+          },
+          {
+            "id": "diagnostic-02",
+            "reference_ids": [
+              "option-2"
+            ],
+            "reference_kind": "supported",
+            "forced_choice_id": "option-2",
+            "top_cosine": 0.4766857326030731,
+            "margin": 0.09609952569007874,
+            "tie": false,
+            "strict_reference_choice_hit": true,
+            "no_match_note": null
+          },
+          {
+            "id": "diagnostic-06",
+            "reference_ids": [],
+            "reference_kind": "no_action_supported",
+            "forced_choice_id": "option-1",
+            "top_cosine": 0.22152858972549438,
+            "margin": 0.03751842677593231,
+            "tie": false,
+            "strict_reference_choice_hit": null,
+            "no_match_note": "Raw top score only; no refusal cutoff, probability or acceptance claim."
+          }
+        ],
+        "scores": [
+          {
+            "id": "diagnostic-01",
+            "scores": {
+              "option-1": 0.009075779467821121,
+              "option-2": 0.022169586271047592
+            }
+          },
+          {
+            "id": "diagnostic-02",
+            "scores": {
+              "option-1": 0.3805862069129944,
+              "option-2": 0.4766857326030731
+            }
+          },
+          {
+            "id": "diagnostic-06",
+            "scores": {
+              "option-1": 0.22152858972549438,
+              "option-2": 0.18401016294956207
+            }
+          }
+        ],
+        "parameters": 22713216,
+        "serialized_weights_bytes": 90868376,
+        "rss_bytes": 469483520,
+        "observed_handler_p95_ms": {
+          "first": 97.40380002767778,
+          "cached": 5.178146401885897,
+          "changed": 9.79931658366695
+        }
+      },
+      {
+        "arm": "old",
+        "order": 4,
+        "traces": [
+          {
+            "id": "diagnostic-01",
+            "reference_ids": [],
+            "reference_kind": "no_action_supported",
+            "forced_choice_id": "option-1",
+            "top_cosine": 0.055277906358242035,
+            "margin": 0.007604487240314484,
+            "tie": false,
+            "strict_reference_choice_hit": null,
+            "no_match_note": "Raw top score only; no refusal cutoff, probability or acceptance claim."
+          },
+          {
+            "id": "diagnostic-02",
+            "reference_ids": [
+              "option-2"
+            ],
+            "reference_kind": "supported",
+            "forced_choice_id": "option-2",
+            "top_cosine": 0.6049519181251526,
+            "margin": 0.22285103797912598,
+            "tie": false,
+            "strict_reference_choice_hit": true,
+            "no_match_note": null
+          },
+          {
+            "id": "diagnostic-06",
+            "reference_ids": [],
+            "reference_kind": "no_action_supported",
+            "forced_choice_id": "option-1",
+            "top_cosine": 0.274580180644989,
+            "margin": 0.04978053271770477,
+            "tie": false,
+            "strict_reference_choice_hit": null,
+            "no_match_note": "Raw top score only; no refusal cutoff, probability or acceptance claim."
+          }
+        ],
+        "scores": [
+          {
+            "id": "diagnostic-01",
+            "scores": {
+              "option-1": 0.055277906358242035,
+              "option-2": 0.04767341911792755
+            }
+          },
+          {
+            "id": "diagnostic-02",
+            "scores": {
+              "option-1": 0.3821008801460266,
+              "option-2": 0.6049519181251526
+            }
+          },
+          {
+            "id": "diagnostic-06",
+            "scores": {
+              "option-1": 0.274580180644989,
+              "option-2": 0.22479964792728424
+            }
+          }
+        ],
+        "parameters": 22713216,
+        "serialized_weights_bytes": 90868376,
+        "rss_bytes": 469630976,
+        "observed_handler_p95_ms": {
+          "first": 94.17450449545866,
+          "cached": 5.047058826312423,
+          "changed": 9.010225324891508
+        }
+      }
+    ],
+    "consistency": {
+      "old_score_max_abs_replay_error": 0.0,
+      "enriched_score_max_abs_replay_error": 0.0
+    },
+    "reference_cases": 3,
+    "supported_reference_cases": 1,
+    "model_trained": false,
+    "threshold_fitted": false,
+    "model_promoted": false,
+    "evaluation_scored": false,
+    "protected_confirmation_opened": false,
+    "resource_qualification": false,
+    "accuracy_or_reliability_estimate": false,
+    "source_freeze_sha256": "f9a88d39eedfc8976c6e3cb6a44bb84b4dc7ae5338d8ce855377979133cba71d"
+  },
+  "checks": {
+    "frozen_encoder": true,
+    "fresh_process_consistency": true,
+    "broader_reliability_qualified": false
+  },
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false
+}

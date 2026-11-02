@@ -1,0 +1,138 @@
+{
+  "status": "ok",
+  "stage": "complete",
+  "mode": "score",
+  "seed": 87,
+  "timings": {
+    "cold_load_seconds": 1.6263095840113238
+  },
+  "encoder_parameters": 22713216,
+  "scalar_parameters": 0,
+  "encoder_live_bytes": 90852864,
+  "scalar_live_bytes": 0,
+  "total_parameters": 22713216,
+  "total_parameter_bytes": 90852864,
+  "serialized_weights_bytes": 90868376,
+  "device": "mps",
+  "dtype": "float32",
+  "local_files_only": true,
+  "scores": [
+    {
+      "id": "diagnostic-01",
+      "scores": {
+        "option-1": 0.009075779467821121,
+        "option-2": 0.022169586271047592
+      }
+    },
+    {
+      "id": "diagnostic-02",
+      "scores": {
+        "option-1": 0.3805862069129944,
+        "option-2": 0.4766857326030731
+      }
+    },
+    {
+      "id": "diagnostic-06",
+      "scores": {
+        "option-1": 0.22152858972549438,
+        "option-2": 0.18401016294956207
+      }
+    }
+  ],
+  "first_pass_handler_timings": [
+    {
+      "case_id": "diagnostic-01",
+      "seconds": 0.10712037503253669
+    },
+    {
+      "case_id": "diagnostic-02",
+      "seconds": 0.009954624983947724
+    },
+    {
+      "case_id": "diagnostic-06",
+      "seconds": 0.009165333001874387
+    }
+  ],
+  "cached_handler_timings": [
+    {
+      "case_id": "diagnostic-01",
+      "seconds": 0.004636292054783553
+    },
+    {
+      "case_id": "diagnostic-01",
+      "seconds": 0.0047485000104643404
+    },
+    {
+      "case_id": "diagnostic-01",
+      "seconds": 0.004176834016107023
+    },
+    {
+      "case_id": "diagnostic-01",
+      "seconds": 0.005377791996579617
+    },
+    {
+      "case_id": "diagnostic-01",
+      "seconds": 0.005092584004160017
+    },
+    {
+      "case_id": "diagnostic-02",
+      "seconds": 0.003652417042758316
+    },
+    {
+      "case_id": "diagnostic-02",
+      "seconds": 0.0038792500272393227
+    },
+    {
+      "case_id": "diagnostic-02",
+      "seconds": 0.0038862499641254544
+    },
+    {
+      "case_id": "diagnostic-02",
+      "seconds": 0.003867125022225082
+    },
+    {
+      "case_id": "diagnostic-02",
+      "seconds": 0.003968500008340925
+    },
+    {
+      "case_id": "diagnostic-06",
+      "seconds": 0.00382404203992337
+    },
+    {
+      "case_id": "diagnostic-06",
+      "seconds": 0.0034728749888017774
+    },
+    {
+      "case_id": "diagnostic-06",
+      "seconds": 0.003937166999094188
+    },
+    {
+      "case_id": "diagnostic-06",
+      "seconds": 0.0037365839816629887
+    },
+    {
+      "case_id": "diagnostic-06",
+      "seconds": 0.0035942079848609865
+    }
+  ],
+  "changed_options_handler_timings": [
+    {
+      "case_id": "diagnostic-01",
+      "seconds": 0.009878374985419214
+    },
+    {
+      "case_id": "diagnostic-02",
+      "seconds": 0.00908779096789658
+    },
+    {
+      "case_id": "diagnostic-06",
+      "seconds": 0.008309040975291282
+    }
+  ],
+  "timing_protocol": "first-pass full handler timed per case before preparation/warm call with cleared cache, including new shapes and cache misses; one subsequent warm call per case; all options cached before cached timer; changed-options timer starts with empty cache; synchronization included; full validation and current-ID mapping included",
+  "resource_scope": "fresh scoring subprocess",
+  "mps_driver_allocated_bytes": 1099661312,
+  "process_peak_rss_bytes": 469483520,
+  "mps_current_allocated_bytes": 91168768,
+  "scope": "Fixed training/scoring only; no validation selection or promotion"
+}

@@ -134,3 +134,17 @@ def test_training_audit_counts_are_distinct_from_model_accuracy(tmp_path):
     assert detail['outcome']=='Target contract needs clarification'
     assert detail['metrics'][1]=={'label':'Audit: reviewers agree','value':139,'unit':'count'}
     assert detail['checks']['new_target_qualified_for_training'] is False
+
+def test_input_trace_exposes_individual_choices_without_raw_requests_or_accuracy_rates(tmp_path):
+    history,directory=fixture(tmp_path,'blocked')
+    report=json.loads((directory/'report.json').read_text())
+    report.update(experiment_kind='compact_input_sensitivity',reason='Trace is not a benchmark',
+        diagnostic={'reference_cases':3,'supported_reference_cases':1,'results':[
+            {'arm':'old','traces':[{'id':'d1','reference_kind':'supported','forced_choice_id':'a','strict_reference_choice_hit':True,'request':'private request'}]},
+            {'arm':'enriched','traces':[{'id':'d1','reference_kind':'supported','forced_choice_id':'a','strict_reference_choice_hit':True}]}]})
+    save(directory/'report.json',report);history.sync(force=True)
+    detail=history.detail(history.list()['runs'][0]['id'])
+    assert detail['outcome']=='Trace is not a benchmark'
+    assert detail['trace_rows']==[{'id':'d1','reference_kind':'supported','old_choice':'a','enriched_choice':'a','old_reference_hit':True,'enriched_reference_hit':True}]
+    assert 'private request' not in json.dumps(detail)
+    assert all('accuracy' not in m['label'].lower() for m in detail['metrics'])

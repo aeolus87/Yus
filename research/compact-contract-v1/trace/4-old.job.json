@@ -1,0 +1,56 @@
+{
+  "mode": "score",
+  "device": "mps",
+  "cases": [
+    {
+      "id": "diagnostic-01",
+      "request": "what time is it for the timezone 'America/Los_Angeles'?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Calculates the sum of two integers."
+        },
+        {
+          "id": "option-2",
+          "text": "Calculates the product of two numeric values."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "diagnostic-02",
+      "request": "Verify if 'TravelHistory' published a YouTube video with tags including 'Taj Mahal', 'India', and 'architecture'?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Retrieves the rating of a YouTube video based on its title and publisher."
+        },
+        {
+          "id": "option-2",
+          "text": "Verify the existence of YouTube videos based on their title, publisher, and associated tags."
+        }
+      ],
+      "valid_option_ids": [
+        "option-2"
+      ]
+    },
+    {
+      "id": "diagnostic-06",
+      "request": "If I have 100$ and made a donation, how much do I have now?",
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Multiplies two integers and returns the product."
+        },
+        {
+          "id": "option-2",
+          "text": "Performs the addition of two integers and returns the result."
+        }
+      ],
+      "valid_option_ids": []
+    }
+  ],
+  "repetitions": 5,
+  "seed": 87,
+  "artifact_dir": "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/compact-input-v1/input-diagnostic-01/4-old-artifacts"
+}
