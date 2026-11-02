@@ -1,0 +1,124 @@
+{
+  "status": "research_only_no_model_or_corpus_change",
+  "question": "Literal supplied-tool applicability, including required qualifiers, rather than topical relevance or best available option.",
+  "read_local": [
+    "research/training-audit-v1/summary.json",
+    "research/training-audit-v1/next-step-decision.json"
+  ],
+  "takeaways": [
+    "Clarify what unpromised requirements mean before selecting a learner. A model can learn the old broad capability labels correctly while violating the proposed strict contract.",
+    "Joint token interaction is a plausible representation improvement, not a demonstrated fix. Retrieval relevance, NLI entailment, tool applicability and safe rejection are different targets.",
+    "No reviewed publication establishes both literal applicability quality and <20ms p95 on this M4 workload. Published GPU throughput is not that measurement.",
+    "141 training cases and source/menu concentration limit evidence; neither training fit nor one source-held AUC identifies a universal architecture failure."
+  ],
+  "local_counterevidence": {
+    "training_audit": "141 cases,78 menus,211 descriptions;68-row component contains41 TRAIN-only components and160 descriptions.48-row component repeats one banking menu. Do not call this two capabilities.",
+    "reliability": "Fixed770-feature frozen acceptance head failed independent calibration; two-feature control was better but also infeasible. This rejects these recipes, not every frozen feature model.",
+    "conditioning": "Head initialization stabilized the full-encoder BCE run; prefix-matched baseline also ranked59/61. This supports conditioning as an optimization issue, not an independent accuracy gain or reliable rejection.",
+    "prior_token_trial": "Token-MaxSim training followed by pooled serving failed its bounded400-step recipe. It does not test deployed token interaction with validated applicability supervision.",
+    "prior_nli": "Tiny universal NLI failed its single commerce development attempt; fresh confirmation remained unscored. Do not portray NLI as an untested guaranteed solution."
+  },
+  "routes": [
+    {
+      "method": "Tiny joint cross-encoder replacement or shared-backbone pair scorer",
+      "formula": "s(q,a)=w^T h_CLS([q;SEP;a])+b; train on literal applicability, not merely same-root or relevance. Ranking argmax is separate from acceptance.",
+      "primary_sources": [
+        "https://huggingface.co/cross-encoder/ms-marco-TinyBERT-L2-v2",
+        "https://aclanthology.org/2020.emnlp-main.411/"
+      ],
+      "reported_evidence": "Official TinyBERT-L2 card: TREC-DL19 nDCG@10=69.84,MS MARCO dev MRR@10=32.56,9000 docs/sec on V100. DNNC CLINC15010-shot RN-kNN88.7 ID accuracy/73.7 OOS F1 vs joint DNNC91.2/81.6; different adaptation and threshold protocol.",
+      "limits": "Relevance/root similarity does not verify every condition. Joint attention can still miss negation. These are not M4 applicability results. Reusing one encoder avoids duplicate weights but changes forward workload to2\u20138 joint pairs; cached option embeddings no longer suffice.",
+      "model_metadata": {
+        "model": "cross-encoder/ms-marco-TinyBERT-L2-v2",
+        "revision": "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+        "license": "Apache-2.0",
+        "float32_parameters": 4386049,
+        "float32_parameter_bytes": 17544196,
+        "int64_buffer_entries": 512
+      },
+      "priority": "Most defensible future interaction candidate after target qualification; replacement only unless total budget is explicitly met."
+    },
+    {
+      "method": "NLI applicability reformulation",
+      "formula": "Premise=declared capability; hypothesis=complete requested action plus required conditions. Entailment is directional. Non-entailment combines contradiction and insufficient evidence only if the product explicitly chooses that closed-world rule.",
+      "primary_sources": [
+        "https://aclanthology.org/D15-1075/",
+        "https://aclanthology.org/2023.eacl-main.22/",
+        "https://arxiv.org/html/2312.17543v2"
+      ],
+      "reported_evidence": "Universal NLI study evaluated33 datasets389 classes and28 leave-one-task-out variants; reported average+9.4% versus NLI-only training. EACL2023 finds no linear relationship between entailment-proxy performance and target zero-shot classification.",
+      "limits": "Natural-language silence about a qualifier is not logical contradiction. Reversing premise/hypothesis changes the task. The tiny checkpoint lacks held-task evaluation and failed locally; a new template would be a new candidate, not a correction established by literature.",
+      "priority": "Useful formulation and supervision source, not default unqualified off-the-shelf fix."
+    },
+    {
+      "method": "Late interaction / multivector support",
+      "formula": "ColBERT score=sum_i max_j dot(normalize(q_i),normalize(a_j)); separately encode/cache option tokens.",
+      "primary_sources": [
+        "https://arxiv.org/abs/2004.12832",
+        "https://arxiv.org/abs/2112.01488",
+        "https://huggingface.co/answerdotai/answerai-colbert-small-v1"
+      ],
+      "reported_evidence": "Answer.AI official card reports BEIR average53.79 versus ColBERTv2.0 50.02. ColBERTv2 residual compression targets multivector index space, not encoder weight count.",
+      "limits": "MaxSim can accumulate topical token matches without enforcing conjunction, negation scope or absent promises. Large-collection speed/index claims do not establish a benefit for2\u20138 short options. Token count/length influence score and acceptance.",
+      "model_metadata": {
+        "model": "answerdotai/answerai-colbert-small-v1",
+        "revision": "934fa8bb4ce2284f4c2baa232d81aca4d076fa5e",
+        "license": "Apache-2.0",
+        "float32_parameters": 33396864,
+        "float32_parameter_bytes": 133587456
+      },
+      "priority": "Secondary research route; reviewed small checkpoint fails100MB FP32 even alone."
+    },
+    {
+      "method": "Explicit compositional requirement guard",
+      "formula": "Accept only if operation/object match AND every declared required condition has anchored positive evidence; contradicted or unpromised conditions abstain under an explicitly adopted strict policy.",
+      "primary_sources": [
+        "https://aclanthology.org/2020.acl-main.442/"
+      ],
+      "reported_evidence": "CheckList supports capability-specific minimum-functionality,invariance and directional behavioral tests; its practitioner study found almost3x as many bugs. It does not establish a general symbolic applicability solver.",
+      "limits": "Cheap deterministic checks are sound only relative to correct complete structured requirements and capabilities. Arbitrary caller prose still requires extraction, scope, units, alternatives and exception handling. A JSON/evidence-span guard proves annotation form, not truth or completeness. No regex-only guarantee.",
+      "priority": "Best immediate information-gathering framework; inactive until owner adopts semantics."
+    }
+  ],
+  "negation_counterevidence": {
+    "sources": [
+      "https://arxiv.org/html/2305.07614v2",
+      "https://arxiv.org/html/2502.13506v1",
+      "https://github.com/thijmennijdam/NevIR-reproducibility"
+    ],
+    "exact_setting": "NevIR paired accuracy requires BOTH contrastive queries rank their correct paragraph; random=25%,not50%.",
+    "reported_numbers": "Reproduction Table1: ColBERTv1=19.8%,v2=12.8%,QNLI-ELECTRA-base=34.1%,jina-reranker-v2=65.2%. Sizes110M,110M,110M,278M respectively; none validates our cap.",
+    "generalization": "NevIR tuning did not reliably transfer to ExcluIR for bi-encoders/late interaction/listwise models; MonoT5 transferred better. This is a concrete warning against interpreting narrow qualifier training as general reasoning.",
+    "transfer_limit": "Negation retrieval is not all numeric, temporal or unpromised-condition applicability; architecture comparisons also differ in size and training."
+  },
+  "budget": {
+    "units": "decimal bytes; parameters differ from serialized files and peak runtime memory",
+    "original_float32_parameter_bytes": 90852864,
+    "original_serialized_bytes": 90868376,
+    "original_plus_tinybert_float32_parameter_bytes": 108397060,
+    "conclusion": "Even4.39M FP32 TinyBERT added to original exceeds100MB. Another22.7M verifier roughly doubles weights. A small head fits; quality is unproven. Quantization is a separate qualification, not a free waiver.",
+    "multivector_cache_example": "8 actions*48 tokens*384 dimensions*4bytes=589824 bytes; request128 tokens=196608 bytes. These are output-vector storage only, not peak activation memory.",
+    "latency": "Require actual end-to-end p95 with2\u20138 actions,128/48 token limits,cold/changed menus and batching. V100 docs/sec and short warm-call medians cannot substitute."
+  },
+  "emerging_arithmetic_lead": {
+    "url": "https://openreview.net/pdf?id=WYpsWBabCu",
+    "verification": "Full primary paper unavailable because OpenReview challenge blocked both PDF and forum. Do not rely on title/table/snippet numbers.",
+    "assessment": "A contrastive score such as2*s(q_neg,a)-s(q_positive,a) requires a correct affirmative counterpart and scope extraction. That oracle/input-generation cost and error must be included; subtracting embeddings does not certify all constraints. Weak secondary lead, not next candidate."
+  },
+  "one_next_information_step": {
+    "name": "Qualify literal requirement evidence on a bounded existing-TRAIN source-grounded pilot before candidate fitting.",
+    "scope": "Proposal only. Use existing permitted TRAIN native units and exact menus,selected without model errors/scores. No protected/reserved access,no new corpus collection,no model scoring.",
+    "deliverable": "For each request, independently enumerate operation/object and mandatory qualifiers; bind every option claim to native evidence spans; mark supported,contradicted,unpromised,or unclear. Record exact source/unit/menu identity and reviewer disagreements. Include negation,numeric/temporal scope and absent-condition cases only where existing TRAIN permits.",
+    "decision": "If reviewers cannot stably determine required clauses or native descriptions do not expose decisive evidence, resolve owner contract/source sufficiency first; do not fit another classifier. If targets and evidence are reproducible, freeze a source/family-separated applicability evaluation and only then choose ONE budget-eligible joint scorer versus unchanged baseline.",
+    "no_guarantee": "No arbitrary sample count guarantees generalization. AI reviewer agreement is not human gold. Guards do not establish semantic correctness. This step diagnoses learnability of the proposed target,not model accuracy."
+  },
+  "not_performed": [
+    "No neural forward",
+    "No training",
+    "No model weight download",
+    "No corpus collection",
+    "No policy activation",
+    "No protected/reserved data access",
+    "No default or frozen artifact changes"
+  ]
+}

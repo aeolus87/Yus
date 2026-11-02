@@ -1,0 +1,27 @@
+{
+  "status": "research_complete_independently_checked",
+  "verification": "final-verification.json",
+  "historical_decision_record": "decision.json (pending status describes its creation before final-verification.json)",
+  "main_recommendation": "Keep the pilot-first direction, but first review whether required capability evidence is actually visible in existing training inputs. Do not select or fit another model yet.",
+  "revisions": [
+    "Separate explicit support, explicit incompatibility, insufficient documentation and unclear intent.",
+    "Separate capability after clarifying argument values from immediate tool-call readiness.",
+    "Use counterbalanced condition changes plus meaning-preserving controls, with all related cases in one split.",
+    "Treat the pilot as target/annotation and failure diagnosis; reserve fresh sources for later model evaluation.",
+    "Compare only methods whose complete measured weight, latency and quality costs fit the contract."
+  ],
+  "method_conclusion": "Joint request/action readers are plausible, not established as the best or sufficient fix for Yus. Negation/instruction failures and transfer regressions remain; a second standalone FP32 model can exceed the weight budget.",
+  "budget_example": {
+    "smallest_reviewed_tinybert_parameters": 4386049,
+    "combined_original_plus_tinybert_fp32_parameter_bytes": 108397060,
+    "weight_cap_bytes": 100000000,
+    "not_a_runtime_or_serialized_measurement": true
+  },
+  "research_limits": [
+    "Primary-paper results are not new Yus benchmarks.",
+    "AI agreement and literal evidence quotes do not certify semantic truth.",
+    "Small clustered convenience pilots do not certify deployment error rates.",
+    "The emerging arithmetic lead was inaccessible for full verification and is excluded from supporting evidence."
+  ],
+  "work_scope": "Research and repository documentation only. No model inference/training/scoring, corpus collection/annotation, policy activation, application edits or protected evaluation access."
+}

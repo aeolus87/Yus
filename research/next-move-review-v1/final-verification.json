@@ -1,0 +1,98 @@
+{
+  "status": "verified_research_decision_with_scope_limits",
+  "bound_files_sha256": {
+    "research/next-move-review-v1/methods-research.json": "46612b1213f68f594c5718e52e77c722a31e329765ec15541449adebf86bf10e",
+    "research/next-move-review-v1/primary-source-ledger.json": "f549065d65f58d88e33b57814d81b6ef0161331fa142bce0eee0beca011dc167",
+    "research/next-move-review-v1/risk-illustration.json": "4a482eab794f6657eccca2f4735292f324d630e231efb183af0689fd211523d3",
+    "research/next-move-review-v1/budget-check.json": "38eeb85c76adcaf05a96754f75ce5884e65492329f8075e4cc646bf4a21e9a4d",
+    "research/next-move-review-v1/decision.json": "7d99af7b32db901fa2a825bb7db95a82e080b49b699f8bae3232b0e16b8e9bf6",
+    "research/next-move-review-v1/evaluation-research.json": "24d836ee03165991859cc81a5c3a78cd080169fb66d127e2a65f527dd1e1cfd0"
+  },
+  "primary_claim_checks": [
+    {
+      "id": "nevir",
+      "status": "verified",
+      "url": "https://arxiv.org/html/2305.07614v2",
+      "evidence": "Sections4.1,5/Table2; independent random paired accuracy.5*.5=.25; architecture observations not causal capacity theorem."
+    },
+    {
+      "id": "nevir_reproduction",
+      "status": "verified",
+      "url": "https://arxiv.org/html/2502.13506v1",
+      "evidence": "Table1 and Sections5.3\u20135.4;19.8/12.8/34.1/65.2 numbers verified; limitedtransfer and ordinaryranking harm scoped to studied models."
+    },
+    {
+      "id": "followir",
+      "status": "verified",
+      "url": "https://aclanthology.org/2025.naacl-long.597/",
+      "evidence": "Abstract/Sections4\u20135 support instruction sensitivity failures and FollowIR7B; not20ms or smalltool applicability evidence."
+    },
+    {
+      "id": "checklist",
+      "status": "verified",
+      "url": "https://aclanthology.org/2020.acl-main.442/",
+      "evidence": "Capability tests diagnose bugs; twice tests/almost3times bugs userstudy, not productionprevalence."
+    },
+    {
+      "id": "contrastsets",
+      "status": "verified",
+      "url": "https://aclanthology.org/2020.findings-emnlp.117/",
+      "evidence": "Localperturbations/consistency distinct from aggregateaccuracy; no uniform25pp assumed."
+    },
+    {
+      "id": "varierr",
+      "status": "verified",
+      "url": "https://aclanthology.org/2024.acl-long.123/",
+      "evidence": "2round explanations+validity review;7732judgments1933explanations500MNLIitems; AIadaptation not independenthumangold."
+    },
+    {
+      "id": "when2call",
+      "status": "verified",
+      "url": "https://aclanthology.org/2025.naacl-long.174.pdf",
+      "evidence": "Table2 counts1295/1062/1295;\u00a73.4 p3396 quantifies SFToverconservativeness;\u00a75 p3397 discusses negatives/SFT hurtingBFCLAST. Both prior\u00a75 androot\u00a73.4 references valid."
+    },
+    {
+      "id": "learn_then_test",
+      "status": "verified",
+      "url": "https://arxiv.org/html/2110.01052v5",
+      "evidence": "\u00a71.1 IIDcalibration,\u00a72testing/multiplecontrol,\u00a73.2selectiveclassification; no automatic guarantee on repeatedclusteredconveniencecal."
+    },
+    {
+      "id": "tinybert",
+      "status": "verified_metadata_not_runtime",
+      "url": "https://huggingface.co/cross-encoder/ms-marco-TinyBERT-L2-v2/raw/main/config.json",
+      "evidence": "128hidden/2layers/512FF/30522vocab/1class and BERTpooler yield4386049params; modelcard69.84/32.56/9000V100, notM4p95."
+    }
+  ],
+  "arithmetic": {
+    "tinybert_embeddings": 3972864,
+    "tinybert_each_transformer_layer": 198272,
+    "tinybert_pooler": 16512,
+    "tinybert_classifier": 129,
+    "tinybert_parameters": 4386049,
+    "combined_fp32_parameter_bytes": 108397060,
+    "zero_failure_one_sided95_upper_percent": {
+      "19": 14.586850331224344,
+      "27": 10.501923017634429,
+      "59": 4.9507609888227
+    },
+    "single_iid_zero_failure_minimum_n_for_upper_at_most5percent": 59
+  },
+  "corrections": [],
+  "citation_clarification": "No erratum to evaluation-research Section5 necessary: officialWhen2Call\u00a75 explicitly discusses overconservativeness;\u00a73.4 gives the quantitative6.2drop. Preserve existing research artifacts.",
+  "additional_methods_checks": [
+    "OfficialTinyBERTcard confirms relevancequality+V100throughput, not toolrisk.",
+    "UniversalNLI paper5NLI+28nonNLI,389classes and28heldtaskvariants,+9.4%mean with negativetransfer acknowledged; these refer to studyDeBERTa not everytinycheckpoint.",
+    "EACL2023proxy-task no linearcorrelation is study-specific, not universal impossibility.",
+    "AnswerAIcardBEIR53.79vs50.02 verified; index/outputcache sizes do not include runtimeactivations.",
+    "DNNCprimaryTable5 numerical comparison is task-specific fewshot intent/reference matching; latencyV100 and adaptation differ. It does not establish runtimeoptionliteralcondition performance."
+  ],
+  "decision_assessment": "Coherent research-only next step: existingTRAIN requirement/evidence feasibility, no architecture commitment, no new model/data activity; distinguish description support from actualAPIcapability and immediatecallability.",
+  "limits": [
+    "Nine mainledger claims checked against primarypaper/card text; no independent reproduction of published experiments or metadata weighttensor download.",
+    "Parameter sum is FP32parameter lowerbound, excludes buffers/tokenizers/files/cache/activations. Smallest reviewed is a bounded search qualifier, not smallest model in existence.",
+    "Binomialbounds require fixed independentrule,IIDvalidation and oneendpoint; not a sample-size prescription or certificate for correlated/repeatedlysearchedcalibration.",
+    "Riskamongaccepted and falseacceptanceamongunsupported use differentdenominators. Neither rowcounts nor AIagreement certify deploymentquality.",
+    "No modelcalls, newcollection, targetactivation, reserved/protectedaccess or decisionfile edits."
+  ]
+}

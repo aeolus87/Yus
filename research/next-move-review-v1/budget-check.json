@@ -1,0 +1,12 @@
+{
+  "status": "Metadata/algebra only; no weights loaded or model download/inference",
+  "source": "https://huggingface.co/cross-encoder/ms-marco-TinyBERT-L2-v2/raw/main/config.json",
+  "tinybert_parameters_from_config_and_BERT_sequence_classifier_shapes": 4386049,
+  "tinybert_fp32_parameter_bytes": 17544196,
+  "existing_encoder_fp32_parameter_bytes": 90852864,
+  "combined_fp32_parameter_bytes": 108397060,
+  "contract_weight_bytes_max": 100000000,
+  "combined_fits": false,
+  "meaning": "The smallest reviewed separate joint reader cannot simply be added in FP32 within the current total weight limit. Replacing the encoder, sharing parameters or quantizing is a different experiment needing quality, latency and full system size measurement.",
+  "not_claimed": "No measured new latency, serialized-byte size, quantization accuracy or adapter quality."
+}

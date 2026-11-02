@@ -1,0 +1,149 @@
+{
+  "status": "research_only_no_experiment_or_activation",
+  "decision": "A strict pilot is defensible as description-supported applicability under a declared interaction contract, not as proof of real API impossibility or task execution reliability. Run target/annotation feasibility before choosing another learner.",
+  "local_inputs_sha256": {
+    "research/training-audit-v1/candidate-contract.json": "c46311209fce5aa73090f2b0b268b6e9525133710f78c9a44883b52cf53f4381",
+    "research/training-audit-v1/collection-specification.json": "0fc18c76dcc0d95f9c2e4ed04a5188bf5d5d0c964ce58b6b44f29bb6641bb409",
+    "research/training-audit-v1/next-step-decision.json": "b959b902e0bb98e0344bda4205f81656fcd803dc2b02f3f871f0153ed2a4a538",
+    "research/training-audit-v1/final-assessment.json": "66f7a68ad73e8d8f2d3afe6afdf1af50698d8a69740fb577345689e414c0d1ba"
+  },
+  "primary_sources": [
+    {
+      "id": "when2call",
+      "title": "When2Call: When (not) to Call Tools",
+      "url": "https://aclanthology.org/2025.naacl-long.174.pdf",
+      "location": "Sections2.2–2.4, Table2; Sections4–5",
+      "verified_facts": [
+        "Table2 test counts:1295tool-call,1062follow-up,1295unable-to-answer,total3652; zero direct-answer targets.",
+        "Follow-up construction removes a required argument using Mixtral8x22B; unable-to-answer questions deliberately share semantic domain with mismatching tools.",
+        "Section5 reports over-conservativeness from adding negative tool examples; better when-not-to-call can worsen BFCL AST."
+      ],
+      "scope": "Synthetic benchmark over response behaviors/full tool specifications. Missing-argument follow-up targets are not Yus capability-available labels. Do not inherit native answer categories as full-menu applicability gold."
+    },
+    {
+      "id": "toolsandbox",
+      "title": "ToolSandbox: A Stateful, Conversational, Interactive Evaluation Benchmark",
+      "url": "https://arxiv.org/html/2408.04682v2",
+      "location": "Sections2.2–3,Tables2–4",
+      "verified_facts": [
+        "1032scenarios created/validated by2internal domain experts;34tools across11domains.",
+        "Table2 user-simulator hallucination12.4%→6.97% and instruction-following6.20%→.77% with knowledge-boundary+demonstration;1032manually annotated GPT4o/GPT4o trajectories.",
+        "Milestones/minefields evaluate stateful trajectories, not static text similarity."
+      ],
+      "scope": "Expert-authored/simulated interaction is not natural production traffic. Simulator errors remain despite control improvements; these percentages are simulator errors, not Yus model rates."
+    },
+    {
+      "id": "labelvariation",
+      "title": "The Problem of Human Label Variation",
+      "url": "https://aclanthology.org/2022.emnlp-main.731/",
+      "location": "Abstract and position-paper framing",
+      "verified_facts": [
+        "Plausible differing interpretations and subjective judgments can generate genuine variation; reducing disagreement does not by itself define a unique target."
+      ],
+      "scope": "Position paper, not evidence that every disagreement is valid or that any two AI agents approximate independent human judgments."
+    },
+    {
+      "id": "formulation",
+      "title": "Sources of Disagreement in Data for LLM Instruction Tuning",
+      "url": "https://aclanthology.org/2025.comedi-1.3/",
+      "location": "Abstract empirical conclusions",
+      "verified_facts": [
+        "Changing task formulation and annotators changes instance-level labels; correlated labels are not identical.",
+        "No evidence preference data had higher quality than single annotation in their experiment."
+      ],
+      "scope": "Their instruction-tuning annotation tasks, not tool capability validity; supports preserving policy version and raw judgments, not a numerical estimate of local label error."
+    },
+    {
+      "id": "checklist",
+      "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+      "url": "https://aclanthology.org/2020.acl-main.442/",
+      "location": "Abstract; capability×test-type approach",
+      "verified_facts": [
+        "In its practitioner user study, CheckList users generated twice as many tests and found almost three times as many bugs as users without it."
+      ],
+      "scope": "Behavioral tests diagnose selected capabilities; authored test volume and local bug discovery do not establish deployment error prevalence or source-independent generalization."
+    },
+    {
+      "id": "contrastsets",
+      "title": "Evaluating Models Local Decision Boundaries via Contrast Sets",
+      "url": "https://aclanthology.org/2020.findings-emnlp.117/",
+      "location": "Abstract;10dataset study",
+      "verified_facts": [
+        "Small meaningful author perturbations create local decision-boundary tests; performance drops up to25% reported across studied contrasts."
+      ],
+      "scope": "Report paper wording up to25%, not assume25percentage-points uniformly or predict Yus improvement. Contrast relatives share lineage and cannot be split as independent samples."
+    },
+    {
+      "id": "selective",
+      "title": "Selective Classification for Deep Neural Networks",
+      "url": "https://proceedings.neurips.cc/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html",
+      "location": "Abstract; selective risk/coverage construction",
+      "verified_facts": [
+        "Selective classification trades coverage for lower error using a selection function; the paper supplies a specific high-probability procedure rather than treating arbitrary thresholds as guaranteed."
+      ],
+      "scope": "Image-classification results do not transfer to runtime menus, provisional targets or new source distributions. Conditional error among accepted requests differs from false acceptance conditional on unsupported requests."
+    },
+    {
+      "id": "crc",
+      "title": "Conformal Risk Control",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/f3549ef9b5ff520a7e41ff3cc306ab2b-Paper-Conference.pdf",
+      "location": "Section1.1,Theorem1,Section5",
+      "verified_facts": [
+        "Theorem1 uses exchangeable bounded non-increasing right-continuous loss functions and controls expected test loss.",
+        "The paper identifies non-monotone loss and unknown distribution shift as limitations."
+      ],
+      "scope": "Not automatically a high-probability conditional-risk certificate; not a license to impose simultaneously coverage floor and multiple conditional error caps on a reused small calibration set."
+    }
+  ],
+  "critical_distinctions": [
+    {
+      "issue": "absence_of_evidence_vs_executable_incapability",
+      "analysis": "A short description omitting a filter or output format does not prove the real endpoint lacks it. Under a closed visible-contract task it can justify not_claimed, but report that target literally. Actual unsupported requires executable schema/docs or execution evidence beyond this SDK task.",
+      "required_control": "Include explicitly supported, explicitly contradicted, and description-underspecified variants; do not collapse the last two as factual API incapability."
+    },
+    {
+      "issue": "argument_askability_vs_immediate_execution",
+      "analysis": "An action can be capable after clarification while currently not callable. Yus routes capability, whereas When2Call asks which response should occur now. Missing-value control needs an independent label of clarification required; asking parameters is not evidence that a missing capability exists.",
+      "required_control": "Record capability validity and next interaction separately. A binary SDK may expose only known valid options versus abstention, but benchmark must retain clarification/unknown reasons."
+    },
+    {
+      "issue": "third_state_has_multiple_causes",
+      "analysis": "Ambiguous user intent, underdocumented capability and absent argument values are different. Alternative plausible readings are not a union full-valid-set gold, and ambiguous description is not a certain None.",
+      "required_control": "Separate clear_supported, clear_no_description_support, intent_clarification, documentation_unknown, argument_clarification metadata. Do not claim one learned abstain output diagnoses these reasons."
+    },
+    {
+      "issue": "new_strict_labels_do_not_retroactively_validate_history",
+      "analysis": "Existing owner cases and results remain under legacy policy; changing qualifier semantics creates a new target. Prior calibration failure motivated this investigation but cannot estimate performance of a new strict task.",
+      "required_control": "Keep versioned labels and exclusions, all raw judgments, and fresh reservations; no silent conversion of old gold."
+    }
+  ],
+  "minimal_counterbalanced_pilot": {
+    "purpose": "Validate target coherence and shortcut resistance, not establish5% population risk or choose model settings. No numeric model parameters selected here.",
+    "design": [
+      "Use bounded source inventory chosen before labels or scores, with documented real API/provider/version identity. Split whole source/provider/schema-authoring families before menu construction; keep every native/transformed parent and descendant together.",
+      "For each selected operation, cross required qualifier present/absent in request with explicit capability present/contradicted/underspecified in action text. Include benign missing-value controls. Avoid making all negatives longer, negated, or richly specified.",
+      "Counterbalance vocabulary and templates across labels: the same qualifier words appear in supported and unsupported cases. Match distractor count/description length/source formatting; randomize IDs/order. Preserve realistic native descriptions instead of editing away all uncertainty.",
+      "Keep authored contrast families as a diagnostic track separate from naturally sourced requests. Report each independently and the natural-to-authored transformation rate; no aggregate claim of natural reliability from synthetic boundary cases.",
+      "Two isolated reviews first extract outcomes/mandatory qualifiers, then judge all options with literal evidence; lock individual judgments before adjudication. Owner/subject-matter review is needed for contract meaning; AI-only results stay provisional. Unknowns/disagreements remain visible denominators, not easy-case deletion.",
+      "Predeclare semantic stop: systematic unresolved qualifier/independent-outcome/adapter policy disagreement means clarify draft and create a new pilot version before fitting. Do not force majority as semantic validation.",
+      "After pilot qualification only, choose one method separately and freeze tests/threshold policy before model results. Existing cosine and fixed2feature control are meaningful baselines under the SAME target and selection policy."
+    ],
+    "out_of_source_holdout": "Reserve an untouched provider/API-schema/documentation-author source inventory outside all current When2Call/SGD material and pilot authors/templates; prohibit shared endpoint aliases, copied docs, exact request/description and transformed-family overlap. A new hash split of the same synthetic generator is family-held-out, not truly out-of-source. If unavailable, label evidence within-source only. No current protected reserve accessed for this research."
+  },
+  "risk_evidence": {
+    "metrics": "Report forced picker accuracy, correct-and-accepted/supported, wrong-and-accepted/supported, accepted/unsupported, overall coverage and errors/accepted separately; conditional risks have different denominators. Report per source and ambiguity exclusions.",
+    "independent_fixed_threshold_zero_failure_bounds": {
+      "19": 0.14586850331224344,
+      "27": 0.10501923017634429,
+      "59": 0.049507609888227
+    },
+    "minimum_independent_zero_failure_cases_for_one_sided95_upper_at_most5percent": 59,
+    "assumptions": "Exact binomial illustration assumes independent identically distributed Bernoulli outcomes from the target stratum and a threshold fixed independently of this validation sample. It does not apply unchanged after choosing the threshold on those same outcomes, nor to correlated contrast relatives.59is not a universal sample requirement or proof of coverage/other error gates.",
+    "simultaneous_conditions": "A95% bound for one endpoint does not certify all gates simultaneously. Coverage feasibility and error constraints may conflict. Group resampling is descriptive with few groups, not a finite-sample distribution-shift guarantee.",
+    "small_pilot_claim": "Can expose target ambiguity and falsify behavior under specified tests. Cannot demonstrate reliable general-purpose tool use, production5%error, or that more data alone fixes current model."
+  },
+  "no_work_performed": [
+    "No new collection, labels, policy activation, model fitting/scoring or protected/reserved access.",
+    "Primary-paper research and existing draft review only."
+  ]
+}

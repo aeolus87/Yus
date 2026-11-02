@@ -1,0 +1,78 @@
+{
+  "status": "research_complete_pending_independent_claim_check",
+  "date": "2026-11-02",
+  "answer": "Keep a target-evidence pilot as the next step, but revise its purpose and labels. Do not commit to a new architecture or train again yet.",
+  "what_research_changed": [
+    {
+      "issue": "Unmentioned capability versus actual API failure",
+      "revision": "The next pilot should test description-supported applicability. Record explicit support, explicit incompatibility, under-specified description and unclear user intent separately. A feature absent from a short description is not proof the real API cannot provide it.",
+      "evidence": "When2Call response-behavior target and local inactive closed-world draft are different contracts; this is a task-definition inference, not a new experimental result."
+    },
+    {
+      "issue": "Capability available versus call executable now",
+      "revision": "Keep capability validity distinct from argument readiness. A missing city can require a follow-up while the weather action remains the correct capability; a missing hourly capability is a different issue.",
+      "source": "https://aclanthology.org/2025.naacl-long.174/"
+    },
+    {
+      "issue": "Read request and action together automatically solves qualifiers",
+      "revision": "Joint token interaction is only a candidate. Published negation and instruction-following failures, training-data dependence and narrow-transfer regressions contradict a guaranteed fix.",
+      "sources": [
+        "https://arxiv.org/abs/2502.13506",
+        "https://aclanthology.org/2025.naacl-long.597/"
+      ]
+    },
+    {
+      "issue": "Add a tiny verifier without changing deployment size",
+      "revision": "Original22.7M encoder plus smallest reviewed4.39M TinyBERT inFP32 already exceeds100MB. Any replacement/shared/quantized alternative needs separate quality and handler measurements. No candidate chosen.",
+      "evidence": "budget-check.json"
+    },
+    {
+      "issue": "A small clean pilot proves reliability",
+      "revision": "The pilot is a task/annotation feasibility diagnostic. Pair consistency and source coverage are distinct from population error control. A later independently reserved benchmark is needed; row counts do not certify5%risk.",
+      "sources": [
+        "https://aclanthology.org/2020.findings-emnlp.117/",
+        "https://arxiv.org/abs/2110.01052"
+      ]
+    }
+  ],
+  "one_next_information_step": {
+    "name": "Requirement-to-evidence feasibility pass on existing training cases",
+    "scope": "Existing TRAIN only, selected without model errors/scores. Review the already flagged requirement types plus matching controls; do not construct or score a new benchmark yet.",
+    "evidence_record": [
+      "Requested outcome and mandatory conditions",
+      "Exact runtime-visible action evidence",
+      "Separate official/schema/native evidence where available, with provenance; do not give hidden evidence to the model implicitly",
+      "Support status: explicit support / explicit incompatibility / under-specified documentation / unclear intent",
+      "Missing argument values as a separate readiness flag",
+      "Independent peer validation of explanation and alternative interpretations"
+    ],
+    "controls": [
+      "Same request with capability clearly present, clearly incompatible or undocumented",
+      "Meaning-changing qualifier edit should change eligibility only when the contract supports that conclusion",
+      "Meaning-preserving paraphrase and option/ID permutation should preserve the valid set",
+      "Missing argument value should change call readiness without automatically changing capability eligibility",
+      "Retain unresolved and failed attempts; no score-driven filtering or reallocation"
+    ],
+    "why_existing_train_first": "Resolve target semantics/input sufficiency without consuming reserved examples or pretending that a new synthetic set is independent confirmation.",
+    "stop": "If decisive conditions are not observable in the permitted runtime input, or reviewers cannot consistently separate outcomes and required conditions, resolve input/contract scope before fitting any learner."
+  },
+  "after_that_not_executed": [
+    "Freeze bounded source inventory and explicit source/authoring lineage before a new collection. Keep parent/contrast variants together.",
+    "Separate naturally observed requests from authored/generator-derived cases; native benchmark data is not automatically natural traffic.",
+    "Reserve fresh true-source/provider/schema and author/template groups before menus or model scores; preserve every existing assignment.",
+    "Compare only budget-eligible fixed candidates against original cosine and the fixed two-feature baseline under the SAME target and acceptance contract.",
+    "Report supported correct acceptance, wrong supported acceptance, unsupported acceptance, ambiguity/documentation abstention, pair consistency, preservation and full cold/cached/changed-menu handler cost separately."
+  ],
+  "limits": [
+    "No paper proves the proposed pilot fixes Yus, or that a small joint scorer will beat the current model.",
+    "Evidence checks anchor annotations but cannot prove semantics or completeness of requirement extraction.",
+    "Alternative source-defined tasks may need a different contract; do not claim official benchmark rankings from derived menus.",
+    "Research is not permission to reinterpret existing owner labels or repeatedly tune the closed calibration/development groups."
+  ],
+  "not_performed": [
+    "No new model load, inference, training, calibration or benchmark scoring",
+    "No data collection or new annotations",
+    "No policy activation or runtime/pipeline changes",
+    "No reserved evaluation or protected confirmation access"
+  ]
+}

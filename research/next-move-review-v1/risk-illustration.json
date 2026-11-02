@@ -1,0 +1,27 @@
+{
+  "scope": "Algebraic illustrations for a preselected fixed decision rule, independent identically distributed Bernoulli outcomes, one error-rate target and a one-sided95% bound. Not a Yus reliability certificate or sample-size plan.",
+  "formula": "With zero observed failures, exact one-sided95% binomial upper bound=1-0.05**(1/n).",
+  "zero_failure_upper_bounds": [
+    {
+      "independent_observations": 19,
+      "upper_probability": 0.14586850331224344
+    },
+    {
+      "independent_observations": 27,
+      "upper_probability": 0.10501923017634429
+    },
+    {
+      "independent_observations": 59,
+      "upper_probability": 0.049507609888227
+    }
+  ],
+  "smallest_zero_failure_n_for_one_5pct_upper_bound": 59,
+  "limits": [
+    "Choosing among many thresholds/models using the same data requires selection-aware inference or genuinely fresh confirmation.",
+    "Multiple error targets and groups require additional accounting.",
+    "Case rows sharing provenance/templates are not automatically independent.",
+    "Distribution shift and provisional labels are not covered by the elementary binomial calculation.",
+    "For selective risk use accepted decisions as the denominator; for unsupported acceptance use unsupported cases. These are different risks."
+  ],
+  "source": "https://arxiv.org/abs/2110.01052"
+}

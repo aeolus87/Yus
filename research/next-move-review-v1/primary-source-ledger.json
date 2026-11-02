@@ -1,0 +1,82 @@
+{
+  "date": "2026-11-02",
+  "status": "Primary-source research only; no local model experiment",
+  "sources": [
+    {
+      "id": "nevir",
+      "title": "NevIR: Negation in Neural Information Retrieval",
+      "url": "https://aclanthology.org/2024.eacl-long.139/",
+      "full_text": "https://arxiv.org/html/2305.07614v2",
+      "evidence": "Table2 and Sections4–5: joint scorers generally beat single-vector and late-interaction models on paired negation ranking, but many models remain poor. The paired metric requires both query directions correct; independent random choices score25%, not50%.",
+      "yus_limit": "Two-document ranking on controlled negation does not establish tool applicability, refusal correctness, all qualifiers, runtime latency or small-model superiority."
+    },
+    {
+      "id": "nevir_reproduction",
+      "title": "Reproducing NevIR: Negation in Neural Information Retrieval",
+      "url": "https://arxiv.org/abs/2502.13506",
+      "full_text": "https://arxiv.org/html/2502.13506v1",
+      "evidence": "Sections5.3–5.4 report limited cross-dataset negation transfer for several studied architectures and loss of general retrieval behavior after narrow fine-tuning. Cross-encoder results vary substantially; training/task matter.",
+      "yus_limit": "Do not select a joint reader solely because of architecture or one contrast benchmark. Preserve ordinary valid-action performance and evaluate genuinely different sources."
+    },
+    {
+      "id": "followir",
+      "title": "FollowIR: Evaluating and Teaching Information Retrieval Models to Follow Instructions",
+      "url": "https://aclanthology.org/2025.naacl-long.597/",
+      "full_text": "https://aclanthology.org/2025.naacl-long.597.pdf",
+      "evidence": "Sections4–5 distinguish instruction sensitivity from standard retrieval scores. Many retrieval models use instructions as keywords. The improved model is7B and uses a separately curated training blend.",
+      "yus_limit": "An improvement at7B is not evidence for a22.7M model,100MB deployment,20ms handler or literal tool-condition semantics."
+    },
+    {
+      "id": "checklist",
+      "title": "Beyond Accuracy: Behavioral Testing of NLP Models with CheckList",
+      "url": "https://aclanthology.org/2020.acl-main.442/",
+      "evidence": "Defines capability-oriented minimum-functionality, invariance and directional-expectation tests rather than relying only on aggregate heldout accuracy.",
+      "yus_limit": "Authored tests reveal selected bugs; their prevalence cannot be treated as the rate in naturally occurring user requests."
+    },
+    {
+      "id": "contrastsets",
+      "title": "Evaluating Models’ Local Decision Boundaries via Contrast Sets",
+      "url": "https://aclanthology.org/2020.findings-emnlp.117/",
+      "full_text": "https://aclanthology.org/2020.findings-emnlp.117.pdf",
+      "evidence": "Sections2and4 use small meaningful changes created without a model in the loop and measure whether all members of a contrast set are correct. Table2 demonstrates different local-consistency behavior from aggregate accuracy.",
+      "yus_limit": "Parent and edited cases share lineage. Keep them in one split; report local consistency separately from source-heldout performance. No uniform25% effect is assumed."
+    },
+    {
+      "id": "varierr",
+      "title": "VariErr NLI: Separating Annotation Error from Human Label Variation",
+      "url": "https://aclanthology.org/2024.acl-long.123/",
+      "full_text": "https://aclanthology.org/2024.acl-long.123.pdf",
+      "evidence": "Two-stage human annotation elicits label explanations and validates label-explanation pairs; distinguishes plausible interpretations from annotation errors.",
+      "yus_limit": "Adapting explanation review to AI annotations is a proposal, not evidence that two same-model agents produce independent human gold."
+    },
+    {
+      "id": "when2call",
+      "title": "When2Call: When (not) to Call Tools",
+      "url": "https://aclanthology.org/2025.naacl-long.174/",
+      "full_text": "https://aclanthology.org/2025.naacl-long.174.pdf",
+      "evidence": "Section2/Table2 distinguishes tool call, follow-up and unable-to-answer behaviors. Test counts are1295/1062/1295. Section3.4 reports that adding negative examples can increase conservatism and hurt tool-call performance.",
+      "yus_limit": "Immediate callability with full specifications differs from Yus action capability after clarifying missing argument values. Synthetic source rows are not automatically natural production traffic."
+    },
+    {
+      "id": "learn_then_test",
+      "title": "Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control",
+      "url": "https://arxiv.org/abs/2110.01052",
+      "full_text": "https://arxiv.org/html/2110.01052v5",
+      "evidence": "Defines error control via hypothesis testing on independent IID calibration samples, with multiple-testing correction and explicit selective-risk denominators.",
+      "yus_limit": "A cutoff chosen by observed errors alone is not this procedure. Repeatedly inspected clustered convenience examples do not automatically satisfy assumptions; errors among accepted requests differ from accepting unsupported requests."
+    },
+    {
+      "id": "tinybert",
+      "title": "Official cross-encoder/ms-marco-TinyBERT-L2-v2 model card and configuration",
+      "url": "https://huggingface.co/cross-encoder/ms-marco-TinyBERT-L2-v2",
+      "config": "https://huggingface.co/cross-encoder/ms-marco-TinyBERT-L2-v2/raw/main/config.json",
+      "evidence": "Two128-hidden layers,512intermediate width,30522vocabulary,one output. Ranking card reports TREC/MSMARCO quality and throughput, not tool-refusal risk.",
+      "yus_limit": "Its FP32 parameter lower bound plus the existing encoder exceeds100millionbytes. Published throughput is not M4 end-to-end p95."
+    }
+  ],
+  "additional_primary_sources": "See independently researched methods-research.json and evaluation-research.json.",
+  "excluded_lead": {
+    "url": "https://openreview.net/pdf?id=WYpsWBabCu",
+    "reason": "Browser verification blocked the full paper. Search snippets and unverified results are excluded from the recommendation."
+  }
+}
