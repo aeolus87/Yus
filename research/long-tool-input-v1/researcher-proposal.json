@@ -1,0 +1,103 @@
+{
+  "status": "research_only_pending_independent_verifier_no_tests_authorized_by_this_artifact",
+  "decision": "First evaluate cached whole faithful prose with the existing frozen MiniLM at its configured 256-token sentence-transformer ceiling. Do not begin with a new fieldwise model, query extractor, ColBERT or hierarchy. Keep every semantic fact and reject overflow explicitly.",
+  "read_scope": [
+    "research/representation-comparison-v1/README.md",
+    "research/representation-comparison-v1/next-step-decision.json",
+    "research/representation-comparison-v1/summary.json",
+    "research/representation-comparison-v1/protocol.json",
+    "src/yus/runtime.py"
+  ],
+  "not_accessed": [
+    "query requests",
+    "targets or labels",
+    "scores or traces",
+    "reserved evaluation sets",
+    "encoder weights"
+  ],
+  "execution": "Read files and primary web sources only, including curl retrieval of two pinned model configuration files after browser could not open them. No tokenizer, inference, training, benchmark, tests or runtime edits.",
+  "architecture_findings": {
+    "48": "MAX_OPTION_TOKENS=48 is an application guard in runtime.py, not MiniLM's maximum context. It may reflect an earlier latency/qualification decision, but current code alone supplies no architectural justification for treating it as immutable.",
+    "128": "Current request guard is128; model authors report fine-tuning sequence length128. Keep request cap128 for the first comparison.",
+    "256": "Pinned sentence_bert_config.json sets max_seq_length256. This is the default usable SentenceTransformer interface, not proof of reliable semantics at256.",
+    "512": "Pinned BERT config has max_position_embeddings512. Merely raising application guard to512 leaves SentenceTransformer's256 default truncation in place. A512 arm requires explicit max_seq_length change plus validation and separate identity; it extrapolates beyond model author's128 fine-tuning length. Do not silently call this the ordinary baseline.",
+    "existing_bounds": "runtime additionally caps text2048 characters and menus2..8. A token-cap experiment must explicitly preserve or supersede the character bound. Do not accidentally discard a faithful <=256-token source solely due to unreported character filtering.",
+    "coverage": "Prior source-only summary reports faithful prose max424 and examples forest48/weather138/EcoIndex109. Thus256 addresses those named examples but cannot be advertised as covering all58. Do not infer number covered at256 without a later approved qualification pass. Semantics-failed049 and unresolved058 remain excluded at every length."
+  },
+  "exact_next_experiment": {
+    "phase0": "Verifier approves this plan and concrete fresh-source qualification protocol before any tokenization/model test. Independently author fresh tools and complete menus from source-only documents; freeze representations and provenance before generating query targets. Do not optimize old58 or rerun old six menus as new evidence.",
+    "primary_interface": "whole-prose-256-v1: same pinned all-MiniLM-L6-v2 revision1110a243fdf4706b3f48f1d95db1a4f5529b4d41, same384 normalized mean-pooled vector, weights frozen, no prefixes or learned head, one complete source-faithful prose string per option, max256 total tokens including specials, no truncation. Retain structured ledger offline only.",
+    "baseline": "whole-prose-48-v1: identical string and frozen weights/scorer,48-token guard. Report paired accuracy/abstention only on common eligible fresh complete menus; report coverage separately over every fresh menu. Overflow is an input-interface rejection, not a correct task abstention.",
+    "nonpaired_long_cohort": "Report256-only complete menus separately with absolute selection/unsupported-request results, no claim of matched48 improvement. Preserve all original options; never drop an overflowing or unqualified alternative to make a menu eligible.",
+    "request": "Raw request, <=128 total tokens including specials, unchanged encoder. No query LLM, query parser, schema side channel or external metadata consulted by score path.",
+    "scoring": "One dot product per whole option vector, exact enumeration of all2..8 options. No shortlist. Existing threshold/profile cannot be assumed calibrated for new long-option distribution. Freeze a fresh development-only threshold procedure before evaluation; separate no-refusal forced-ranking diagnostic from abstention results. Never tune on final evaluation.",
+    "overflow": "If any complete option exceeds256 or fails semantic preservation, mark entire menu ineligible for this experiment; preserve source and exact reason. Runtime follow-up would return explicit input unsupported, rather than silently selecting among remaining options. No splitting, truncation, summarization or compression fallback in this first arm.",
+    "optional_later_arm": "Only if256 leaves substantial source-only coverage gap, independently preregister whole-prose-512-v1 before fresh evaluation. Set SentenceTransformer max_seq_length512 explicitly, count specials inside512, retain frozen positional embeddings, no extrapolation beyond512. Measure this as interface change rather than silently pooling with256. Beyond512 requires another design; never promise arbitrary-length support.",
+    "activation": "Research harness only, isolated files. No runtime promotion, SDK change or training implied. Exact schemas, fresh source provenance, final evaluation quantities and pass/fail criteria need verifier agreement before implementation.",
+    "profile_identity": "Use explicit new interface identity and new profile compatibility binding for256 and any future512; current DecisionProfile binds raw-text-v1/model revision but not token guards, so do not silently reuse it as evidence of compatibility. Define2048-character behavior identically across arms or preregister a separate expanded-character interface and report source exclusions. No old threshold inheritance.",
+    "reuse_assumptions": "Report one-use and changed-menu scenarios explicitly. Do not assume repeated user menus to justify build-cost amortization; warm cached scenario is conditional and labeled.",
+    "comparator_interpretation": "A >48-token faithful menu is rejected by48 interface, not mispredicted; report availability separately and never score interface rejection as a forced wrong answer. No truncated baseline. Identical <=48 texts with only guard changes should have identical embeddings, but that is a future mechanism check rather than fresh accuracy evidence. If later comparing old short descriptions with full contracts, hold full-contract task reference fixed and label different information inputs; do not claim a fair literal-description accuracy comparison."
+  },
+  "preservation_controls": [
+    "Bidirectional source-leaf audit maps each operation, input/output type, enum, format/language, domain, default, requiredness, range, units, geography, temporal scope, mutation permission, conditions and exclusions to an explicit self-contained prose fact or justified readiness-only item.",
+    "Unknown remains unknown; absent restrictions are not automatically unrestricted. Preserve scope and conjunction bindings: one matching capability never establishes every request constraint. Preserve distinction between checking and changing state.",
+    "Independent semantic review precedes tokenizer measurement; no length feedback during prose authoring. Freeze text bytes, source hashes, model/tokenizer revision and serialization identity. Correct factual errors under preregistered correction limit, never wordsmith for fit.",
+    "Text preservation, token fit and encoder comprehension are three separate claims. Uncasing can erase literal case distinctions; zero UNK is insufficient. Requests requiring exact case-sensitive literals remain a separately qualified applicability limit unless an explicit exact-match mechanism is introduced and counted.",
+    "Fresh evaluations require contrastive near-neighbor tools, conjunction requests, rare-but-critical exceptions, unsupported requests, multi-intent requests, and facts at early/middle/late positions. Source authors and target authors must remain separate from development feedback. No synthetic source fact may be invented to make a query answerable.",
+    "Always report original source/tool/option/menu denominators, semantic failures, source ambiguity, character overflow, token overflow, missing native mappings and complete-menu coverage. Audit information hidden in readiness or cached artifacts cannot influence selection unless declared selector input."
+  ],
+  "cost_accounting": {
+    "weights": "One shared encoder, no added parameters. Model card says approximately22.7M parameters; FP32 tensor payload approximately90.8MB decimal as arithmetic estimate, not measured resident memory. Exact parameter count, checkpoint bytes, dependency footprint, RSS, activation peaks and device memory must be measured later. Never count384 dimensions as model size.",
+    "cold": "Measure process import, tokenizer/model disk loading, first forward/warmup separately from source authoring/semantic curation and menu preparation. If downloading is permitted report network/download separately; warm local-files-only timing cannot stand in for cold start.",
+    "build": "Source-to-faithful-prose human or model curation and verification are real preparation costs. Cache each option once per exact source/representation/model/preprocessing identity; source changes invalidate the vector. Whole faithful text remains stored for auditing and token validation.",
+    "new_menu": "Measure token validation plus all misses encoded at their true full length; reused exact text hits separately. Batch padding means cold build cost depends on maximum length in each batch, batch size8, device and menu composition. Longer strings increase transformer work; attention term scales quadratically in sequence length while feed-forward terms scale roughly linearly, so do not claim256/48 squared equals total latency.",
+    "warm_request": "Query encoding remains one <=128-token forward plus2..8 dot products of384 dimensions if all options cached. Longer option text does not enlarge cached vector or dot-product count, but current _prepare tokenizes every option every decide even on cache hits, so warm cost can still rise with option text length. Include validation, locks, Python conversion and synchronization in end-to-end timing.",
+    "storage": "Packed FP32 vector is384*4=1536 bytes/option, unchanged for longer text;256 entries would be393216 vector-payload bytes. Actual runtime stores Python tuples of Python floats and source strings in OrderedDict, so actual retained cache is larger and must be measured rather than advertised as payload. Cache capacity256 is number of option texts, not bytes. Report cache misses, eviction, repeated definitions, persistent storage and serialized source text.",
+    "required_report": "Same device, thread settings, versions, dtype and source menus; p50/p95 with sample counts and repetitions; cold load, uncached prepare, warm full decide, partially cached changed-menu decide, peak memory, retained memory and cache hit rate. Do not amortize new-menu work invisibly into an assumed lifetime. No numeric latency or total-RAM claim until measured.",
+    "existing_cache": "Router already caches384-dimensional whole option vectors keyed by model/revision/preprocessing/text; caching is not a proposed innovation. The proposal changes admissible option length only in a separately identified future research interface. Current per-decide _prepare retokenizes hits; report this existing overhead."
+  },
+  "alternatives": {
+    "capability_level_cached_vectors": "Reasonable fallback for source-rich tools beyond whole-text budget or failed fine-grained discrimination. Encode self-contained capability units with repeated operation identity, scope, conditions and exclusions. Repeating necessary context is accounted storage/build cost. max(query,capability) makes any one aspect sufficient, fails conjunctions and favors tools with more vectors; sum can reward verbosity; mean can dilute rare facts. Must freeze aggregator and evaluate duplicated irrelevant chunks and paraphrase splitting invariance. Do not take max over untyped fragments as a preservation guarantee.",
+    "fixed_chunks": "Overlap prevents some boundary loss but duplicates facts, breaks scope binding and introduces unit-count bias. Fixed48 chunks are not an architectural necessity; arbitrary chunk caps can silently discard tool tails. A complete coverage map, overflow behavior, source-only chunk policy and all-chunk scoring are necessary. Avoid until whole256 baseline is known.",
+    "colbert": "Late interaction caches token-level document vectors and performs query-token MaxSim aggregation, preserving finer signals than one mean vector but not logically verifying constraints. It uses a trained retrieval architecture/checkpoint, not simply retaining existing MiniLM token outputs. Requires added model-weight accounting if retained alongside MiniLM, per-token storage/index build and request interaction cost. Retrieval paper performance cannot transfer to tiny2..8 tool menus without measurement.",
+    "colbertv2_plaid": "Residual compression reduces multi-vector footprint; PLAID accelerates large-scale candidate processing using centroids/pruning. Those are trained retriever/index systems with build cost and approximate/pruning behavior. For2..8 caller-supplied options, index infrastructure is unlikely the simplest baseline. Do not quote paper speedups as Yus latency or footprint.",
+    "typed_metadata_query_understanding": "Typed source schema can deterministically express enums, units, ranges and required inputs, but needs a query interpretation layer before applying constraints. JSON Schema validates structured instances, not arbitrary natural language intent or tool applicability. A rules parser needs explicit grammar and unknown status; a learned extractor adds model weights, forward time, training/evaluation and correlated errors. If later introduced, retain unknown/contradiction states, evaluate extraction separately, and count every consulted typed field as selector input. Never treat absent mention in request as contradiction or absent schema value as unconstrained.",
+    "hierarchy": "A cheap coarse shortlist is only useful at larger menus; current8 maximum allows exact all-option scoring. A stage1 miss cannot be recovered by a perfect stage2. Report stage1 recall against complete menus, end-to-end result and shortlist/build costs. Fixedtop-k and per-tool capability caps must not hide rare capabilities; overflow yields explicit unsupported state or a fully evaluated fallback, not confidence from the shortened menu. Unknown/contradictory tools must not disappear silently."
+  },
+  "primary_sources": [
+    {
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/raw/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json",
+      "supports": "Pinned wrapper max_seq_length256; fetched as raw JSON with curl because browser open failed."
+    },
+    {
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/raw/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json",
+      "supports": "Pinned BERT6 layers,384 hidden,1536 intermediate,12 heads,512 absolute positions and30522 vocab. Architecture limits only, no quality claim."
+    },
+    {
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "supports": "Author model card384-vector mean pooling, short-paragraph intended use, default256 wordpiece truncation, fine-tuning128 sequence length and approximate22.7M parameters. Live model card is context, pinned config governs reproducibility."
+    },
+    {
+      "url": "https://sbert.net/docs/package_reference/sentence_transformer/model.html",
+      "supports": "Official SentenceTransformer model interface, revision/device/dtype and max sequence length API documentation. Installed version must be separately pinned before experimentation."
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.12832",
+      "supports": "Original ColBERT independently encodes queries/documents and caches fine-grained document representations for late interaction. Results concern passage retrieval, not Yus tools."
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.01488",
+      "supports": "ColBERTv2 token-level multivectors incur space cost; residual compression and denoised supervision address footprint/quality. Does not establish constraint fidelity."
+    },
+    {
+      "url": "https://arxiv.org/abs/2205.09707",
+      "supports": "PLAID centroid interaction/pruning accelerate ColBERTv2 at large passage scale. Does not support transferring speedup numbers to2..8 options."
+    },
+    {
+      "url": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "supports": "Types, enums, const, ranges, requiredness, format and default have distinct schema semantics; this is structural validation rather than natural-language query interpretation."
+    }
+  ],
+  "inference_vs_evidence": "Architectural bounds and paper mechanisms are sourced above. Recommendation, cost formulas, multiplicity risks, hierarchy failure reasoning and proposed qualification controls are research design deductions; no empirical Yus improvement, latency, memory, accuracy or generalization result is asserted.",
+  "immediate_milestone": "Before any new experiment, SOURCE-ONLY budget accounting over existing sealed token counts at48/128/256, without rewording, new tokenization, inference or tests. Preserve full original menus and failed/unresolved definitions. This establishes input coverage only. Do not relabel this as fresh-source quality evidence."
+}

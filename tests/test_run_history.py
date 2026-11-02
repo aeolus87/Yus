@@ -162,3 +162,19 @@ def test_representation_audit_publishes_only_input_counts_not_source_text(tmp_pa
     assert len(detail['metrics'])==6
     assert detail['metrics'][0]=={'label':'Tool definitions checked','value':58,'unit':'count'}
     assert 'native secret' not in json.dumps(detail)
+
+def test_long_tool_input_counts_are_availability_without_private_source_or_model_results(tmp_path):
+    history,directory=fixture(tmp_path,'research_gates_passed')
+    report=json.loads((directory/'report.json').read_text())
+    report.update(experiment_kind='long_tool_input_accounting',reason='Saved-count audit only',
+        input_budget_counts={'48':{'qualified_contracts':33,'complete_menus':6},
+            '128':{'qualified_contracts':42,'complete_menus':9},
+            '256':{'qualified_contracts':51,'complete_menus':21,'private_source':'secret source'}},
+        saved_inputs={'text':'secret source'})
+    save(directory/'report.json',report);history.sync(force=True)
+    detail=history.detail(history.list()['runs'][0]['id'])
+    assert detail['outcome']=='Saved-count audit only'
+    assert len(detail['metrics'])==6
+    assert detail['metrics'][-1]=={'label':'256-token limit: Complete menus','value':21,'unit':'count'}
+    assert 'secret source' not in json.dumps(detail)
+    assert all('accuracy' not in m['label'].lower() for m in detail['metrics'])

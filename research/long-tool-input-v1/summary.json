@@ -1,0 +1,101 @@
+{
+  "status": "research_and_saved_count_audit_complete_no_model_test",
+  "selected_future_candidate": "Whole faithful prose up to existing256 SentenceTransformer limit; current runtime48 unchanged",
+  "budgets": {
+    "48": {
+      "qualified_contracts": 33,
+      "qualified_matched_occurrences": 40,
+      "complete_menus": 6,
+      "token_fit_regardless_of_semantics": 33,
+      "exclusion_reason_counts_overlapping": {
+        "semantic_fail": 1,
+        "semantic_unresolved": 1,
+        "token_overflow": 25
+      }
+    },
+    "128": {
+      "qualified_contracts": 42,
+      "qualified_matched_occurrences": 53,
+      "complete_menus": 9,
+      "token_fit_regardless_of_semantics": 43,
+      "exclusion_reason_counts_overlapping": {
+        "semantic_fail": 1,
+        "semantic_unresolved": 1,
+        "token_overflow": 15
+      }
+    },
+    "256": {
+      "qualified_contracts": 51,
+      "qualified_matched_occurrences": 70,
+      "complete_menus": 21,
+      "token_fit_regardless_of_semantics": 53,
+      "exclusion_reason_counts_overlapping": {
+        "semantic_fail": 1,
+        "semantic_unresolved": 1,
+        "token_overflow": 5
+      }
+    }
+  },
+  "denominators": {
+    "contracts": 58,
+    "fields": 221,
+    "semantic_pass": 56,
+    "semantic_fail": 1,
+    "semantic_unresolved": 1,
+    "matched_occurrences": 81,
+    "all_options": 110,
+    "unmatched_options": 29,
+    "all_menus": 36
+  },
+  "all58_fit_unchanged2048_character_cap": true,
+  "remaining256_token_overflows": [
+    {
+      "id": "contract-003",
+      "saved_tokens_with_special": 379
+    },
+    {
+      "id": "contract-008",
+      "saved_tokens_with_special": 367
+    },
+    {
+      "id": "contract-014",
+      "saved_tokens_with_special": 424
+    },
+    {
+      "id": "contract-026",
+      "saved_tokens_with_special": 424
+    },
+    {
+      "id": "contract-048",
+      "saved_tokens_with_special": 361
+    }
+  ],
+  "historical_semantic_exclusions_unchanged": [
+    "contract-049",
+    "contract-058"
+  ],
+  "examples": {
+    "contract-034": 48,
+    "contract-035": 138,
+    "contract-055": 109
+  },
+  "remaining_menu_causes": {
+    "native_unknown": 10,
+    "token_overflow": 3,
+    "semantic_fail": 1,
+    "semantic_unresolved": 1,
+    "note": "Disjoint in this inventory only; per-member output retains overlapping causes in general."
+  },
+  "smallness": "Same frozen encoder would add no model parameters. No new resource measurement was made. Longer activations/preparation/validation and Python cache overhead remain costs to measure.",
+  "fastness": "Unproven: existing cache keeps384-dimensional vectors, but new/changed menus and warm token validation still cost time.",
+  "next": "Freeze a bounded fresh-source input/target/quality/resource/harness protocol before any model forward. No source rewording or old-cohort model retest.",
+  "no_new_tokenization": true,
+  "no_model_forward": true,
+  "no_training": true,
+  "no_runtime_or_profile_change": true,
+  "bindings": {
+    "research/long-tool-input-v1/saved-count-audit.json": "81f2370860b6d6b6c8d3d408ceb3a54e9b39dbd620801cbdaf84f1206a98bd2e",
+    "research/long-tool-input-v1/audit-verification.json": "aae3f316575429784a5f4bbdf127ec397138fd4147e495b6bce5eae48fc0c9d0",
+    "research/long-tool-input-v1/execution-review.json": "f12cd5ae94efee138407c20c10a25284b31aae2c28206b897f84f65823a68100"
+  }
+}

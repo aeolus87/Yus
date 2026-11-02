@@ -1,0 +1,32 @@
+{
+  "status": "frozen_for_exact_code_review_before_any_audit_execution",
+  "script_sha256": "c971485833f7ca99ae4a231cde18d321c1c76174d19c0b50d7b1cc73bb89c024",
+  "input_files_sha256": {
+    "research/representation-comparison-v1/rendered-measured.json": "b171e59f8187b543deda53f7ed4b215524c2b9c6a033187a221e926ce8ea008c",
+    "research/representation-comparison-v1/qualification.json": "fad99fe6f902f0d53ff80a452344097c69d6260e768f8c47149e6f90bd453d2a",
+    "research/representation-comparison-v1/comparison.json": "6e5fb27763309d5f873e4b602b54a1c8cc92522542cc22acf5931dd9c430b519",
+    "research/representation-comparison-v1/semantic-seal.json": "121b97268c471ecd480c6c213b512236bd55aeb46c53f5fc368e463c75eee071",
+    "research/representation-comparison-v1/measurement-verification.json": "f083b777f43e56ba08ded545ef1ca14bdae8e624ee473e70d08e67aed344176f",
+    "research/representation-comparison-v1/membership-projection.json": "04ea398acb1994b3d2ba4bee3314c187fdaa43e18f41458112a96bd8e06e2de2",
+    "research/compact-contract-v1/source-packet.json": "493c90b3ee45fc8ada4007749c8cbe31ed7e878891a98bb1063e6f17c5222dc2",
+    "research/long-tool-input-v1/researcher-proposal.json": "c863e44f20350c30fca81f797d7f2690978cb43af45afd6889f06b71258e7d10",
+    "research/long-tool-input-v1/independent-criteria.json": "b73fc17a50e8f32ee4079b4f2b0bb31dac04955ee0ff449308d4b0c1bb48e0a0",
+    "research/long-tool-input-v1/protocol-review.json": "588707c734f9d9f7a18f899ab5df42f46fbfeb50b23b95b3521449b6b96fb15e",
+    "research/long-tool-input-v1/pinned-configs.json": "e084574fadbb090cd7846c6e6fda66a82cb2eb7c4c2bc2a97b44e0576e880dd2"
+  },
+  "scope": "Only sealed saved counts and exact unchanged prose at option budgets48/128/256 plus2048Python-character cap. No new tokenization, inference, source rewrite, query/target reading, testing suite or runtime/profile edits.",
+  "budgets": [
+    48,
+    128,
+    256
+  ],
+  "primary_future_candidate": 256,
+  "request_limit_not_evaluated": 128,
+  "character_limit_unchanged": 2048,
+  "complete_menu_rule": "Every original member must have qualified semantic review, eligible native mapping, full token+character fit. Input rejection is not prediction error or task abstention.",
+  "semantic_exclusions_unchanged": [
+    "contract-049",
+    "contract-058"
+  ],
+  "failure_behavior": "Any missing saved record, hash mismatch, missing membership, baseline inconsistency or nonmonotonic eligibility aborts without fresh tokenization or raw request access."
+}

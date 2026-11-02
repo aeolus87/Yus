@@ -1,0 +1,34 @@
+{
+  "status": "whole_prose_256_source_feasible_future_model_test_not_yet_qualified",
+  "chosen_next_baseline": "Use complete source-reviewed prose, same frozen22.7M-class encoder, existing256 wrapper, request128 and character2048 limits; exact all2..8 option scoring. No new extractor/LLM or chunk model.",
+  "coverage_evidence": "Same58 texts admit51 qualified definitions and21 fullmenus at256 versus33/6 at48. This is availability only.",
+  "retained_limits": [
+    "Five definitions still exceed256; no truncation or hidden metadata fallback.",
+    "049accountingfail and058sourceambiguity remainexcluded.",
+    "29unknown nativeoptions remaincounted across10menus; longercontextcannotrepairmissingdocumentation.",
+    "No speed, refusal, quality, new cache or global all-tool support claim."
+  ],
+  "future_identity": "whole-prose-256-v1 must bind serialization, limits and compatible profile; old raw-text-v1 cutoff is not inherited.",
+  "next_reviewable_milestone": "A concrete fresh-source source-authoring/independent semantic review and query-target protocol with source-family reservations, fixed calibration and quantitative quality/cost gates, plus exact harness review. Keep long-only absolute-quality results separate from common-short compatibility controls and input availability. No model forward before qualification.",
+  "required_future_costs": [
+    "cold_process_and_model_load",
+    "first_uncached_complete_menu",
+    "one_use_menu",
+    "warm_cached_complete_handler_including_validation",
+    "one_changed_option",
+    "all_changed_options",
+    "cache_pressure_and_eviction",
+    "parameter_and_checkpoint_bytes",
+    "peak_process_and_device_memory",
+    "retained_source_and_cache_objects"
+  ],
+  "not_selected": [
+    "No512wrapperchange",
+    "Noqueryextractor",
+    "Nochunkmaxaggregation",
+    "NoColBERTorlargeindex",
+    "Noearlyshortlist",
+    "Noruntimeactivation",
+    "Notrainingorthresholdtuning"
+  ]
+}

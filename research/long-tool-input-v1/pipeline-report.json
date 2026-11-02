@@ -1,0 +1,80 @@
+{
+  "status": "research_gates_passed",
+  "experiment_kind": "long_tool_input_accounting",
+  "reason": "Saved-input accounting verified: 256 tokens fit 51/58 reviewed definitions and 21/36 complete menus. Model accuracy and speed remain untested.",
+  "scope": "Next candidate: the same encoder with complete prose up to its existing 256-token limit. No extra model parameters, new query extractor or text truncation. Independently qualify fresh-source targets, calibration and full cold/first/changed/warm cost tests before model inference. The current 48-token router and profiles are unchanged. Timestamp records saving the checked study, not researcher effort.",
+  "input_budget_counts": {
+    "48": {
+      "qualified_contracts": 33,
+      "qualified_matched_occurrences": 40,
+      "complete_menus": 6,
+      "token_fit_regardless_of_semantics": 33,
+      "exclusion_reason_counts_overlapping": {
+        "semantic_fail": 1,
+        "semantic_unresolved": 1,
+        "token_overflow": 25
+      }
+    },
+    "128": {
+      "qualified_contracts": 42,
+      "qualified_matched_occurrences": 53,
+      "complete_menus": 9,
+      "token_fit_regardless_of_semantics": 43,
+      "exclusion_reason_counts_overlapping": {
+        "semantic_fail": 1,
+        "semantic_unresolved": 1,
+        "token_overflow": 15
+      }
+    },
+    "256": {
+      "qualified_contracts": 51,
+      "qualified_matched_occurrences": 70,
+      "complete_menus": 21,
+      "token_fit_regardless_of_semantics": 53,
+      "exclusion_reason_counts_overlapping": {
+        "semantic_fail": 1,
+        "semantic_unresolved": 1,
+        "token_overflow": 5
+      }
+    }
+  },
+  "stages": [
+    {
+      "stage": "consultation",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "source_bindings",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "saved_budget_accounting",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "independent_replay",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "record_result",
+      "status": "passed",
+      "seconds": null
+    }
+  ],
+  "checks": {
+    "exact_script_reviewed_before_run": true,
+    "source_text_unchanged": true,
+    "all_original_menu_options_preserved": true,
+    "independent_saved_count_replay": true,
+    "no_new_tokenizer_or_model_call": true
+  },
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "model_inference": false,
+  "model_trained": false,
+  "routing_runtime_changed": false
+}

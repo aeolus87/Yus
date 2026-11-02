@@ -1,0 +1,5428 @@
+{
+  "status": "saved_count_input_availability_audit_only",
+  "denominators": {
+    "contracts": 58,
+    "fields": 221,
+    "semantic_pass": 56,
+    "semantic_fail": 1,
+    "semantic_unresolved": 1,
+    "matched_occurrences": 81,
+    "all_options": 110,
+    "unmatched_options": 29,
+    "all_menus": 36
+  },
+  "candidate": "future whole-prose-256-v1; not active",
+  "character_limit_unchanged": 2048,
+  "budgets": {
+    "48": {
+      "token_fit_regardless_of_semantics": 33,
+      "character_fit_regardless_of_semantics": 58,
+      "joint_token_character_fit_regardless_of_semantics": 33,
+      "qualified_contracts": 33,
+      "qualified_contract_ids": [
+        "contract-001",
+        "contract-002",
+        "contract-005",
+        "contract-007",
+        "contract-010",
+        "contract-011",
+        "contract-012",
+        "contract-013",
+        "contract-015",
+        "contract-016",
+        "contract-017",
+        "contract-018",
+        "contract-020",
+        "contract-023",
+        "contract-024",
+        "contract-025",
+        "contract-027",
+        "contract-029",
+        "contract-030",
+        "contract-032",
+        "contract-033",
+        "contract-034",
+        "contract-039",
+        "contract-040",
+        "contract-043",
+        "contract-044",
+        "contract-047",
+        "contract-050",
+        "contract-052",
+        "contract-053",
+        "contract-054",
+        "contract-056",
+        "contract-057"
+      ],
+      "qualified_matched_occurrences": 40,
+      "complete_menus": 6,
+      "complete_menu_ids": [
+        "case-05",
+        "case-08",
+        "case-21",
+        "case-23",
+        "case-25",
+        "case-31"
+      ],
+      "exclusion_reason_counts_overlapping": {
+        "semantic_fail": 1,
+        "semantic_unresolved": 1,
+        "token_overflow": 25
+      },
+      "new_contracts_vs_previous_budget": [],
+      "new_menus_vs_previous_budget": [],
+      "menus": [
+        {
+          "id": "case-01",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-01",
+              "option_id": "action-1",
+              "contract_id": "contract-037",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-01",
+              "option_id": "action-2",
+              "contract_id": "contract-022",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-02",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-02",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-02",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-02",
+              "option_id": "action-3",
+              "contract_id": "contract-033",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-02",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-03",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-03",
+              "option_id": "action-1",
+              "contract_id": "contract-045",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-03",
+              "option_id": "action-2",
+              "contract_id": "contract-023",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-03",
+              "option_id": "action-3",
+              "contract_id": "contract-007",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-03",
+              "option_id": "action-4",
+              "contract_id": "contract-054",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-04",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-04",
+              "option_id": "action-1",
+              "contract_id": "contract-042",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-04",
+              "option_id": "action-2",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-05",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-05",
+              "option_id": "action-1",
+              "contract_id": "contract-016",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-05",
+              "option_id": "action-2",
+              "contract_id": "contract-012",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-06",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-06",
+              "option_id": "action-1",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-06",
+              "option_id": "action-2",
+              "contract_id": "contract-042",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-07",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-07",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-07",
+              "option_id": "action-2",
+              "contract_id": "contract-034",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-07",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-07",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-08",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-08",
+              "option_id": "action-1",
+              "contract_id": "contract-018",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-08",
+              "option_id": "action-2",
+              "contract_id": "contract-002",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-08",
+              "option_id": "action-3",
+              "contract_id": "contract-010",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-08",
+              "option_id": "action-4",
+              "contract_id": "contract-027",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-09",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-09",
+              "option_id": "action-1",
+              "contract_id": "contract-053",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-09",
+              "option_id": "action-2",
+              "contract_id": "contract-028",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-09",
+              "option_id": "action-3",
+              "contract_id": "contract-011",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-09",
+              "option_id": "action-4",
+              "contract_id": "contract-040",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-10",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-10",
+              "option_id": "action-1",
+              "contract_id": "contract-043",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-10",
+              "option_id": "action-2",
+              "contract_id": "contract-036",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-11",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-11",
+              "option_id": "action-1",
+              "contract_id": "contract-014",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-11",
+              "option_id": "action-2",
+              "contract_id": "contract-008",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-11",
+              "option_id": "action-3",
+              "contract_id": "contract-048",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-11",
+              "option_id": "action-4",
+              "contract_id": "contract-026",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-12",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-12",
+              "option_id": "action-1",
+              "contract_id": "contract-054",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-12",
+              "option_id": "action-2",
+              "contract_id": "contract-023",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-12",
+              "option_id": "action-3",
+              "contract_id": "contract-045",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-13",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-13",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-13",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-13",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-13",
+              "option_id": "action-4",
+              "contract_id": "contract-030",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-14",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-14",
+              "option_id": "action-1",
+              "contract_id": "contract-042",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-14",
+              "option_id": "action-2",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-15",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-15",
+              "option_id": "action-1",
+              "contract_id": "contract-014",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-15",
+              "option_id": "action-2",
+              "contract_id": "contract-048",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-15",
+              "option_id": "action-3",
+              "contract_id": "contract-008",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-15",
+              "option_id": "action-4",
+              "contract_id": "contract-026",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-16",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-16",
+              "option_id": "action-1",
+              "contract_id": "contract-009",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-16",
+              "option_id": "action-2",
+              "contract_id": "contract-030",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-16",
+              "option_id": "action-3",
+              "contract_id": "contract-057",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-16",
+              "option_id": "action-4",
+              "contract_id": "contract-034",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-17",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-17",
+              "option_id": "action-1",
+              "contract_id": "contract-017",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-17",
+              "option_id": "action-2",
+              "contract_id": "contract-035",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-18",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-18",
+              "option_id": "action-1",
+              "contract_id": "contract-021",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-18",
+              "option_id": "action-2",
+              "contract_id": "contract-049",
+              "eligible": false,
+              "exclusion_reasons": [
+                "semantic_fail",
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-18",
+              "option_id": "action-3",
+              "contract_id": "contract-051",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-18",
+              "option_id": "action-4",
+              "contract_id": "contract-038",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-19",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-19",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-19",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-19",
+              "option_id": "action-3",
+              "contract_id": "contract-025",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-20",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-20",
+              "option_id": "action-1",
+              "contract_id": "contract-029",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-20",
+              "option_id": "action-2",
+              "contract_id": "contract-006",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-20",
+              "option_id": "action-3",
+              "contract_id": "contract-041",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-20",
+              "option_id": "action-4",
+              "contract_id": "contract-058",
+              "eligible": false,
+              "exclusion_reasons": [
+                "semantic_unresolved",
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-21",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-21",
+              "option_id": "action-1",
+              "contract_id": "contract-032",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-21",
+              "option_id": "action-2",
+              "contract_id": "contract-013",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-22",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-22",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-22",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-22",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-22",
+              "option_id": "action-4",
+              "contract_id": "contract-039",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-23",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-23",
+              "option_id": "action-1",
+              "contract_id": "contract-001",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-23",
+              "option_id": "action-2",
+              "contract_id": "contract-052",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-24",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-24",
+              "option_id": "action-1",
+              "contract_id": "contract-046",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-24",
+              "option_id": "action-2",
+              "contract_id": "contract-031",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-25",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-25",
+              "option_id": "action-1",
+              "contract_id": "contract-047",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-25",
+              "option_id": "action-2",
+              "contract_id": "contract-020",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-26",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-26",
+              "option_id": "action-1",
+              "contract_id": "contract-003",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-26",
+              "option_id": "action-2",
+              "contract_id": "contract-056",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-27",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-27",
+              "option_id": "action-1",
+              "contract_id": "contract-031",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-27",
+              "option_id": "action-2",
+              "contract_id": "contract-046",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-28",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-28",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-28",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-28",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-28",
+              "option_id": "action-4",
+              "contract_id": "contract-050",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-29",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-29",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-29",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-29",
+              "option_id": "action-3",
+              "contract_id": "contract-044",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-29",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-30",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-30",
+              "option_id": "action-1",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-30",
+              "option_id": "action-2",
+              "contract_id": "contract-042",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-31",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-31",
+              "option_id": "action-1",
+              "contract_id": "contract-005",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-31",
+              "option_id": "action-2",
+              "contract_id": "contract-024",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-32",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-32",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-32",
+              "option_id": "action-2",
+              "contract_id": "contract-015",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-32",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-32",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-33",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-33",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-33",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-33",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-33",
+              "option_id": "action-4",
+              "contract_id": "contract-055",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-34",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-34",
+              "option_id": "action-1",
+              "contract_id": "contract-023",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-34",
+              "option_id": "action-2",
+              "contract_id": "contract-054",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-34",
+              "option_id": "action-3",
+              "contract_id": "contract-045",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-34",
+              "option_id": "action-4",
+              "contract_id": "contract-007",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-35",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-35",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-35",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-35",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-35",
+              "option_id": "action-4",
+              "contract_id": "contract-004",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-36",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-36",
+              "option_id": "action-1",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-36",
+              "option_id": "action-2",
+              "contract_id": "contract-042",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "128": {
+      "token_fit_regardless_of_semantics": 43,
+      "character_fit_regardless_of_semantics": 58,
+      "joint_token_character_fit_regardless_of_semantics": 43,
+      "qualified_contracts": 42,
+      "qualified_contract_ids": [
+        "contract-001",
+        "contract-002",
+        "contract-004",
+        "contract-005",
+        "contract-006",
+        "contract-007",
+        "contract-009",
+        "contract-010",
+        "contract-011",
+        "contract-012",
+        "contract-013",
+        "contract-015",
+        "contract-016",
+        "contract-017",
+        "contract-018",
+        "contract-020",
+        "contract-023",
+        "contract-024",
+        "contract-025",
+        "contract-027",
+        "contract-028",
+        "contract-029",
+        "contract-030",
+        "contract-032",
+        "contract-033",
+        "contract-034",
+        "contract-036",
+        "contract-039",
+        "contract-040",
+        "contract-041",
+        "contract-042",
+        "contract-043",
+        "contract-044",
+        "contract-047",
+        "contract-050",
+        "contract-051",
+        "contract-052",
+        "contract-053",
+        "contract-054",
+        "contract-055",
+        "contract-056",
+        "contract-057"
+      ],
+      "qualified_matched_occurrences": 53,
+      "complete_menus": 9,
+      "complete_menu_ids": [
+        "case-05",
+        "case-08",
+        "case-09",
+        "case-10",
+        "case-16",
+        "case-21",
+        "case-23",
+        "case-25",
+        "case-31"
+      ],
+      "exclusion_reason_counts_overlapping": {
+        "semantic_fail": 1,
+        "semantic_unresolved": 1,
+        "token_overflow": 15
+      },
+      "new_contracts_vs_previous_budget": [
+        "contract-004",
+        "contract-006",
+        "contract-009",
+        "contract-028",
+        "contract-036",
+        "contract-041",
+        "contract-042",
+        "contract-051",
+        "contract-055"
+      ],
+      "new_menus_vs_previous_budget": [
+        "case-09",
+        "case-10",
+        "case-16"
+      ],
+      "menus": [
+        {
+          "id": "case-01",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-01",
+              "option_id": "action-1",
+              "contract_id": "contract-037",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-01",
+              "option_id": "action-2",
+              "contract_id": "contract-022",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-02",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-02",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-02",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-02",
+              "option_id": "action-3",
+              "contract_id": "contract-033",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-02",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-03",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-03",
+              "option_id": "action-1",
+              "contract_id": "contract-045",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-03",
+              "option_id": "action-2",
+              "contract_id": "contract-023",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-03",
+              "option_id": "action-3",
+              "contract_id": "contract-007",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-03",
+              "option_id": "action-4",
+              "contract_id": "contract-054",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-04",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-04",
+              "option_id": "action-1",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-04",
+              "option_id": "action-2",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-05",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-05",
+              "option_id": "action-1",
+              "contract_id": "contract-016",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-05",
+              "option_id": "action-2",
+              "contract_id": "contract-012",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-06",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-06",
+              "option_id": "action-1",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-06",
+              "option_id": "action-2",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-07",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-07",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-07",
+              "option_id": "action-2",
+              "contract_id": "contract-034",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-07",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-07",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-08",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-08",
+              "option_id": "action-1",
+              "contract_id": "contract-018",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-08",
+              "option_id": "action-2",
+              "contract_id": "contract-002",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-08",
+              "option_id": "action-3",
+              "contract_id": "contract-010",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-08",
+              "option_id": "action-4",
+              "contract_id": "contract-027",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-09",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-09",
+              "option_id": "action-1",
+              "contract_id": "contract-053",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-09",
+              "option_id": "action-2",
+              "contract_id": "contract-028",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-09",
+              "option_id": "action-3",
+              "contract_id": "contract-011",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-09",
+              "option_id": "action-4",
+              "contract_id": "contract-040",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-10",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-10",
+              "option_id": "action-1",
+              "contract_id": "contract-043",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-10",
+              "option_id": "action-2",
+              "contract_id": "contract-036",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-11",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-11",
+              "option_id": "action-1",
+              "contract_id": "contract-014",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-11",
+              "option_id": "action-2",
+              "contract_id": "contract-008",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-11",
+              "option_id": "action-3",
+              "contract_id": "contract-048",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-11",
+              "option_id": "action-4",
+              "contract_id": "contract-026",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-12",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-12",
+              "option_id": "action-1",
+              "contract_id": "contract-054",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-12",
+              "option_id": "action-2",
+              "contract_id": "contract-023",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-12",
+              "option_id": "action-3",
+              "contract_id": "contract-045",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-13",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-13",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-13",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-13",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-13",
+              "option_id": "action-4",
+              "contract_id": "contract-030",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-14",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-14",
+              "option_id": "action-1",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-14",
+              "option_id": "action-2",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-15",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-15",
+              "option_id": "action-1",
+              "contract_id": "contract-014",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-15",
+              "option_id": "action-2",
+              "contract_id": "contract-048",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-15",
+              "option_id": "action-3",
+              "contract_id": "contract-008",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-15",
+              "option_id": "action-4",
+              "contract_id": "contract-026",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-16",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-16",
+              "option_id": "action-1",
+              "contract_id": "contract-009",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-16",
+              "option_id": "action-2",
+              "contract_id": "contract-030",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-16",
+              "option_id": "action-3",
+              "contract_id": "contract-057",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-16",
+              "option_id": "action-4",
+              "contract_id": "contract-034",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-17",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-17",
+              "option_id": "action-1",
+              "contract_id": "contract-017",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-17",
+              "option_id": "action-2",
+              "contract_id": "contract-035",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-18",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-18",
+              "option_id": "action-1",
+              "contract_id": "contract-021",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-18",
+              "option_id": "action-2",
+              "contract_id": "contract-049",
+              "eligible": false,
+              "exclusion_reasons": [
+                "semantic_fail",
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-18",
+              "option_id": "action-3",
+              "contract_id": "contract-051",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-18",
+              "option_id": "action-4",
+              "contract_id": "contract-038",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-19",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-19",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-19",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-19",
+              "option_id": "action-3",
+              "contract_id": "contract-025",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-20",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-20",
+              "option_id": "action-1",
+              "contract_id": "contract-029",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-20",
+              "option_id": "action-2",
+              "contract_id": "contract-006",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-20",
+              "option_id": "action-3",
+              "contract_id": "contract-041",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-20",
+              "option_id": "action-4",
+              "contract_id": "contract-058",
+              "eligible": false,
+              "exclusion_reasons": [
+                "semantic_unresolved"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-21",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-21",
+              "option_id": "action-1",
+              "contract_id": "contract-032",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-21",
+              "option_id": "action-2",
+              "contract_id": "contract-013",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-22",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-22",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-22",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-22",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-22",
+              "option_id": "action-4",
+              "contract_id": "contract-039",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-23",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-23",
+              "option_id": "action-1",
+              "contract_id": "contract-001",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-23",
+              "option_id": "action-2",
+              "contract_id": "contract-052",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-24",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-24",
+              "option_id": "action-1",
+              "contract_id": "contract-046",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-24",
+              "option_id": "action-2",
+              "contract_id": "contract-031",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-25",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-25",
+              "option_id": "action-1",
+              "contract_id": "contract-047",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-25",
+              "option_id": "action-2",
+              "contract_id": "contract-020",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-26",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-26",
+              "option_id": "action-1",
+              "contract_id": "contract-003",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-26",
+              "option_id": "action-2",
+              "contract_id": "contract-056",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-27",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-27",
+              "option_id": "action-1",
+              "contract_id": "contract-031",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-27",
+              "option_id": "action-2",
+              "contract_id": "contract-046",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-28",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-28",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-28",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-28",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-28",
+              "option_id": "action-4",
+              "contract_id": "contract-050",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-29",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-29",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-29",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-29",
+              "option_id": "action-3",
+              "contract_id": "contract-044",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-29",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-30",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-30",
+              "option_id": "action-1",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-30",
+              "option_id": "action-2",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-31",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-31",
+              "option_id": "action-1",
+              "contract_id": "contract-005",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-31",
+              "option_id": "action-2",
+              "contract_id": "contract-024",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-32",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-32",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-32",
+              "option_id": "action-2",
+              "contract_id": "contract-015",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-32",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-32",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-33",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-33",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-33",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-33",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-33",
+              "option_id": "action-4",
+              "contract_id": "contract-055",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-34",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-34",
+              "option_id": "action-1",
+              "contract_id": "contract-023",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-34",
+              "option_id": "action-2",
+              "contract_id": "contract-054",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-34",
+              "option_id": "action-3",
+              "contract_id": "contract-045",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-34",
+              "option_id": "action-4",
+              "contract_id": "contract-007",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-35",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-35",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-35",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-35",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-35",
+              "option_id": "action-4",
+              "contract_id": "contract-004",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-36",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-36",
+              "option_id": "action-1",
+              "contract_id": "contract-019",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-36",
+              "option_id": "action-2",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        }
+      ]
+    },
+    "256": {
+      "token_fit_regardless_of_semantics": 53,
+      "character_fit_regardless_of_semantics": 58,
+      "joint_token_character_fit_regardless_of_semantics": 53,
+      "qualified_contracts": 51,
+      "qualified_contract_ids": [
+        "contract-001",
+        "contract-002",
+        "contract-004",
+        "contract-005",
+        "contract-006",
+        "contract-007",
+        "contract-009",
+        "contract-010",
+        "contract-011",
+        "contract-012",
+        "contract-013",
+        "contract-015",
+        "contract-016",
+        "contract-017",
+        "contract-018",
+        "contract-019",
+        "contract-020",
+        "contract-021",
+        "contract-022",
+        "contract-023",
+        "contract-024",
+        "contract-025",
+        "contract-027",
+        "contract-028",
+        "contract-029",
+        "contract-030",
+        "contract-031",
+        "contract-032",
+        "contract-033",
+        "contract-034",
+        "contract-035",
+        "contract-036",
+        "contract-037",
+        "contract-038",
+        "contract-039",
+        "contract-040",
+        "contract-041",
+        "contract-042",
+        "contract-043",
+        "contract-044",
+        "contract-045",
+        "contract-046",
+        "contract-047",
+        "contract-050",
+        "contract-051",
+        "contract-052",
+        "contract-053",
+        "contract-054",
+        "contract-055",
+        "contract-056",
+        "contract-057"
+      ],
+      "qualified_matched_occurrences": 70,
+      "complete_menus": 21,
+      "complete_menu_ids": [
+        "case-01",
+        "case-03",
+        "case-04",
+        "case-05",
+        "case-06",
+        "case-08",
+        "case-09",
+        "case-10",
+        "case-12",
+        "case-14",
+        "case-16",
+        "case-17",
+        "case-21",
+        "case-23",
+        "case-24",
+        "case-25",
+        "case-27",
+        "case-30",
+        "case-31",
+        "case-34",
+        "case-36"
+      ],
+      "exclusion_reason_counts_overlapping": {
+        "semantic_fail": 1,
+        "semantic_unresolved": 1,
+        "token_overflow": 5
+      },
+      "new_contracts_vs_previous_budget": [
+        "contract-019",
+        "contract-021",
+        "contract-022",
+        "contract-031",
+        "contract-035",
+        "contract-037",
+        "contract-038",
+        "contract-045",
+        "contract-046"
+      ],
+      "new_menus_vs_previous_budget": [
+        "case-01",
+        "case-03",
+        "case-04",
+        "case-06",
+        "case-12",
+        "case-14",
+        "case-17",
+        "case-24",
+        "case-27",
+        "case-30",
+        "case-34",
+        "case-36"
+      ],
+      "menus": [
+        {
+          "id": "case-01",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-01",
+              "option_id": "action-1",
+              "contract_id": "contract-037",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-01",
+              "option_id": "action-2",
+              "contract_id": "contract-022",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-02",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-02",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-02",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-02",
+              "option_id": "action-3",
+              "contract_id": "contract-033",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-02",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-03",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-03",
+              "option_id": "action-1",
+              "contract_id": "contract-045",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-03",
+              "option_id": "action-2",
+              "contract_id": "contract-023",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-03",
+              "option_id": "action-3",
+              "contract_id": "contract-007",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-03",
+              "option_id": "action-4",
+              "contract_id": "contract-054",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-04",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-04",
+              "option_id": "action-1",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-04",
+              "option_id": "action-2",
+              "contract_id": "contract-019",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-05",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-05",
+              "option_id": "action-1",
+              "contract_id": "contract-016",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-05",
+              "option_id": "action-2",
+              "contract_id": "contract-012",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-06",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-06",
+              "option_id": "action-1",
+              "contract_id": "contract-019",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-06",
+              "option_id": "action-2",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-07",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-07",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-07",
+              "option_id": "action-2",
+              "contract_id": "contract-034",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-07",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-07",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-08",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-08",
+              "option_id": "action-1",
+              "contract_id": "contract-018",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-08",
+              "option_id": "action-2",
+              "contract_id": "contract-002",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-08",
+              "option_id": "action-3",
+              "contract_id": "contract-010",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-08",
+              "option_id": "action-4",
+              "contract_id": "contract-027",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-09",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-09",
+              "option_id": "action-1",
+              "contract_id": "contract-053",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-09",
+              "option_id": "action-2",
+              "contract_id": "contract-028",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-09",
+              "option_id": "action-3",
+              "contract_id": "contract-011",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-09",
+              "option_id": "action-4",
+              "contract_id": "contract-040",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-10",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-10",
+              "option_id": "action-1",
+              "contract_id": "contract-043",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-10",
+              "option_id": "action-2",
+              "contract_id": "contract-036",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-11",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-11",
+              "option_id": "action-1",
+              "contract_id": "contract-014",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-11",
+              "option_id": "action-2",
+              "contract_id": "contract-008",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-11",
+              "option_id": "action-3",
+              "contract_id": "contract-048",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-11",
+              "option_id": "action-4",
+              "contract_id": "contract-026",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-12",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-12",
+              "option_id": "action-1",
+              "contract_id": "contract-054",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-12",
+              "option_id": "action-2",
+              "contract_id": "contract-023",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-12",
+              "option_id": "action-3",
+              "contract_id": "contract-045",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-13",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-13",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-13",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-13",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-13",
+              "option_id": "action-4",
+              "contract_id": "contract-030",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-14",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-14",
+              "option_id": "action-1",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-14",
+              "option_id": "action-2",
+              "contract_id": "contract-019",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-15",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-15",
+              "option_id": "action-1",
+              "contract_id": "contract-014",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-15",
+              "option_id": "action-2",
+              "contract_id": "contract-048",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-15",
+              "option_id": "action-3",
+              "contract_id": "contract-008",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-15",
+              "option_id": "action-4",
+              "contract_id": "contract-026",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-16",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-16",
+              "option_id": "action-1",
+              "contract_id": "contract-009",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-16",
+              "option_id": "action-2",
+              "contract_id": "contract-030",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-16",
+              "option_id": "action-3",
+              "contract_id": "contract-057",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-16",
+              "option_id": "action-4",
+              "contract_id": "contract-034",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-17",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-17",
+              "option_id": "action-1",
+              "contract_id": "contract-017",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-17",
+              "option_id": "action-2",
+              "contract_id": "contract-035",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-18",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-18",
+              "option_id": "action-1",
+              "contract_id": "contract-021",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-18",
+              "option_id": "action-2",
+              "contract_id": "contract-049",
+              "eligible": false,
+              "exclusion_reasons": [
+                "semantic_fail"
+              ]
+            },
+            {
+              "case_id": "case-18",
+              "option_id": "action-3",
+              "contract_id": "contract-051",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-18",
+              "option_id": "action-4",
+              "contract_id": "contract-038",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-19",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-19",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-19",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-19",
+              "option_id": "action-3",
+              "contract_id": "contract-025",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-20",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-20",
+              "option_id": "action-1",
+              "contract_id": "contract-029",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-20",
+              "option_id": "action-2",
+              "contract_id": "contract-006",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-20",
+              "option_id": "action-3",
+              "contract_id": "contract-041",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-20",
+              "option_id": "action-4",
+              "contract_id": "contract-058",
+              "eligible": false,
+              "exclusion_reasons": [
+                "semantic_unresolved"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-21",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-21",
+              "option_id": "action-1",
+              "contract_id": "contract-032",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-21",
+              "option_id": "action-2",
+              "contract_id": "contract-013",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-22",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-22",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-22",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-22",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-22",
+              "option_id": "action-4",
+              "contract_id": "contract-039",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-23",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-23",
+              "option_id": "action-1",
+              "contract_id": "contract-001",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-23",
+              "option_id": "action-2",
+              "contract_id": "contract-052",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-24",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-24",
+              "option_id": "action-1",
+              "contract_id": "contract-046",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-24",
+              "option_id": "action-2",
+              "contract_id": "contract-031",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-25",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-25",
+              "option_id": "action-1",
+              "contract_id": "contract-047",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-25",
+              "option_id": "action-2",
+              "contract_id": "contract-020",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-26",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-26",
+              "option_id": "action-1",
+              "contract_id": "contract-003",
+              "eligible": false,
+              "exclusion_reasons": [
+                "token_overflow"
+              ]
+            },
+            {
+              "case_id": "case-26",
+              "option_id": "action-2",
+              "contract_id": "contract-056",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-27",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-27",
+              "option_id": "action-1",
+              "contract_id": "contract-031",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-27",
+              "option_id": "action-2",
+              "contract_id": "contract-046",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-28",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-28",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-28",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-28",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-28",
+              "option_id": "action-4",
+              "contract_id": "contract-050",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-29",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-29",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-29",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-29",
+              "option_id": "action-3",
+              "contract_id": "contract-044",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-29",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-30",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-30",
+              "option_id": "action-1",
+              "contract_id": "contract-019",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-30",
+              "option_id": "action-2",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-31",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-31",
+              "option_id": "action-1",
+              "contract_id": "contract-005",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-31",
+              "option_id": "action-2",
+              "contract_id": "contract-024",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-32",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-32",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-32",
+              "option_id": "action-2",
+              "contract_id": "contract-015",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-32",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-32",
+              "option_id": "action-4",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-33",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-33",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-33",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-33",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-33",
+              "option_id": "action-4",
+              "contract_id": "contract-055",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-34",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-34",
+              "option_id": "action-1",
+              "contract_id": "contract-023",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-34",
+              "option_id": "action-2",
+              "contract_id": "contract-054",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-34",
+              "option_id": "action-3",
+              "contract_id": "contract-045",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-34",
+              "option_id": "action-4",
+              "contract_id": "contract-007",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-35",
+          "eligible": false,
+          "members": [
+            {
+              "case_id": "case-35",
+              "option_id": "action-1",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-35",
+              "option_id": "action-2",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-35",
+              "option_id": "action-3",
+              "reason": "native_contract_missing",
+              "eligible": false,
+              "exclusion_reasons": [
+                "native_native_contract_missing"
+              ]
+            },
+            {
+              "case_id": "case-35",
+              "option_id": "action-4",
+              "contract_id": "contract-004",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        },
+        {
+          "id": "case-36",
+          "eligible": true,
+          "members": [
+            {
+              "case_id": "case-36",
+              "option_id": "action-1",
+              "contract_id": "contract-019",
+              "eligible": true,
+              "exclusion_reasons": []
+            },
+            {
+              "case_id": "case-36",
+              "option_id": "action-2",
+              "contract_id": "contract-042",
+              "eligible": true,
+              "exclusion_reasons": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "contracts": [
+    {
+      "id": "contract-001",
+      "source_fingerprint": "018864ff44686702e0db49b2728d011d1d8fe366be85b18142f998dd7f42042c",
+      "saved_tokens_with_special": 11,
+      "saved_token_ids_sha256": "a85c67cd036a05fe51ade3d8a0df85acd9d3c78477b45e8675c31723c63e7039",
+      "serialized_sha256": "ce1731cda0401dae26d8791d1359f8b3c38e5da53d188b88fc214b733ccceeaf",
+      "characters_python_len": 44,
+      "utf8_bytes": 44,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-002",
+      "source_fingerprint": "04f01c246c433e111431eea551537ab327c10fc28831c5211bc79f99bf990964",
+      "saved_tokens_with_special": 27,
+      "saved_token_ids_sha256": "f68340846b1c10d4b219779e7da1913bb38810dac997fe559aba76927cdef34e",
+      "serialized_sha256": "a3e3c3dbe76ab42bb29878d8a04151d0c83f36db063fb6ae6f9db97ccbe0d325",
+      "characters_python_len": 135,
+      "utf8_bytes": 135,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-003",
+      "source_fingerprint": "093ec0fb3d2a27b9ead4ca65fcf2af270e1e199448e54743c58c95b1fe486242",
+      "saved_tokens_with_special": 379,
+      "saved_token_ids_sha256": "7e5852790c29aca0929dd25d46839982f4e2add709a09116c458851007c0d748",
+      "serialized_sha256": "c9c28bdcfd736a76c56d81e79aa6618aacd2b9d30599e28fe54aa9ee6a1854fb",
+      "characters_python_len": 867,
+      "utf8_bytes": 869,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        }
+      }
+    },
+    {
+      "id": "contract-004",
+      "source_fingerprint": "17f9d099a277898a229583c6dcca67cedd051a0ca35e54f7691b34dd53405639",
+      "saved_tokens_with_special": 52,
+      "saved_token_ids_sha256": "b08394083a1dff242728199d69d0d430701ee7448f623af3a828e85021b92bfc",
+      "serialized_sha256": "c7c58baa3465f4a4668f0b2217a77b956e79a9f667d6674d9cbbf68af9f18a82",
+      "characters_python_len": 219,
+      "utf8_bytes": 219,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-005",
+      "source_fingerprint": "1ec058865355b7a2c6d6a2c21daf0db499586830d32affcc1757f79c360a80ca",
+      "saved_tokens_with_special": 29,
+      "saved_token_ids_sha256": "04a273d706b7954cb06053a8d74fa32e6897eca9478126a51a79dc24306def77",
+      "serialized_sha256": "6f121557c13e844c6d6ffec0f9776d04e65a11c7dc46b3377d44593957d09b43",
+      "characters_python_len": 122,
+      "utf8_bytes": 122,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-006",
+      "source_fingerprint": "2245f36bb25eaaae9f352bb4e1148337f7c23cb3468768c0bbb8ed95a28f18a7",
+      "saved_tokens_with_special": 94,
+      "saved_token_ids_sha256": "4e8728dc687948d540499d08f5340b1dd551df58726f6a69c0f309abbf5e06c0",
+      "serialized_sha256": "a78d534a9a90d809752429d46cd2eb04e0d4b2cd1cda2b5b2a34df3ba87b14a3",
+      "characters_python_len": 381,
+      "utf8_bytes": 381,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-007",
+      "source_fingerprint": "26a61398d33925ff0adf9c2d8b806a1de23ee4e8977e51b6b064bb98574a75f8",
+      "saved_tokens_with_special": 47,
+      "saved_token_ids_sha256": "7596e5560288a4736f6fdac5277c2724435f8dceb671ae2cf45fd23ad51eff21",
+      "serialized_sha256": "70170cf1b7afebaba7fb09ee990f63844bf5ba1dd5fe8a010473b69b551b12e6",
+      "characters_python_len": 221,
+      "utf8_bytes": 221,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-008",
+      "source_fingerprint": "307b42f48174218726da8a259b49c4301ea4827b151d2bbe5348a34b2b16c6f1",
+      "saved_tokens_with_special": 367,
+      "saved_token_ids_sha256": "0848f7d813e02bf115d94e538f5150700881fd8011f45d7db039f15a91143aa5",
+      "serialized_sha256": "1742139cac07d563ed7a345c752e260f08089c50bbc9faea1d1e0a815f0f4e1e",
+      "characters_python_len": 1631,
+      "utf8_bytes": 1631,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        }
+      }
+    },
+    {
+      "id": "contract-009",
+      "source_fingerprint": "3154616574987a8c6e0223811219fb64c909a79fb63b768b595b4e4400e19d0d",
+      "saved_tokens_with_special": 103,
+      "saved_token_ids_sha256": "e2e0b49bb92e8cee23eab76e03d772ea3c3f9301082d4f55c2645ecfa9357044",
+      "serialized_sha256": "d79d6e749e4ed7e72f126ac1ad817679dff3987d74f4b1b3ada2026be671bcdc",
+      "characters_python_len": 459,
+      "utf8_bytes": 459,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-010",
+      "source_fingerprint": "327cfc0b095a4986368f0dbf9439e29f4b11b358dbd46fd90a4c50ec2da19960",
+      "saved_tokens_with_special": 21,
+      "saved_token_ids_sha256": "3fce6e0f4de71dcac990a182c2bee9cda283c023c1a20effbc51ab7032583220",
+      "serialized_sha256": "1a2c68d9896317336d4b2967a518491f4173d4d133c6a1571fddd4f4f0a7bb0c",
+      "characters_python_len": 90,
+      "utf8_bytes": 90,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-011",
+      "source_fingerprint": "3f987244d053e5fa0a89be74529a7b2efe661d15249327ac4202ea7f6391271e",
+      "saved_tokens_with_special": 20,
+      "saved_token_ids_sha256": "f20c745a9b5201db03c253004ea1e85f15ffda1c0ba4d80c638126ba50b5cb57",
+      "serialized_sha256": "67232f0693a05cf248baf995190970b6afae43bb1e0a533b539ae62b157ae438",
+      "characters_python_len": 76,
+      "utf8_bytes": 76,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-012",
+      "source_fingerprint": "405fc1da7ee66871e15fb8050ba62ecf2ea462aafbc351cfda8b4a3b52fda6ca",
+      "saved_tokens_with_special": 45,
+      "saved_token_ids_sha256": "f8d931fd094ed4f9e97b61b65192269593e242ee1c7ff8d44c18ecf30eed81aa",
+      "serialized_sha256": "3cd425df49dad9eeb5bc1eef6a08183ceed8b700820c8ce6aea3fb9b41677fb0",
+      "characters_python_len": 241,
+      "utf8_bytes": 241,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-013",
+      "source_fingerprint": "4263c0254118eb9e81fcc17bf6bd67f5a9869e97fdb04a636538b40631d74ba3",
+      "saved_tokens_with_special": 12,
+      "saved_token_ids_sha256": "87ccd458c2ed62006b72801be35d55318006bf599a987cb8ceb642e50b114be3",
+      "serialized_sha256": "3f80a0b65e877016e23defa0f823bdd48268666b869e273c9e85407b6d454e6a",
+      "characters_python_len": 53,
+      "utf8_bytes": 53,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-014",
+      "source_fingerprint": "45a03fdae83eb15bc649120fee1f0ce1c3063d5047a3bef5eb2bf8327d96031b",
+      "saved_tokens_with_special": 424,
+      "saved_token_ids_sha256": "ab093f4771e007bbc40db02dc7f02539b713051e2fadf15727383370cc858846",
+      "serialized_sha256": "0a3b97440f16e40369ba8a80deac5f10b8743ac6a5543f19995b6b575cd2b0ca",
+      "characters_python_len": 1938,
+      "utf8_bytes": 1938,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        }
+      }
+    },
+    {
+      "id": "contract-015",
+      "source_fingerprint": "4d17d26be5767afaad28162e30443c99944700f39d7586354633d1a4fcf53080",
+      "saved_tokens_with_special": 21,
+      "saved_token_ids_sha256": "0f082516d1f4d0b43916db9fb0289054e1ad3c6611a6be83a4c307ddfa9f2fe5",
+      "serialized_sha256": "0bba884a4d2767b522a4fe118bff40daad8717105dd13aac9f0d69376c99d8db",
+      "characters_python_len": 83,
+      "utf8_bytes": 85,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-016",
+      "source_fingerprint": "500acd3b6275bbbd507dbc9aa7f8988272e337f3d8ed9fc9eb60b40c94808f1b",
+      "saved_tokens_with_special": 34,
+      "saved_token_ids_sha256": "c74143a5460784f4314f7f03ecd01b99ea6ad42465446c1108278582b9c86746",
+      "serialized_sha256": "385e5ca14f37bd8f781ce9df4b7c79e9d0467c3d8f08ef9c97ce14cce29d0f9a",
+      "characters_python_len": 166,
+      "utf8_bytes": 168,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-017",
+      "source_fingerprint": "5cc8a3bb0acce21d6f9ebfb64cf13c4b46664666f6e475cba888aef56fc5ec5c",
+      "saved_tokens_with_special": 24,
+      "saved_token_ids_sha256": "fee3b103cd4627d25c15e85a131d691e1686edb771e35739a582242e337eb492",
+      "serialized_sha256": "9a004b9bd097274b70ea32adfb4a9368c10df0a44699f739468757bd5b15a09c",
+      "characters_python_len": 117,
+      "utf8_bytes": 117,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-018",
+      "source_fingerprint": "5d1bf4ba81226b47e33657e5e0697f0f45c63a0e2330936ebb565420b5be2f70",
+      "saved_tokens_with_special": 37,
+      "saved_token_ids_sha256": "e3cf4d63070f1215ffe980df71382a3d9ee4bd864d5922201345784db3cd6eab",
+      "serialized_sha256": "5e67f18e268cf4b5bc081a23056fb03e36975043b30244d3d8262e09d8f1897e",
+      "characters_python_len": 159,
+      "utf8_bytes": 159,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-019",
+      "source_fingerprint": "5e8a346b1a4ff26c3c2b62bda16b010d35b653c032ef7696c50a0f8167bc8598",
+      "saved_tokens_with_special": 147,
+      "saved_token_ids_sha256": "17895c9cbfdb6021c36edd0b55bccf7e1d95aca629f024af72a3e0fd18d63180",
+      "serialized_sha256": "b7bc2f8356783e251ddddebe5f8cb7581ea0bb03e5bd0c2cd796bada82b62c33",
+      "characters_python_len": 717,
+      "utf8_bytes": 719,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-020",
+      "source_fingerprint": "6034dec2cac09bc3f00fc5264dbcbfa268a8ebc21c36b95fde6a9fd8f484f535",
+      "saved_tokens_with_special": 43,
+      "saved_token_ids_sha256": "e5425c54e4ea85fd8060a73476459c698091d6b0efc2addc64be93d462463b01",
+      "serialized_sha256": "69dd57747d0bec26c70edde4c2cd62bd282a9aa5b38eada7de134ead8cad1473",
+      "characters_python_len": 205,
+      "utf8_bytes": 205,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-021",
+      "source_fingerprint": "62794a7ce605f5ad59452c5db14d9b7b57c3aae040a11fbbf382f65432cfddfa",
+      "saved_tokens_with_special": 131,
+      "saved_token_ids_sha256": "0109bd97ae462989573f740215385d7d4c1e0863f91e558045c2e4ae5f043bda",
+      "serialized_sha256": "1a6d732d3ef755b98c3c83d86c3457a10f55880752f705ccc8d07d7ab53a1cdd",
+      "characters_python_len": 478,
+      "utf8_bytes": 480,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-022",
+      "source_fingerprint": "6d974d994aaf417986c4f1d02f098396946dd0f4f01454f735edbb3e91210073",
+      "saved_tokens_with_special": 207,
+      "saved_token_ids_sha256": "c467e27badce07e2886fb8c4d46f5e063607b617534f1fc66ed2f6b1403533e5",
+      "serialized_sha256": "7afe4a41dd776c944e864a68519412f1a9cec30378c13c8a6bbb25a8b7978047",
+      "characters_python_len": 919,
+      "utf8_bytes": 919,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-023",
+      "source_fingerprint": "7104bf03f397a3db825220d1065366ce6047e53a644c71238950afaa92dbe958",
+      "saved_tokens_with_special": 18,
+      "saved_token_ids_sha256": "7a04e4548670dbabe869c8e02e2e706904bfe83f29a97f169aa70f1741fddc7f",
+      "serialized_sha256": "85ca8157d9a6cc15c19c0830e9479c10af4558f516ff3286951ae3fdceba4a5a",
+      "characters_python_len": 69,
+      "utf8_bytes": 71,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-024",
+      "source_fingerprint": "71acf1a25cfd9552cf7974935f608335b5f1a3046e95b6d7194f8f4518a77183",
+      "saved_tokens_with_special": 29,
+      "saved_token_ids_sha256": "a4fbc0c27903c5788cd237b0dd741a4baad779ddff3fb6d80ba6f5cc43dda800",
+      "serialized_sha256": "2ca9b4fe096cfdfe0fb1b3037d0fbd6666f236b42c9477b49694b3544b539e02",
+      "characters_python_len": 122,
+      "utf8_bytes": 122,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-025",
+      "source_fingerprint": "74c56d7a1f25c3a776bb20dae18ac8cb5899738e005b9dce1f29a1e454aeb543",
+      "saved_tokens_with_special": 18,
+      "saved_token_ids_sha256": "1e2fe08c3b069f996e4d7441f2974c158e4953b68f327e30893a6260c8a666ce",
+      "serialized_sha256": "ee4076341d37b3caad34a6730e6995daaa3e2a9dddf41a99784708f6e0abfe5e",
+      "characters_python_len": 70,
+      "utf8_bytes": 70,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-026",
+      "source_fingerprint": "7ae82601f447a9091ab31f69da32020e485a63b7bdaa0e57b9ccc5682f5865d4",
+      "saved_tokens_with_special": 424,
+      "saved_token_ids_sha256": "1601ce2b307ae435077ca554d41b720fedf7157f93751eb1dedd6d1990596122",
+      "serialized_sha256": "8e920512d74d4d617f07015e791c845cc3250232db2206df198feeef9c8735af",
+      "characters_python_len": 1922,
+      "utf8_bytes": 1922,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        }
+      }
+    },
+    {
+      "id": "contract-027",
+      "source_fingerprint": "7b5da6a52380c7abef0dd1ab4394433cb114c92b1fa4225489595f91e949b0e9",
+      "saved_tokens_with_special": 26,
+      "saved_token_ids_sha256": "5c2cdde0c4d3098f9bd70de3c01a225eda7d0023d52ead159e4c3b21d2a8629c",
+      "serialized_sha256": "2d9b594654a474639efc71398b086e57ee891a6516a9835cb1fb6cfb56bdb493",
+      "characters_python_len": 110,
+      "utf8_bytes": 110,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-028",
+      "source_fingerprint": "809ad38ff9a4eab4825cf38217a16793120219b3901a1190571c058b5b6bffa7",
+      "saved_tokens_with_special": 52,
+      "saved_token_ids_sha256": "1a7ae0a64b51e05a582172ada7fa6899b961c26d91f08d0a64eabb914bead050",
+      "serialized_sha256": "41af26e84092adb0b92a561eb6294540d04a7ac6ee616b1f9d91d342d64a22ee",
+      "characters_python_len": 267,
+      "utf8_bytes": 267,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-029",
+      "source_fingerprint": "8474903b3ade2e1818aa8c9d814c6d424a183af6b7f8d7175466b0758008de47",
+      "saved_tokens_with_special": 18,
+      "saved_token_ids_sha256": "7a04e4548670dbabe869c8e02e2e706904bfe83f29a97f169aa70f1741fddc7f",
+      "serialized_sha256": "85ca8157d9a6cc15c19c0830e9479c10af4558f516ff3286951ae3fdceba4a5a",
+      "characters_python_len": 69,
+      "utf8_bytes": 71,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-030",
+      "source_fingerprint": "8a3457fc3140b54df9036fa227d55cf9423d97fcee1983e0ddf73ef9952c640f",
+      "saved_tokens_with_special": 14,
+      "saved_token_ids_sha256": "935494c6e2fc78b53d0abd3fb49e5b4456b3b8365716d1e76d0e7fe465bcefdf",
+      "serialized_sha256": "25110cc142826d2ca456eaf54b40284b587d27a53d8f3c0022e31034b72e7c92",
+      "characters_python_len": 49,
+      "utf8_bytes": 49,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-031",
+      "source_fingerprint": "8e46ddf7b346093e2b25181e4777a4168c5b90c37c0f061909081cd5f50e38eb",
+      "saved_tokens_with_special": 177,
+      "saved_token_ids_sha256": "e27bc1b9ba68ed78e3c76e694543e28948333e5fb7432aa8145b2fb3a3c7fffc",
+      "serialized_sha256": "b1d456b73e095e008925f039a203ae81224e67e1660c12074dd0d08617159d07",
+      "characters_python_len": 807,
+      "utf8_bytes": 807,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-032",
+      "source_fingerprint": "9239aada95b498230c9e8cbe8bc142031b1b33a911920dfb8ec1fcce8dbd708a",
+      "saved_tokens_with_special": 11,
+      "saved_token_ids_sha256": "a85c67cd036a05fe51ade3d8a0df85acd9d3c78477b45e8675c31723c63e7039",
+      "serialized_sha256": "ce1731cda0401dae26d8791d1359f8b3c38e5da53d188b88fc214b733ccceeaf",
+      "characters_python_len": 44,
+      "utf8_bytes": 44,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-033",
+      "source_fingerprint": "924aaa25eb9522c7019046a462afaed88d577ade564b0645c13f55fc0a20b439",
+      "saved_tokens_with_special": 30,
+      "saved_token_ids_sha256": "9d7b4fdb31e45aac0ed26a87893d3b57d4370e5402429e32e668765452c18622",
+      "serialized_sha256": "777e5df0e9fd8e5259c7138ec319b62c389e77702f0ce4082e03f6ed65b39a59",
+      "characters_python_len": 135,
+      "utf8_bytes": 135,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-034",
+      "source_fingerprint": "9293e8b9d033fafe93b6c3abdfa63fe5ecfbac4f8bdf428a86553e938c0c7ea4",
+      "saved_tokens_with_special": 48,
+      "saved_token_ids_sha256": "32f9effec249926c8519db87928500afeac014fde10ccff5de66b9c2d71a0361",
+      "serialized_sha256": "387978f83bc71cd22feacff5ef941899d8105241ecc33f6e30e7603ccb603395",
+      "characters_python_len": 246,
+      "utf8_bytes": 246,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-035",
+      "source_fingerprint": "9caf241a2bfd07424c999ece6e0760df4e32ef6b1d3f01504da3e312adffd1ed",
+      "saved_tokens_with_special": 138,
+      "saved_token_ids_sha256": "814e0f62ad23443b2e2d57e770f386abbb6323b3ac5e30953276c99d48ec64db",
+      "serialized_sha256": "f1360fdf394d8d2202927338f75fa65626fc0adc2bfde4a1848bc37f4592edde",
+      "characters_python_len": 682,
+      "utf8_bytes": 682,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-036",
+      "source_fingerprint": "9e40343650f0f53fe5d3597f6fa38d56cc21d4c3d5820a5c71ca46bcae6f9290",
+      "saved_tokens_with_special": 118,
+      "saved_token_ids_sha256": "a841095b4c4629e0cfc2db22f7522a51073ba5b33d8b3efc913792c6c32d046f",
+      "serialized_sha256": "fd9d69587ea6b0c546cb9970ae0dac3564002ca8167be3ef1bb4839cc1391e26",
+      "characters_python_len": 420,
+      "utf8_bytes": 421,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-037",
+      "source_fingerprint": "a03c3a5a616fce9b3d43f43cb25dd12b34a2cd4b81e528bf6d651018a9b81948",
+      "saved_tokens_with_special": 207,
+      "saved_token_ids_sha256": "75fe5ea55fca770c35e9cf3aa020a2c17d916404fb01d81f9408d5cbe0818a0b",
+      "serialized_sha256": "ba5ab219d0de6f0a2dff3ad35e73606cbfb424f13605d61c6deddda9d0d6d3be",
+      "characters_python_len": 931,
+      "utf8_bytes": 931,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-038",
+      "source_fingerprint": "a63e599b9265722fd8ea3ee0a37538933dc82fcd91897dff3f0182b7049fcaaa",
+      "saved_tokens_with_special": 176,
+      "saved_token_ids_sha256": "950875a011c6f0fc4568c4b99070e41c1ce20bbf61754e4ae686af6bee67c1d4",
+      "serialized_sha256": "b216be5f19027132071cf464aeb2eb6e720a3b9bd5f6326fbe3c71167b613bbc",
+      "characters_python_len": 683,
+      "utf8_bytes": 683,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-039",
+      "source_fingerprint": "a66480fff8ff460df21b2d0a712ea550f870d1deff387d8911a05d56d0d3aa42",
+      "saved_tokens_with_special": 17,
+      "saved_token_ids_sha256": "5e04520fc8bd3d885d2c8d8d889f63f38df5675bd6e2fa5d2cd52a01a423ad9d",
+      "serialized_sha256": "bda0c9dfae0332f80d8f69e2835bdf0bb9e1119fd040d939d69cbb80cc1f9b0f",
+      "characters_python_len": 51,
+      "utf8_bytes": 53,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-040",
+      "source_fingerprint": "a9f3feda67b5876bf14737b7493433559fc0f339bddb81a348bc2e357123a1e9",
+      "saved_tokens_with_special": 12,
+      "saved_token_ids_sha256": "302c2cf590940b5cab521f897c078fbf6d8c5b299d2be8e647e381504fc0a145",
+      "serialized_sha256": "35854c38dfea709943cab1347e10b6782efd9bf39c1070edbd04c350761f2da7",
+      "characters_python_len": 51,
+      "utf8_bytes": 51,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-041",
+      "source_fingerprint": "ab516af8e9da477a3c1d27c3f9e920687d01bed22503e57e14e7ccfdf165d5d8",
+      "saved_tokens_with_special": 61,
+      "saved_token_ids_sha256": "d1e6df902e56d99869f34b8409c753bbfce389dec38d81714b4594e5da467f54",
+      "serialized_sha256": "d355b969620077924ab849e8a4a92deda883c32a93b65574905fe95ad46497a5",
+      "characters_python_len": 273,
+      "utf8_bytes": 273,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-042",
+      "source_fingerprint": "b2f837640830cff61385d469391c22d49b5e8a630ac747a483679012aa7f26a9",
+      "saved_tokens_with_special": 88,
+      "saved_token_ids_sha256": "23769d9b36c1c66d70a796492841546b7fc63476adc76ee95730813e17b7d3f8",
+      "serialized_sha256": "bca73641b8f449a026b5b76f7e140e6005268fa080744c0c9d9eebc71aa349ff",
+      "characters_python_len": 384,
+      "utf8_bytes": 386,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-043",
+      "source_fingerprint": "ba2e0fde3bdb571d5fe736069634b00b8f41ae7a869fbdf1087496c3976b7f77",
+      "saved_tokens_with_special": 37,
+      "saved_token_ids_sha256": "96f4bf337871f3d4e2d4c00e7556e08371247490b8a93e726bdfd627423a048c",
+      "serialized_sha256": "f960d8d98de1081eb279c653c75324e7dbf5b32528802d9845c5486f4e69d71f",
+      "characters_python_len": 155,
+      "utf8_bytes": 155,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-044",
+      "source_fingerprint": "c51fc892acd1d7f4723642fac6690e3bc783ce6ecb8ed1e7a0fcfa1bb72d301c",
+      "saved_tokens_with_special": 13,
+      "saved_token_ids_sha256": "b779c4092b7aad43fd54ae45d845453c3889df17720f00a7982fe6ff5f15990f",
+      "serialized_sha256": "cc8d164d1bbd4c9103bcdaab3c04f6edabfa09d9fdacbcaf4624765f59c5c1ef",
+      "characters_python_len": 51,
+      "utf8_bytes": 51,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-045",
+      "source_fingerprint": "c71794d980b0ae3295679dfa4a9042a2a286e62e793cebe75c52fc297d15001c",
+      "saved_tokens_with_special": 159,
+      "saved_token_ids_sha256": "eb22bab3a9652f206803fdc75c77fdc29074d3a48f272b6091e54803fd4205fb",
+      "serialized_sha256": "d2892fb0b8ce3a41d98731d8f05e973be2afc9a381d79bd4e9cad0809d371986",
+      "characters_python_len": 582,
+      "utf8_bytes": 582,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-046",
+      "source_fingerprint": "c7ee736a7453b5e80846323cf48e61d996b31172c60aa2521196f8f7dcdcba5b",
+      "saved_tokens_with_special": 182,
+      "saved_token_ids_sha256": "1d810c33850c6db365a0c0302bfa4bbc41c2ca71969cdd51cc0c16cedb948e40",
+      "serialized_sha256": "51ed2fe0858ec286eb4911f338fd5133485f276ff86f3911424ae352ac553785",
+      "characters_python_len": 763,
+      "utf8_bytes": 763,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-047",
+      "source_fingerprint": "ca28eff7a8d325cb49a6e16fd67be7223925372b7cd90e52b8c7507e79f0cdfa",
+      "saved_tokens_with_special": 14,
+      "saved_token_ids_sha256": "1fcdf86d2a71935baec480960a39cd344aefcd72f841bcc7d31bb31eed5fd5ed",
+      "serialized_sha256": "b13a5a24265450d220eaa8fd6029e83b6960a5fc490cb9c4b8cd75684d480afc",
+      "characters_python_len": 57,
+      "utf8_bytes": 59,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-048",
+      "source_fingerprint": "d01e1a8c5c48cc18f10462300f7eab99c82c76b51854c73f7c5205476b14c4ac",
+      "saved_tokens_with_special": 361,
+      "saved_token_ids_sha256": "4485468cb0418b1e3a42fa2f6c97637f377c0083c69e7b321d1d953972e22e04",
+      "serialized_sha256": "f2e94d4b0b66133b311e5f03c65928c3a2bdf4b5df270eedadbb322ae54cd61c",
+      "characters_python_len": 1609,
+      "utf8_bytes": 1609,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        }
+      }
+    },
+    {
+      "id": "contract-049",
+      "source_fingerprint": "d4a08812a18a0b51e4c4b44da4cd03e72da5f2a409c42d47fe8d370f77816f79",
+      "saved_tokens_with_special": 226,
+      "saved_token_ids_sha256": "2aa9b799fbbaa4cacb64b0a0d3a323c053f2b9df6067e210d2744cfde25b9558",
+      "serialized_sha256": "efddc0d2fdaf8c0067627e8fd31acc80439a84345c2bc7f90fceb5e8484d0ce9",
+      "characters_python_len": 926,
+      "utf8_bytes": 926,
+      "inherited_semantic_status": "fail",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "semantic_fail",
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "semantic_fail",
+            "token_overflow"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "semantic_fail"
+          ]
+        }
+      }
+    },
+    {
+      "id": "contract-050",
+      "source_fingerprint": "d858a0430d5d19bfbb371c819f96241b69b9efbd1dcfeb88605940a76a8d97e9",
+      "saved_tokens_with_special": 26,
+      "saved_token_ids_sha256": "9411e7ae4596265f1e54441278587c7c6bd8737f5476c1d8cada27df26ba4696",
+      "serialized_sha256": "c7763f6ab03f41099232bb400ddd98a51184dd738ce58c3d6d2508771e5254c9",
+      "characters_python_len": 138,
+      "utf8_bytes": 138,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-051",
+      "source_fingerprint": "df74d2585c5af292f53abdfeb2150b11e49eb81f22d8fa213b6b1e4a0f62e4c6",
+      "saved_tokens_with_special": 66,
+      "saved_token_ids_sha256": "70acb6c1b2a6587cefaf7593e44007a902506e54e083e7c36d7fce7115c4fb31",
+      "serialized_sha256": "0bfb43664641c8588e66bfa5e062e1a942a48b51323d85d65c9a8788605bc026",
+      "characters_python_len": 244,
+      "utf8_bytes": 244,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-052",
+      "source_fingerprint": "e28d3c07727ca0d3582aa289b963d0e0b39818fac5b4ca6211287ebeb3e323d1",
+      "saved_tokens_with_special": 12,
+      "saved_token_ids_sha256": "87ccd458c2ed62006b72801be35d55318006bf599a987cb8ceb642e50b114be3",
+      "serialized_sha256": "3f80a0b65e877016e23defa0f823bdd48268666b869e273c9e85407b6d454e6a",
+      "characters_python_len": 53,
+      "utf8_bytes": 53,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-053",
+      "source_fingerprint": "e6b677660eec4430684a8e7a4e29b2f81cecd0c532323d3383d8c2cfd20bb17f",
+      "saved_tokens_with_special": 39,
+      "saved_token_ids_sha256": "59856b394eeb0647ba7358f17d133d07bb697df8908189a285d9fd7ae702dd2e",
+      "serialized_sha256": "47f3c8ee6979970b60f4943108288da9a1547f7314e2329ae26afcdf7c93a9ef",
+      "characters_python_len": 131,
+      "utf8_bytes": 131,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-054",
+      "source_fingerprint": "e838b490618d2eb0441a824ffa2e38b226d17987011b55864d00eff1a6299003",
+      "saved_tokens_with_special": 45,
+      "saved_token_ids_sha256": "7bac03a8b0029611fbfbd0a443c55430098f04ecca0ea7cbd9c0c898c8cb942d",
+      "serialized_sha256": "5a5c7e22dd425c2f7107b4e8bba2f93b3ddb22e97cc0f5ec09183cc73a1dd31d",
+      "characters_python_len": 237,
+      "utf8_bytes": 237,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-055",
+      "source_fingerprint": "ecacdbae267dd5062cdeb10f90f0448559a7aef448c8bae728ffc293fc8b4fd5",
+      "saved_tokens_with_special": 109,
+      "saved_token_ids_sha256": "2e074718c85090ddd25e1c17b4035569442029447b0a1d573ba9778f84911a6f",
+      "serialized_sha256": "e8611b2b7664e7420c29bee28dd8b498c66b08053a1a5e26942f112ce97d2215",
+      "characters_python_len": 440,
+      "utf8_bytes": 440,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-056",
+      "source_fingerprint": "ee183decaa14dc838473eb53c746e9f7e2be6df5acd3da63e38fe6002b08f1a2",
+      "saved_tokens_with_special": 36,
+      "saved_token_ids_sha256": "c9b55c1b677beb3d3531a35e99123690ae8bd72194f52036cec6b9c34011b06a",
+      "serialized_sha256": "dc94e73f07897632648f7f03847663c1f22367ba7de55597c766342cc7494efb",
+      "characters_python_len": 168,
+      "utf8_bytes": 168,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-057",
+      "source_fingerprint": "f6cf5db290359e68dc1733c8983678a8d12ccc2a8948ddc2a830e11f7a7a01c1",
+      "saved_tokens_with_special": 18,
+      "saved_token_ids_sha256": "2348118a431bd41f8080987f407d87916f08b07fed437b01835080725df4e4ad",
+      "serialized_sha256": "e8d4e6f9795010a49a4a779376e4d0874b0f274cc9ec4e580922d9d6b953d293",
+      "characters_python_len": 65,
+      "utf8_bytes": 67,
+      "inherited_semantic_status": "pass",
+      "budgets": {
+        "48": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": true,
+          "exclusion_reasons": []
+        }
+      }
+    },
+    {
+      "id": "contract-058",
+      "source_fingerprint": "f88e8a2a415cc536a6546480ac2d2a963ec2f9091f0e0f3c19095483a758cf0f",
+      "saved_tokens_with_special": 127,
+      "saved_token_ids_sha256": "3052f1084a4ae53fa48f9e5ed0a561d355dcde104820de418490cb863594235c",
+      "serialized_sha256": "1d4f03975db86d167d3848450c1b0c4fe65e74cfde86f3515eca3b2e7862f5d2",
+      "characters_python_len": 635,
+      "utf8_bytes": 635,
+      "inherited_semantic_status": "unresolved",
+      "budgets": {
+        "48": {
+          "token_fit": false,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "semantic_unresolved",
+            "token_overflow"
+          ]
+        },
+        "128": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "semantic_unresolved"
+          ]
+        },
+        "256": {
+          "token_fit": true,
+          "character_fit": true,
+          "eligible": false,
+          "exclusion_reasons": [
+            "semantic_unresolved"
+          ]
+        }
+      }
+    }
+  ],
+  "bindings": {
+    "manifest_sha256": "b7192465f745d8275d9d0f99ec7c2a638357b21f9e8ad2439e6d4b34f5df5766",
+    "script_sha256": "c971485833f7ca99ae4a231cde18d321c1c76174d19c0b50d7b1cc73bb89c024",
+    "execution_review_sha256": "f12cd5ae94efee138407c20c10a25284b31aae2c28206b897f84f65823a68100"
+  },
+  "no_new_tokenization": true,
+  "no_model_weights_loaded": true,
+  "no_inference": true,
+  "no_training": true,
+  "no_queries_or_targets_read": true,
+  "no_runtime_or_profile_change": true,
+  "interpretation": "Larger acceptance limits admit more unchanged full inputs. Availability is not accuracy, abstention quality, encoder comprehension, latency or deployment qualification. 48-policy rejection is input unsupported, not a model prediction error."
+}

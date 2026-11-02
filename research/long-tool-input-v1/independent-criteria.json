@@ -1,0 +1,39 @@
+{
+  "status": "sealed_independent_before_researcher_proposal_no_testing_authorized",
+  "scope": "Research and protocol review only. No tokenizer execution, model loading, inference, training, code tests, runtime changes, requests, targets, traces or reserved data inspected.",
+  "inspected_evidence": ["src/yus/runtime.py", "src/yus/models.py", "research/representation-comparison-v1/README.md", "research/representation-comparison-v1/summary.json", "research/representation-comparison-v1/protocol.json", "research/representation-comparison-v1/next-step-decision.json", "research/representation-comparison-v1/tokenizer-metadata.json", "local pinned snapshot config.json", "local pinned snapshot sentence_bert_config.json", "local pinned snapshot tokenizer_config.json"],
+  "pinned_encoder": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "existing_sentence_transformer_max_seq_length": 256,
+    "architecture_max_position_embeddings": 512,
+    "tokenizer_model_max_length": 512,
+    "runtime_option_limit": 48,
+    "runtime_request_limit": 128,
+    "runtime_character_limit": 2048,
+    "interpretation": "48 is an application acceptance policy, not the pinned encoder's existing maximum. The existing embedding wrapper uses 256 including special tokens; 512 is an architectural/tokenizer ceiling, not evidence of validated embedding quality at 512. Merely accepting longer text does not validate routing or current thresholds.",
+    "size_constraints": "Metadata specifies six layers, hidden size384, intermediate1536, vocabulary30522, twelve heads. Longer inputs keep the same model parameters but increase activation and attention work; do not equate parameter bytes with peak process memory or fast response. A512 setting is a separate intervention from using the existing256 maximum."
+  },
+  "mandatory_simple_comparator": {
+    "first_candidate": "Unmodified frozen faithful prose encoded as one full option up to the existing256 sequence limit, compared with the current48 acceptance policy; retain the same encoder, pooling, request representation and scorer.",
+    "reason": "This isolates an application budget restriction before adding extractor errors, chunk aggregation or a new model. Weather138 and EcoIndex109 fit the documented existing256 wrapper limit; maximum prose424 does not. This is an inference-design hypothesis, not an observed success.",
+    "overflow": "Reject or explicitly abstain above the selected full-input limit; never silently truncate, selectively delete critical clauses or claim all-tool coverage. Account for the2048-character validator independently. No changed policy is activated by this plan.",
+    "architecture_escalation_gate": "Do not introduce a query extractor or field/chunk model unless the full-input baseline has been specified and later evaluated under an approved fresh-source protocol, or source-only evidence demonstrates that it cannot meet mandatory coverage or system constraints. Record that evidence; length alone does not prove no useful baseline."
+  },
+  "preservation_gates": [
+    "Keep source qualification separate from modelability: faithful text and budget fit do not prove semantic comprehension, robust matching, abstention or safe capability inference.",
+    "Retain operation, input/output direction, types, units, enumerations, ranges, defaults, requiredness, conditions, negation, side effects and unknown domain restrictions with traceable anchors. Unknown stays unknown, never unrestricted or automatically unsupported for every query.",
+    "Keep contract049 accounting failure and contract058 source ambiguity excluded. No stealth correction, recuration for coverage or repaired historical denominator.",
+    "Use full-menu eligibility with every original option counted, including unmatched, excluded and overflow options. No accuracy conclusion on a selected subset presented as coverage of all menus.",
+    "Freeze source-only representations before query/label access. Fresh-source qualification and fresh-target protocol need separate approval before model experiments. Do not retest the same six old complete menus."
+  ],
+  "cost_gates": [
+    "Count all passes and components, including source parsing, token validation, extraction, chunk embedding, query embedding, aggregation, similarity, serialization and orchestration. Identify offline preparation versus online request work; do not hide query-dependent computation in preparation.",
+    "Measure later with synchronization and explicit batching/device/dtype/package versions: process/model cold start; first menu with empty cache; unchanged warm menu; one changed tool; all changed tools; cache pressure/eviction. Report latency distributions and peak process/device memory, not parameter bytes alone.",
+    "Current cache is keyed by full text/model/revision/preprocessing with256 text vectors; longer text changes vector creation cost but not384-dimensional cached-vector size. Chunk designs multiply entries and must account for metadata, invalidation and capacity in bytes as well as entries.",
+    "Report preparation cost and break-even request counts alongside warm latency; aggregate all tool work per menu/request. A two-stage extractor adds its own weights, prompt/token costs, latency, failures and cache dependence.",
+    "Any chunk/field aggregation must predeclare length-normalization and missing/contradictory evidence rules. Max-over-more-chunks creates more opportunities for spurious high scores; compare matched-length distractors, vary chunk counts and test whether duplication changes choices. Never tune aggregation or thresholds on final held-out outcomes."
+  ],
+  "next_step_acceptance": "A reviewable source-only protocol specifying exact candidate interfaces, full-input baseline, source/overflow qualification, fresh-source selection, all-menu denominators, future outcome and cost gates, and escalation rules. This seal authorizes no execution phase.",
+  "review_policy": "Review researcher proposal against this sealed record; preserve disagreements and amendments rather than editing criteria to fit the proposal."
+}

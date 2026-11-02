@@ -1,0 +1,19 @@
+{
+  "status": "approved_saved_count_audit_only",
+  "script_sha256": "c971485833f7ca99ae4a231cde18d321c1c76174d19c0b50d7b1cc73bb89c024",
+  "manifest_sha256": "b7192465f745d8275d9d0f99ec7c2a638357b21f9e8ad2439e6d4b34f5df5766",
+  "protocol_review_sha256": "588707c734f9d9f7a18f899ab5df42f46fbfeb50b23b95b3521449b6b96fb15e",
+  "method": "Static inspection of exact script, manifest, prior seals, membership projection and pinned static configuration metadata; independently checked script and manifest byte hashes. Did not execute script or any tests.",
+  "findings": [
+    "Imports only hashlib, json and pathlib. No tokenizer/model imports, weight access, forward passes, networking, runtime mutation, training or target evaluation.",
+    "Approved artifacts are bound by manifest; prior semantic and measurement bindings are checked as bytes. Historical occurrences.json is hashed only to verify its old seal; it is not JSON-decoded or used for requests/targets. Menu computation reads only source-only membership-projection.json.",
+    "Both measured and qualification records must preserve identical prose text, saved token count and token digest, with source fingerprints matching the frozen packet. Prose bytes are hashed again. No fact/unknown rewriting or new tokenization occurs.",
+    "All58 contracts and original81 matched plus29 unmatched options across36 menus remain; each menu is eligible only if all original members qualify. Duplicate member pairs and contract ID mismatches abort.",
+    "Budget comparisons are inclusive48/128/256 option scenarios with unchanged Python len2048 character limit. Semantic failure/unresolved, character overflow and token overflow remain overlapping reasons;049 and058 remain excluded at every budget.",
+    "48 qualified-definition count, qualified occurrence count and exact eligible-menu IDs must reproduce sealed prior results. Monotonicity checked without changing strings, character limits or semantics.",
+    "Static pinned metadata agrees with independently inspected local snapshot: wrapper256, architecture512, tokenizer512; this does not qualify accuracy or authorize changing runtime.",
+    "Only isolated saved-count-audit.json is written using exclusive creation. Missing approval, changed inputs, inconsistent records, changed exclusions or baseline mismatch abort without tokenizer or raw-request fallback."
+  ],
+  "limitations": "This approves deterministic saved-count availability accounting only. Semantic pass/fail totals are inherited from sealed reviewed artifacts, not newly re-audited source claims. No input acceptance, accuracy, refusal quality, latency, memory, runtime/profile compatibility or fresh-source quality qualification follows. Current48 rejection remains an input-interface rejection rather than prediction error.",
+  "next_gate": "Root may execute this exact approved script once, inspect its isolated result and report coverage with exclusions. Any code/manifest change requires a new exact review. Future model quality/cost runs remain gated by the separately qualified fresh-source protocol and harness."
+}

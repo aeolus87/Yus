@@ -91,6 +91,14 @@ def standard_run(directory,repo):
             if number(value) is not None:metrics.append({'label':'Audit: '+key.replace('_',' '),'value':value,'unit':'count'})
         code_hash=files.get(str(repo/'src/yus/requirement_pilot.py')) or files.get(str(repo/'src/yus/training_label_audit.py'))
     trace_rows=[]
+    if (report or {}).get('experiment_kind')=='long_tool_input_accounting':
+        result=safe(report.get('reason'))
+        for budget in ['48','128','256']:
+            counts=report.get('input_budget_counts',{}).get(budget,{})
+            for key,label in [('qualified_contracts','Reviewed definitions that fit'),('complete_menus','Complete menus')]:
+                value=counts.get(key)
+                if number(value) is not None:metrics.append({'label':f'{budget}-token limit: {label}','value':value,'unit':'count'})
+        code_hash=files.get(str(repo/'research/long-tool-input-v1/audit_saved_budgets.py'))
     if (report or {}).get('experiment_kind')=='representation_comparison':
         result=safe(report.get('reason'))
         labels={'contracts':'Tool definitions checked','fields':'Fields checked','prose_qualified':'Reviewed sentences that fit','named_facts_qualified':'Reviewed named facts that fit','prose_full_menus':'Complete menus: sentences','named_facts_full_menus':'Complete menus: named facts'}
