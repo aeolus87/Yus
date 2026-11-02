@@ -25,4 +25,4 @@ Before pruning a large checkpoint, inventory parent/child references, selected e
 
 Every future task should name its current milestone. Status changes update project.json. A historical recommendation may be cited as evidence but cannot silently start a new branch. New experiments need a specific hypothesis, fixed budget and frozen evaluation; a failed result does not trigger an automatic method sweep.
 
-The reset itself runs no tokenizer, model, optimizer or benchmark. Model experiments remain paused. The first-product choice was provisional during the reset. The user subsequently confirmed tool selection or refusal; the detailed contract remains open under M1.
+The reset itself runs no tokenizer, model, optimizer or benchmark. Model experiments remain paused. The first-product choice was provisional during the reset. The user subsequently confirmed tool selection or refusal. M1 later completed under `m1-review.json`; the current phase is recorded only in project.json.

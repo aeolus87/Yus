@@ -2,16 +2,17 @@
 
 A research project toward compact, fast and reliable local decisions.
 
-**Model experiments are paused. No candidate is a qualified release.** We are reconciling the project around one product contract and one benchmark before another model run.
+**Model experiments are paused. No candidate is a qualified release.** M1 has established the product and benchmark contract. The active milestone is qualifying representative evaluation data; collection has not started.
 
 Start here:
 
 - [Roadmap](docs/ROADMAP.md): the order of work and what must be true before advancing.
+- [Product and benchmark contract](docs/CONTRACT.md): the reviewed v1 workflow, labels, quotas and pass/fail criteria.
 - [Technical blueprint](docs/BLUEPRINT.md): product boundaries, system components and evaluation responsibilities.
 - [Current state and model registry](docs/project.json): the single status record, active milestone and named checkpoints.
 - [Cleanup and preservation record](docs/CLEANUP.md): what was simplified, what remains historical and what is protected.
 
-The user-confirmed first job is **choose among supplied tool descriptions, or refuse**. The initial contract draft scopes this to English requests and 2–8 supplied tools; M1 still needs to finalize the workflow, labels, benchmark and success criteria. Banking classification and broader decision tasks stay outside this first product.
+The user-confirmed first job is **choose among supplied tool descriptions, or refuse**. The reviewed v1 contract scopes this to English requests and 2–8 supplied tools, with explicit information limits and evaluation gates. M2 must qualify the actual source groups and labels before any benchmark run. Banking classification and broader decision tasks stay outside this first product.
 
 ## Where we actually are
 

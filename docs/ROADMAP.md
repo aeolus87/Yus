@@ -4,7 +4,7 @@
 
 ## Direction
 
-The user confirmed the first product: choose among supplied tool descriptions, or refuse. The initial input draft is an English request and 2–8 supplied tools, returning an offered ID or explicit refusal. M1 must still finalize this detailed contract and benchmark. Fixed banking classification, argument generation, chat and broader decision tasks are outside this first product.
+The user confirmed the first product: choose among supplied tool descriptions, or refuse. The reviewed v1 contract is an English request and 2–8 supplied tools, returning an offered ID or explicit refusal; see [CONTRACT.md](CONTRACT.md). M2 must qualify the actual benchmark sources and labels. Fixed banking classification, argument generation, chat and broader decision tasks are outside this first product.
 
 The goal still includes usefulness, reliability, size and speed. We will measure all four. We will qualify the task and quality evidence before compressing or adding mechanisms. No experiment can promise universal absence of tradeoffs.
 
@@ -14,7 +14,7 @@ Done when the root README points to one roadmap, blueprint and state record; his
 
 ## M1 — Lock one product and benchmark contract
 
-This is the only active milestone. Produce one short contract covering:
+M1 is complete under [the independent review](m1-review.json). Its [human guide](CONTRACT.md) and [exact specification](benchmark-contract.json) cover:
 
 - A specific first user and workflow, with examples of the actual jobs Yus should help with.
 - Complete input/output semantics, supported language and menu sizes, long-text and unknown-evidence behavior.
@@ -26,6 +26,8 @@ This is the only active milestone. Produce one short contract covering:
 Exit: a coherent, reviewed contract with no unresolved issue that could change labels or the winning criterion. Do not collect another bulk corpus or train another model to avoid making this decision.
 
 ## M2 — Qualify representative evaluation data
+
+M2 begins with the contract’s first bounded source-qualification batch; full target quotas are not a claim that data exists. Current activity and collection status are recorded in project.json.
 
 Use realistic tool contracts and ordinary requests alongside hard near-misses. Preserve complete information and complete valid-option sets. Verify sources, licensing and reviewer independence. Keep unknown labels separate. Split connected operations/source families before scoring and disclose shared templates.
 
@@ -41,7 +43,7 @@ Exit: one reproducible baseline report and a concrete failure analysis. If input
 
 ## M4 — One justified model experiment
 
-Choose one hypothesis from the baseline's failures. Use one short experiment card containing initialization, objective, data, fixed budget, comparison and stop rules. Researcher and independent verifier resolve consequential concerns before execution; use only the agents needed for that decision.
+If the unchanged baseline already meets product quality, it may be retained without training. Otherwise choose one hypothesis from its failures. Use one short experiment card containing initialization, objective, data, fixed budget, comparison and stop rules. Researcher and independent verifier resolve consequential concerns before execution; use only the agents needed for that decision.
 
 Reuse qualified loader, scoring and measurement components. Avoid another bespoke framework or duplicate documentation stack. Git retains drafts; freeze final executable inputs and record material amendments. No automatic sweep, retry, additional steps, threshold rescue or checkpoint choice after failure.
 

@@ -4,15 +4,15 @@
 
 ## Product boundary
 
-The first job is confirmed by the user: choose among supplied tool descriptions, or refuse. The detailed input, label and benchmark contract remains a draft under M1.
+The first job is confirmed by the user: choose among supplied tool descriptions, or refuse. The detailed v1 input, label and benchmark contract is reviewed in [CONTRACT.md](CONTRACT.md); exact gates and quotas are in [benchmark-contract.json](benchmark-contract.json).
 
-Working input: an English request plus 2–8 complete tool/action descriptions and opaque IDs. Working output: one offered ID or explicit refusal, with a reason. Yus does not execute actions, invent tools, generate call arguments or silently add unclaimed capabilities.
+V1 input: an English request plus 2–8 complete tool/action descriptions and opaque IDs. V1 output: one offered ID or explicit refusal, with a reason. Yus does not execute actions, invent tools, generate call arguments or silently add unclaimed capabilities.
 
 A tool must support the requested operation and its mandatory output role, shape and count. Missing call details that can be asked for later are different from missing capabilities. When a request explicitly asks independent subgoals, preserve the owner's rule allowing an option that independently achieves a requested subgoal. Do not turn that into permission to ignore a mandatory constraint on one output. Ambiguous multi-goal examples require adjudication.
 
 Several offered tools may be valid; the evaluation target is the complete valid set. A chosen member can be correct. Known unsupported, insufficient evidence, invalid input and score ties are distinct conditions; do not merge uncertain labels into known-none supervision.
 
-These semantics and representative workflows must be finalized in M1. Present wrapper examples do not establish broad real-world applicability.
+M1 defines these semantics and representative workflows. M2 must still qualify actual data and feasibility; the present wrapper examples do not establish broad real-world applicability.
 
 ## Serving path
 

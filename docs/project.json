@@ -7,7 +7,7 @@
   "focus_status": "confirmed_by_user",
   "working_focus": "Choose among supplied tool descriptions, or refuse.",
   "north_star": "A compact local decision model with useful correct answers, low incompatible-answer acceptance, and measured first-use and warm costs.",
-  "current_work": "M1",
+  "current_work": "M2",
   "next_model_run_allowed": false,
   "milestones": [
     {
@@ -19,13 +19,15 @@
     {
       "id": "M1",
       "title": "Lock one product and benchmark contract",
-      "status": "active",
-      "exit": "Specific user/workflow, input and label rules, primary success metric, resource limits, evaluation sample/cluster rationale and one comparator fixed before more model work."
+      "status": "complete",
+      "exit": "Specific user/workflow, input and label rules, primary success metric, resource limits, evaluation sample/cluster rationale and one comparator fixed before more model work.",
+      "completed": "2026-11-03",
+      "evidence": "docs/m1-review.json"
     },
     {
       "id": "M2",
       "title": "Qualify representative evaluation data",
-      "status": "queued",
+      "status": "active",
       "exit": "Source-grounded ordinary requests and hard near-misses; complete valid sets; independently reviewed labels; operation/source groups and fresh confirmation protected."
     },
     {
@@ -119,7 +121,7 @@
     "one_active_milestone": true,
     "one_model_change_per_experiment": true,
     "no_automatic_retry_or_sweep": true,
-    "quality_targets": "To be finalized in M1 before new scores; do not copy tiny-pilot counts into a release claim.",
+    "quality_targets": "Frozen prospectively in docs/benchmark-contract.json v1; engineering gates, not population guarantees.",
     "existing_resource_targets": {
       "weights_bytes_max": 100000000,
       "serving_rss_bytes_max": 1000000000,
@@ -138,11 +140,17 @@
     "Both existing virtual environments"
   ],
   "confirmed_product_job": "Choose among supplied tool descriptions, or refuse.",
-  "draft_input_scope": "English requests with 2\u20138 complete tool descriptions and opaque IDs; detailed input limits and benchmark remain M1 decisions.",
-  "contract_status": "incomplete_M1_in_progress",
+  "contract_status": "M1_reviewed_v1_for_data_qualification",
   "focus_confirmation": {
     "date": "2026-11-03",
     "source": "Explicit user reply to first-product question",
     "answer": "Choose among supplied tool descriptions, or refuse (recommended)"
-  }
+  },
+  "benchmark_contract_path": "docs/benchmark-contract.json",
+  "benchmark_contract_guide": "docs/CONTRACT.md",
+  "contract_review": "docs/m1-review.json",
+  "contract_sha256": "2ef0d6006829ac1c446a51b686110bd67b2d86b400c29172fa872b16bff596c7",
+  "benchmark_collection_status": "not_started",
+  "next_action": "Qualify the first batch of at most six source components; no bulk collection or model work is cleared by M1.",
+  "input_scope": "English requests, 2\u20138 tools;128 request tokens/256 tool tokens and2048characters per text; complete facts and explicit refusal."
 }

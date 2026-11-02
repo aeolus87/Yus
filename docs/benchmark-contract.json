@@ -1,0 +1,414 @@
+{
+  "id": "yus-tool-routing-v1",
+  "version": 1,
+  "date": "2026-11-03",
+  "purpose": "Prospective product/label/evaluation contract. Defines M2 collection and later qualification; not permission to score/train now.",
+  "first_user": "Application developer embedding a small local router before workflow tools. No automatic action execution.",
+  "workflow": "Receive an English request and complete offered tool contracts, choose one offered ID or refuse; caller handles arguments, permissions, execution and recovery.",
+  "domains": [
+    "support_commerce",
+    "documents_data",
+    "scheduling_productivity"
+  ],
+  "input": {
+    "language": "English, including ordinary wording/typos",
+    "menu_sizes_supported": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "benchmark_menu_sizes": [
+      2,
+      4,
+      8
+    ],
+    "request_tokens_max": 128,
+    "tool_tokens_max": 256,
+    "characters_per_text_max": 2048,
+    "id_characters_max": 128,
+    "token_count_includes_special_tokens": true,
+    "overflow": "Explicit invalid-input error; no truncation or silent description rewrite. Preserve source-attempt/overflow denominators.",
+    "semantic_features": [
+      "request text",
+      "complete supplied tool text"
+    ],
+    "opaque_ids": "Routing keys only. Labels, source evidence, metadata and reviewer reasons are not model features.",
+    "contract_rendering": "Source-first deterministic rendering of description and relevant schema constraints, fixed before requests. Native supplied tool contracts, not new task-specific wrappers. Every decisive available bound must be visible; unexposed decisive facts cannot make a known label.",
+    "eligibility_tokenizer": {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "qualification": "Freeze source/text/menu eligibility before requests using this tokenizer. A candidate with another tokenizer must consume all frozen complete cases without truncation; overflow is failure, never a dropped case."
+    },
+    "duplicate_eligibility": "Match the declared baseline validation contract (NFKC/casefold/whitespace normalized duplicate descriptions rejected); retain every collision/exclusion. Preserve actual semantic text bytes; this eligibility rule is not text preprocessing or permission to rewrite case-sensitive facts."
+  },
+  "output": {
+    "choice": "one offered ID or null",
+    "reason": "selected, below_cutoff, score_tie, or declared invalid-input error; policy reasons do not prove semantic incapability",
+    "raw_scores": "Diagnostics only, never calibrated probabilities",
+    "no_execution": true,
+    "no_arguments_generation": true,
+    "input_errors_not_refusals": true
+  },
+  "labels": {
+    "supported": "At least one offered tool literally supports the requested operation and mandatory output constraints. Resolve every option and retain all valid IDs.",
+    "known_none": "Every offered option is demonstrably incompatible with the requested operation/output, not merely missing documentation.",
+    "undetermined": "No provably valid option and at least one option with missing decisive capability evidence; refuse cohort only.",
+    "mixed_known_valid_and_unknown": "Do not force refusal or pretend the valid set is complete. Adjudicate/exclude from core; preserve attempted case and reason.",
+    "askable_arguments": "Missing identifiers/dates/amounts that can be asked for later do not by themselves negate capability.",
+    "independent_subgoals": "Preserve owner policy: an option achieving an explicitly requested independent subgoal may be valid. Mark these as partial-subgoal routing and never claim full request completion.",
+    "mandatory_constraints": "Operation direction, return role/container/count, explicit domain/range/preconditions and requested side effects are constraints on the requested output, not dispensable subgoals.",
+    "unclear_composition": "Unresolved atomic-vs-independent-subgoal interpretation blocks that case; not a forced negative.",
+    "availability": "Evaluate claimed capability from supplied contracts, not live service availability, account eligibility or actual API execution."
+  },
+  "source_design": {
+    "core_requests": 600,
+    "unknown_requests": 60,
+    "total_requests": 660,
+    "source_components": 30,
+    "core_queries_per_component": 20,
+    "supported_per_component": 10,
+    "known_none_per_component": 10,
+    "partitions": {
+      "calibration": {
+        "core_requests": 120,
+        "supported": 60,
+        "known_none": 60,
+        "source_components": 6,
+        "unknown_requests": 20,
+        "domain_menu_quota": {
+          "support_commerce": {
+            "source_components": 2,
+            "core_requests": 40,
+            "supported": 20,
+            "known_none": 20,
+            "unknown_requests": 7,
+            "by_menu_size": {
+              "2": {
+                "core": 14,
+                "supported": 7,
+                "known_none": 7
+              },
+              "4": {
+                "core": 13,
+                "supported": 6,
+                "known_none": 7
+              },
+              "8": {
+                "core": 13,
+                "supported": 7,
+                "known_none": 6
+              }
+            }
+          },
+          "documents_data": {
+            "source_components": 2,
+            "core_requests": 40,
+            "supported": 20,
+            "known_none": 20,
+            "unknown_requests": 7,
+            "by_menu_size": {
+              "2": {
+                "core": 13,
+                "supported": 7,
+                "known_none": 6
+              },
+              "4": {
+                "core": 14,
+                "supported": 7,
+                "known_none": 7
+              },
+              "8": {
+                "core": 13,
+                "supported": 6,
+                "known_none": 7
+              }
+            }
+          },
+          "scheduling_productivity": {
+            "source_components": 2,
+            "core_requests": 40,
+            "supported": 20,
+            "known_none": 20,
+            "unknown_requests": 6,
+            "by_menu_size": {
+              "2": {
+                "core": 13,
+                "supported": 6,
+                "known_none": 7
+              },
+              "4": {
+                "core": 13,
+                "supported": 7,
+                "known_none": 6
+              },
+              "8": {
+                "core": 14,
+                "supported": 7,
+                "known_none": 7
+              }
+            }
+          }
+        }
+      },
+      "development": {
+        "core_requests": 240,
+        "supported": 120,
+        "known_none": 120,
+        "source_components": 12,
+        "unknown_requests": 20,
+        "domain_menu_quota": {
+          "support_commerce": {
+            "source_components": 4,
+            "core_requests": 80,
+            "supported": 40,
+            "known_none": 40,
+            "unknown_requests": 6,
+            "by_menu_size": {
+              "2": {
+                "core": 27,
+                "supported": 14,
+                "known_none": 13
+              },
+              "4": {
+                "core": 27,
+                "supported": 13,
+                "known_none": 14
+              },
+              "8": {
+                "core": 26,
+                "supported": 13,
+                "known_none": 13
+              }
+            }
+          },
+          "documents_data": {
+            "source_components": 4,
+            "core_requests": 80,
+            "supported": 40,
+            "known_none": 40,
+            "unknown_requests": 7,
+            "by_menu_size": {
+              "2": {
+                "core": 26,
+                "supported": 13,
+                "known_none": 13
+              },
+              "4": {
+                "core": 27,
+                "supported": 14,
+                "known_none": 13
+              },
+              "8": {
+                "core": 27,
+                "supported": 13,
+                "known_none": 14
+              }
+            }
+          },
+          "scheduling_productivity": {
+            "source_components": 4,
+            "core_requests": 80,
+            "supported": 40,
+            "known_none": 40,
+            "unknown_requests": 7,
+            "by_menu_size": {
+              "2": {
+                "core": 27,
+                "supported": 13,
+                "known_none": 14
+              },
+              "4": {
+                "core": 26,
+                "supported": 13,
+                "known_none": 13
+              },
+              "8": {
+                "core": 27,
+                "supported": 14,
+                "known_none": 13
+              }
+            }
+          }
+        }
+      },
+      "confirmation": {
+        "core_requests": 240,
+        "supported": 120,
+        "known_none": 120,
+        "source_components": 12,
+        "unknown_requests": 20,
+        "domain_menu_quota": {
+          "support_commerce": {
+            "source_components": 4,
+            "core_requests": 80,
+            "supported": 40,
+            "known_none": 40,
+            "unknown_requests": 7,
+            "by_menu_size": {
+              "2": {
+                "core": 27,
+                "supported": 14,
+                "known_none": 13
+              },
+              "4": {
+                "core": 27,
+                "supported": 13,
+                "known_none": 14
+              },
+              "8": {
+                "core": 26,
+                "supported": 13,
+                "known_none": 13
+              }
+            }
+          },
+          "documents_data": {
+            "source_components": 4,
+            "core_requests": 80,
+            "supported": 40,
+            "known_none": 40,
+            "unknown_requests": 6,
+            "by_menu_size": {
+              "2": {
+                "core": 26,
+                "supported": 13,
+                "known_none": 13
+              },
+              "4": {
+                "core": 27,
+                "supported": 14,
+                "known_none": 13
+              },
+              "8": {
+                "core": 27,
+                "supported": 13,
+                "known_none": 14
+              }
+            }
+          },
+          "scheduling_productivity": {
+            "source_components": 4,
+            "core_requests": 80,
+            "supported": 40,
+            "known_none": 40,
+            "unknown_requests": 7,
+            "by_menu_size": {
+              "2": {
+                "core": 27,
+                "supported": 13,
+                "known_none": 14
+              },
+              "4": {
+                "core": 26,
+                "supported": 13,
+                "known_none": 13
+              },
+              "8": {
+                "core": 27,
+                "supported": 14,
+                "known_none": 13
+              }
+            }
+          }
+        }
+      }
+    },
+    "multiple_valid_supported_min_per_domain_partition": 2,
+    "hard_near_miss_min_fraction_of_known_none": 0.75,
+    "hard_near_misses": "Operation inversion, output role/container/count, literal schema/domain bounds and conjunction/precondition contradictions; report categories, do not infer them solely from shared vocabulary.",
+    "unknown_design": "Plausible workflow documentation gaps such as format support, timezone or attachment semantics. No core known-valid tool; do not build a cohort solely from artificial timing/energy/certification guarantees.",
+    "grouping": "Connected exposed operation/capability families, shared contracts/versions/aliases and copied or slotized query lineage stay in one partition. Common internal libraries or broad concepts alone are not grouping edges. Provider/style overlap and broad semantic-template reuse are disclosed.",
+    "lineage": "Disjoint from every disclosed fitting source component. Old inspected benchmarks/seed are regression/construction evidence, not new confirmation. Pretraining novelty is not claimed.",
+    "source_freeze": "Assign source groups and menu quotas before requests or model scores. Every attempted source/menu/request, exclusion and overflow remains accounted for. No fabricated wrappers or padded paraphrases to reach quotas.",
+    "review": "Two fresh answer-blinded reviewers derive full per-option valid/incompatible/unknown judgments from frozen visible contracts plus provenance checks. Preserve disagreement and exposure logs; adjudicate before labels enter any partition. AI-only labels remain provisional and do not become human gold.",
+    "protection": "Confirmation source/text/labels kept out of training, calibration, model choice and development reporting. Separate custodian access or explicit filesystem/package boundary before collection; cryptographic commitments are not access controls.",
+    "feasibility_stop": "If trustworthy components/labels or input fit cannot meet quotas, M2 stops. Any amendment is prospective, recorded and reviewed before scores. Do not silently shrink the denominator or reuse old reservations.",
+    "ordinary_supported_min_fraction_per_domain_partition": 0.5,
+    "independent_subgoal_supported_exact_per_domain_partition": 2,
+    "hard_near_miss_scope": "Each domain and partition: calibration>=15/20 known-none; development/confirmation>=30/40.",
+    "multiple_valid_scope": "At least2 atomic supported cases per domain/partition, separate from the exact2 independent-subgoal cases.",
+    "unknown_per_core_source_component_min": 1
+  },
+  "baseline": {
+    "id": "minilm-stock-raw256-v1",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "parameters": 22713216,
+    "input": "independent raw texts, normalized embeddings, cosine, native wrapper256; no banking head/instruction, hidden facts or prefixes",
+    "public_api": "This versioned benchmark interface does not alter the maintained 48-token public demo/profile.",
+    "calibration": "One cutoff per frozen model: nextafter(max of its 60 calibration known-none top scores,+infinity). Unknown cohort not used. Exact ties refuse. No threshold grid or old profile reuse.",
+    "baseline_can_win": "If it satisfies the product quality contract, retain it; training is optional, not a milestone that must happen. Cost-only work needs a separate prospective preservation contract."
+  },
+  "quality_gates": {
+    "apply_to": [
+      "development",
+      "confirmation"
+    ],
+    "supported_denominator": 120,
+    "known_none_denominator": 120,
+    "useful_correct_min": 108,
+    "wrong_supported_accepted_max": 2,
+    "known_none_accepted_max": 6,
+    "domain_supported_denominator": 40,
+    "domain_known_none_denominator": 40,
+    "domain_useful_correct_min": 32,
+    "domain_known_none_accepted_max": 4,
+    "unknown_denominator": 20,
+    "unknown_refused_min": 18,
+    "runtime_errors_max": 0,
+    "metrics": "Primary: correct accepted / all supported. Also forced valid-set accuracy, wrong accepted / supported, supported refusals, none acceptance/refusal, unknown acceptance/refusal, ties and errors. Show numerator/denominator per domain, menu size, component and phenomenon. Do not rank by accepted-only accuracy or blended overall accuracy.",
+    "candidate_quality_change": "At least6 additional useful correct /120 (5 percentage points), absolute gates, no increase in wrong-supported or known-none accepted counts, and no reduction in unknown refusals, on the same paired cases. Require on development before confirmation; repeat on confirmation. A no-change baseline can qualify without artificial gain.",
+    "uncertainty": "Engineering thresholds, not population error guarantees. 10000 paired, domain-stratified source-component bootstrap resamples, seed87; show95% percentile intervals for metrics and deltas, report-only (not a post-hoc pass switch). Source groups are units; every group has both known classes. No IID claims for660 rows or real-traffic prevalence.",
+    "goal_strata": "Report atomic full-output routing and independently requested-subgoal routing separately; useful acceptance is not full multi-goal completion.",
+    "runtime_error_scope": "All qualified core and uncertainty inputs; invalid-input errors/timeouts are not refusals and cannot satisfy the unknown-refusal gate."
+  },
+  "mechanism_regressions": {
+    "same_request_permutations": "Unchanged selected text/refusal after deterministic reversed menu order and opaque-ID reassignment; map IDs back. Additional scoring calls must be included in execution plan.",
+    "cache_and_limits": "Pure software fixtures for ID-reused changed text, empty/invalid/duplicate options, overflow and ties; these are not extra independent semantic cases.",
+    "untested_sizes": "3/5/6/7 supported by validation fixtures, but semantic quality claim initially restricted to measured2/4/8. Expanding the claim needs prospective evidence.",
+    "permutation_mismatches_max": 0
+  },
+  "resources": {
+    "machine": "AppleM4/MPS/FP32 with pinned OS/Python/dependencies, one CPU thread/inter-op thread, serial handler",
+    "serving_cache_capacity": 256,
+    "benchmark_menu_sizes": [
+      2,
+      4,
+      8
+    ],
+    "weights_bytes_max": 100000000,
+    "peak_serving_process_rss_bytes_max": 1000000000,
+    "warm_handler_p95_ms_max": 20,
+    "model_ready_first_handler_p95_ms_max": 100,
+    "launch_to_first": "Report all trials including imports/model/tokenizer initialization/first request; no near100ms startup claim inferred from after-load latency. Prospectively state product-startup boundary separately from research-only guard overhead.",
+    "cold_trials_per_arm_and_size": 10,
+    "warm_trials_per_condition": 100,
+    "conditions": [
+      "empty cache",
+      "repeated prepared menu",
+      "one changed text with reused ID",
+      "all changed texts",
+      "pressure and revisit"
+    ],
+    "pressure": "Source-only fixture needs >256 distinct native descriptions, frozen before timing. If that cannot be qualified, report cache-pressure unqualified; do not shrink capacity to8 and call it product qualification. Source scarcity blocks that resource claim, not permission to pad.",
+    "handler": "Include validation/tokenization/encoding/scoring/policy/serialization with device synchronization. Exclude only explicitly declared setup. Weight-cache warm/OS cache conditions and shared-host load must be disclosed. Artifact, dependency and cache bytes are separate; no adding overlapping RSS/device accounting.",
+    "weights_scope": "Sum all required serving model/learned-head or scoring-policy weights AND calibrated policy/profile files; total<=100000000 decimal bytes. Tokenizer, dependencies and cache footprints separately reported.",
+    "result_cache_allowed": false,
+    "cache_key": "Exact tool text + model/tokenizer revision + input format, never ID alone; no persistent embedding cache during fitting.",
+    "first_use": "No hidden inference warmup before the model-ready first request; synchronize the device before and after timed work.",
+    "uncached_changed_pressure_handler_p95_ms_max": 100
+  },
+  "experiment_budget": {
+    "M1": "Contract only; zero model/tokenizer/optimizer calls.",
+    "M2": "Source/label qualification in batches of at most6 components, with one author and only necessary independent reviewers; stop a failing batch before bulk expansion. No model scores to pick sources.",
+    "M3": "One baseline qualification after data and exact harness clearance; maximum1 model-phase run and2 local wall-hours. Preserve failures, no automatic retry or alternate checkpoint.",
+    "M4": "One hypothesis and one fixed recipe; maximum1 completed fit,1280optimizersteps,1localwall-hourtraining and2wall-hourswholeexperiment. Exact lower budget set before execution; max bounds are not a training recipe. No paid compute/distributed setup implied.",
+    "M5": "One confirmation consumption for the selected frozen pair under its reviewed schedule. A failure closes that confirmation; no retuning on it.",
+    "no_execution_clearance": true,
+    "user_pause": "Remains in force; this contract defines gates, not authorization to start model work."
+  }
+}

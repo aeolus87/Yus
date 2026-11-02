@@ -16,6 +16,14 @@ def public_project_plan():
     state=json.loads((REPO/'docs/project.json').read_text())
     keys=('updated','experiment_status','product_status','focus_status','working_focus','north_star','current_work','milestones')
     result={key:state[key]for key in keys}
+    result['contract_status']=state.get('contract_status','not_finalized')
+    if state.get('benchmark_contract_path')=='docs/benchmark-contract.json':
+        contract=json.loads((REPO/'docs/benchmark-contract.json').read_text())
+        source=contract['source_design'];gates=contract['quality_gates']
+        result['benchmark']={'id':contract['id'],'domains':contract['domains'],'core_requests':source['core_requests'],
+            'unknown_requests':source['unknown_requests'],'source_components':source['source_components'],
+            'collection_status':state.get('benchmark_collection_status','not_started'),
+            'targets':{k:gates[k]for k in ['supported_denominator','known_none_denominator','useful_correct_min','wrong_supported_accepted_max','known_none_accepted_max']}}
     result['models']=[{key:m[key]for key in ('id','role','status','parameters')if key in m}for m in state['model_registry']]
     result['latest_result']={key:value for key,value in state['latest_result'].items()if key!='evidence'}
     return result

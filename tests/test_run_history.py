@@ -20,6 +20,14 @@ def test_project_plan_view_omits_checkpoint_paths_and_unrelated_records(tmp_path
     result=server.public_project_plan();encoded=json.dumps(result)
     assert 'private'not in encoded and result['models']==[{'id':'model','role':'candidate','status':'rejected'}]
     assert result['current_work']=='value'
+    state['benchmark_contract_path']='docs/benchmark-contract.json';state['contract_status']='M1_reviewed_v1_for_data_qualification'
+    save(tmp_path/'docs/project.json',state)
+    save(tmp_path/'docs/benchmark-contract.json',{'id':'test-v1','domains':['test'],
+         'source_design':{'core_requests':600,'unknown_requests':60,'source_components':30,'private_queries':['NOT PUBLIC']},
+         'quality_gates':{'supported_denominator':120,'known_none_denominator':120,'useful_correct_min':108,'wrong_supported_accepted_max':2,'known_none_accepted_max':6}})
+    result=server.public_project_plan()
+    assert result['benchmark']['core_requests']==600 and result['benchmark']['targets']['useful_correct_min']==108
+    assert 'NOT PUBLIC'not in json.dumps(result)
 
 def test_joint_pair_import_publishes_counts_without_private_scores(tmp_path):
     counts={k:0 for k in ['supported','forced_correct','correct_accepted','supported_refused','known_none_refused','known_none_accepted']}
