@@ -11,6 +11,16 @@ import pytest
 from yus.run_history import History,safe
 from yus.dashboard_server import Handler
 
+def test_project_plan_view_omits_checkpoint_paths_and_unrelated_records(tmp_path,monkeypatch):
+    import yus.dashboard_server as server
+    state={key:'value'for key in ['updated','experiment_status','product_status','focus_status','working_focus','north_star','current_work']}
+    state.update(milestones=[{'id':'M1','status':'active'}],model_registry=[{'id':'model','role':'candidate','status':'rejected','source':'/Users/private/weights'}],
+                 latest_result={'supported':8,'evidence':'private/source.json'},protected=['private owner reviews'])
+    save(tmp_path/'docs/project.json',state);monkeypatch.setattr(server,'REPO',tmp_path)
+    result=server.public_project_plan();encoded=json.dumps(result)
+    assert 'private'not in encoded and result['models']==[{'id':'model','role':'candidate','status':'rejected'}]
+    assert result['current_work']=='value'
+
 def test_joint_pair_import_publishes_counts_without_private_scores(tmp_path):
     counts={k:0 for k in ['supported','forced_correct','correct_accepted','supported_refused','known_none_refused','known_none_accepted']}
     counts.update(supported=16,forced_correct=11,supported_refused=16)

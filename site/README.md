@@ -1,5 +1,7 @@
 # Yus research journey
 
+The current plan is at `/plan.html`, rendered from the public-safe `/api/project-plan` view of `docs/project.json`. The roadmap and blueprint in `docs/` govern active work. Journey chapters and this older source index are historical evidence, not the next task list. Model experiments are currently paused.
+
 The Yus research journey plus a small SQLite-backed pipeline-history dashboard. No frontend build step, model inference, analytics, remote font requests or account credentials. The walkthrough uses explanatory examples; the dashboard reads actual saved run summaries.
 
 ## Preview locally

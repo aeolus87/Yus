@@ -11,6 +11,15 @@ from urllib.parse import urlsplit,parse_qs,unquote
 from .run_history import History,REPO,DEFAULT_DB
 from .data_review import Reviews,ReviewConflict
 
+def public_project_plan():
+    """Read the canonical plan; omit local model paths and scientific inputs."""
+    state=json.loads((REPO/'docs/project.json').read_text())
+    keys=('updated','experiment_status','product_status','focus_status','working_focus','north_star','current_work','milestones')
+    result={key:state[key]for key in keys}
+    result['models']=[{key:m[key]for key in ('id','role','status','parameters')if key in m}for m in state['model_registry']]
+    result['latest_result']={key:value for key,value in state['latest_result'].items()if key!='evidence'}
+    return result
+
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*args,history,reviews=None,**kwargs):self.history=history;self.reviews=reviews;super().__init__(*args,directory=str(REPO/'site'),**kwargs)
     def log_message(self,format,*args):
@@ -45,7 +54,9 @@ class Handler(SimpleHTTPRequestHandler):
             except (OSError,ValueError):return self.respond({'error':'Review dataset unavailable'},503)
             return self.respond({'error':'Not found'},404)
         if path.startswith('/api/'):
-
+            if path=='/api/project-plan':
+                try:return self.respond(public_project_plan())
+                except (OSError,ValueError,KeyError,TypeError):return self.respond({'error':'Project plan unavailable'},503)
             self.history.sync()
             if path=='/api/runs':
                 params=parse_qs(parsed.query)

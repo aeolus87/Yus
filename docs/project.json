@@ -1,0 +1,140 @@
+{
+  "updated": "2026-11-03",
+  "authority": "Current project state; ROADMAP defines gates and BLUEPRINT defines responsibilities.",
+  "experiment_status": "paused_by_user",
+  "planning_and_cleanup": "allowed",
+  "product_status": "research_only_no_qualified_release",
+  "focus_status": "provisional_pending_user_preference",
+  "working_focus": "English requests routed among 2\u20138 caller-supplied tool/action descriptions, or explicit refusal.",
+  "north_star": "A compact local decision model with useful correct answers, low incompatible-answer acceptance, and measured first-use and warm costs.",
+  "current_work": "M1",
+  "next_model_run_allowed": false,
+  "milestones": [
+    {
+      "id": "M0",
+      "title": "Reconcile the project",
+      "status": "complete",
+      "exit": "One current roadmap, blueprint, state record and clearly historical evidence."
+    },
+    {
+      "id": "M1",
+      "title": "Lock one product and benchmark contract",
+      "status": "active",
+      "exit": "Specific user/workflow, input and label rules, primary success metric, resource limits, evaluation sample/cluster rationale and one comparator fixed before more model work."
+    },
+    {
+      "id": "M2",
+      "title": "Qualify representative evaluation data",
+      "status": "queued",
+      "exit": "Source-grounded ordinary requests and hard near-misses; complete valid sets; independently reviewed labels; operation/source groups and fresh confirmation protected."
+    },
+    {
+      "id": "M3",
+      "title": "Establish the fixed baseline",
+      "status": "queued",
+      "exit": "One unchanged model on the frozen benchmark, all raw outcomes and full cost boundaries; baseline failures understood before choosing a learner."
+    },
+    {
+      "id": "M4",
+      "title": "Test one justified model change",
+      "status": "queued",
+      "exit": "One hypothesis, one reviewed recipe and fixed compute budget; useful-answer gain without violating wrong-answer/refusal requirements; failure closes the experiment."
+    },
+    {
+      "id": "M5",
+      "title": "Confirm quality and qualify cost",
+      "status": "queued",
+      "exit": "Fresh source-group confirmation, defined uncertainty, robustness and first-use/warm/RSS/artifact checks; no protected-data method selection."
+    },
+    {
+      "id": "M6",
+      "title": "Package a usable library",
+      "status": "queued",
+      "exit": "Versioned API/model card, reproducible examples and license/packaging checks; publication remains private until explicitly authorized."
+    }
+  ],
+  "model_registry": [
+    {
+      "id": "minilm-stock",
+      "role": "Unchanged comparison anchor",
+      "status": "baseline_not_release",
+      "parameters": 22713216,
+      "source": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "evidence": "docs/runtime-options.md",
+      "note": "Maintained demo uses a 48-token tool limit; 256-token research interfaces are separate. Do not silently substitute profiles or limits."
+    },
+    {
+      "id": "banking-linear-v1",
+      "role": "Historical fixed-label specialist",
+      "status": "historical_separate_task",
+      "source": "benchmarks/models/banking77-linear-v1.json",
+      "evidence": "benchmarks/TRAINED_BASELINE.md",
+      "note": "Trained 77-class head over stock encoder. 91.70% is banking accuracy, not dynamic tool-routing accuracy."
+    },
+    {
+      "id": "banking-reader-v1",
+      "role": "Historical fine-tuned banking encoder",
+      "status": "transfer_diagnostic_not_promoted",
+      "source": "benchmarks/runs/contrastive-v1b/encoder",
+      "evidence": "research/joint-pair-trained-v1/README.md",
+      "note": "Encoder-only transfer excludes the native banking instruction/head; earlier 32-case cohort differs from the latest 16-case cohort."
+    },
+    {
+      "id": "tinybert-joint-v1",
+      "role": "Small joint-pair comparison",
+      "status": "rejected",
+      "parameters": 4386049,
+      "source": "cross-encoder/ms-marco-TinyBERT-L2-v2@81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+      "evidence": "research/joint-pair-v1/README.md",
+      "note": "Search relevance model; no qualified satisfaction teacher or router."
+    },
+    {
+      "id": "yus-satisfaction-v1",
+      "role": "Latest task-trained candidate",
+      "status": "rejected",
+      "parameters": 22713216,
+      "source": "benchmarks/runs/satisfaction-training-v1/train-01/encoder",
+      "evidence": "research/satisfaction-training-v1/README.md",
+      "note": "128 steps on 64 fitting examples; genuine learning, failed new-operation quality and first-use gates. Weights remain local, not in Git."
+    }
+  ],
+  "latest_result": {
+    "cohort": "satisfaction-data-v1 / development16",
+    "evidence": "research/satisfaction-training-v1/summary.json",
+    "supported": 8,
+    "unsupported": 8,
+    "baseline": {
+      "forced_correct": 7,
+      "useful_correct": 4,
+      "unsupported_accepted": 2
+    },
+    "candidate": {
+      "forced_correct": 6,
+      "useful_correct": 3,
+      "unsupported_accepted": 0
+    },
+    "decision": "rejected; no default change"
+  },
+  "planning_limits": {
+    "one_active_milestone": true,
+    "one_model_change_per_experiment": true,
+    "no_automatic_retry_or_sweep": true,
+    "quality_targets": "To be finalized in M1 before new scores; do not copy tiny-pilot counts into a release claim.",
+    "existing_resource_targets": {
+      "weights_bytes_max": 100000000,
+      "serving_rss_bytes_max": 1000000000,
+      "warm_handler_p95_ms_max": 20,
+      "model_ready_first_handler_p95_ms_max": 100
+    },
+    "resource_note": "These remain reference targets, not achieved guarantees. Launch-to-first is separately required; hardware and timing boundaries must be frozen."
+  },
+  "protected": [
+    "Original fresh256 held-out requests",
+    "Independent confirmation reservations",
+    "Source snapshots and licenses",
+    "Historical inputs, results and verification hashes",
+    "Local checkpoints and selected parent weights",
+    "SQLite history and private owner reviews",
+    "Both existing virtual environments"
+  ]
+}

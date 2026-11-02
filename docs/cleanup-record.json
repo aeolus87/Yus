@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-03",
+  "scope": "Reconcile project direction; preserve scientific evidence and experiment pause",
+  "deleted_generated_cache_directories": [
+    {
+      "path": "src/yus/__pycache__",
+      "files": 73,
+      "bytes": 1741666
+    },
+    {
+      "path": "tests/__pycache__",
+      "files": 47,
+      "bytes": 653819
+    },
+    {
+      "path": "scripts/__pycache__",
+      "files": 2,
+      "bytes": 16368
+    },
+    {
+      "path": "research/joint-pair-v1/__pycache__",
+      "files": 1,
+      "bytes": 6128
+    },
+    {
+      "path": "research/joint-pair-trained-v1/__pycache__",
+      "files": 1,
+      "bytes": 3939
+    },
+    {
+      "path": ".pytest_cache",
+      "files": 5,
+      "bytes": 23016
+    }
+  ],
+  "deleted_generated_cache_bytes": 2444936,
+  "historical_entrypoint": {
+    "original": "README.md",
+    "snapshot": "docs/archive/README-before-reset-2026-11-03.md",
+    "sha256": "88c66cd8d3e9c4ebf94a3d9cf759e59859ed5cb0c77f0e31c279eb207904eaf4"
+  },
+  "historical_plans": "Archived in place through research/README.md and new root authority; no frozen proposal/source/result bytes rewritten or moved.",
+  "preserved": {
+    "benchmarks_approx_local_bytes": "14612248 KiB",
+    "checkpoints_deleted": 0,
+    "datasets_deleted": 0,
+    "research_evidence_deleted": 0,
+    "environments_deleted": 0,
+    "databases_deleted": 0
+  },
+  "large_storage_review_candidates": [
+    {
+      "path": "benchmarks/runs/adequacy-v1",
+      "observed_approx_size": "8.7 GiB",
+      "action": "preserve; selected-parent and replay dependency audit required before pruning"
+    },
+    {
+      "path": "benchmarks/runs/projector-v1",
+      "observed_approx_size": "1.4 GiB",
+      "action": "preserve; source/selection lineage not a cache"
+    }
+  ],
+  "not_done": [
+    "No model/scoring/tokenizer/optimizer run",
+    "No checkpoint pruning",
+    "No source/result relocation",
+    "No public release",
+    "No product focus silently finalized"
+  ],
+  "checks": {
+    "single_active_milestone": true,
+    "model_pause_preserved": true,
+    "latest_frozen_experiment_bindings_intact": true,
+    "python_dashboard_checks_passed": 22,
+    "live_plan_api_verified": true,
+    "visual_plan_verified": true,
+    "model_or_optimizer_runs": 0
+  },
+  "historical_site_entrypoints_updated": true
+}
