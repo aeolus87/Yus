@@ -76,6 +76,15 @@ def standard_run(directory,repo):
     if gates:checks={safe(k):v for k,v in gates.items() if isinstance(v,bool)}
     for key,value in cohort_metrics.items():
         if number(value) is not None:metrics.append({'label':key.replace('_',' ').capitalize(),'value':value,'unit':'count'})
+    if (report or {}).get('experiment_kind')=='frozen_picker_reliability':
+        result=safe(report.get('reason'))
+        candidate=calibration.get('candidate',{})
+        endpoint=candidate.get('selected') or candidate.get('best_safe_diagnostic')
+        if endpoint:
+            label='Calibration' if candidate.get('feasible') else 'Calibration diagnostic only'
+            for key,value in endpoint.get('metrics',{}).items():
+                if number(value) is not None:metrics.append({'label':label+': '+key.replace('_',' '),'value':value,'unit':'count'})
+        code_hash=files.get(str(repo/'src/yus/reliability_probe.py'))
     if evaluation:result='Research evaluation recorded; no automatic promotion'
     if status=='failed':
         failure=next((s['reason'] for s in stages if s['status']=='failed' and s['reason']),None)

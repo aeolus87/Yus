@@ -1,0 +1,77 @@
+{
+  "status": "verified",
+  "checks": {
+    "exact_freeze_assets_plan_code_review_bound": true,
+    "all_train_cal_features_winners_labels_and_menus_reconstructed": true,
+    "full_and_control_head_cpu_refits_match": true,
+    "seven_group_oof_refits_match": true,
+    "all_calibration_frontiers_gates_whole_ties_recomputed": true,
+    "no_development_or_evaluation_artifacts": true,
+    "preflight_race_preserved_without_model_stage": true
+  },
+  "calibration_best_safe_diagnostics": {
+    "candidate": {
+      "supported": 72,
+      "none": 27,
+      "forced_correct": 67,
+      "correct_accepted": 20,
+      "wrong_supported_accepted": 0,
+      "unsupported_accepted": 1,
+      "supported_abstained": 52
+    },
+    "cosine_control": {
+      "supported": 72,
+      "none": 27,
+      "forced_correct": 67,
+      "correct_accepted": 24,
+      "wrong_supported_accepted": 1,
+      "unsupported_accepted": 1,
+      "supported_abstained": 47
+    },
+    "score_fusion_explanatory_control": {
+      "supported": 72,
+      "none": 27,
+      "forced_correct": 67,
+      "correct_accepted": 49,
+      "wrong_supported_accepted": 2,
+      "unsupported_accepted": 1,
+      "supported_abstained": 21
+    }
+  },
+  "train_best_safe_correct_accepted": 95,
+  "oof_best_safe_correct_accepted": 25,
+  "original_cal_score_replay_max_abs_error": 1.1920928955078125e-07,
+  "bound_files_sha256": {
+    "benchmarks/runs/reliability-v1/frozen-picker-02/calibration-rows.json": "85bb7e302e3add7176f083fdf9087f57e944bfc824e80cbf23568cfb11374078",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/oof-scores.json": "c6542b2ec40829b155dc2a43f57afe9bd2b8ae39873b26d5cb10a30c0eddfca5",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/calibration_features.json": "3090c73d231877e4fc2a44e0c91ee05a0745dd63c79ad0843a884abf4fb51fef",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/training_features.started.json": "cc9a9bd7994c53fcac7635a01817b45879e8feded45f2170342d1bb169640fb4",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/report.json": "96bbb4c197e7cd552c1f62b688e9ce4b7f99422c91cacbad394a719c77d83e32",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/calibration_features.started.json": "abe97de4e9a66aa154136439d83dbf308193e838304abb0ed00c180ce5b0ecaa",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/calibration.json": "d45715c2b06d51c4c46351d3784df0cac88997bd2611cbd2b2ab9483e2a73ed5",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/config.json": "0be484d70b62f943e1693b64ad4e6da8f7c188d6da938f9f5d66b5f600d02be7",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/fit_refusal.started.json": "63cefc3764191176959c92b78d90fd4f5c17b798964bc58004a82eee94635c7b",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/fit_refusal.json": "bdf71f704e1aab02eb18db870c3a4893d41315758998feed3b00ae3ac80f2a66",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/score-control-train.json": "787a5679f4c44599f897db8bd21c5ea17f191e2e40a999298dec99a93766fdfa",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/train-rows.json": "567892718b30b3d1917819bfcb70f380a8c95adb8af652497e889ff682a0e4b1",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/training_features.json": "32c260e26bb0bc6918b66f5aa3841ec68f4b7a447d5399103f2536d039f9d435",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/freeze.json": "9936d9f47675df5ee675e66d8a9b453594614564ccb19378219dd6d5c5825942",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/calibration.started.json": "8a4d9a0946d54be59de1e687bae969ef19607813b32e22cf8e23e924913738e2",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/calibration-features.npz": "cb845b19e742203738323e5cf8a50921b3ef8b5be53af4ebbf83aa7f7052c384",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/head.npz": "629dcc80939fe0a4617f68287a836379914dfbcc271fa7a8b5d55a29d7b24b6f",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/score-control.npz": "c91d03d1c64b4580d61de7d9558b25b1f29fa3627e4ae8e3c5a98680d6f7def0",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/train-features.npz": "ba7ddcfc3e585a35af710137d881019eba489b79d03a507aa87c3d0b44bfbc37",
+    "research/reliability-v1/plan.json": "915a3c6efdc64ac94e857d19eff8f087f0ddcbca96317b7b1e280cdcf189a3cd",
+    "research/reliability-v1/plan-review.json": "5d7553a50c4c64cd52b8b96a8a6ae00795a0285b856c1a012f7dd9e8612a5359",
+    "src/yus/reliability_probe.py": "f278703e1cb6cda25137d880b9cca1e48439cd42609d87712eb7152476dc5d5b",
+    "benchmarks/runs/reliability-v1/frozen-picker-01/report.json": "27bb9008818bd7231875c2bb3101527939e8f8354e62d3f1f5a460bffcb09ace"
+  },
+  "limits": [
+    "No model inference, development or evaluation scoring. Geometry verified from exported vectors rather than independently re-encoding texts.",
+    "CPU refits reproduce deterministic fitting, not semantic label correctness. Labels remain provisional and source families few.",
+    "Best-safe endpoints are retrospective calibration diagnostics, not qualified thresholds; all three fail required62/72 useful coverage.",
+    "OOF pooled thresholds are descriptive and selected on pooled training labels, not generalization estimates; fold score calibration differs.",
+    "Empirical1/27 none acceptance does not establish population5%risk. Candidate rejection supports stopping this fixed recipe, not impossibility of refusal learning."
+  ],
+  "outcome": "candidate_rejected_at_calibration_no_adoption"
+}

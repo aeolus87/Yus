@@ -1,0 +1,65 @@
+{
+  "status": "candidate_rejected",
+  "experiment": "Frozen-picker refusal reliability v1",
+  "real_fit_runs": 1,
+  "preflight_stops": 1,
+  "head_parameters": 771,
+  "head_numeric_bytes": 6168,
+  "head_serialized_bytes": 6676,
+  "calibration_cases": 99,
+  "supported": 72,
+  "unsupported": 27,
+  "correct_accepted_required": 62,
+  "wrong_supported_accepted_max": 3,
+  "unsupported_accepted_max": 1,
+  "best_error_constrained_diagnostic": {
+    "candidate": {
+      "supported": 72,
+      "none": 27,
+      "forced_correct": 67,
+      "correct_accepted": 20,
+      "wrong_supported_accepted": 0,
+      "unsupported_accepted": 1,
+      "supported_abstained": 52
+    },
+    "cosine_control": {
+      "supported": 72,
+      "none": 27,
+      "forced_correct": 67,
+      "correct_accepted": 24,
+      "wrong_supported_accepted": 1,
+      "unsupported_accepted": 1,
+      "supported_abstained": 47
+    },
+    "score_fusion_explanatory_control": {
+      "supported": 72,
+      "none": 27,
+      "forced_correct": 67,
+      "correct_accepted": 49,
+      "wrong_supported_accepted": 2,
+      "unsupported_accepted": 1,
+      "supported_abstained": 21
+    }
+  },
+  "threshold_promoted": false,
+  "encoder_changed": false,
+  "picker_changed": false,
+  "development_scored": false,
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "independent_verification": "result-verification.json",
+  "training_group_concentration": {
+    "sizes": [
+      68,
+      48,
+      12,
+      8,
+      3,
+      1,
+      1
+    ],
+    "largest_two_share": 0.8226950354609929
+  },
+  "interpretation": "No feasible threshold meets the joint reliability target. Strong training performance does not transfer. The data diversity and feature dimensionality hypotheses are not causally separated. Explanatory control is not a fallback model.",
+  "next_step": "Audit independent training-family diversity and label consistency before another model experiment; preserve all heldout assignments."
+}

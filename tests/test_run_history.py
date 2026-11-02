@@ -109,3 +109,16 @@ def test_visual_details_keep_issue_counts_and_practice_summary_without_scores(tm
     assert detail['issues'][0]['count']==6 and len(detail['issues'][0]['examples'])==4
     assert detail['practice_summary']=={'menu_sizes':[2,8,3],'includes_no_match':True,'includes_multiple_correct':True,'reload_difference':0.0}
     assert 'must not be copied' not in json.dumps(detail)
+
+def test_refusal_run_shows_failed_calibration_as_diagnostic_only(tmp_path):
+    history,directory=fixture(tmp_path,'candidate_rejected')
+    report=json.loads((directory/'report.json').read_text())
+    report.update(experiment_kind='frozen_picker_reliability',reason='No feasible refusal cutoff',
+                  calibration={'candidate':{'feasible':False,'selected':None,'best_safe_diagnostic':{'metrics':{'correct_accepted':4,'unsupported_accepted':0}}}},
+                  checks={'calibration_reliability_passed':False})
+    save(directory/'report.json',report);history.sync(force=True)
+    detail=history.detail(history.list()['runs'][0]['id'])
+    assert detail['outcome']=='No feasible refusal cutoff'
+    assert detail['checks']['calibration_reliability_passed'] is False
+    assert detail['metrics'][0]['label'].startswith('Calibration diagnostic only:')
+    assert 'scores' not in json.dumps(detail)

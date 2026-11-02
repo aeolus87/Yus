@@ -1,0 +1,106 @@
+{
+  "scope": "Existing training metadata and already-exported training winner labels only; no new model scoring or heldout construction",
+  "training_cases": 141,
+  "lineage_groups": 7,
+  "sizes_descending": [
+    68,
+    48,
+    12,
+    8,
+    3,
+    1,
+    1
+  ],
+  "largest_two_case_share": 0.8226950354609929,
+  "case_weighted_effective_group_count": 2.7817265985728277,
+  "effective_count_note": "Inverse concentration of group sizes; descriptive, not a statistical independent sample size.",
+  "groups": {
+    "train:ace392e851e77e4c264b": {
+      "cases": 48,
+      "supported": 46,
+      "none": 2,
+      "valid_selected_action": 46,
+      "invalid_selected_action": 2,
+      "owner_reviewed": 3,
+      "sources": {
+        "SGD": 48
+      }
+    },
+    "train:19763d538e8f7503cf0a": {
+      "cases": 68,
+      "supported": 44,
+      "none": 24,
+      "valid_selected_action": 39,
+      "invalid_selected_action": 29,
+      "owner_reviewed": 23,
+      "sources": {
+        "SGD": 19,
+        "When2Call": 49
+      }
+    },
+    "train:1713fc890944ee6e178b": {
+      "cases": 1,
+      "supported": 0,
+      "none": 1,
+      "valid_selected_action": 0,
+      "invalid_selected_action": 1,
+      "owner_reviewed": 1,
+      "sources": {
+        "When2Call": 1
+      }
+    },
+    "train:4e4f20694ebb86a4237c": {
+      "cases": 12,
+      "supported": 5,
+      "none": 7,
+      "valid_selected_action": 2,
+      "invalid_selected_action": 10,
+      "owner_reviewed": 4,
+      "sources": {
+        "When2Call": 12
+      }
+    },
+    "train:58a67aaad77111176767": {
+      "cases": 3,
+      "supported": 2,
+      "none": 1,
+      "valid_selected_action": 1,
+      "invalid_selected_action": 2,
+      "owner_reviewed": 1,
+      "sources": {
+        "When2Call": 3
+      }
+    },
+    "train:d2b7494f841fd2d20a12": {
+      "cases": 1,
+      "supported": 1,
+      "none": 0,
+      "valid_selected_action": 1,
+      "invalid_selected_action": 0,
+      "owner_reviewed": 1,
+      "sources": {
+        "When2Call": 1
+      }
+    },
+    "bundle:46d1b4b7b7848facb009": {
+      "cases": 8,
+      "supported": 6,
+      "none": 2,
+      "valid_selected_action": 6,
+      "invalid_selected_action": 2,
+      "owner_reviewed": 0,
+      "sources": {
+        "When2Call": 8
+      }
+    }
+  },
+  "conclusion": "Seven named groups are highly unbalanced. This and family-OOF weakness support concern about transfer; do not establish diversity as the sole cause or guarantee that adding rows fixes the model.",
+  "next_data_audit": [
+    "Audit source/domain/label-type concentration, supported vs unsupported mix and selected-winner validity within each training group.",
+    "Check exact/normalized/semantic aliases and annotation-policy contradictions using training data only. Known alias grouping already performed remains binding.",
+    "New training collection should add genuinely independent API/action families with full-menu valid sets, not replicas of dominant families. Keep current calibration/development/evaluation assignments immutable.",
+    "Freeze a construction plan and independent review before collecting/labeling more cases; avoid selecting examples to repair specific heldout errors."
+  ],
+  "research_evaluation_scored": false,
+  "protected_confirmation_opened": false
+}

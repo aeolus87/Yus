@@ -12,13 +12,23 @@ const definitions=[
  ['Check new examples',['development-baseline','development-candidate','calibration'],'Check examples that were not used to teach the model.'],
  ['Final test',['evaluation-baseline','evaluation-candidate'],'Measure the original and new models on the reserved final test.']
 ];
-function name(r){const n=r.name||'';if(n.startsWith('applicability-bce-'))return `Model experiment #${Number(n.split('-').at(-1))}`;if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('seed-contract-repair-'))return 'Data check · repaired seed';if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
+function name(r){const n=r.name||'';if(n.startsWith('frozen-picker-'))return `Refusal check · attempt ${Number(n.split('-').at(-1))}`;if(n.startsWith('applicability-bce-'))return `Model experiment #${Number(n.split('-').at(-1))}`;if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('seed-contract-repair-'))return 'Data check · repaired seed';if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
 function state(stages){return stages.some(s=>s.status==='failed')?'failed':stages.some(s=>s.status==='blocked')?'blocked':stages.length&&stages.every(s=>s.status==='passed')?'passed':stages.length?'pending':'unreached';}
 function step(title,raw,description){return {title,raw,description,status:state(raw),seconds:raw.length&&raw.every(s=>typeof s.seconds==='number')?raw.reduce((a,s)=>a+s.seconds,0):null};}
 function flow(r){let nodes=[],note='Follow the arrows. Click a step for details. These are grouped phases; individual scoring jobs can be interleaved.';
  if(r.kind==='engineering_smoke'){
  const defs=[['Lock the setup',['freeze'],definitions[2][2]],['Try a tiny practice batch',['smoke'],'Use artificial requests to test learning, saving and loading. This measures the machinery, not accuracy.']];
  if(r.stages.some(s=>s.name.startsWith('smoke-score')||s.name==='smoke-binding'))defs.push(['Remember the saved model',['smoke-binding'],'Record the saved model fingerprint so later checks use the same files.'],['Check the original model',['smoke-score-baseline'],'Load and score the original model in a fresh process.'],['Check the saved test model',['smoke-score-candidate'],'Load and score the saved practice model in a fresh process.']);
+ nodes=defs.map(([t,keys,d])=>step(t,r.stages.filter(s=>keys.includes(s.name)),d));
+ }else if(r.stages.some(s=>s.name==='training_features')){
+ const defs=[
+ ['Read the training examples',['training_features'],'Use the original frozen model to read requests and actions. The action picker does not learn or change.'],
+ ['Teach a refusal checker',['fit_refusal'],'Train a small checker on whether the selected action can really help. Hold out entire training families to inspect memorization.'],
+ ['Read the calibration examples',['calibration_features'],'Read a separate group of examples without teaching the checker their answers.'],
+ ['Check the refusal rule',['calibration'],'Find whether one cutoff can keep enough correct answers while limiting wrong answers and unsupported requests. Stop if none works.'],
+ ['Check new examples',['development_features','development'],'Use the frozen cutoff on development examples. These have been inspected before, so they are exploratory evidence.'],
+ ['Measure speed and size',['resource_verification'],'Only after quality passes, measure the complete request handler in fresh processes.'],
+ ['Reserved evaluation',[],'The reserved evaluation is not available to this experiment runner.']];
  nodes=defs.map(([t,keys,d])=>step(t,r.stages.filter(s=>keys.includes(s.name)),d));
  }else if(['legacy_experiment','data_audit'].includes(r.kind)){
  note='These are recorded result checks. Their execution order was not recorded; the lines show grouping, not a timeline.';
@@ -27,7 +37,7 @@ function flow(r){let nodes=[],note='Follow the arrows. Click a step for details.
  // Preserve unknown stages rather than silently hiding future runner versions.
  const known=new Set(nodes.flatMap(n=>n.raw.map(s=>s.name)));
  for(const s of r.stages)if(!known.has(s.name))nodes.push(step(friendlyCheck(s.name),[s],'An additional recorded step from this run.'));
- if(r.kind==='experiment'&&r.status==='candidate_rejected'&&Object.values(r.checks||{}).some(v=>v===false)){const quality=nodes.find(n=>n.raw.some(s=>s.name==='calibration'));if(quality){quality.status='blocked';quality.explanation='The scoring finished, but the model did not meet the required quality targets. This is a failed result check, not a software crash.';}}
+ if(r.kind==='experiment'&&r.status==='candidate_rejected'&&Object.values(r.checks||{}).some(v=>v===false)){const quality=nodes.find(n=>n.raw.some(s=>s.name===(r.checks.development_reliability_passed===false?'development':'calibration')));if(quality){quality.status='blocked';quality.explanation='The scoring finished, but the model did not meet the required quality targets. This is a failed result check, not a software crash.';}}
  const stop=nodes.find(n=>['failed','blocked'].includes(n.status));
  for(const n of nodes)if(n.status==='unreached')n.explanation=stop?`This step did not run. The run stopped at “${stop.title}”. No result exists for this step.`:'No execution was recorded for this step.';
  return {nodes,note,stop,summary:statuses[r.status]||r.status};

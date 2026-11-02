@@ -1,0 +1,219 @@
+{
+  "date": "2026-11-02",
+  "status": "Candidate rejected; interpretation only, no fallback or new experiment",
+  "scope": {
+    "read": "Exported report/calibration/fit/control-training reports only. No additional scoring or feature/model work.",
+    "not_opened": [
+      "Development data/scores for this candidate",
+      "Reserved research evaluation",
+      "Protected confirmation"
+    ],
+    "write": "Only research/reliability-v1/research-interpretation.json"
+  },
+  "finding": {
+    "calibration": {
+      "candidate": {
+        "feasible": false,
+        "selected": null,
+        "best_error_constrained_diagnostic": {
+          "cut": 1.5470972920030106,
+          "metrics": {
+            "supported": 72,
+            "none": 27,
+            "forced_correct": 67,
+            "correct_accepted": 20,
+            "wrong_supported_accepted": 0,
+            "unsupported_accepted": 1,
+            "supported_abstained": 52
+          },
+          "gates": {
+            "forced": true,
+            "useful": false,
+            "unsupported": true,
+            "wrong_supported": true
+          }
+        }
+      },
+      "cosine_control": {
+        "feasible": false,
+        "selected": null,
+        "best_error_constrained_diagnostic": {
+          "cut": 0.5835031270980835,
+          "metrics": {
+            "supported": 72,
+            "none": 27,
+            "forced_correct": 67,
+            "correct_accepted": 24,
+            "wrong_supported_accepted": 1,
+            "unsupported_accepted": 1,
+            "supported_abstained": 47
+          },
+          "gates": {
+            "forced": true,
+            "useful": false,
+            "unsupported": true,
+            "wrong_supported": true
+          }
+        }
+      },
+      "score_fusion_explanatory_control": {
+        "feasible": false,
+        "selected": null,
+        "best_error_constrained_diagnostic": {
+          "cut": 0.7244759248449307,
+          "metrics": {
+            "supported": 72,
+            "none": 27,
+            "forced_correct": 67,
+            "correct_accepted": 49,
+            "wrong_supported_accepted": 2,
+            "unsupported_accepted": 1,
+            "supported_abstained": 21
+          },
+          "gates": {
+            "forced": true,
+            "useful": false,
+            "unsupported": true,
+            "wrong_supported": true
+          }
+        }
+      }
+    },
+    "required_correct_accepted": 62,
+    "training_in_sample": {
+      "supported_correct_accepted": 95,
+      "supported_total": 104,
+      "wrong_supported_accepted": 0,
+      "none_accepted": 1,
+      "none_total": 37
+    },
+    "lineage_folds": [
+      {
+        "group": "bundle:46d1b4b7b7848facb009",
+        "n": 8,
+        "valid_winners": 6,
+        "invalid_winners": 2,
+        "auc": 1.0
+      },
+      {
+        "group": "train:1713fc890944ee6e178b",
+        "n": 1,
+        "valid_winners": 0,
+        "invalid_winners": 1,
+        "auc": null
+      },
+      {
+        "group": "train:19763d538e8f7503cf0a",
+        "n": 68,
+        "valid_winners": 39,
+        "invalid_winners": 29,
+        "auc": 0.7541998231653404
+      },
+      {
+        "group": "train:4e4f20694ebb86a4237c",
+        "n": 12,
+        "valid_winners": 2,
+        "invalid_winners": 10,
+        "auc": 0.55
+      },
+      {
+        "group": "train:58a67aaad77111176767",
+        "n": 3,
+        "valid_winners": 1,
+        "invalid_winners": 2,
+        "auc": 0.0
+      },
+      {
+        "group": "train:ace392e851e77e4c264b",
+        "n": 48,
+        "valid_winners": 46,
+        "invalid_winners": 2,
+        "auc": 0.3804347826086957
+      },
+      {
+        "group": "train:d2b7494f841fd2d20a12",
+        "n": 1,
+        "valid_winners": 1,
+        "invalid_winners": 0,
+        "auc": null
+      }
+    ],
+    "largest_two_group_case_count": 116,
+    "training_case_total": 141,
+    "pooled_oof_note": "Descriptive training-only screen, not final calibration or independent confirmation. Different fitted fold heads share pooled logit scale only approximately.",
+    "decision": "No cutoff meets the joint calibration requirement; stopping before development/evaluation is correct. Best-safe diagnostic cuts are not exported operating profiles."
+  },
+  "interpretation": [
+    {
+      "claim": "The tested high-dimensional acceptance readout does not generalize adequately.",
+      "strength": "Direct result for this exact recipe.",
+      "explanation": "It attains a feasible in-sample point but only20/72correctly accepted calibration cases under the error constraints, versus required62. Frozen encoder and fixed winner mean this is a rejection/readout failure, not a new ranking collapse. C.01L2 and standardization did not prevent a large fit/transfer gap. This is compatible with overfitting and/or source/target shift; it does not uniquely identify which."
+    },
+    {
+      "claim": "The semantic-coordinate head did not justify its added complexity.",
+      "strength": "Direct comparison on the same calibration cohort/constraints.",
+      "explanation": "Rawcos permits24/72correct accepted and the prespecifiedtwo-scorecontrol49/72, compared with20/72for770features. Both controls also fail62, so do not adopt the control as fallback. The added coordinates may encode family-specific cues or suffer restricted linear extrapolation. Their failure does not prove semantic information absent from the basevectors or all richerheads useless."
+    },
+    {
+      "claim": "Lineage-dependent transfer is uneven.",
+      "strength": "Direct descriptive evidence, not a population estimate.",
+      "explanation": "Seven recorded groups have sizes68,48,12,8,3,1,1; two contain116/141cases. The48casegroup contains46valid and only2invalid winners, making its.380AUC particularly fragile. The8casegroupAUC1 and3casegroupAUC0 are tiny-sample results. Singletons have undefinedAUC. Do not invert a score or choose a family-specific policy from these outcomes."
+    },
+    {
+      "claim": "Insufficient family diversity is plausible, not proven as the bottleneck.",
+      "strength": "Hypothesis supported by concentration and uneven held-group behavior.",
+      "explanation": "Recorded lineage concentration is an observation about provenance/group construction, not a direct count of independent semantic situations. A giant connected group may arise from shared options, templates or transitive relations rather than one uniform family. Head capacity, target construction, action-description coverage, distribution shift and representation limitations remain alternatives. There was no controlled intervention increasing independent families while holding other factors fixed."
+    },
+    {
+      "claim": "Pooled OOF is a warning, not the decisive calibrated-model estimate.",
+      "strength": "Methodological limit.",
+      "explanation": "The reported25correct/2wrong/1none pool combines predictions from different fitted heads/scalers and classpriors. Its one pooledcut does not calibrate the final141casehead. Per-group results and finalhead independentcalibration provide stronger interpretation. Neither overlappingtrainingfolds nor seven group IDs are seven independent model replications."
+    }
+  ],
+  "strongest_next_reliability_move": {
+    "decision": "Qualify the TRAIN data and target coverage before collecting more examples or training another model. Keep encoder/picker/defaultprofile and all failed artifacts unchanged.",
+    "reason": "AnotherC,MLP,featurefusionorencoderloss would add hypotheses without establishing what independent support-boundary situations the fitting set actually contains. More rows from the same generator/template may increase memorization instead of support transfer.",
+    "not_a_model_claim": "The audit does not promise that data collection alone fixes reliability, and does not select a successful learner. It must be allowed to conclude that sourcegroups or current target definitions are insufficiently understood."
+  },
+  "one_concrete_train_only_qualification_audit": {
+    "artifact": "A versioned141caseprovenance-and-coverage manifest plus a short qualification verdict. No new model or score computation.",
+    "inputs": "Only the existing141training cases, their original source/provenance records, declared valid-option sets, and preexisting lineage construction. Do not inspect calibration failures or evaluation text to design new training examples.",
+    "steps": [
+      "Reconstruct each trainingcase’s original sourceID, sourceutterance, authoring/generationbatch, parent/example lineage and transformations. Explicitly mark unknown provenance rather than fabricating independence.",
+      "Reconstruct the seven group memberships and edges that joined them. Explain why68and48cases are connected: sharedsource, paraphrase/template, menu/description reuse, or merely transitive linking. Preserve both original groupIDs and audited causal provenance; do not silently regroup untilvalidationlooksbetter.",
+      "Inventory TRAIN coverage by declared operation/object/requestedattribute, actionconditions, supported/none/multiplevalid status, menu size, omitted-valid-action status and reviewed near-miss operation. Distinguish absence of a capability from different arguments to a covered capability. Use the existing operational contract, not a newly invented action family that makes labels easier.",
+      "Account for exact/near request duplicates, reused descriptions/menus and repeated transformation scaffolds. Report occurrence counts AND unique provenance units; do not treat every paraphrase/option-subset variant as an independent observation. No embedding-based newscoresearch is required.",
+      "Conduct source-blinded label/clarity review of the141TRAIN menus: show request and full options, hide originalvalidset, selectedwinner, modelscores and familyperformance. Reviewers enumerate all valid actions ornone and flag missingcontext/conditionalcoverage. Seal before joining oldlabels. AIagreement remains provisional; sourcefacts cannot resolve every operational ambiguity.",
+      "Publish a gap register containing only training-observed missing/uncertain boundaryconditions and provenance gaps, with exampleIDs and contractreason. Preserve all original labels/cases. Flags are not permission to drop, relabel or duplicate cases to rescue the closed benchmark.",
+      "Produce a collection specification from that register: independent source/authoringunits; naturally phrased requests; descriptions varying within a stable capabilitycontract; gold-present and gold-absent menus; close but explicitly invalid operations; all-valid alternatives where supported. Avoid cloning model mistakes or one promptfamily. Reserve new sourcefamilies for later calibration/evaluation before any subsequenttraining."
+    ],
+    "qualification_outputs": [
+      "Traceability completeness and unknowns, not just casecount.",
+      "Lineage-group explanation and independent-unit accounting.",
+      "Coverage matrix with observed conditions, unsupportedconditions and unreviewedcells clearly separated.",
+      "Blind-review agreement/disagreement with reasons and sourcebindings, not a claimed population label-error rate.",
+      "A collectiondecision for each identifiedgap: keepcontract, clarifycontractwithowner, obtainindependentexamples, ordeclareunsupportedscope.",
+      "A split/reservationplan before newdata scores, preserving current reserved evaluation/protectedconfirmation."
+    ],
+    "decision_branches": [
+      "If largegroups are mainly bookkeeping/menu-sharing, repair the provenance interpretation first; do not infer lowsemanticdiversity from groupcount alone.",
+      "If intended labels require missingcontext or unstated capabilityconditions, clarify and version the target before collection. Do not claim that larger quantity will cure target ambiguity.",
+      "If labels are clear but trainingexamples repeat a narrow set of independent situations, collect genuinely different sourcefamilies covering those specific conditions, with fresh reservations.",
+      "If provenance and target coverage are adequate, the frozenlinearreadout/representation limitation becomes a stronger remaining hypothesis. That warrants a separately researched learner experiment, not a posthocC/MLPsearch here."
+    ],
+    "no_invented_sample_target": "Do not promise a fixed number of new examples/families guarantees success. Determine collectionscope from the audited gaps, uncertainty and operational risk, then freeze a bounded next plan. This interpretation specifies no magic count."
+  },
+  "stop_boundaries": [
+    "Closefrozen-picker-02; no parametersearch, thresholdrescue or explanatory-controlpromotion.",
+    "Keep development/evaluation unscored for the rejected candidate; no resource/adoptionclaim follows from calibration failure.",
+    "No causalclaim that trainingfamilydiversity alone explains the failure.",
+    "Do not reuse newly collectedexamples for both fitting and acceptance; keep family/source separation and independentcalibration explicit.",
+    "No defaultmodelchange, newencodertraining or protectedfinalaccess follows from this note."
+  ],
+  "report_bindings": {
+    "benchmarks/runs/reliability-v1/frozen-picker-02/report.json": "96bbb4c197e7cd552c1f62b688e9ce4b7f99422c91cacbad394a719c77d83e32",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/calibration.json": "d45715c2b06d51c4c46351d3784df0cac88997bd2611cbd2b2ab9483e2a73ed5",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/fit_refusal.json": "bdf71f704e1aab02eb18db870c3a4893d41315758998feed3b00ae3ac80f2a66",
+    "benchmarks/runs/reliability-v1/frozen-picker-02/score-control-train.json": "787a5679f4c44599f897db8bd21c5ea17f191e2e40a999298dec99a93766fdfa"
+  }
+}
