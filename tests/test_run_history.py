@@ -38,6 +38,16 @@ def test_trained_extension_history_identifies_encoder_transfer_and_reused_arms(t
     assert 'banking head/instruction excluded' in detail['scope'] and 'prior two arms reused' in detail['scope']
     assert len(detail['metrics'])==27
 
+def test_data_qualification_history_never_claims_model_evaluation(tmp_path):
+    directory=tmp_path/'benchmarks/runs/data-qualification-v1/satisfaction-seed-01'
+    save(directory/'report.json',{'status':'research_gates_passed','experiment_kind':'satisfaction_data_qualification',
+        'reason':'Qualified a small data seed, not model training','qualification_counts':{'training_requests':64,'uncertainty_probes':4},
+        'evaluation_scored':False,'protected_confirmation_opened':False,'stages':[{'stage':'independent_labels','status':'passed'}]})
+    history=History(tmp_path/'history.sqlite3',repo=tmp_path);history.sync(force=True)
+    detail=history.detail(history.list()['runs'][0]['id'])
+    assert detail['evaluation_scored'] is False and detail['protected_confirmation_opened'] is False
+    assert detail['metrics']==[{'label':'Training requests','value':64,'unit':'count'},{'label':'Uncertainty probes','value':4,'unit':'count'}]
+
 def save(path,data):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(data))
 
 def fixture(tmp_path,status='blocked'):

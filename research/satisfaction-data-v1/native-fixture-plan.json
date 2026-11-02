@@ -1,0 +1,49 @@
+{
+  "status": "pending_independent_execution_review_no_native_fixture_executed",
+  "commands": {
+    "python": [
+      ".venv-data-review/bin/python",
+      "research/satisfaction-data-v1/native/python_contracts.py"
+    ],
+    "javascript": [
+      "node",
+      "research/satisfaction-data-v1/native/javascript_contracts.cjs"
+    ],
+    "go": [
+      "go",
+      "run",
+      "research/satisfaction-data-v1/native/go_contracts.go"
+    ],
+    "rust_compile": [
+      "rustc",
+      "--edition=2021",
+      "research/satisfaction-data-v1/native/rust_contracts.rs",
+      "-o",
+      "<temporary_directory>/rust_contract_fixtures"
+    ],
+    "rust_run": [
+      "<temporary_directory>/rust_contract_fixtures"
+    ]
+  },
+  "env_constraints": {
+    "GOTOOLCHAIN": "local",
+    "GOPROXY": "off",
+    "GOSUMDB": "off",
+    "GOCACHE": "<temporary_directory>/go-cache"
+  },
+  "fixtures": {
+    "python": 8,
+    "javascript": 8,
+    "go": 4,
+    "rust": 4
+  },
+  "output": "Every fixture asserts exact typed or structured output and emits one JSONL record with operation/input/expected/actual/matched.24nativeoperation witnesses, not96requestexecution labels.",
+  "boundaries": [
+    "No network/file workloads in wrappers. Interpreter/compiler mayreadinstalledtoolchain andwritetemporarybuildcache only.",
+    "Do not count simulated-languageexecution. Anymissingruntime/compilefailure is reported as unavailable/failed.",
+    "One passedfixture cannotproveallclauses or universal inability. Natural-language labels still need independent source-semanticreview.",
+    "Rustoptionalpair usesnative Option<(&str,&str)>; JSON witnesses serializepairas2elementarray andNoneasnull conceptually, fixtureexamplespresentmatchesonly."
+  ],
+  "each_command_timeout_seconds": 120,
+  "temporary_path_substitution": "Only a newly allocated system temp directory may replace the literal <temporary_directory> tokens. No other argv rewriting; subprocesses run from repository root."
+}

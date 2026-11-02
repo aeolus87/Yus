@@ -1,0 +1,67 @@
+{
+  "status": "research_gates_passed",
+  "experiment_kind": "satisfaction_data_qualification",
+  "reason": "Qualified 64 fitting, 16 calibration and 16 development examples, plus 4 separate uncertain probes. Two independent AI reviewers and native witnesses; no model training or accuracy test.",
+  "scope": "Small controlled AI-reviewed qualification seed; owned wrappers, related semantic templates, no human-gold or training-sufficiency claim. Initial exposed reviewer discarded.",
+  "qualification_counts": {
+    "tool_contracts": 24,
+    "native_languages": 4,
+    "native_witnesses": 24,
+    "reviewed_requests": 100,
+    "qualified_reviewers": 2,
+    "discarded_review_attempts": 1,
+    "training_requests": 64,
+    "calibration_requests": 16,
+    "development_requests": 16,
+    "uncertainty_probes": 4,
+    "near_miss_unsupported_requests": 36,
+    "unrelated_unsupported_requests": 12,
+    "multiple_valid_requests": 2
+  },
+  "stages": [
+    {
+      "stage": "source_research",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "source_contracts",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "native_fixtures",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "independent_labels",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "leakage_audit",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "environment",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "data_exports",
+      "status": "passed",
+      "seconds": null
+    }
+  ],
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "checks": {
+    "source_contracts_reviewed": true,
+    "native_operation_witnesses_passed": true,
+    "two_qualified_independent_reviews": true,
+    "unknowns_excluded_from_supervised": true,
+    "export_rows_and_hashes_verified": true
+  }
+}

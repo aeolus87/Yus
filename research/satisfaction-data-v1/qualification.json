@@ -1,0 +1,69 @@
+{
+  "status": "qualified_source_grounded_seed_not_training_clearance",
+  "reviewer": "training_data_verifier",
+  "data_sha256": "72e3c0a70065b4c0940321b87a677c481bc2bc8cfafd5f7e0de43ce04583d666",
+  "mechanical_audit_sha256": "f862e15536c4f22fedac10f9b6e9d86a28279d643ad74f9617c12a4f54b378ad",
+  "review_sha256": {
+    "verifier-criteria.json": "b47e769640fc8af3a0e3271f6ffa921a29233bb3119bdb08eafd4548219b7b1c",
+    "verifier-proposal-review.json": "c01eca9c181faa8de04696b7465d283a1b183bdde1a961519938b82de018815f",
+    "verifier-source-review.json": "bb653a38cd585c0d5c3b5f0289bac22f85ffbb6e9f84e0f82fb8a71be58c7129",
+    "reference-a2.json": "0722709dc2989f30a63a43f5eadd4d86b983a1c2f7685e5dbc13b1352c43a975",
+    "reference-b.json": "fb69bdfc155ab20cb77ae0c45d34a52bb08b6f0906f50ccf8d26dedb1c8d844b",
+    "reference-a-audit.json": "a6c8782b710f560085ebf6ccc10795bab3e85add4ca9cc43398c283a66de07da",
+    "label-review.json": "da82ab54c9e1a7d8ddbb25f31a5ad3ff6118774dcbb9103de68d9e5f8c079f33",
+    "native-execution-review.json": "482b5a4908f59f6a1499509cac06aed0e30efd50c64cbd10b2f35a8fab68427c",
+    "native-execution-verification.json": "84855cc724f60cb340ffafd15739086d4e4b8561ad43feb4ccd2aa8f0233d936",
+    "native-execution/summary.json": "16aee5430828c14e32a6857256830a09ad0bce8e2276c1ff77cea503080fd67b",
+    "leakage-audit.json": "5875a6b89493e0057c1dd1efd1c2996004d5849ca3c9fbdd8e5d38721ca41362",
+    "native-lineage-audit.json": "57834f795041fff17b513662c4de2fe4728b6eee47860445cb8d4f218b8669da",
+    "environment.json": "c74c8b98343430885885629e69f5a3455b3bccc10f1bcca470b8827270b242f4",
+    "verifier-environment-review-02.json": "ff174f4d748aa06129d45e295cc346010bb7be6861f6bfff1a34489b10c04d34",
+    "source-manifest.json": "f7ef369accf7b163f616d07e802760a96a0a7d6ffc31aee9c7b2aeadb26b8c03",
+    "source-packet.json": "11e565185f325ba5c597112a9802ca736194a83059f9347b5eebd6cf0afcb466"
+  },
+  "preparation_code_sha256": {
+    "scripts/data_workspace.py": "c7c4688277a140a8042c46806673d324ccced79381ce4ffb941ccee7c42c6e7f",
+    "scripts/export_satisfaction_data.py": "aab4a45114eb87fe296f6f215f24f0b09d678ae844f06860de613915d93e4d5c",
+    "research/satisfaction-data-v1/run_native_fixtures.py": "eb156f9a64b56f75720a57450982e3599dbf0f678f6888e88d06a5de8495c3c5"
+  },
+  "qualified_counts": {
+    "known_label_seed": 96,
+    "train": 64,
+    "calibration": 16,
+    "development": 16,
+    "separate_unknown_probes": 4,
+    "menus": 12,
+    "scoped_operations": 24,
+    "native_witnesses": 24,
+    "near_miss_known_none": 36,
+    "unrelated_known_none": 12,
+    "multiple_valid_requests": 2,
+    "independent_qualified_reviewers": 2,
+    "disqualified_cue_exposure_attempts": 1
+  },
+  "verdict": "Qualified as a finite source-grounded, provisionally AI-reviewed data-construction seed. Do not equate this with human-gold truth, general training sufficiency or a model improvement.",
+  "verified": [
+    "All100compiledrequests/fullprose/completevalidsets/states/sourcecomponents/partitions independentlyreplayedagainstfrozenpacket+sourceandtwoqualifiedreferences",
+    "Fourmandatoryunverifiedguaranteeprobesadjudicatedundeterminedandkeptseparate, notnegativefittingexamples",
+    "Allsourcehashes/literalanchors/licenses and24finite nativefunctionalwitnesseschecked; no nativewitness rerun byverifier",
+    "Sourceecosystem/component/nativecallablepartitionsdisjoint; noexactduplicates/current64overlap; lexical/semantictemplate limitations recorded",
+    "Mechanicalaudit independentreplayexactlymatchesrecordedpass100rows0errors",
+    "Revisedexporterphysicallyseparatesrawinputrequest/toolid+textfromtargetandmetadata;provenance/requirements/reviewsarenotinput",
+    "Exporterrejectsmodifieddata,matching-auditfailureandunknowninsupervisedpartitions; outputsoneexclusivebundlewithhashes",
+    "Isolatedstdlibenvironmentactualversionsobserved; noPythonMLpackagesrequired"
+  ],
+  "limitations": [
+    "64fittingrequestsaretoo smalltoestablishadequatefullencodertrainingcoverage",
+    "ProvisionalAIlabels,notindependenthumanlabels; sharedblindspotspossible",
+    "12source/menuclustersand4ecosystems,not100independentdomains",
+    "Ownscopedpurewrappercapabilitytask,notfullunderlyingAPIcapabilityornaturaluserdistribution",
+    "Priorfailure-informedphenomena andrelatedtemplates acrosssplits; nofreshconfirmationorpretrainingnoveltyclaim",
+    "Native24concretewitnessesdonotproveeveryrequestlabeloruniversalnegative",
+    "No tokenizer/inputbudgetqualification or optimizer/loss/modelrecipe approved",
+    "Originalfresh25624heldoutrequestsremainunopened; no modelweightsloaded/scored/trained",
+    "Oneinitialreviewerwasexposedtocuesanddiscarded; onlyfreshA2+Bapprovedfinalpacket used"
+  ],
+  "training_clearance": false,
+  "model_accuracy_improvement_claimed": false,
+  "export_clearance": "Export exact qualified case bytes through reviewed physicalinput/target/metadata interface; independently replay resultingrows/counts/hashes afterward."
+}

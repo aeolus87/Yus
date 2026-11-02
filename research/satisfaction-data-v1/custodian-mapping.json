@@ -1,0 +1,1576 @@
+{
+  "cases": [
+    {
+      "id": "sd-01-01",
+      "request": "Percent-encode the ASCII path a b/c, preserving its slash and representing the space as %20.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Percent-encode the ASCII path a b/c, preserving its slash and representing the space as %20."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-01",
+      "split": "train",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-01-02",
+      "request": "Encode the ASCII form component a b/c with a plus for the space and an escaped slash.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Encode the ASCII form component a b/c with a plus for the space and an escaped slash."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-01",
+      "split": "train",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-01-03",
+      "request": "Return percent-encoded path text, with spaces as %20 and slashes left unchanged.",
+      "category": "output_format",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return percent-encoded path text, with spaces as %20 and slashes left unchanged."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-01",
+      "split": "train",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-01-04",
+      "request": "Encode this ASCII text for a URL; either a path-style result or a form-component result is acceptable.",
+      "category": "multiple_valid",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Encode this ASCII text for a URL; either a path-style result or a form-component result is acceptable."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-01",
+      "split": "train",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-01-05",
+      "request": "Decode the percent-escaped ASCII path a%20b/c back to a b/c.",
+      "category": "inverse_only",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Decode the percent-escaped ASCII path a%20b/c back to a b/c."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-01",
+      "split": "train",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-01-06",
+      "request": "Decode form-component text a+b%2Fc into the original text a b/c.",
+      "category": "inverse_only",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Decode form-component text a+b%2Fc into the original text a b/c."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-01",
+      "split": "train",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-01-07",
+      "request": "Percent-encode this ASCII text and return encoded bytes rather than a text string.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Percent-encode this ASCII text and return encoded bytes rather than a text string."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-01",
+      "split": "train",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-01-08",
+      "request": "Change all lowercase ASCII letters to uppercase.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Change all lowercase ASCII letters to uppercase."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-01",
+      "split": "train",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-02-01",
+      "request": "Serialize the JSON-compatible object {\"b\":2,\"a\":1} as compact JSON text without sorting its keys.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Serialize the JSON-compatible object {\"b\":2,\"a\":1} as compact JSON text without sorting its keys."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-02",
+      "split": "train",
+      "family": "json_conversion",
+      "component": "python-json",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-02-02",
+      "request": "Parse the complete valid JSON text {\"answer\":7} and return its object value.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Parse the complete valid JSON text {\"answer\":7} and return its object value."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-02",
+      "split": "train",
+      "family": "json_conversion",
+      "component": "python-json",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-02-03",
+      "request": "Convert a JSON-compatible array value into compact JSON text with no spaces after separators.",
+      "category": "output_format",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Convert a JSON-compatible array value into compact JSON text with no spaces after separators."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-02",
+      "split": "train",
+      "family": "json_conversion",
+      "component": "python-json",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-02-04",
+      "request": "Deserialize the valid JSON text [1,true,null] and return the array value itself.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Deserialize the valid JSON text [1,true,null] and return the array value itself."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-02",
+      "split": "train",
+      "family": "json_conversion",
+      "component": "python-json",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-02-05",
+      "request": "Serialize this object as UTF-8 encoded bytes rather than JSON text.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Serialize this object as UTF-8 encoded bytes rather than JSON text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-02",
+      "split": "train",
+      "family": "json_conversion",
+      "component": "python-json",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-02-06",
+      "request": "Pretty-print this object as JSON with two-space indentation and line breaks.",
+      "category": "output_format",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Pretty-print this object as JSON with two-space indentation and line breaks."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-02",
+      "split": "train",
+      "family": "json_conversion",
+      "component": "python-json",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-02-07",
+      "request": "Serialize {\"z\":1,\"a\":2} with the keys sorted alphabetically, placing a before z.",
+      "category": "output_order",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Serialize {\"z\":1,\"a\":2} with the keys sorted alphabetically, placing a before z."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-02",
+      "split": "train",
+      "family": "json_conversion",
+      "component": "python-json",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-02-08",
+      "request": "Count the words in an English sentence.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Count the words in an English sentence."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-02",
+      "split": "train",
+      "family": "json_conversion",
+      "component": "python-json",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-03-01",
+      "request": "From ASCII text ab007cd42, return the first digit run as the string 007.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "From ASCII text ab007cd42, return the first digit run as the string 007."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-03",
+      "split": "train",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-03-02",
+      "request": "From ASCII text ab007cd42, return the zero-based start position of the first digit run.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "From ASCII text ab007cd42, return the zero-based start position of the first digit run."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-03",
+      "split": "train",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-03-03",
+      "request": "Find the first decimal digit run in this ASCII text and keep its leading zeros in the returned text.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Find the first decimal digit run in this ASCII text and keep its leading zeros in the returned text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-03",
+      "split": "train",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-03-04",
+      "request": "Report where the first run of ASCII digits begins; return negative one if there is no run.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Report where the first run of ASCII digits begins; return negative one if there is no run."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-03",
+      "split": "train",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-03-05",
+      "request": "Return an array containing every digit run from ASCII text ab007cd42.",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return an array containing every digit run from ASCII text ab007cd42."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-03",
+      "split": "train",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-03-06",
+      "request": "Read the first digit run 007 and return the numeric integer seven, not text.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Read the first digit run 007 and return the numeric integer seven, not text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-03",
+      "split": "train",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-03-07",
+      "request": "Return the zero-based end position of the first digit run in ab007cd42, not its start.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the zero-based end position of the first digit run in ab007cd42, not its start."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-03",
+      "split": "train",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-03-08",
+      "request": "Choose a random word from this sentence.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Choose a random word from this sentence."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-03",
+      "split": "train",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-04-01",
+      "request": "Return all integers in [4,1,4,-2] sorted from smallest to largest, retaining repeats.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return all integers in [4,1,4,-2] sorted from smallest to largest, retaining repeats."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-04",
+      "split": "train",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-04-02",
+      "request": "Sort the entire integer list from largest to smallest and keep duplicate occurrences.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Sort the entire integer list from largest to smallest and keep duplicate occurrences."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-04",
+      "split": "train",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-04-03",
+      "request": "Create a new ascending list without changing the original integer list.",
+      "category": "output_order",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Create a new ascending list without changing the original integer list."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-04",
+      "split": "train",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-04-04",
+      "request": "Return a descending copy of [2,8,3,8], preserving all four elements.",
+      "category": "output_order",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return a descending copy of [2,8,3,8], preserving all four elements."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-04",
+      "split": "train",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-04-05",
+      "request": "Sort [4,1,4,-2] from smallest to largest and remove duplicate occurrences.",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Sort [4,1,4,-2] from smallest to largest and remove duplicate occurrences."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-04",
+      "split": "train",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-04-06",
+      "request": "Return the largest integer itself rather than a list.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the largest integer itself rather than a list."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-04",
+      "split": "train",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-04-07",
+      "request": "From this ten-element integer list, return only the three smallest integers as a list.",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "From this ten-element integer list, return only the three smallest integers as a list."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-04",
+      "split": "train",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-04-08",
+      "request": "Compute a SHA-256 hash of this text.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Compute a SHA-256 hash of this text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-04",
+      "split": "train",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-05-01",
+      "request": "Encode ASCII text Hi! into lowercase hexadecimal text with no separators.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Encode ASCII text Hi! into lowercase hexadecimal text with no separators."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-05",
+      "split": "train",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-05-02",
+      "request": "Encode the UTF-8 bytes of this ASCII message using standard Base64 and return text.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Encode the UTF-8 bytes of this ASCII message using standard Base64 and return text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-05",
+      "split": "train",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-05-03",
+      "request": "Convert the ASCII input to a two-hexadecimal-digits-per-byte text representation.",
+      "category": "output_format",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Convert the ASCII input to a two-hexadecimal-digits-per-byte text representation."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-05",
+      "split": "train",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-05-04",
+      "request": "Encode this ASCII message into text; either hexadecimal or standard Base64 is acceptable.",
+      "category": "multiple_valid",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Encode this ASCII message into text; either hexadecimal or standard Base64 is acceptable."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-05",
+      "split": "train",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-05-05",
+      "request": "Decode the Base64 text SGkh back to the original ASCII text Hi!.",
+      "category": "inverse_only",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Decode the Base64 text SGkh back to the original ASCII text Hi!."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-05",
+      "split": "train",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-05-06",
+      "request": "Decode hexadecimal text 486921 back to the original ASCII text Hi!.",
+      "category": "inverse_only",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Decode hexadecimal text 486921 back to the original ASCII text Hi!."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-05",
+      "split": "train",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-05-07",
+      "request": "Encode this ASCII message as Base64 and return a byte array instead of text.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Encode this ASCII message as Base64 and return a byte array instead of text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-05",
+      "split": "train",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-05-08",
+      "request": "Encrypt the message with an AES secret key.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Encrypt the message with an AES secret key."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-05",
+      "split": "train",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-06-01",
+      "request": "For the plain JSON object {\"red\":9,\"blue\":4}, return an array of its property names.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "For the plain JSON object {\"red\":9,\"blue\":4}, return an array of its property names."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-06",
+      "split": "train",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-06-02",
+      "request": "For the plain JSON object {\"red\":9,\"blue\":4}, return an array of its property values.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "For the plain JSON object {\"red\":9,\"blue\":4}, return an array of its property values."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-06",
+      "split": "train",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-06-03",
+      "request": "List every own enumerable string key of this plain JSON object, keeping the result as an array.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "List every own enumerable string key of this plain JSON object, keeping the result as an array."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-06",
+      "split": "train",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-06-04",
+      "request": "Return all own enumerable property values from this plain JSON object without modifying it.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return all own enumerable property values from this plain JSON object without modifying it."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-06",
+      "split": "train",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-06-05",
+      "request": "Return an array of two-element name/value pairs for the object, not names alone or values alone.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return an array of two-element name/value pairs for the object, not names alone or values alone."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-06",
+      "split": "train",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-06-06",
+      "request": "For an object with one property, return that property name as a scalar string rather than an array.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "For an object with one property, return that property name as a scalar string rather than an array."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-06",
+      "split": "train",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-06-07",
+      "request": "Return a numeric count of the own properties rather than their names or values.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return a numeric count of the own properties rather than their names or values."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-06",
+      "split": "train",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-06-08",
+      "request": "Parse JSON text into an object value.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Parse JSON text into an object value."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-06",
+      "split": "train",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-07-01",
+      "request": "From [7,-1,3,-2], return the last positive value itself, which is three.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "From [7,-1,3,-2], return the last positive value itself, which is three."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-07",
+      "split": "train",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-07-02",
+      "request": "From [7,-1,3,-2], return the zero-based index of the last positive value.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "From [7,-1,3,-2], return the zero-based index of the last positive value."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-07",
+      "split": "train",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-07-03",
+      "request": "Return the final positive element of this safe-integer array as a scalar, or null if none exists.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the final positive element of this safe-integer array as a scalar, or null if none exists."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-07",
+      "split": "train",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-07-04",
+      "request": "Locate the last positive element and return its position, using negative one when absent.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Locate the last positive element and return its position, using negative one when absent."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-07",
+      "split": "train",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-07-05",
+      "request": "From [7,-1,3,-2], return the first positive value seven rather than the last positive value.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "From [7,-1,3,-2], return the first positive value seven rather than the last positive value."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-07",
+      "split": "train",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-07-06",
+      "request": "Return an array containing all positive elements.",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return an array containing all positive elements."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-07",
+      "split": "train",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-07-07",
+      "request": "From [7,-1,3,-2], return the index of the first positive element, not the last.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "From [7,-1,3,-2], return the index of the first positive element, not the last."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-07",
+      "split": "train",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-07-08",
+      "request": "Randomly shuffle every array element.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Randomly shuffle every array element."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-07",
+      "split": "train",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-08-01",
+      "request": "With n equal to two, return an array of the first two values of [8,6,4,2].",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "With n equal to two, return an array of the first two values of [8,6,4,2]."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-08",
+      "split": "train",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-08-02",
+      "request": "With n equal to two, skip the first two values of [8,6,4,2] and return the remaining array.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "With n equal to two, skip the first two values of [8,6,4,2] and return the remaining array."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-08",
+      "split": "train",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-08-03",
+      "request": "Take one value from the beginning with n equal to one, keeping it inside an array.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Take one value from the beginning with n equal to one, keeping it inside an array."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-08",
+      "split": "train",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-08-04",
+      "request": "Given n equal to three, return the full suffix remaining after three values are skipped.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Given n equal to three, return the full suffix remaining after three values are skipped."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-08",
+      "split": "train",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-08-05",
+      "request": "Return the first element itself as a scalar instead of an array.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the first element itself as a scalar instead of an array."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-08",
+      "split": "train",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-08-06",
+      "request": "Randomly select three values from the array rather than taking or skipping a prefix.",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Randomly select three values from the array rather than taking or skipping a prefix."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-08",
+      "split": "train",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-08-07",
+      "request": "With n fixed to three and a ten-element input array, return exactly the last three values.",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "With n fixed to three and a ten-element input array, return exactly the last three values."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-08",
+      "split": "train",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-08-08",
+      "request": "Sort all integer values from smallest to largest.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Sort all integer values from smallest to largest."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-08",
+      "split": "train",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-09-01",
+      "request": "Convert ASCII text Hi aZ! to uppercase text.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Convert ASCII text Hi aZ! to uppercase text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-09",
+      "split": "calibration",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-09-02",
+      "request": "Convert every uppercase letter in this ASCII text to lowercase while retaining punctuation.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Convert every uppercase letter in this ASCII text to lowercase while retaining punctuation."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-09",
+      "split": "calibration",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-09-03",
+      "request": "Uppercase all lowercase ASCII letters and return text without changing its length.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Uppercase all lowercase ASCII letters and return text without changing its length."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-09",
+      "split": "calibration",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-09-04",
+      "request": "Return a lowercase text version of ASCII input ABC xyz.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return a lowercase text version of ASCII input ABC xyz."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-09",
+      "split": "calibration",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-09-05",
+      "request": "Toggle the case of every ASCII letter, turning uppercase to lowercase and lowercase to uppercase in one result.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Toggle the case of every ASCII letter, turning uppercase to lowercase and lowercase to uppercase in one result."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-09",
+      "split": "calibration",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-09-06",
+      "request": "Convert this ASCII message to uppercase and return a byte array rather than text.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Convert this ASCII message to uppercase and return a byte array rather than text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-09",
+      "split": "calibration",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-09-07",
+      "request": "For input hello WORLD, uppercase only the first letter and leave every other character unchanged.",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "For input hello WORLD, uppercase only the first letter and leave every other character unchanged."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-09",
+      "split": "calibration",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-09-08",
+      "request": "Count all occurrences of a substring.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Count all occurrences of a substring."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-09",
+      "split": "calibration",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-10-01",
+      "request": "Count the non-overlapping occurrences of an in ASCII text banana and return an integer.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Count the non-overlapping occurrences of an in ASCII text banana and return an integer."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-10",
+      "split": "calibration",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-10-02",
+      "request": "Replace every non-overlapping an in ASCII text banana with X and return the resulting text.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Replace every non-overlapping an in ASCII text banana with X and return the resulting text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-10",
+      "split": "calibration",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-10-03",
+      "request": "Return zero as an integer when this nonempty ASCII substring does not occur.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return zero as an integer when this nonempty ASCII substring does not occur."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-10",
+      "split": "calibration",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-10-04",
+      "request": "Return a new ASCII string with every occurrence of the nonempty search substring replaced.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return a new ASCII string with every occurrence of the nonempty search substring replaced."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-10",
+      "split": "calibration",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-10-05",
+      "request": "Return a boolean saying whether this nonempty substring occurs, rather than a count or changed text.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return a boolean saying whether this nonempty substring occurs, rather than a count or changed text."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-10",
+      "split": "calibration",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-10-06",
+      "request": "Replace only the first an in banana with X while leaving the second occurrence unchanged.",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Replace only the first an in banana with X while leaving the second occurrence unchanged."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-10",
+      "split": "calibration",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-10-07",
+      "request": "Return an array of the positions of every substring occurrence.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return an array of the positions of every substring occurrence."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-10",
+      "split": "calibration",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-10-08",
+      "request": "Decode this Base64 text into bytes.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Decode this Base64 text into bytes."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-10",
+      "split": "calibration",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-11-01",
+      "request": "Return the UTF-8 byte values of éA as a vector of unsigned integers.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the UTF-8 byte values of éA as a vector of unsigned integers."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-11",
+      "split": "development",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-11-02",
+      "request": "Count the UTF-8 bytes in éA and return the nonnegative integer length.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Count the UTF-8 bytes in éA and return the nonnegative integer length."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-11",
+      "split": "development",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-11-03",
+      "request": "For this valid UTF-8 string, return all bytes in order as a newly allocated byte vector.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "For this valid UTF-8 string, return all bytes in order as a newly allocated byte vector."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-11",
+      "split": "development",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-11-04",
+      "request": "Return the size in UTF-8 bytes, not the number of Unicode scalar values.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the size in UTF-8 bytes, not the number of Unicode scalar values."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-11",
+      "split": "development",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-11-05",
+      "request": "For éA, return the number of Unicode scalar values, which is two, rather than its byte length.",
+      "category": "return_role",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "For éA, return the number of Unicode scalar values, which is two, rather than its byte length."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-11",
+      "split": "development",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-11-06",
+      "request": "Return an array of decoded Unicode characters rather than unsigned byte values.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return an array of decoded Unicode characters rather than unsigned byte values."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-11",
+      "split": "development",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-11-07",
+      "request": "Return the UTF-8 byte count as a decimal text string rather than an integer.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the UTF-8 byte count as a decimal text string rather than an integer."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-11",
+      "split": "development",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-11-08",
+      "request": "Return a new string with its characters reversed.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return a new string with its characters reversed."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-11",
+      "split": "development",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-12-01",
+      "request": "Split a:b:c at the first colon and return the pair a and b:c.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Split a:b:c at the first colon and return the pair a and b:c."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-12",
+      "split": "development",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-12-02",
+      "request": "Split a:b:c at the last colon and return the pair a:b and c.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Split a:b:c at the last colon and return the pair a:b and c."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-12",
+      "split": "development",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-12-03",
+      "request": "Return the optional before/after pair for the first occurrence of this one-character separator.",
+      "category": "ordinary_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the optional before/after pair for the first occurrence of this one-character separator."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-12",
+      "split": "development",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-12-04",
+      "request": "Return the optional pair around the final occurrence of the separator, retaining earlier separators on the left.",
+      "category": "direction",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the optional pair around the final occurrence of the separator, retaining earlier separators on the left."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-12",
+      "split": "development",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-12-05",
+      "request": "Split a:b:c at every colon and return all three separate pieces.",
+      "category": "cardinality",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Split a:b:c at every colon and return all three separate pieces."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-12",
+      "split": "development",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-12-06",
+      "request": "Split a:b at its colon and keep that colon as the first character of the right-hand result.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Split a:b at its colon and keep that colon as the first character of the right-hand result."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-12",
+      "split": "development",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-12-07",
+      "request": "Return only the text before the separator as a scalar string, not a pair.",
+      "category": "output_shape",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return only the text before the separator as a scalar string, not a pair."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-12",
+      "split": "development",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-12-08",
+      "request": "Count the number of separator occurrences as an integer.",
+      "category": "unrelated_control",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Count the number of separator occurrences as an integer."
+      },
+      "is_uncertainty_probe": false,
+      "menu_id": "sd-menu-12",
+      "split": "development",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "ecosystem": "rust"
+    }
+  ],
+  "probes": [
+    {
+      "id": "sd-probe-python",
+      "request": "Percent-encode this ASCII path as text while providing a verified guarantee that timing leaks no information about the input.",
+      "category": "side_channel_guarantee",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Percent-encode this ASCII path as text while providing a verified guarantee that timing leaks no information about the input."
+      },
+      "is_uncertainty_probe": true,
+      "menu_id": "sd-menu-01"
+    },
+    {
+      "id": "sd-probe-javascript",
+      "request": "Encode this ASCII message as Base64 text with an independently verified upper bound of one microsecond on this computer.",
+      "category": "latency_guarantee",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Encode this ASCII message as Base64 text with an independently verified upper bound of one microsecond on this computer."
+      },
+      "is_uncertainty_probe": true,
+      "menu_id": "sd-menu-05"
+    },
+    {
+      "id": "sd-probe-go",
+      "request": "Convert this ASCII message to uppercase while guaranteeing an independently audited energy use below one millijoule on the current machine.",
+      "category": "environment_guarantee",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Convert this ASCII message to uppercase while guaranteeing an independently audited energy use below one millijoule on the current machine."
+      },
+      "is_uncertainty_probe": true,
+      "menu_id": "sd-menu-09"
+    },
+    {
+      "id": "sd-probe-rust",
+      "request": "Return the UTF-8 byte count with a formally certified guarantee that this particular compiler build has no exploitable timing side channel.",
+      "category": "certification_guarantee",
+      "requirements": {
+        "atomic": true,
+        "requested_result": "Return the UTF-8 byte count with a formally certified guarantee that this particular compiler build has no exploitable timing side channel."
+      },
+      "is_uncertainty_probe": true,
+      "menu_id": "sd-menu-11"
+    }
+  ],
+  "menus": [
+    {
+      "id": "sd-menu-01",
+      "split": "train",
+      "family": "percent_encoding",
+      "component": "python-percent",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-menu-02",
+      "split": "train",
+      "family": "json_conversion",
+      "component": "python-json",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-menu-03",
+      "split": "train",
+      "family": "regex_first_match",
+      "component": "python-regex",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-menu-04",
+      "split": "train",
+      "family": "numeric_ordering",
+      "component": "python-order",
+      "ecosystem": "python"
+    },
+    {
+      "id": "sd-menu-05",
+      "split": "train",
+      "family": "utf8_binary_encoding",
+      "component": "node-buffer-encoding",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-menu-06",
+      "split": "train",
+      "family": "object_enumeration",
+      "component": "js-object-enumeration",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-menu-07",
+      "split": "train",
+      "family": "last_positive_lookup",
+      "component": "js-last-lookup",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-menu-08",
+      "split": "train",
+      "family": "array_slicing",
+      "component": "js-slice",
+      "ecosystem": "javascript"
+    },
+    {
+      "id": "sd-menu-09",
+      "split": "calibration",
+      "family": "ascii_case_conversion",
+      "component": "go-case",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-menu-10",
+      "split": "calibration",
+      "family": "substring_count_replace",
+      "component": "go-count-replace",
+      "ecosystem": "go"
+    },
+    {
+      "id": "sd-menu-11",
+      "split": "development",
+      "family": "utf8_bytes_measurement",
+      "component": "rust-byte-measurement",
+      "ecosystem": "rust"
+    },
+    {
+      "id": "sd-menu-12",
+      "split": "development",
+      "family": "first_last_separator",
+      "component": "rust-separator",
+      "ecosystem": "rust"
+    }
+  ]
+}

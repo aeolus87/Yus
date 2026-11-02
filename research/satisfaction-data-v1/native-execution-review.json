@@ -1,0 +1,47 @@
+{
+  "status": "approved_exact_native_fixtures_once",
+  "reviewer": "training_data_verifier",
+  "plan_sha256": "2323759b54fc4345ddf4da8616121c35659166823f8254d8cc8374fca4ef1dbf",
+  "runner_sha256": "eb156f9a64b56f75720a57450982e3599dbf0f678f6888e88d06a5de8495c3c5",
+  "source_review_sha256": "bb653a38cd585c0d5c3b5f0289bac22f85ffbb6e9f84e0f82fb8a71be58c7129",
+  "code_sha256": {
+    "research/satisfaction-data-v1/native/go_contracts.go": "b9b9f0eda804dcedb98eb0aed48ac467c91c59dcf68940db537edf2862a180a8",
+    "research/satisfaction-data-v1/native/javascript_contracts.cjs": "78629699ed19c8ff17cb7a579f804a06b2c0eafebadd93c60c77f01903ec1bbf",
+    "research/satisfaction-data-v1/native/python_contracts.py": "255f7dba8b2d3bc6e29b0a187fe807018d0765288e81c4a8019ee23202e278a8",
+    "research/satisfaction-data-v1/native/rust_contracts.rs": "8b6e96643a328054eacd78506c5fe7ecded8ea08051873fd145ef5a9b75c05ab"
+  },
+  "approved_commands": {
+    "python": [
+      ".venv-data-review/bin/python",
+      "research/satisfaction-data-v1/native/python_contracts.py"
+    ],
+    "javascript": [
+      "node",
+      "research/satisfaction-data-v1/native/javascript_contracts.cjs"
+    ],
+    "go": [
+      "go",
+      "run",
+      "research/satisfaction-data-v1/native/go_contracts.go"
+    ],
+    "rust_compile": [
+      "rustc",
+      "--edition=2021",
+      "research/satisfaction-data-v1/native/rust_contracts.rs",
+      "-o",
+      "<temporary_directory>/rust_contract_fixtures"
+    ],
+    "rust_run": [
+      "<temporary_directory>/rust_contract_fixtures"
+    ]
+  },
+  "timeout_seconds_each": 120,
+  "scope": "Fivefixedlocalnativejobs:Python8,Node8,Go4,Rustcompile/run4. No model,tokenizer,optimizer,trainingorprotecteddata. Gooffline/localtoolchain temporarycache, Rusttemporarybinary, noarbitraryargvrewrite.",
+  "verified": [
+    "Exactrunner/code/planbytebindings beforeexecution",
+    "Exclusiveoutputdirectory prevents silentretry",
+    "Timeout/OSErrordurablefailure record andcapturedlogs",
+    "24typed/structuredassertedoutputs parsed, not100naturallanguagelabelproofs"
+  ],
+  "required_after": "Read-onlyindependentreplay outputcounts/values/exactbindings; anyfailureblocksfinalqualification, noautomaticretry"
+}

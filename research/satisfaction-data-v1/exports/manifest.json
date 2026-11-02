@@ -1,0 +1,41 @@
+{
+  "source_data_sha256": "72e3c0a70065b4c0940321b87a677c481bc2bc8cfafd5f7e0de43ce04583d666",
+  "qualification_sha256": "fc717b53ebfed47f397de3fe33ab6e9e7a959eee883fd3b112fff21f7d69eb18",
+  "mechanical_audit_sha256": "f862e15536c4f22fedac10f9b6e9d86a28279d643ad74f9617c12a4f54b378ad",
+  "training_clearance": false,
+  "model_input_fields": [
+    "input.request",
+    "input.options.id",
+    "input.options.text"
+  ],
+  "target_fields": [
+    "target.valid_option_ids",
+    "target.label_state"
+  ],
+  "never_use_as_model_input": [
+    "target",
+    "metadata"
+  ],
+  "files": {
+    "calibration.jsonl": {
+      "cases": 16,
+      "sha256": "3be709b0659829b4f464080e73b9602d37ec0c722c324009de70c455edff1e7f",
+      "use": "never fit on this partition"
+    },
+    "development.jsonl": {
+      "cases": 16,
+      "sha256": "654524fc62e24252904c236656e5b776076a2fada769fd87f647cc567df25786",
+      "use": "never fit on this partition"
+    },
+    "probe_review.jsonl": {
+      "cases": 4,
+      "sha256": "69fa7f23f2bc8d4ad2625bc129069e7070d8565ee36ee5db4cf2a1d3b0b312d6",
+      "use": "never fit on this partition"
+    },
+    "train.jsonl": {
+      "cases": 64,
+      "sha256": "6d1cdc098b81a1ea30ef28a465cc0b11ff24ff2f7a27a3e59ab0746f22f10acd",
+      "use": "fitting seed"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "invalidated_cue_exposure",
+  "initial_packet_sha256": null,
+  "initial_sha_note": "Initial bytes were read without hashing; concurrent replacement prevents reliable reconstruction.",
+  "exposed_fields": [
+    "category",
+    "is_uncertainty_probe",
+    "requirements"
+  ],
+  "initial_source_packet_sha256": "11e565185f325ba5c597112a9802ca736194a83059f9347b5eebd6cf0afcb466",
+  "approved_independent_review_written": false,
+  "note": "Initial full packet read exposed author-provided request categories and uncertainty labels. Stop requested by custodian. Attempted output construction failed before writing because concurrently replaced packet no longer contained uncertainty_probes."
+}

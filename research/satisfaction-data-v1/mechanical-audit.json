@@ -1,0 +1,36 @@
+{
+  "status": "mechanical_checks_passed",
+  "cases": 100,
+  "split_counts": {
+    "train": {
+      "supported": 32,
+      "known_none": 32
+    },
+    "probe_review": {
+      "undetermined": 4
+    },
+    "calibration": {
+      "supported": 8,
+      "known_none": 8
+    },
+    "development": {
+      "supported": 8,
+      "known_none": 8
+    }
+  },
+  "unknown_ids": [
+    "sd-probe-python",
+    "sd-probe-javascript",
+    "sd-probe-go",
+    "sd-probe-rust"
+  ],
+  "errors": [],
+  "limits": [
+    "Mechanical checks cannot prove semantic truth, group completeness or generalization",
+    "Independent label/source review and exact source hashes required",
+    "No tokenizer budget qualification or training clearance follows"
+  ],
+  "training_ready": false,
+  "model_imported": false,
+  "data_sha256": "72e3c0a70065b4c0940321b87a677c481bc2bc8cfafd5f7e0de43ce04583d666"
+}

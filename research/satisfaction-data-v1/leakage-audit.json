@@ -1,0 +1,93 @@
+{
+  "status": "reviewed_structural_leakage_audit_no_model",
+  "reviewer_packet_sha256": "7ac17d37be1fe8b800009b141fd8e4809fc02fe20563538eda75d2c39a8c99e5",
+  "source_packet_sha256": "11e565185f325ba5c597112a9802ca736194a83059f9347b5eebd6cf0afcb466",
+  "cases": 100,
+  "normalized_exact_duplicates": [],
+  "exact_overlap_with_prior_joint64": [],
+  "cross_split_groups": {
+    "component": {},
+    "native_callable": {},
+    "ecosystem": {}
+  },
+  "top10_cross_split_lexical_similarity": [
+    {
+      "a": "sd-05-07",
+      "b": "sd-09-06",
+      "word_set_jaccard": 0.473684,
+      "a_split": "train",
+      "b_split": "calibration"
+    },
+    {
+      "a": "sd-01-07",
+      "b": "sd-09-06",
+      "word_set_jaccard": 0.421053,
+      "a_split": "train",
+      "b_split": "calibration"
+    },
+    {
+      "a": "sd-01-08",
+      "b": "sd-09-03",
+      "word_set_jaccard": 0.357143,
+      "a_split": "train",
+      "b_split": "calibration"
+    },
+    {
+      "a": "sd-10-01",
+      "b": "sd-12-08",
+      "word_set_jaccard": 0.352941,
+      "a_split": "calibration",
+      "b_split": "development"
+    },
+    {
+      "a": "sd-04-06",
+      "b": "sd-11-07",
+      "word_set_jaccard": 0.333333,
+      "a_split": "train",
+      "b_split": "development"
+    },
+    {
+      "a": "sd-08-05",
+      "b": "sd-10-07",
+      "word_set_jaccard": 0.3125,
+      "a_split": "train",
+      "b_split": "calibration"
+    },
+    {
+      "a": "sd-05-05",
+      "b": "sd-09-01",
+      "word_set_jaccard": 0.307692,
+      "a_split": "train",
+      "b_split": "calibration"
+    },
+    {
+      "a": "sd-05-06",
+      "b": "sd-09-01",
+      "word_set_jaccard": 0.307692,
+      "a_split": "train",
+      "b_split": "calibration"
+    },
+    {
+      "a": "sd-10-01",
+      "b": "sd-11-02",
+      "word_set_jaccard": 0.3,
+      "a_split": "calibration",
+      "b_split": "development"
+    },
+    {
+      "a": "sd-10-04",
+      "b": "sd-11-08",
+      "word_set_jaccard": 0.294118,
+      "a_split": "calibration",
+      "b_split": "development"
+    }
+  ],
+  "lexical_method": "NFKC/casefold/whitespace canonicalization; regexwordsetJaccard, notmodel embeddings or semantic equivalence classifier",
+  "limits": [
+    "No oldfresh256heldoutrequests orlabelsopened",
+    "Lowlexicalsimilaritydoesnotprovesemanticindependence",
+    "Repeatedhighlevelrole/direction/count patterns intentionally spanecosystems; source/componentdisjointnotphenomenondisjoint",
+    "Newtraining requests arepriorfailureinformed; nofreshconfirmation claim",
+    "100requests are12menu/sourceclusters, not100independentdomains or200independentpairgoldlabels"
+  ]
+}

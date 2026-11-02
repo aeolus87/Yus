@@ -126,6 +126,11 @@ def standard_run(directory,repo):
     trace_rows=[]
     if (report or {}).get('experiment_kind')=='fresh256_source_collection':
         result=safe(report.get('reason'))
+    if (report or {}).get('experiment_kind')=='satisfaction_data_qualification':
+        result=safe(report.get('reason'))
+        for key,value in report.get('qualification_counts',{}).items():
+            if number(value) is not None:metrics.append({'label':key.replace('_',' ').capitalize(),'value':value,'unit':'count'})
+        code_hash=files.get(str(repo/'scripts/data_workspace.py'))
     if (report or {}).get('experiment_kind')=='fresh256_phase1':
         result=safe(report.get('reason'))
         quality=report.get('development',{}).get('counts',{})

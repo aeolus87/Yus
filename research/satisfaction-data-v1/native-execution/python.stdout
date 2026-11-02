@@ -1,0 +1,8 @@
+{"operation": "encode_url_path_ascii", "input": "a b/c", "expected": "a%20b/c", "actual": "a%20b/c", "matched": true}
+{"operation": "encode_form_component_ascii", "input": "a b/c", "expected": "a+b%2Fc", "actual": "a+b%2Fc", "matched": true}
+{"operation": "serialize_json_compact", "input": {"b": [1, 2], "a": true}, "expected": "{\"b\":[1,2],\"a\":true}", "actual": "{\"b\":[1,2],\"a\":true}", "matched": true}
+{"operation": "parse_json_value", "input": "{\"answer\":7}", "expected": {"answer": 7}, "actual": {"answer": 7}, "matched": true}
+{"operation": "first_digit_text", "input": "ab007cd42", "expected": "007", "actual": "007", "matched": true}
+{"operation": "first_digit_position", "input": "ab007cd42", "expected": 2, "actual": 2, "matched": true}
+{"operation": "sort_numbers_ascending", "input": [4, 1, 4, -2], "expected": [-2, 1, 4, 4], "actual": [-2, 1, 4, 4], "matched": true}
+{"operation": "sort_numbers_descending", "input": [4, 1, 4, -2], "expected": [4, 4, 1, -2], "actual": [4, 4, 1, -2], "matched": true}

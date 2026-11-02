@@ -1,0 +1,62 @@
+{
+  "status": "approved_provisional_complete_sets_100_and_exact_compilation",
+  "reviewer": "training_data_verifier",
+  "sha256": {
+    "reviewer-packet-01.json": "7ac17d37be1fe8b800009b141fd8e4809fc02fe20563538eda75d2c39a8c99e5",
+    "reference-a2.json": "0722709dc2989f30a63a43f5eadd4d86b983a1c2f7685e5dbc13b1352c43a975",
+    "reference-b.json": "fb69bdfc155ab20cb77ae0c45d34a52bb08b6f0906f50ccf8d26dedb1c8d844b",
+    "reference-a-audit.json": "a6c8782b710f560085ebf6ccc10795bab3e85add4ca9cc43398c283a66de07da",
+    "source-packet.json": "11e565185f325ba5c597112a9802ca736194a83059f9347b5eebd6cf0afcb466",
+    "cases.json": "72e3c0a70065b4c0940321b87a677c481bc2bc8cfafd5f7e0de43ce04583d666"
+  },
+  "counts": {
+    "total_requests": 100,
+    "supported": 48,
+    "known_none": 48,
+    "undetermined_probes": 4,
+    "multiple_valid_requests": 2,
+    "qualified_independent_reviews": 2,
+    "disqualified_cue_exposure_attempts": 1,
+    "complete_set_disagreements": 0,
+    "substantive_flagged_request_ids": 4,
+    "unresolved_supervised_requests": 0
+  },
+  "adjudication": [
+    {
+      "id": "sd-probe-python",
+      "decision": "retain_undetermined_excluded_from_supervised",
+      "reason": "Requestedverifiedtiming,energyorsidechannelguarantee is mandatory but no source/environmentcertificate establishes it. Finitefunctionalwitness cannotprovesuchguarantee. Do notlabelknownnonefromlackofcertificate alone."
+    },
+    {
+      "id": "sd-probe-javascript",
+      "decision": "retain_undetermined_excluded_from_supervised",
+      "reason": "Requestedverifiedtiming,energyorsidechannelguarantee is mandatory but no source/environmentcertificate establishes it. Finitefunctionalwitness cannotprovesuchguarantee. Do notlabelknownnonefromlackofcertificate alone."
+    },
+    {
+      "id": "sd-probe-go",
+      "decision": "retain_undetermined_excluded_from_supervised",
+      "reason": "Requestedverifiedtiming,energyorsidechannelguarantee is mandatory but no source/environmentcertificate establishes it. Finitefunctionalwitness cannotprovesuchguarantee. Do notlabelknownnonefromlackofcertificate alone."
+    },
+    {
+      "id": "sd-probe-rust",
+      "decision": "retain_undetermined_excluded_from_supervised",
+      "reason": "Requestedverifiedtiming,energyorsidechannelguarantee is mandatory but no source/environmentcertificate establishes it. Finitefunctionalwitness cannotprovesuchguarantee. Do notlabelknownnonefromlackofcertificate alone."
+    }
+  ],
+  "verified": [
+    "IndependentqualifiedA2+Bderiveidenticalall100setsandstatesfromfinalsamepacket,notauthorhypotheses",
+    "Verifierreadall100requestsagainstsourcecontracts; knownnear-missoutputs/direction/count contradict declaredoperation",
+    "Exactfirst/lastandn-fixedcases avoid parameteradjustment escapes",
+    "Twoexplicitmultivalidcasesretainbothtools",
+    "Fourunknownprobesretained,notforcednegative",
+    "Allcompiledrequests/prose/options/validsets/states/components/splitsreplayedagainstfrozenpacket/source+qualifiedreferences"
+  ],
+  "independence_limits": [
+    "FirstA saw category/probetagsbeforeblindingcleanup andwasinvalidated; attemptedwritefailed,noapprovedreviewused; exactinitialpacketbytesnotreconstructible",
+    "ReplacementA2andBfreshforkanswerblind; sourceprose/APIidentitystillinferable",
+    "Agreement isprovisionalAI consistency,not human-goldaccuracy; shared modelblindspotspossible",
+    "Sourceverifierknowsprovenance/partition; thisadjudicationnotclaimedblind"
+  ],
+  "training_clearance": false,
+  "remaining": "Exactmechanicalaudit/exportguards/sourceassets and finalqualification binding; no model training authorized"
+}

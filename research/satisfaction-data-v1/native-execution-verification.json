@@ -1,0 +1,28 @@
+{
+  "status": "verified_24_native_operation_witnesses_saved_output_only",
+  "reviewer": "training_data_verifier",
+  "summary_sha256": "16aee5430828c14e32a6857256830a09ad0bce8e2276c1ff77cea503080fd67b",
+  "approval_sha256": "482b5a4908f59f6a1499509cac06aed0e30efd50c64cbd10b2f35a8fab68427c",
+  "plan_sha256": "2323759b54fc4345ddf4da8616121c35659166823f8254d8cc8374fca4ef1dbf",
+  "runner_sha256": "eb156f9a64b56f75720a57450982e3599dbf0f678f6888e88d06a5de8495c3c5",
+  "counts": {
+    "actual_native_languages": 4,
+    "process_commands": 5,
+    "operations": 24,
+    "witnesses": 24,
+    "nonzero_returns": 0,
+    "mismatched_outputs": 0
+  },
+  "verified": [
+    "All5commandsreportedexit0 andrawstdoutJSONexactlyreplayall24summaryrecords",
+    "Everyexpected/actual structuredvalueandtop-leveltypeagrees; uniqueoperationscoverexactsourcepacket24",
+    "Exactrunner/plan/4nativecodehashesunchanged",
+    "NoNative rerun performed by verifier; no model/tokenizer/training"
+  ],
+  "limits": [
+    "Oneconcretefixtureperoperation, not100naturallanguage labelproofs",
+    "JSONserialization erases language types e.gRustOptionpair representedarray; code-level assertions independentlyinspected",
+    "Doesnotproveunknownenvironment/latency/sidechannel/crossversionguarantees",
+    "Independentrequestreviewandfinalcompileddataqualificationstillrequired"
+  ]
+}

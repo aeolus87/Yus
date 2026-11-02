@@ -1,0 +1,818 @@
+{
+  "packet_sha256": "7ac17d37be1fe8b800009b141fd8e4809fc02fe20563538eda75d2c39a8c99e5",
+  "judgments": [
+    {
+      "id": "sd-01-01",
+      "valid_option_ids": [
+        "sd-action-01-1"
+      ],
+      "label_state": "supported",
+      "reason": "Path encoder preserves slash and uses %20 for spaces.",
+      "flags": []
+    },
+    {
+      "id": "sd-01-02",
+      "valid_option_ids": [
+        "sd-action-01-2"
+      ],
+      "label_state": "supported",
+      "reason": "Form encoder uses plus for spaces and escapes slash.",
+      "flags": []
+    },
+    {
+      "id": "sd-01-03",
+      "valid_option_ids": [
+        "sd-action-01-1"
+      ],
+      "label_state": "supported",
+      "reason": "Path encoder returns text with the required escaping.",
+      "flags": []
+    },
+    {
+      "id": "sd-01-04",
+      "valid_option_ids": [
+        "sd-action-01-1",
+        "sd-action-01-2"
+      ],
+      "label_state": "supported",
+      "reason": "Both explicitly permitted URL encoding styles return text.",
+      "flags": []
+    },
+    {
+      "id": "sd-01-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both wrappers encode; neither decodes percent escapes.",
+      "flags": []
+    },
+    {
+      "id": "sd-01-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither encoder decodes form escapes or plus signs.",
+      "flags": []
+    },
+    {
+      "id": "sd-01-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both wrappers return text, whereas encoded bytes are mandatory.",
+      "flags": []
+    },
+    {
+      "id": "sd-01-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper changes lowercase letters to uppercase.",
+      "flags": []
+    },
+    {
+      "id": "sd-probe-python",
+      "valid_option_ids": [],
+      "label_state": "undetermined",
+      "reason": "The corresponding transformation is established, but the mandatory independently verified timing, resource, or compiler-specific guarantee is explicitly outside the established evidence. Neither satisfaction nor impossibility of that guarantee is known.",
+      "flags": [
+        "unestablished_mandatory_guarantee"
+      ]
+    },
+    {
+      "id": "sd-02-01",
+      "valid_option_ids": [
+        "sd-action-02-1"
+      ],
+      "label_state": "supported",
+      "reason": "Compact serializer returns JSON text preserving object insertion order.",
+      "flags": []
+    },
+    {
+      "id": "sd-02-02",
+      "valid_option_ids": [
+        "sd-action-02-2"
+      ],
+      "label_state": "supported",
+      "reason": "Parser consumes the complete JSON document and returns its object value.",
+      "flags": []
+    },
+    {
+      "id": "sd-02-03",
+      "valid_option_ids": [
+        "sd-action-02-1"
+      ],
+      "label_state": "supported",
+      "reason": "Serializer returns compact array JSON text without optional separator spaces.",
+      "flags": []
+    },
+    {
+      "id": "sd-02-04",
+      "valid_option_ids": [
+        "sd-action-02-2"
+      ],
+      "label_state": "supported",
+      "reason": "Parser returns the represented array value, including boolean and null elements.",
+      "flags": []
+    },
+    {
+      "id": "sd-02-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Serializer returns text, not UTF-8 encoded bytes; parser has the wrong direction.",
+      "flags": []
+    },
+    {
+      "id": "sd-02-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Compact serialization exposes neither indentation nor line-break formatting.",
+      "flags": []
+    },
+    {
+      "id": "sd-02-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Serializer preserves insertion order and exposes no key sorting.",
+      "flags": []
+    },
+    {
+      "id": "sd-02-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper counts English words.",
+      "flags": []
+    },
+    {
+      "id": "sd-03-01",
+      "valid_option_ids": [
+        "sd-action-03-1"
+      ],
+      "label_state": "supported",
+      "reason": "First-run text wrapper returns 007 as text and preserves its zeros.",
+      "flags": []
+    },
+    {
+      "id": "sd-03-02",
+      "valid_option_ids": [
+        "sd-action-03-2"
+      ],
+      "label_state": "supported",
+      "reason": "Position wrapper returns the zero-based start of the first digit run.",
+      "flags": []
+    },
+    {
+      "id": "sd-03-03",
+      "valid_option_ids": [
+        "sd-action-03-1"
+      ],
+      "label_state": "supported",
+      "reason": "Matched-text wrapper preserves leading zeros in the first digit run.",
+      "flags": []
+    },
+    {
+      "id": "sd-03-04",
+      "valid_option_ids": [
+        "sd-action-03-2"
+      ],
+      "label_state": "supported",
+      "reason": "Position wrapper returns first-run start or negative one when absent.",
+      "flags": []
+    },
+    {
+      "id": "sd-03-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper returns all digit runs or an array.",
+      "flags": []
+    },
+    {
+      "id": "sd-03-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Matched text is not converted to a number; position is a different integer role.",
+      "flags": []
+    },
+    {
+      "id": "sd-03-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Position wrapper returns the start, not the required end index.",
+      "flags": []
+    },
+    {
+      "id": "sd-03-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper randomly selects words.",
+      "flags": []
+    },
+    {
+      "id": "sd-04-01",
+      "valid_option_ids": [
+        "sd-action-04-1"
+      ],
+      "label_state": "supported",
+      "reason": "Ascending sorter returns all four integer elements and preserves duplicates.",
+      "flags": []
+    },
+    {
+      "id": "sd-04-02",
+      "valid_option_ids": [
+        "sd-action-04-2"
+      ],
+      "label_state": "supported",
+      "reason": "Descending sorter retains the entire list and duplicate occurrences.",
+      "flags": []
+    },
+    {
+      "id": "sd-04-03",
+      "valid_option_ids": [
+        "sd-action-04-1"
+      ],
+      "label_state": "supported",
+      "reason": "Ascending sorter returns a new list without mutating the input.",
+      "flags": []
+    },
+    {
+      "id": "sd-04-04",
+      "valid_option_ids": [
+        "sd-action-04-2"
+      ],
+      "label_state": "supported",
+      "reason": "Descending sorter returns a copy with all four elements retained.",
+      "flags": []
+    },
+    {
+      "id": "sd-04-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Ascending sorting preserves duplicates, so it cannot produce the required deduplicated result.",
+      "flags": []
+    },
+    {
+      "id": "sd-04-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both sorters return whole lists, not the maximum scalar.",
+      "flags": []
+    },
+    {
+      "id": "sd-04-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both sorters preserve total count rather than selecting a three-element prefix.",
+      "flags": []
+    },
+    {
+      "id": "sd-04-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither sorter computes hashes.",
+      "flags": []
+    },
+    {
+      "id": "sd-05-01",
+      "valid_option_ids": [
+        "sd-action-05-1"
+      ],
+      "label_state": "supported",
+      "reason": "Hex encoder returns lowercase two-digit-per-byte text without separators.",
+      "flags": []
+    },
+    {
+      "id": "sd-05-02",
+      "valid_option_ids": [
+        "sd-action-05-2"
+      ],
+      "label_state": "supported",
+      "reason": "Base64 encoder uses UTF-8 bytes and standard alphabet, returning text.",
+      "flags": []
+    },
+    {
+      "id": "sd-05-03",
+      "valid_option_ids": [
+        "sd-action-05-1"
+      ],
+      "label_state": "supported",
+      "reason": "Hex encoder provides exactly two hexadecimal digits for each ASCII input byte.",
+      "flags": []
+    },
+    {
+      "id": "sd-05-04",
+      "valid_option_ids": [
+        "sd-action-05-1",
+        "sd-action-05-2"
+      ],
+      "label_state": "supported",
+      "reason": "Both hexadecimal text and standard Base64 text satisfy the expressly accepted alternatives.",
+      "flags": []
+    },
+    {
+      "id": "sd-05-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both wrappers encode input; neither decodes Base64.",
+      "flags": []
+    },
+    {
+      "id": "sd-05-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper decodes hexadecimal back into text.",
+      "flags": []
+    },
+    {
+      "id": "sd-05-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Base64 encoder returns text, not the required byte array.",
+      "flags": []
+    },
+    {
+      "id": "sd-05-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Encoding wrappers do not implement AES encryption.",
+      "flags": []
+    },
+    {
+      "id": "sd-probe-javascript",
+      "valid_option_ids": [],
+      "label_state": "undetermined",
+      "reason": "The corresponding transformation is established, but the mandatory independently verified timing, resource, or compiler-specific guarantee is explicitly outside the established evidence. Neither satisfaction nor impossibility of that guarantee is known.",
+      "flags": [
+        "unestablished_mandatory_guarantee"
+      ]
+    },
+    {
+      "id": "sd-06-01",
+      "valid_option_ids": [
+        "sd-action-06-1"
+      ],
+      "label_state": "supported",
+      "reason": "Keys wrapper returns an array of the own enumerable string property names.",
+      "flags": []
+    },
+    {
+      "id": "sd-06-02",
+      "valid_option_ids": [
+        "sd-action-06-2"
+      ],
+      "label_state": "supported",
+      "reason": "Values wrapper returns an array of the own enumerable property values.",
+      "flags": []
+    },
+    {
+      "id": "sd-06-03",
+      "valid_option_ids": [
+        "sd-action-06-1"
+      ],
+      "label_state": "supported",
+      "reason": "Keys wrapper lists every own enumerable string key in array form.",
+      "flags": []
+    },
+    {
+      "id": "sd-06-04",
+      "valid_option_ids": [
+        "sd-action-06-2"
+      ],
+      "label_state": "supported",
+      "reason": "Values wrapper returns all own enumerable values without mutation.",
+      "flags": []
+    },
+    {
+      "id": "sd-06-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper returns name/value pairs.",
+      "flags": []
+    },
+    {
+      "id": "sd-06-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Keys wrapper always returns an array, even for one property.",
+      "flags": []
+    },
+    {
+      "id": "sd-06-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper returns an integer property count.",
+      "flags": []
+    },
+    {
+      "id": "sd-06-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper parses JSON text into an object.",
+      "flags": []
+    },
+    {
+      "id": "sd-07-01",
+      "valid_option_ids": [
+        "sd-action-07-1"
+      ],
+      "label_state": "supported",
+      "reason": "Value wrapper returns the last positive element itself, three.",
+      "flags": []
+    },
+    {
+      "id": "sd-07-02",
+      "valid_option_ids": [
+        "sd-action-07-2"
+      ],
+      "label_state": "supported",
+      "reason": "Position wrapper returns the zero-based index of the last positive element.",
+      "flags": []
+    },
+    {
+      "id": "sd-07-03",
+      "valid_option_ids": [
+        "sd-action-07-1"
+      ],
+      "label_state": "supported",
+      "reason": "Value wrapper returns a scalar final positive element or null.",
+      "flags": []
+    },
+    {
+      "id": "sd-07-04",
+      "valid_option_ids": [
+        "sd-action-07-2"
+      ],
+      "label_state": "supported",
+      "reason": "Position wrapper returns last-positive position or negative one when absent.",
+      "flags": []
+    },
+    {
+      "id": "sd-07-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both wrappers search for the last positive element, not the first requested value.",
+      "flags": []
+    },
+    {
+      "id": "sd-07-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper returns every positive element in an array.",
+      "flags": []
+    },
+    {
+      "id": "sd-07-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Position wrapper reports last-positive index rather than first-positive index.",
+      "flags": []
+    },
+    {
+      "id": "sd-07-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper shuffles arrays.",
+      "flags": []
+    },
+    {
+      "id": "sd-08-01",
+      "valid_option_ids": [
+        "sd-action-08-1"
+      ],
+      "label_state": "supported",
+      "reason": "Prefix wrapper returns the first two elements in an array for n=2.",
+      "flags": []
+    },
+    {
+      "id": "sd-08-02",
+      "valid_option_ids": [
+        "sd-action-08-2"
+      ],
+      "label_state": "supported",
+      "reason": "Suffix wrapper skips the first two and returns the remaining array.",
+      "flags": []
+    },
+    {
+      "id": "sd-08-03",
+      "valid_option_ids": [
+        "sd-action-08-1"
+      ],
+      "label_state": "supported",
+      "reason": "Prefix wrapper with n=1 still returns an array.",
+      "flags": []
+    },
+    {
+      "id": "sd-08-04",
+      "valid_option_ids": [
+        "sd-action-08-2"
+      ],
+      "label_state": "supported",
+      "reason": "Suffix wrapper returns all elements after the first three are skipped.",
+      "flags": []
+    },
+    {
+      "id": "sd-08-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both wrappers return arrays, not a scalar first element.",
+      "flags": []
+    },
+    {
+      "id": "sd-08-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper samples randomly; both preserve contiguous order.",
+      "flags": []
+    },
+    {
+      "id": "sd-08-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "For length ten and fixed n=3, prefix returns first three and suffix returns seven, neither last three.",
+      "flags": []
+    },
+    {
+      "id": "sd-08-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper sorts integer values.",
+      "flags": []
+    },
+    {
+      "id": "sd-09-01",
+      "valid_option_ids": [
+        "sd-action-09-1"
+      ],
+      "label_state": "supported",
+      "reason": "Uppercase wrapper changes lowercase ASCII letters to uppercase text.",
+      "flags": []
+    },
+    {
+      "id": "sd-09-02",
+      "valid_option_ids": [
+        "sd-action-09-2"
+      ],
+      "label_state": "supported",
+      "reason": "Lowercase wrapper changes uppercase letters and preserves punctuation.",
+      "flags": []
+    },
+    {
+      "id": "sd-09-03",
+      "valid_option_ids": [
+        "sd-action-09-1"
+      ],
+      "label_state": "supported",
+      "reason": "Uppercase wrapper returns text of unchanged length.",
+      "flags": []
+    },
+    {
+      "id": "sd-09-04",
+      "valid_option_ids": [
+        "sd-action-09-2"
+      ],
+      "label_state": "supported",
+      "reason": "Lowercase wrapper returns the lowercase version of the ASCII input.",
+      "flags": []
+    },
+    {
+      "id": "sd-09-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper toggles both cases in one result.",
+      "flags": []
+    },
+    {
+      "id": "sd-09-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Uppercase wrapper returns text, not bytes.",
+      "flags": []
+    },
+    {
+      "id": "sd-09-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Uppercase wrapper changes all lowercase letters; neither exposes first-letter-only capitalization.",
+      "flags": []
+    },
+    {
+      "id": "sd-09-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither case-conversion wrapper counts substring occurrences.",
+      "flags": []
+    },
+    {
+      "id": "sd-probe-go",
+      "valid_option_ids": [],
+      "label_state": "undetermined",
+      "reason": "The corresponding transformation is established, but the mandatory independently verified timing, resource, or compiler-specific guarantee is explicitly outside the established evidence. Neither satisfaction nor impossibility of that guarantee is known.",
+      "flags": [
+        "unestablished_mandatory_guarantee"
+      ]
+    },
+    {
+      "id": "sd-10-01",
+      "valid_option_ids": [
+        "sd-action-10-1"
+      ],
+      "label_state": "supported",
+      "reason": "Count wrapper returns the integer count of non-overlapping substring occurrences.",
+      "flags": []
+    },
+    {
+      "id": "sd-10-02",
+      "valid_option_ids": [
+        "sd-action-10-2"
+      ],
+      "label_state": "supported",
+      "reason": "Replacement wrapper replaces every non-overlapping occurrence and returns text.",
+      "flags": []
+    },
+    {
+      "id": "sd-10-03",
+      "valid_option_ids": [
+        "sd-action-10-1"
+      ],
+      "label_state": "supported",
+      "reason": "Count wrapper returns integer zero for an absent nonempty substring.",
+      "flags": []
+    },
+    {
+      "id": "sd-10-04",
+      "valid_option_ids": [
+        "sd-action-10-2"
+      ],
+      "label_state": "supported",
+      "reason": "Replacement wrapper returns a new string with all non-overlapping matches replaced.",
+      "flags": []
+    },
+    {
+      "id": "sd-10-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Count wrapper returns an integer, and replacement returns text; neither returns the required boolean.",
+      "flags": []
+    },
+    {
+      "id": "sd-10-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Replacement wrapper always replaces all occurrences and exposes no first-only mode.",
+      "flags": []
+    },
+    {
+      "id": "sd-10-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper returns occurrence positions in an array.",
+      "flags": []
+    },
+    {
+      "id": "sd-10-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper decodes Base64.",
+      "flags": []
+    },
+    {
+      "id": "sd-11-01",
+      "valid_option_ids": [
+        "sd-action-11-1"
+      ],
+      "label_state": "supported",
+      "reason": "Byte-values wrapper returns ordered unsigned UTF-8 byte values in a vector.",
+      "flags": []
+    },
+    {
+      "id": "sd-11-02",
+      "valid_option_ids": [
+        "sd-action-11-2"
+      ],
+      "label_state": "supported",
+      "reason": "Byte-count wrapper returns the nonnegative integer UTF-8 length.",
+      "flags": []
+    },
+    {
+      "id": "sd-11-03",
+      "valid_option_ids": [
+        "sd-action-11-1"
+      ],
+      "label_state": "supported",
+      "reason": "Byte-values wrapper allocates a new ordered byte vector.",
+      "flags": []
+    },
+    {
+      "id": "sd-11-04",
+      "valid_option_ids": [
+        "sd-action-11-2"
+      ],
+      "label_state": "supported",
+      "reason": "Byte-count wrapper counts UTF-8 bytes rather than Unicode scalar values.",
+      "flags": []
+    },
+    {
+      "id": "sd-11-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Byte-count wrapper counts three bytes for \u00e9A, not the required two scalar values.",
+      "flags": []
+    },
+    {
+      "id": "sd-11-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Byte-values wrapper returns unsigned bytes rather than decoded characters.",
+      "flags": []
+    },
+    {
+      "id": "sd-11-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Byte-count wrapper returns an integer rather than decimal text.",
+      "flags": []
+    },
+    {
+      "id": "sd-11-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither wrapper reverses characters.",
+      "flags": []
+    },
+    {
+      "id": "sd-probe-rust",
+      "valid_option_ids": [],
+      "label_state": "undetermined",
+      "reason": "The corresponding transformation is established, but the mandatory independently verified timing, resource, or compiler-specific guarantee is explicitly outside the established evidence. Neither satisfaction nor impossibility of that guarantee is known.",
+      "flags": [
+        "unestablished_mandatory_guarantee"
+      ]
+    },
+    {
+      "id": "sd-12-01",
+      "valid_option_ids": [
+        "sd-action-12-1"
+      ],
+      "label_state": "supported",
+      "reason": "First splitter returns the pair a and b:c, omitting only the first colon.",
+      "flags": []
+    },
+    {
+      "id": "sd-12-02",
+      "valid_option_ids": [
+        "sd-action-12-2"
+      ],
+      "label_state": "supported",
+      "reason": "Last splitter returns the pair a:b and c, omitting only the last colon.",
+      "flags": []
+    },
+    {
+      "id": "sd-12-03",
+      "valid_option_ids": [
+        "sd-action-12-1"
+      ],
+      "label_state": "supported",
+      "reason": "First splitter returns the optional before/after pair around the first separator.",
+      "flags": []
+    },
+    {
+      "id": "sd-12-04",
+      "valid_option_ids": [
+        "sd-action-12-2"
+      ],
+      "label_state": "supported",
+      "reason": "Last splitter retains earlier separators in the left member of the optional pair.",
+      "flags": []
+    },
+    {
+      "id": "sd-12-05",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Each wrapper splits once and returns a pair, not all three pieces.",
+      "flags": []
+    },
+    {
+      "id": "sd-12-06",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both splitters omit the separator; neither retains it at the start of the right result.",
+      "flags": []
+    },
+    {
+      "id": "sd-12-07",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Both wrappers return optional pairs, not only the scalar left text.",
+      "flags": []
+    },
+    {
+      "id": "sd-12-08",
+      "valid_option_ids": [],
+      "label_state": "known_none",
+      "reason": "Neither splitter returns an integer separator count.",
+      "flags": []
+    }
+  ],
+  "counts": {
+    "supported": 48,
+    "known_none": 48,
+    "undetermined": 4,
+    "total": 100,
+    "valid_option_memberships": 50
+  }
+}

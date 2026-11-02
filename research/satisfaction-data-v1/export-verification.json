@@ -1,0 +1,30 @@
+{
+  "status": "verified_export_rows_and_hashes",
+  "reviewer": "training_data_verifier",
+  "manifest_sha256": "61c618ac98242001fb5fef29f505b7ae35a44a723ec5c07971c1ed1bcf05ef1a",
+  "qualification_sha256": "fc717b53ebfed47f397de3fe33ab6e9e7a959eee883fd3b112fff21f7d69eb18",
+  "data_sha256": "72e3c0a70065b4c0940321b87a677c481bc2bc8cfafd5f7e0de43ce04583d666",
+  "counts": {
+    "calibration": 16,
+    "development": 16,
+    "probe_review": 4,
+    "train": 64
+  },
+  "total_unique_requests": 100,
+  "unknowns_in_supervised_exports": 0,
+  "verified": [
+    "AllfourJSONLhashes/counts exactlymatchmanifest",
+    "All100rowsone-to-one withqualifiedcanonicalcases; no request/prose/validset/state edits",
+    "InputcontainsONLYrequestandtwooptionID/textpairs; targetandallprovenance/auditfields physicallyseparate",
+    "Train64only; calibration16/development16/probes4markedneverfit",
+    "Unknown4onlyinprobe_review, noneinsupervisedpartitions",
+    "Qualificationreview/source/codebindingsunchangedafterexport",
+    "Noexport/model/native rerun byverifier"
+  ],
+  "limits": [
+    "IDsarechoice-mappingmetadata,notsemantictexttoe.g.encode; futurelearnerinputconstructionstillrequiresreview",
+    "ExactrowpreservationdoesnotturnprovisionalAIlabelsintohumangold",
+    "Seednotfulltrainingclearance; no modelinputtokenbudget,loss/optimizer or modelaccuracyclaim"
+  ],
+  "training_clearance": false
+}
