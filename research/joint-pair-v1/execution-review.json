@@ -1,0 +1,52 @@
+{
+  "status": "approved_exact_joint_pair_v1_execution",
+  "plan_sha256": "8fcc8d394a0a540ba2a6fc7b7c0c474a835d258902316d9db7b9078d5c7849e6",
+  "code_sha256": {
+    "src/yus/joint_pair_pilot.py": "055b9319f1e2f61d34f478c1d354f7aa14b526135890cf4795cc529097c3ec93",
+    "src/yus/fresh256_runtime.py": "6b5f025a275ab9cff6e9c8521f5f15c6ae45b05f743d497408262ebf0bb9b190",
+    "src/yus/runtime.py": "f78331fb9f077a29060024f2abe2b1b1ef22788bccf9acdd25363c6b7cf2cad0",
+    "src/yus/models.py": "12b4b8b792bd3dfaed9ab13fcdb177c2ad0dc2413bb92478bb2e4679bf95bca0",
+    "tests/test_joint_pair_pilot.py": "3fb853ad4d26a106f905505b9b4f2f73d76e7ebb561d42b2fed9d2d711e36527"
+  },
+  "reviewer": "joint_verifier",
+  "authorization": "User requested go execute the reviewed qualification, root authorization artifact frozen in plan.",
+  "token_audit_sha256": "b611cf731ce222033ab266e3ae558494f22474ae1e857b1427e9cf7e5ead1163",
+  "token_verification_sha256": "e6a22e1e97cff02806fbe8bdb76f4367cb4bc5df41719991ece1111ff54ef337",
+  "target_review_sha256": "e49952d2592eb71d591d90ff840a4302daa84e31c6584b217be7da20c0ae03fb",
+  "approved_schedule": {
+    "quality_jobs": 4,
+    "cost_jobs": 24,
+    "model_forward_jobs_total": 28,
+    "models": [
+      "cosine",
+      "joint"
+    ],
+    "mode": "unadapted score-only; one attempt",
+    "cold_trials_per_model_menu": 3,
+    "menu_sizes": [
+      2,
+      4,
+      8
+    ],
+    "repetitions_per_warm_condition": 30,
+    "wall_seconds_max": 3600
+  },
+  "verified": [
+    "Reviewed final executable and independentlyreplayedexact24inputfiles/16modelassets/code/package hashes.",
+    "Independentreferencesagreeall64provisionaltargets; compiledsetsunchanged;32caland32dev16supported16knownnoneeach;5multiplevalidsetsretained.",
+    "Singleapprovedtokenizerpreflightcompleted; saved64rows/model maxrequest33/tool120/pair144 nooverflow. No tokenizer rerun performed byverifier.",
+    "Wholepair rawsinglelogit, no prompts,truncation,fitting,lexicalpatchesorcutoffsearch.",
+    "Ownscale CALknownnone cutoffs frozen once permodel; allfourqualityjobsbeforefixedcosts, noheldoutpaths.",
+    "Exclusiveattempt andperjobstartedguards, strictnames/trialindex, offlineassetloads, capacity8realnativepressure, syncedwholehandler, actualparams andallprespecifiedcostgates.",
+    "Qualityfailure fixedcostdiagnostics permitted under prospectiveprotocol andamendment; failure cannottriggerretune/relabel/newcandidate."
+  ],
+  "limits": [
+    "Exploratorysmallsource-groundedAIlabels; notproductionorhuman-certified result.",
+    "Codec-direction ranking CALonly withbothdirectionsavailable; inverse-onlyrefusalnotmeasured.",
+    "Developmentcardinality/searchphenomena have relatedsemantictemplates across ecosystems.",
+    "Many knownnone unrelatedcontrols; do notclaimadversarialunknownreliability.",
+    "Baselinecache8notlegacy256; noresultcachecandidate. Threecoldtrialp95max3;launchincludesresearchguard/importoverhead.",
+    "No runtimepromotion, defaultchange,training,distillationorold24heldoutaccessauthorized."
+  ],
+  "required_after_run": "Independent saved-output replay of scores/cutoffs/metrics/timings/gates and unchangedbindings; no forward rerun."
+}
