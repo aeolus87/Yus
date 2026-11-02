@@ -1,0 +1,117 @@
+{
+  "status": "research_only_checkpoint_selection_before_extension_scores",
+  "selected_checkpoint": "contrastive-v1b-final200-seed87-encoder-only",
+  "encoder_directory": "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder",
+  "selection_reason": "One existing genuinely fine-tuned encoder, complete local SentenceTransformer serialization and committed hash-bound head/report provenance. Fixed final200step selection established historically; chosen for auditable loadability and provenance, not best results or any new64case score. No othercheckpoint sweep.",
+  "assets": {
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder/1_Pooling/config.json": {
+      "sha256": "4fef0a7e8c8ee36e74c0fad89bab60ade72324442d43f559ea219bb7c2580710",
+      "bytes": 90,
+      "matches_committed_head": true
+    },
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder/README.md": {
+      "sha256": "dcd602d2fd35c203a247304a06fec6654a12f7941b739f9221a064fe8dc3b7f0",
+      "bytes": 10502,
+      "matches_committed_head": true
+    },
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder/config.json": {
+      "sha256": "77988c4649c8a04e2d43ad8b7b7d2252b28271715a537321e94e0edaac0bd608",
+      "bytes": 745,
+      "matches_committed_head": true
+    },
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder/config_sentence_transformers.json": {
+      "sha256": "09a8d09cbbd561c83668df2c49d2b21c307c673c7ca53d72bb4ed55121902502",
+      "bytes": 278,
+      "matches_committed_head": true
+    },
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder/model.safetensors": {
+      "sha256": "7563c22ed023707df42002a20f4d55127e30fc085557c8bcdcdab020de060ba5",
+      "bytes": 90864192,
+      "matches_committed_head": true
+    },
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder/modules.json": {
+      "sha256": "fa7d796a215e1b2416773062891923b191fc5a4849bc44e322997433c90f459c",
+      "bytes": 429,
+      "matches_committed_head": true
+    },
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder/sentence_bert_config.json": {
+      "sha256": "3084164002c0bca01b0259c5327123803fce32e660a57feb93184ffead186fc8",
+      "bytes": 241,
+      "matches_committed_head": true
+    },
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder/tokenizer.json": {
+      "sha256": "851ca67100d372ca3ae031a6abd168f53489eebfd7d89523f35c5c9b4d372c3c",
+      "bytes": 711649,
+      "matches_committed_head": true
+    },
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/encoder/tokenizer_config.json": {
+      "sha256": "4817907ff3846ed899a62cccad0193c21d0792130c6139d8362187153eeff283",
+      "bytes": 594,
+      "matches_committed_head": true
+    }
+  },
+  "provenance_files": {
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/models/contrastive-v1-protocol.json": "ddae689c7dedf1092f32e188ac67305a1666c6b32140dec864f7571b7f4d142f",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/models/contrastive-v1-head.json": "73e76151e45a53ae2f129318b5c9649a5379f76c2b859c2f6b409203cfed367f",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/protocol.json": "ddae689c7dedf1092f32e188ac67305a1666c6b32140dec864f7571b7f4d142f",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/runs/contrastive-v1b/result.json": "75bf5acc6da22736d21bf08afde833354668a7e5eba9c1b5895c86afe1730581",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/benchmarks/results/contrastive-v1-reload.json": "dc79a254c1cbf53658a7da872ce27d1341cdae2f7336c1251fa0f7bd3c75418a",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/src/yus/contrastive.py": "7b68f4926925ed2e26b4cb54fbb413edcab17d4725a1e1e1fbdba65006ce36e1"
+  },
+  "training": {
+    "base": "sentence-transformers/all-MiniLM-L6-v2",
+    "seed": 87,
+    "updates": 200,
+    "classes_per_batch": 16,
+    "examples_per_class": 2,
+    "input_slots_with_replacement": 6400,
+    "objective": "supervised contrastive over BANKING77 labels",
+    "fit_rows": 8995,
+    "dev_rows": 1001,
+    "optimizer": "AdamW",
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "temperature": 0.1,
+    "instruction": "Choose the banking support intent that best describes this customer request.",
+    "all_encoder_parameters_eligible": true,
+    "checkpoint_selection": "fixed finalstep, no challenge-based selection",
+    "limitations": [
+      "One seed and one task, historical results inspected.",
+      "Public pretrained exposure and semantic cross-corpus overlap remain unknown.",
+      "Banking training does not establish arbitrary API capability support."
+    ]
+  },
+  "static_architecture": {
+    "float_parameter_count": 22713216,
+    "parameter_payload_bytes_fp32": 90852864,
+    "checkpoint_bytes": 90864192,
+    "tokenizer_model_max_length": 256,
+    "position_embedding_limit": 512,
+    "documented_native_evaluation_cap": 256,
+    "feature_dimensions": 384,
+    "facts_from": "Only JSON and safetensors header read, no weight tensors instantiated and no model inference."
+  },
+  "adapter_contract": {
+    "name": "trained-encoder-raw-prose-256-transfer-v1",
+    "changes": [
+      "Use learned encoder only; exclude fixed77class logistichead and banking referencebank and original refusalgate.",
+      "Pass same exact raw request and toolprose as frozen stockMiniLM256; no bankinginstruction on either side.",
+      "Normalized sentence vectors and cosine; explicit request128/tool256token guards with no truncation and samecharacterlimit.",
+      "Calibrate own onecutoff using same frozen maxCALnone-nextafterrule; do not transfer or lower the stock cutoff."
+    ],
+    "interpretation": "This deliberately changes the original specialist input/distribution and decisioninterface. It tests transfer of our trained reader weights to arbitrary tool descriptions, not the original trained classifier end to end and not the historical bankingaccuracy.",
+    "inference_loading_requirement": "Verify every asset hash before load, explicit256wrapper guard, recorded normalizedpooling, samefp32/device settings; sourcecaps inspected statically, activewrapper must be checked after loading under approvedharness."
+  },
+  "bounded_extension": {
+    "cohort": "Current joint-pair-v1 cohort:64 NEW independently AI-reviewed cases, existing frozenprose/targetsets and partitions. Its model outcomes are now inspected reusable diagnostic evidence; no fresh confirmation claim for this addedarm. This is NOT the fresh256-long-only-v1 cohort.",
+    "calibration": "Only existing joint-pair-v1 32CALrequests,16supported and16knownnone, for this armonecutoff; same frozen maxCALnone-nextafterrule, no grids or rescue.",
+    "quality": "Compare savedstockMiniLM/TinyBERT results against trainedencoder using full validsets, forcedchoiceaccuracy, acceptedcorrect, supportedrefusals, unsupportedacceptance, errors/ties and denominators perpartition.",
+    "cost": "Measure independently loading this soletrainedencoder; freshload+firstwholemenurequest, warmcached/emptycache/changedmenus; fulltokenization/scoring/decision plusRSS/weightbytes. No inferencecache sharedwithstockencoder.",
+    "no_training": true,
+    "no_checkpoint_selection_by_new_scores": true,
+    "no_default_promotion": true,
+    "heldout_caveat": "Original fresh256-long-only-v1 reserved24requests remain UNOPENED and UNSCORED. Do not read or score them. Current64joint-pair-v1 is a separate cohort. Preserve original phase1heldout-not-scored claim."
+  },
+  "requires": "Independentverifier clearance of exactloader/code+protocol before anyforward. Thisfile selects and bindsassets only, no approvalfor silentretries.",
+  "correction_record": "yus-extension-research-correction-01.json"
+}

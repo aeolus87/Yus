@@ -1,0 +1,14 @@
+{
+  "status": "frozen_before_trained_reader_scores",
+  "user_authorization": "why not try to head to head with those 2 bro",
+  "candidate": "Yus contrastive-v1b final200steps seed87, one existing checkpoint chosen by provenance before scoring",
+  "adapter": "Encoder-only raw text cosine with8-entry tool vectorcache; same complete prose as prior2arms. Native banking instruction,77-class head and familiarity gate excluded. This is transfer, not original trained system.",
+  "data": "Exactly existing32calibration32development independently reviewed cases; already inspected exploratory diagnostic only. Do not read original24heldout or author new test cases.",
+  "input": {"request_tokens":128,"tool_tokens":256,"characters_per_text":2048,"native_wrapper":256,"prefix":null,"truncation":false},
+  "selection": "Exact ties refuse; own threshold nextafter(max16CALknownnone tops,+infinity), once, no tuning. Same complete-valid-set metrics as prior arms.",
+  "gates": {"dev_supported":16,"dev_known_none":16,"forced_correct_min":15,"correct_accepted_min":14,"wrong_supported_accepted_max":0,"known_none_accepted_max":0,"ties_max":0,"errors_max":0},
+  "cost": {"device":"AppleM4 MPS FP32","threads":1,"inter_op_threads":1,"batch":8,"cache_capacity":8,"menu_sizes":[2,4,8],"cold_trials_per_size":3,"warm_trials_per_condition":30,"conditions":["resident_empty","repeated","one_changed","all_changed","pressure_revisit"],"native_source_fixtures":"exact unchanged prior16textpool; first8CAL, changed/pressure mayDEVsourceonly, noDEVrequests","weight_bytes_max":100000000,"rss_bytes_max":1000000000,"repeated_p95_ms_max":20,"fresh_first_p95_ms_max":100,"uncached_changed_pressure_p95_ms_max":100,"wall_seconds_max":3600},
+  "schedule": "14freshworkers:CAL,DEV, then9cold and3warm-cost. Fixed costs continue even quality fails, as a disclosed diagnostic. Prior2modeloutputs reused read-only; timings not simultaneous paired measurement.",
+  "stop": "One attempt. Any runtime/input error stops. No automaticretry, checkpointsweep, training, cutoffrescue, relabeling, heldout or promotion.",
+  "review": "Researcher and verifier selectedweights pre-score; exacttokenizeronlyreview thenaudit thenexactexecutionapproval required. Saved-output replay afterrun."
+}

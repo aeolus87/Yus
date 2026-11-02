@@ -1,0 +1,15 @@
+{
+  "status": "approved_trained_reader_tokenizers_only",
+  "plan_sha256": "489a1589f89c2f27186c3a10fd14800f9072629eabf11f3fa7eb219e688ef18c",
+  "reviewer": "joint_verifier",
+  "scope": "One exact local trained tokenizer audit only; no model class or weight loading/forward.",
+  "verified": [
+    "All9 trained assets matchcommittedhistoricalprovenance; savedtokenizermodelmax256 and nativepooling metadata reviewed.",
+    "Allnewplaninput/code/assets/package bindings replayed afterresearchcorrection; correctedcohortjoint-pair-v1 current64 and32CAL16none, originalfresh25624unopened.",
+    "Rawsameproseencoderonlytransferadapter explicitly excludesBankinginstruction/head; no freshconfirmationclaim.",
+    "TokenizerpathimportsAutoTokenizeronly; truncationFalse128request256toolbound inclspecials; exclusiveauditstartedmarker prevents repeats."
+  ],
+  "attempt_limit": 1,
+  "output": "research/joint-pair-trained-v1/token-audit.json",
+  "execution_clearance": "TOKENIZER ONLY; model execution not cleared"
+}

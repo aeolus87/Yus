@@ -1,0 +1,14 @@
+{
+  "status": "blocking_source_facts_corrected_before_planfreeze_no_inference",
+  "original_draft": "yus-extension-research-draft-01.json",
+  "original_sha256": "a8cbab98e9f54149faa84132562b1ae09ff52ba8458535898236ba7e356a61bf",
+  "corrected_file": "yus-extension-research.json",
+  "corrected_sha256": "5f17233a931565853bb56a7a61554c88a0e3731245329e12689bee29c1777b98",
+  "reported_by": "independent joint_verifier and root",
+  "errors": [
+    "Draft conflated currentjoint-pair-v1 separate64casecohort with olderfresh256-long-only-v1.",
+    "Draft wrongly asserted oldreserved24hadbeeninspected. They remainUNOPENED/UNSCORED.",
+    "Draft incorrectlyused16CALrequests. Actualcurrentjoint-pair-v1CAL32=16supported+16knownnone."
+  ],
+  "resolution": "Corrected these3facts only. Originaldraft preserved verbatim. No targetfiles, oldheldout, weights or model outputs opened for thiscorrection. No modelinference/training performed. Exactselectedcheckpoint and adapter unchanged."
+}
