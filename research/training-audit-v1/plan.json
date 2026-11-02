@@ -1,0 +1,34 @@
+{
+  "name": "Training-only reliability audit v1",
+  "date": "2026-11-02",
+  "scope": "No encoder training or new model scores; existing141trainingcases only for semantic review, coverage and target audit. Preserve labels, assignments, prior results and heldout partitions.",
+  "inputs": {
+    "benchmarks/challenges/applicability-v2-reviewed-corpus.json": "487ddc9f3c7c7da1693852241d702e98e199a125222fbc9d6439d8050525c164",
+    "research/applicability-v2/construction-final.json": "77947b468f57745b32eec72386a163144cef9481d009f9a901916e8815dbcbbd",
+    "research/applicability-v2/review-rubric.json": "505578b489104a5afc4539038409b0de4cc5813b3def2d3d23da4b25d59a3883",
+    "src/yus/corpus_v2.py": "bdb2b1a83751d5bb000cb100c00e763a13b8e9f9b24143bc1079dc0a67190791"
+  },
+  "blind_packet_sha256": "18ec161b3c8d68d6a17118f086f637a7cf1cc30b3298850abd1e4b9f0c14b33b",
+  "join_map_sha256": "cfe80c379835e2ca89575ac7b34f012ca964338f29f515f27a6fe92887c53e9d",
+  "rubric_sha256": "53942022de4839be92e88d3dfb2fb0b6bd1947d7df10ad62f4a7d873d38f9822",
+  "reviews": "Two fresh isolated agents, no inherited conversation, request/fullmenu only; opaque IDs and deterministic reordered options. Original labels and model winners/scores/source/group identities hidden. Seal both complete reviews before joining. Preserve disagreements; no automatic relabeling or exclusion. Owner labels retain authority.",
+  "lineage_audit": "Reconstruct exact original mechanical grouping from pinned native sources and original code rules (API names, exact descriptions, service-domain names, normalized requests, historical exposure and bundles). Global identifier/alias graph may include unretained native connectors; use only training rows for semantic/source coverage and do not use heldout labels, performance or errors. Distinguish direct training-only links from transitive or off-packet paths. No tokenizer/model inference needed.",
+  "coverage_audit": "Use train-only source evidence and independently stated operations/conditions. Count unique descriptions/menus/units, source/domain/class balance, multipart/omitted-match/broad-vs-explicit capability flags. Coverage taxonomy descriptive, not automatic gold.",
+  "decisions": [
+    "If labels/policy ambiguous: gap register, retain original labels, propose explicit contract/version before retraining.",
+    "If group sizes are bookkeeping/transitive sharing: correct interpretation, preserve original grouping and splits.",
+    "If narrow capability or independent source coverage observed: freeze a collection spec sourced from train-only gaps, with independent provenance and fresh reservations. No magic guaranteed sample count.",
+    "If no blocking label/provenance issues: propose one researched interaction-aware method with strict size/speed gates; no ad hoc hyperparameter search."
+  ],
+  "outputs": [
+    "Both blind reviews and exact agreement/disagreement join",
+    "Source-traceability and lineage-edge explanation",
+    "Coverage/gap register and collection/method decision",
+    "Independent result verification and dashboard evidence"
+  ],
+  "limits": [
+    "AI re-review is not independent human annotation or a population error estimate. Semantic familiarity can remain even with new agents and opaque IDs.",
+    "Audit must not quietly patch labels or rewrite prior experiment qualification.",
+    "Repeatedly inspected calibration/development remain exploratory; reserved evaluation and protected confirmation are not scored."
+  ]
+}

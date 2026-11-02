@@ -1,0 +1,28 @@
+{
+  "policy_id": "literal-description-v1",
+  "rule": "Go by the description's literal text: do not infer capabilities it does not claim, and do not deny capabilities it does claim.",
+  "task": "For every visible request and offered menu, select the COMPLETE set of action IDs that can independently deliver the requested outcome OR an explicitly requested part of a multipart request. Empty and multiple sets are valid. Judge only visible text, not hidden tool parameters, upstream labels, or imagined context.",
+  "clarifications": [
+    "Missing date, amount, product identity or other arguments can be clarified later; this alone does not make a described capability absent.",
+    "Do not select unrequested prerequisites: a request to reserve a hotel does not ask for hotel search. A request explicitly asking for overview AND transaction summary can match separate actions covering either requested part.",
+    "A catalog search promising only matching products does not establish stock availability. A description explicitly searching products in the inventory by size/color is accepted as inventory lookup under this owner policy.",
+    "Product details explicitly covering color/size availability can satisfy a product availability request; the exact item can be clarified later.",
+    "Do not use generic topic similarity to imply an operation. Arithmetic on two arguments is not arbitrary multi-step arithmetic unless the requested computation fits the literal operation."
+  ],
+  "eligibility": "Eligible when the request is English and its desired operation/outcome is understandable from the visible text. Mark unclear when the desired operation itself cannot be determined, not merely because an argument is missing. Mark non_english when outside English scope. Preserve a best-effort full action set even for excluded rows where possible.",
+  "output_per_case": {
+    "id": "opaque packet ID",
+    "valid_option_ids": [
+      "zero or more offered string IDs"
+    ],
+    "eligibility": "eligible | unclear | non_english",
+    "reason": "short visible-text explanation",
+    "ambiguity_flags": [
+      "zero or more short flags: scope ambiguity, unstated condition, unclear request, missing external context; arguments merely askable later are not an error"
+    ],
+    "requested_operation": "short literal operation and object, e.g. retrieve order status",
+    "coverage_condition": "short explicit described capability or why no action independently matches"
+  },
+  "independence": "Read only this rubric and this directory blind-packet.json. Do not inspect any other file, prior conversation, model output, source/native labels, join map or another review. No model inference service. Enumerate every case exactly once and all independently valid options.",
+  "review_status": "Fresh isolated AI semantic review; agreement remains provisional, not human gold."
+}
