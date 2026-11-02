@@ -1,0 +1,33 @@
+{
+  "status": "R1_R2_R3_resolved_in_reviewed_code_not_execution_authorization",
+  "initial_review_sha256": "c48c1caa84a1ee5e4e37186f044ebd415cd02be6b0572a72798272dbd80dd836",
+  "code_sha256": {
+    "src/yus/fresh256_runtime.py": "6b5f025a275ab9cff6e9c8521f5f15c6ae45b05f743d497408262ebf0bb9b190",
+    "src/yus/fresh256_worker.py": "1f14877bd9925b7f43e9093266fda51b5d77a24e7a24a969e56afa20a1707c9d",
+    "src/yus/fresh256_pilot.py": "712bed24233e499141b1855fc3af1234d2f2179fdb8121081b9e5938c6a8cfd1",
+    "tests/test_fresh256_runtime.py": "0d5e69a7d64e240a295fce9f57b9155a9fdf1f68fcebee84ede85d89aad1de68",
+    "src/yus/runtime.py": "f78331fb9f077a29060024f2abe2b1b1ef22788bccf9acdd25363c6b7cf2cad0"
+  },
+  "review_scope": "Read changed code sections only, including worker pre-model checks. No target/request/reference/label/score artifacts read, no tokenizer/model/tests executed. Initial review preserved.",
+  "resolutions": [
+    {
+      "id": "R1",
+      "verdict": "resolved",
+      "evidence": "Child computes remaining3600-second budget and caps timeout with min(declared,remaining); nonpositive remaining aborts. Final cost gates include phase_wall3600s. Reports retain actual wall duration, and failure cannot pass screening.",
+      "limit": "Final report serialization/printing occurs after wall gate; this is negligible reporting work, not further model execution."
+    },
+    {
+      "id": "R2",
+      "verdict": "resolved_for_exact_reviewed_phase1_parent_and_worker_flow",
+      "evidence": "Before torch/model creation worker verifies approval status, exact plan digest, frozen input/code digests, protocol identity and device; score inputs must equal approved calibration or development shard, compatibility must equal mechanism shard, costs must equal approved fixture and30repetitions. Non-score modes without profile fail before model load. Profile calibration digest is verified, calibration IDs checked, and cutoff rederived as nextafter(max8known-none tops,+infinity). No heldout shard is deserialized.",
+      "limit": "This is execution-input integrity for the reviewed local harness, not adversarial attestation of arbitrary fabricated calibration output files. Independent verifier still binds actual run/output provenance and phase authorization."
+    },
+    {
+      "id": "R3",
+      "verdict": "resolved",
+      "evidence": "FreshRouter.describe overrides max_option_tokens with actual self.option_limit and labels preprocessing/research_interface whole-prose-256-v1 while separately retaining embedding_preprocessing raw-text-v1."
+    }
+  ],
+  "additional_check": "Model load timing synchronizes device before stopping load interval, so asynchronous transfer is included. Warm-process empty-cache timing remains separately labeled from three fresh-process cold trials.",
+  "recommendation": "No remaining blocker from these three findings in the exact code hashes. Primary verifier must finish independent target/harness/input review and provide explicit model-phase authorization before any forward. This resolution does not authorize execution."
+}

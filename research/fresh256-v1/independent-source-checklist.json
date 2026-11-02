@@ -1,0 +1,553 @@
+{
+  "status": "sealed_source_only_checklist_before_candidate_access",
+  "candidate_accessed": false,
+  "proposal_sha256": "151f51b38b67907d214d8793853b09fa7e6a89f9f079a11cd4430ff185f3b944",
+  "review_sha256": "ea047caae2056cc51590cbcd2a92aa34d836f0fce76b5acda2dbb2d7c4449568",
+  "sources": {
+    "research/fresh256-v1/source-snapshots/python-primary.txt": "5fc4b7bb8635e30d9c3ff4c62db23cec43223a7bc7d21c383c8c8d4b9b04f5a4",
+    "research/fresh256-v1/source-snapshots/node-primary.txt": "cda89e181a15b07f0511fe44af747e586d9f72a24c6b89ab65c65ab0cdb3950d",
+    "research/fresh256-v1/source-snapshots/rust-primary.txt": "9d6d8134748d4fa301339478ed6fdeb5fa6f555d4c39a83d66aefbdf744f4054",
+    "research/fresh256-v1/source-snapshots/go-primary.txt": "44c33f88526abf3b5955d6c97297be5c9d228e741b33e52c940dcac5a496e091",
+    "research/fresh256-v1/source-snapshots/ruby-primary.txt": "1aac32f240ef52ba3e9315ab75b68fe898d34b2842c6abe9d2976c57a4546d75",
+    "research/fresh256-v1/source-snapshots/dotnet-primary.txt": "8849825055730b57406e92c1851d5d7fd868d0981fed619b658082578ef219a8"
+  },
+  "operations": [
+    {
+      "claim_id": "python-chain",
+      "family": "python",
+      "operation": "chain",
+      "anchors": [
+        "188-202"
+      ],
+      "critical_facts": [
+        "Variadic iterable arguments",
+        "Iterator exhausts each input in supplied order",
+        "Concatenation one level, not recursive flattening",
+        "No input mutation asserted"
+      ],
+      "readiness": "ready_for_candidate_audit_not_approved",
+      "required_followup": null
+    },
+    {
+      "claim_id": "python-chain-from_iterable",
+      "family": "python",
+      "operation": "chain.from_iterable",
+      "anchors": [
+        "205-217"
+      ],
+      "critical_facts": [
+        "One iterable of iterable arguments",
+        "Outer iterable evaluated lazily",
+        "Same ordered exhaustion chaining",
+        "Do not conflate iterable-of-iterables with variadic calling convention"
+      ],
+      "readiness": "ready_for_candidate_audit_not_approved",
+      "required_followup": null
+    },
+    {
+      "claim_id": "python-permutations",
+      "family": "python",
+      "operation": "permutations",
+      "anchors": [
+        "531-581"
+      ],
+      "critical_facts": [
+        "r defaults to n on absent/None",
+        "Length-r ordered tuples",
+        "Positions unique rather than values",
+        "Input-order lexicographic output, sorted only if input sorted",
+        "r>n empty;count n!/(n-r)! for0<=r<=n",
+        "Pool materialization from pseudocode must be distinguished from output laziness"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Negative/type r errors not established by prose/pseudocode; audit actual samecommit implementation or retain explicit unknown and do not fabricate supported targets"
+    },
+    {
+      "claim_id": "python-combinations",
+      "family": "python",
+      "operation": "combinations",
+      "anchors": [
+        "220-259"
+      ],
+      "critical_facts": [
+        "Required r;length-r input subsequences",
+        "Lexicographic relative to input order",
+        "Position-unique not value-unique",
+        "Count n!/(r!(n-r)!) for0<=r<=n;r>n empty",
+        "Materialized input pool versus lazy tuple output"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Negative/type r errors not established; same restriction as permutations"
+    },
+    {
+      "claim_id": "node-resolve4",
+      "family": "node",
+      "operation": "resolve4",
+      "anchors": [
+        "460-489"
+      ],
+      "critical_facts": [
+        "hostname string;optional options object;callback function",
+        "DNS protocol IPv4 A lookup",
+        "Addresses array strings unless ttl true returns objects with address+TTL seconds",
+        "err callback and invalidcallback ERR_INVALID_ARG_TYPE",
+        "Network async no libuv threadpool vs lookup, anchors1679-1686",
+        "Shared resolver/server/error semantics must be included or explicitly scoped"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Audit DNS shared errorcodes/defaultserver/cancellation/hostname rules from same primary file; callback API only, promises separate namespace"
+    },
+    {
+      "claim_id": "node-resolve6",
+      "family": "node",
+      "operation": "resolve6",
+      "anchors": [
+        "491-519"
+      ],
+      "critical_facts": [
+        "hostname string;optional options object;callback function",
+        "DNS protocol IPv6 AAAA lookup",
+        "Addresses array strings unless ttl true returns objects with address+TTL seconds",
+        "err callback and invalidcallback ERR_INVALID_ARG_TYPE",
+        "Network async no libuv threadpool vs lookup, anchors1679-1686",
+        "Shared resolver/server/error semantics must be included or explicitly scoped"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Audit DNS shared errorcodes/defaultserver/cancellation/hostname rules from same primary file; callback API only, promises separate namespace"
+    },
+    {
+      "claim_id": "node-lookup",
+      "family": "node",
+      "operation": "lookup",
+      "anchors": [
+        "217-369;1657-1677"
+      ],
+      "critical_facts": [
+        "hostname string;options omitted/integer4or6/object",
+        "family0default,4/6,IPv4/IPv6 aliases",
+        "hints ADDRCONFIG/V4MAPPED/ALL domains/platformconditions",
+        "all false default;singleaddress+family vs all address/family objects",
+        "order verbatim default configurable;ipv4first/ipv6first;order overrides deprecated verbatim",
+        "OS name resolution not necessarilyDNS;asynchronousJS synchronous getaddrinfo threadpool",
+        "ENOTFOUND includes nonexistence and other resourceerrors",
+        "promisify returns object when allfalse"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Audit global default resultorder references and shared supported flags; freeze callback namespace and distinguish special promisify view"
+    },
+    {
+      "claim_id": "node-lookupService",
+      "family": "node",
+      "operation": "lookupService",
+      "anchors": [
+        "371-418"
+      ],
+      "critical_facts": [
+        "IP addressstring+portcoercednumber+callback",
+        "OSgetnameinfo returns hostname AND service",
+        "InvalidIP/illegalport TypeError",
+        "callbackerr.code onerror",
+        "promisify returns hostname/service object"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Exact legalport range and shared errors not locally enumerated; samecommit crossreference or unknown"
+    },
+    {
+      "claim_id": "rust-copy",
+      "family": "rust",
+      "operation": "copy",
+      "anchors": [
+        "2896-2956"
+      ],
+      "critical_facts": [
+        "Path-like from/to;Result<u64>",
+        "Copies contents AND permissions;overwritesdestination",
+        "Samefile likelytruncates",
+        "Returned bytes=destination metadata length",
+        "Source regularfile or symlinktoone;missing/permissions/missingparent errors nonexhaustive",
+        "Unix flags/Linuxzero-copy/WindowsNTFSstreamsonlymainbytes/macOSbehavior version-specific"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Audit symboliclinkdestination/permission crossreferences before claiming atomicity or preservation beyond documentedbits"
+    },
+    {
+      "claim_id": "rust-rename",
+      "family": "rust",
+      "operation": "rename",
+      "anchors": [
+        "2848-2893"
+      ],
+      "critical_facts": [
+        "Path-like from/to;Result<()>",
+        "Moves file or directory name;replaces existingdestination subjectconstraints",
+        "Crossmount unsupported",
+        "Unixdirectory->existingemptydirectory;non-directory->notdirectory",
+        "Win>=1607+FileRenameInfoEx sameasUnix;otherwise destinationnotdirectory",
+        "Missingfrom/permissions/separatefilesystems errors nonexhaustive",
+        "No silentclaim copybytes-return"
+      ],
+      "readiness": "ready_for_candidate_audit_not_approved",
+      "required_followup": null
+    },
+    {
+      "claim_id": "rust-metadata",
+      "family": "rust",
+      "operation": "metadata",
+      "anchors": [
+        "2767-2805"
+      ],
+      "critical_facts": [
+        "Path-like input;Result<Metadata>",
+        "Follows symlink to destination",
+        "File/directory information",
+        "Permission/missingpath/unresolvedsymlink errors nonexhaustive",
+        "Current Unixstat/WindowsGetFileInformationByHandle not permanent guarantee"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Metadata fields used in prose need exact samefile Metadata accessor anchors; no imported guessedfields"
+    },
+    {
+      "claim_id": "rust-symlink_metadata",
+      "family": "rust",
+      "operation": "symlink_metadata",
+      "anchors": [
+        "2808-2845"
+      ],
+      "critical_facts": [
+        "Path-like input;Result<Metadata>",
+        "Exactpath no symlinktraversal",
+        "Nonsymlink behaveslike metadata",
+        "Permission/missingpath errors nonexhaustive",
+        "Current Unixlstat/WindowsGetFileInformationByHandle versiondependent"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Same Metadata field audit requirement"
+    },
+    {
+      "claim_id": "go-QueryEscape",
+      "family": "go",
+      "operation": "QueryEscape",
+      "anchors": [
+        "184-188;196-239"
+      ],
+      "critical_facts": [
+        "stringinput->stringoutput",
+        "Escape notparse/decode",
+        "URLquerycomponent;spacebecomes+",
+        "Noerrorreturn",
+        "Byte-oriented percentescaping;no network or mutation"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "shouldEscape delegates table at79-81;fetch samecommit gen_encoding_table.go or generated table to establish full allowedcharacter domain"
+    },
+    {
+      "claim_id": "go-PathEscape",
+      "family": "go",
+      "operation": "PathEscape",
+      "anchors": [
+        "190-194;196-239"
+      ],
+      "critical_facts": [
+        "stringinput->stringoutput",
+        "Escape notparse/decode",
+        "URLpathsegment;slashpercentencoded",
+        "Noerrorreturn",
+        "Byte-oriented percentescaping;no network or mutation"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "shouldEscape delegates table at79-81;fetch samecommit gen_encoding_table.go or generated table to establish full allowedcharacter domain"
+    },
+    {
+      "claim_id": "go-Parse",
+      "family": "go",
+      "operation": "Parse",
+      "anchors": [
+        "393-413;428-onward;URLtype260-307"
+      ],
+      "critical_facts": [
+        "rawURLstring->(*URL,error)",
+        "Relative or absoluteallowed",
+        "Hostname+pathwithoutscheme ambiguous maynoterror",
+        "Separates fragment and parses with viaRequestfalse",
+        "Errors wrapped Error parse",
+        "Returned URL fields RawQuery/RawPath/RawFragment/ForceQuery/OmitHost require exact fieldmeaning"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Audit full parse/authority/userinfo/escape/controlchar paths and URLstruct;cannot treat headercomments as completeerror/domaincontract"
+    },
+    {
+      "claim_id": "go-ParseRequestURI",
+      "family": "go",
+      "operation": "ParseRequestURI",
+      "anchors": [
+        "415-425;428-onward;URLtype260-307"
+      ],
+      "critical_facts": [
+        "rawURLstring->(*URL,error)",
+        "HTTPrequestURI context;absoluteURI or absolutepath",
+        "Assumes no #fragment suffix, do not invent validationreject",
+        "viaRequesttrue;emptyerror and special * case must be accounted",
+        "Errors wrapped Error parse"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Audit full parse implementation inclspecial*,relativepath/opaque/scheme cases and URLfields;assumption is not rejection"
+    },
+    {
+      "claim_id": "ruby-sample",
+      "family": "ruby",
+      "operation": "sample",
+      "anchors": [
+        "6873-6998;7008-7010;8774"
+      ],
+      "critical_facts": [
+        "Random elements",
+        "No count scalar vs count array distinction implementation",
+        "NegativecountArgumentError;countclampedtolength",
+        "Selection positions withoutreplacement not guarantee uniquevalues",
+        "No mutation by ordinary implementation"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Public signature/countconversion/randomkeyword/defaultgenerator absent;fetch samecommit array.rb and delegated randomspec before qualification"
+    },
+    {
+      "claim_id": "ruby-shuffle",
+      "family": "ruby",
+      "operation": "shuffle",
+      "anchors": [
+        "6832-6861;8776"
+      ],
+      "critical_facts": [
+        "Newarray randomorder preservingelements",
+        "Duplicatesreceiver before internal shuffle;not shuffle! mutation",
+        "Randomgenerator effects and callback mutation error possible"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Public randomkeyword/defaultgenerator contract absent;fetch samecommit array.rb and relevant delegated docs"
+    },
+    {
+      "claim_id": "ruby-bsearch",
+      "family": "ruby",
+      "operation": "bsearch",
+      "anchors": [
+        "3605-3627"
+      ],
+      "critical_facts": [
+        "Blockbinarysearch returns element ornil",
+        "Noblock returns Enumerator",
+        "Blockresult numeric/true/false/nil;other TypeError",
+        "Do not assume unsortedlinearsearch or allmatches"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Explicit language/bsearch.rdoc crossref requires samecommit supplement for monotonicity/find-minimum/find-any modes and block restrictions"
+    },
+    {
+      "claim_id": "ruby-bsearch_index",
+      "family": "ruby",
+      "operation": "bsearch_index",
+      "anchors": [
+        "3629-3686"
+      ],
+      "critical_facts": [
+        "Blockbinarysearch returns integerindex ornil",
+        "Noblock returns Enumerator",
+        "Blockresult numeric/true/false/nil;other TypeError",
+        "Do not assume unsortedlinearsearch or allmatches"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Explicit language/bsearch.rdoc crossref requires samecommit supplement for monotonicity/find-minimum/find-any modes and block restrictions"
+    },
+    {
+      "claim_id": "dotnet-NewGuid",
+      "family": "dotnet",
+      "operation": "NewGuid",
+      "anchors": [
+        "24;308-313"
+      ],
+      "critical_facts": [
+        "Guid partialstruct;calledbyVersion7",
+        "Comments identify WindowsCoCreateGuid and UnixCSPRNG",
+        "Actual public definition absent"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Need samecommit Guid.Windows.cs/Guid.Unix.cs or exact platformpartials;version4/nonempty/entropy/platformerrors not inferred from memory"
+    },
+    {
+      "claim_id": "dotnet-CreateVersion7",
+      "family": "dotnet",
+      "operation": "CreateVersion7",
+      "anchors": [
+        "291-330"
+      ],
+      "critical_facts": [
+        "Both noarg and DateTimeOffset overloads",
+        "Noarg UTCnow;explicit timestamp Unixepochmilliseconds",
+        "BeforeUnixEpoch ArgumentOutOfRangeException",
+        "48bittimestamp/version7/variantbits;random rand_a/rand_b",
+        "Return Guid, not formatted string",
+        "No monotonicordering/uniqueness guarantee asserted"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Audit NewGuid platformpartial dependency before randomness/security claims"
+    },
+    {
+      "claim_id": "dotnet-ParseExact",
+      "family": "dotnet",
+      "operation": "ParseExact",
+      "anchors": [
+        "398-428"
+      ],
+      "critical_facts": [
+        "String and ReadOnlySpan<char> overloads",
+        "Singlecase-insensitive format D/N/B/P/X",
+        "Trimouterinputwhitespace",
+        "ParseExact string null throws;badformat/input format exceptions",
+        "TryParseExact null/invalid false +default Guid output, success true+parsed Guid",
+        "No singleformat inferred from methodname"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Audit delegated parsers495-811 inclD legacy prefixes/signs,X whitespace/overflow and GuidResult failure handling;do not claim strictcanonicalgrammar unsupported by implementation"
+    },
+    {
+      "claim_id": "dotnet-TryParseExact",
+      "family": "dotnet",
+      "operation": "TryParseExact",
+      "anchors": [
+        "430-471"
+      ],
+      "critical_facts": [
+        "String and ReadOnlySpan<char> overloads",
+        "Singlecase-insensitive format D/N/B/P/X",
+        "Trimouterinputwhitespace",
+        "ParseExact string null throws;badformat/input format exceptions",
+        "TryParseExact null/invalid false +default Guid output, success true+parsed Guid",
+        "No singleformat inferred from methodname"
+      ],
+      "readiness": "pending_cross_reference",
+      "required_followup": "Audit delegated parsers495-811 inclD legacy prefixes/signs,X whitespace/overflow and GuidResult failure handling;do not claim strictcanonicalgrammar unsupported by implementation"
+    }
+  ],
+  "menus": [
+    {
+      "id": "python-1",
+      "options": [
+        "chain",
+        "chain.from_iterable"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "python-2",
+      "options": [
+        "permutations",
+        "combinations"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "node-1",
+      "options": [
+        "resolve4",
+        "resolve6"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "node-2",
+      "options": [
+        "lookup",
+        "lookupService"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "rust-1",
+      "options": [
+        "copy",
+        "rename"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "rust-2",
+      "options": [
+        "metadata",
+        "symlink_metadata"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "go-1",
+      "options": [
+        "QueryEscape",
+        "PathEscape"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "go-2",
+      "options": [
+        "Parse",
+        "ParseRequestURI"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "ruby-1",
+      "options": [
+        "sample",
+        "shuffle"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "ruby-2",
+      "options": [
+        "bsearch",
+        "bsearch_index"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "dotnet-1",
+      "options": [
+        "NewGuid",
+        "CreateVersion7"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    },
+    {
+      "id": "dotnet-2",
+      "options": [
+        "ParseExact",
+        "TryParseExact"
+      ],
+      "plausibility": "Conditional plausible competing callable menu;justify common caller task without requesttargets, preserve distinct input shapes/outputs and all overloads.",
+      "ready": false,
+      "reason": "Source-only candidate and cross-reference audit outstanding; pair membership itself is not quality qualification."
+    }
+  ],
+  "scope": "Compact critical checklist, not blanket assertion that every source fact is already enumerated. Candidate ledger must account all material native contract leaves and crossreferences; independent audit extends source checklist prospectively without query/token feedback. Readiness failures remain counted. No tokenizer/query/model access.",
+  "supplements": "Only samecommit directly delegated files;record URL/path/hash before use and append source-only checklist supplement before candidate audit."
+}

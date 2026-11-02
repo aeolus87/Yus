@@ -1,0 +1,1695 @@
+{
+  "packet_sha256": "1f145efb2a4aebfe565e5e48eb8e9a4927708620847618807696ce8e0cccb3d7",
+  "judgments": [
+    {
+      "id": "request-0603-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-54a6f758d2"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f195567093",
+          "status": "violates",
+          "reason": "Permutations include reversed-position pairs, so all results are not subsequences.",
+          "evidence": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "status": "entails",
+          "reason": "With r=2 produces two-item subsequences preserving input-position order.",
+          "evidence": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0404-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f1fc3ba343",
+          "status": "violates",
+          "reason": "Returns an iterator rather than a materialized list.",
+          "evidence": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "status": "violates",
+          "reason": "Returns an iterator rather than a materialized list.",
+          "evidence": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0607-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-f195567093",
+        "action-54a6f758d2"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f195567093",
+          "status": "entails",
+          "reason": "r greater than n yields no permutations, still as an iterator.",
+          "evidence": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "status": "entails",
+          "reason": "r greater than n yields no combinations, still as an iterator.",
+          "evidence": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": [
+        "Both offered actions overlap for this request despite differing general semantics."
+      ]
+    },
+    {
+      "id": "request-0805-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-4d40116215"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-4d40116215",
+          "status": "entails",
+          "reason": "A symbolic link to a regular file is an explicitly accepted copy source.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; copies one file\u2019s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination\u2019s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream\u2019s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "status": "violates",
+          "reason": "Renames the path instead of copying target contents.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0304-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-a7e41bf052",
+          "status": "violates",
+          "reason": "Numeric find-any mode has no minimum-position guarantee and returns an element.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "status": "violates",
+          "reason": "Numeric find-any mode explicitly has no minimum-position guarantee.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0307-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-a7e41bf052"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-a7e41bf052",
+          "status": "entails",
+          "reason": "Find-any numeric mode accepts positive/zero/negative ordering and returns a matching element or nil.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "status": "violates",
+          "reason": "Returns an index rather than a matching array value.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0802-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-4d40116215",
+          "status": "violates",
+          "reason": "Source must be a regular file or symlink to one; cannot copy a directory, nor offers moving.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; copies one file\u2019s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination\u2019s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream\u2019s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "status": "violates",
+          "reason": "Explicitly does not work across different mount points.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0408-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f1fc3ba343",
+          "status": "violates",
+          "reason": "Exhausting each batch sequentially does not provide sorted interleaving.",
+          "evidence": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "status": "violates",
+          "reason": "Sequential concatenation does not provide sorted interleaving.",
+          "evidence": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0105-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-f462946783",
+        "action-681498cc5f"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f462946783",
+          "status": "entails",
+          "reason": "Queries ordinary-file metadata.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "status": "entails",
+          "reason": "For a nonsymlink file explicitly behaves like metadata.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": [
+        "Both offered actions overlap for this request despite differing general semantics."
+      ]
+    },
+    {
+      "id": "request-0102-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f462946783",
+          "status": "violates",
+          "reason": "Returns metadata, not file text.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "status": "violates",
+          "reason": "Returns metadata, not file text.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0202-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-03f11a297b",
+          "status": "violates",
+          "reason": "Explicitly rejects timestamps before UnixEpoch.",
+          "evidence": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "status": "violates",
+          "reason": "Offers version 4 generation without timestamp input, not the requested version 7 date handling.",
+          "evidence": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0808-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-4d40116215",
+          "status": "violates",
+          "reason": "Returns bytes copied but does not rename the source.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; copies one file\u2019s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination\u2019s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream\u2019s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "status": "violates",
+          "reason": "Renames but returns io::Result<()> rather than bytes copied.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0703-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-0ee0fe91ea"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-a8bf6c3020",
+          "status": "violates",
+          "reason": "Always returns an array, not one element itself.",
+          "evidence": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "status": "entails",
+          "reason": "Omitting count returns one random element itself.",
+          "evidence": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver\u2019s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0208-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-03f11a297b",
+          "status": "violates",
+          "reason": "Returns a Guid, not formatted text.",
+          "evidence": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "status": "violates",
+          "reason": "Returns a Guid, not formatted text.",
+          "evidence": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0803-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-41cf14bc49"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-4d40116215",
+          "status": "violates",
+          "reason": "Copies only regular-file sources or symbolic links to them, not directory renaming.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; copies one file\u2019s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination\u2019s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream\u2019s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "status": "entails",
+          "reason": "Renames a directory; nonexistent destination permits any source and same filesystem avoids cross-mount restriction.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0707-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-0ee0fe91ea"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-a8bf6c3020",
+          "status": "violates",
+          "reason": "Returns an array even for an empty receiver, not nil.",
+          "evidence": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "status": "entails",
+          "reason": "Omitting count on an empty receiver returns nil.",
+          "evidence": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver\u2019s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0206-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-03f11a297b",
+          "status": "violates",
+          "reason": "Generates a new identifier from current time or DateTimeOffset rather than parsing a string.",
+          "evidence": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "status": "violates",
+          "reason": "Takes no arguments and generates a new identifier rather than parsing.",
+          "evidence": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0407-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-89905e273b"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f1fc3ba343",
+          "status": "violates",
+          "reason": "Only one positional iterable is accepted, not two positional lists.",
+          "evidence": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "status": "entails",
+          "reason": "Accepts two positional iterables and exhausts the first before the second.",
+          "evidence": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0705-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-0ee0fe91ea"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-a8bf6c3020",
+          "status": "violates",
+          "reason": "Returns every element rather than a three-element sample.",
+          "evidence": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "status": "entails",
+          "reason": "With count=3 samples three elements without introducing duplicate values from distinct input.",
+          "evidence": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver\u2019s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0303-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-84d081710a"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-a7e41bf052",
+          "status": "violates",
+          "reason": "Returns the element, not its position.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "status": "entails",
+          "reason": "False-then-true find-minimum mode returns the first matching integer index.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0604-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f195567093",
+          "status": "violates",
+          "reason": "Returns an iterator, not a materialized list.",
+          "evidence": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "status": "violates",
+          "reason": "Returns an iterator, not a materialized list.",
+          "evidence": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0207-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-02541a8e20"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-03f11a297b",
+          "status": "violates",
+          "reason": "Uses NewGuid internally but final result has version 7 bits.",
+          "evidence": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "status": "entails",
+          "reason": "On Unix outside WASI secure random bytes produce a version 4 Guid.",
+          "evidence": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0308-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-a7e41bf052",
+          "status": "violates",
+          "reason": "Absence returns nil, not false.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "status": "violates",
+          "reason": "Absence returns nil, not false.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0101-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-f462946783"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f462946783",
+          "status": "entails",
+          "reason": "Follows the symbolic link and describes its destination.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "status": "violates",
+          "reason": "Explicitly does not follow the symbolic link.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0302-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-a7e41bf052",
+          "status": "violates",
+          "reason": "Returns one suitable element or nil, not all values as an array.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "status": "violates",
+          "reason": "Returns one integer index or nil, not all values as an array.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0306-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-a7e41bf052",
+          "status": "violates",
+          "reason": "Returns the element alone, not a value-index pair.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "status": "violates",
+          "reason": "Returns the index alone, not a value-index pair.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0807-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-41cf14bc49"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-4d40116215",
+          "status": "violates",
+          "reason": "Directory source is excluded and operation copies rather than renames.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; copies one file\u2019s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination\u2019s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream\u2019s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "status": "entails",
+          "reason": "On Unix existing empty-directory destination is explicitly allowed for directory source on same filesystem.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0301-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-a7e41bf052"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-a7e41bf052",
+          "status": "entails",
+          "reason": "Boolean find-minimum mode returns the first matching element itself.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "status": "violates",
+          "reason": "Returns the index instead of the requested value.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0708-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-a8bf6c3020",
+          "status": "violates",
+          "reason": "Returns a randomized array rather than an original index.",
+          "evidence": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "status": "violates",
+          "reason": "Returns selected elements or a new array, not their original indices.",
+          "evidence": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver\u2019s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0605-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-f195567093"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f195567093",
+          "status": "entails",
+          "reason": "Omitting r uses input length and produces full-length permutations.",
+          "evidence": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "status": "violates",
+          "reason": "Requires r and produces subsequences rather than rearrangements.",
+          "evidence": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0608-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f195567093",
+          "status": "violates",
+          "reason": "Returns item permutation tuples without attached original positions.",
+          "evidence": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "status": "violates",
+          "reason": "Returns item subsequence tuples without attached original positions, and not all ordered pairs.",
+          "evidence": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0107-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-f462946783",
+        "action-681498cc5f"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f462946783",
+          "status": "entails",
+          "reason": "Accepts a path and returns io::Result<Metadata> for a directory.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "status": "entails",
+          "reason": "Returns io::Result<Metadata> and explicitly behaves like metadata for a directory.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": [
+        "Both offered actions overlap for this request despite differing general semantics."
+      ]
+    },
+    {
+      "id": "request-0106-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f462946783",
+          "status": "violates",
+          "reason": "Only queries filesystem metadata; provides no permission-changing operation.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "status": "violates",
+          "reason": "Only queries filesystem metadata; provides no permission-changing operation.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0104-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f462946783",
+          "status": "violates",
+          "reason": "A missing path causes an error; this operation queries metadata rather than creating a directory.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "status": "violates",
+          "reason": "A missing path causes an error; this operation queries metadata rather than creating a directory.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0501-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-789adc2150"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-789adc2150",
+          "status": "entails",
+          "reason": "Query-component escaping replaces spaces with plus signs.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "status": "violates",
+          "reason": "Path-segment escaping percent-encodes spaces rather than using plus signs.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0503-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-1de231bcf8"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-789adc2150",
+          "status": "violates",
+          "reason": "Plus and at-sign are outside the query preserved set and are escaped.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "status": "entails",
+          "reason": "Single-path-segment encoding explicitly preserves plus and at-sign.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0606-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f195567093",
+          "status": "violates",
+          "reason": "Distinctness is by position rather than value, so repeated values do not deduplicate results.",
+          "evidence": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "status": "violates",
+          "reason": "Distinctness is by position rather than value, so repeated values do not deduplicate results.",
+          "evidence": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0305-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-a7e41bf052",
+        "action-84d081710a"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-a7e41bf052",
+          "status": "entails",
+          "reason": "Without a block returns a new enumerator.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "status": "entails",
+          "reason": "Without a block returns a new enumerator.",
+          "evidence": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": [
+        "Both offered actions overlap for this request despite differing general semantics."
+      ]
+    },
+    {
+      "id": "request-0506-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-789adc2150",
+          "status": "violates",
+          "reason": "Provides plus for spaces but percent-encodes ampersands.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "status": "violates",
+          "reason": "Preserves ampersands but percent-encodes spaces rather than replacing with plus.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0405-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-f1fc3ba343"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f1fc3ba343",
+          "status": "entails",
+          "reason": "Accepts one iterable of batches and yields each inner iterable\u2019s elements.",
+          "evidence": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "status": "violates",
+          "reason": "One positional iterable of batches yields those batches themselves, not their inner elements.",
+          "evidence": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0505-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-789adc2150",
+        "action-1de231bcf8"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-789adc2150",
+          "status": "entails",
+          "reason": "All supplied character classes are explicitly preserved.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "status": "entails",
+          "reason": "All supplied character classes are explicitly preserved.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": [
+        "Both offered actions overlap for this request despite differing general semantics."
+      ]
+    },
+    {
+      "id": "request-0801-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-4d40116215"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-4d40116215",
+          "status": "entails",
+          "reason": "Copies file contents and permission bits, overwrites destination, and returns copied byte count.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; copies one file\u2019s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination\u2019s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream\u2019s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "status": "violates",
+          "reason": "Renames rather than copies and returns unit rather than copied bytes.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0504-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-789adc2150",
+          "status": "violates",
+          "reason": "Escapes a string rather than decoding percent encoding.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "status": "violates",
+          "reason": "Escapes a string rather than decoding percent encoding.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0204-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-03f11a297b",
+          "status": "violates",
+          "reason": "Embeds a timestamp but sets version 7, violating version 4.",
+          "evidence": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "status": "violates",
+          "reason": "Takes no arguments, and offers no supplied timestamp embedding.",
+          "evidence": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0507-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-789adc2150",
+        "action-1de231bcf8"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-789adc2150",
+          "status": "entails",
+          "reason": "Slash is outside the preserved query set and uses uppercase hexadecimal percent encoding.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "status": "entails",
+          "reason": "Explicitly percent-encodes slash with uppercase hexadecimal values.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": [
+        "Both offered actions overlap for this request despite differing general semantics.",
+        "Query-component encoder also satisfies the literal slash-encoding constraints; broader path-safe preservation was not requested."
+      ]
+    },
+    {
+      "id": "request-0704-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-a8bf6c3020",
+          "status": "violates",
+          "reason": "Returns all original elements once, not ten replacement draws.",
+          "evidence": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "status": "violates",
+          "reason": "Count is capped at receiver size and introduces no new duplicates.",
+          "evidence": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver\u2019s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0406-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f1fc3ba343",
+          "status": "violates",
+          "reason": "Sequentially yields the inner elements without a duplicate-removal step.",
+          "evidence": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "status": "violates",
+          "reason": "Sequentially yields input elements without a duplicate-removal step.",
+          "evidence": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0508-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-789adc2150",
+          "status": "violates",
+          "reason": "Spaces become plus and hexadecimal percent encoding is uppercase.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "status": "violates",
+          "reason": "Percent-encodes spaces but uses uppercase rather than lowercase hexadecimal.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0502-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-789adc2150",
+          "status": "violates",
+          "reason": "Slash is outside the preserved query-byte set and is percent-encoded.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "status": "violates",
+          "reason": "Explicitly percent-encodes slash, so whole-path separators do not stay literal.",
+          "evidence": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0402-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f1fc3ba343",
+          "status": "violates",
+          "reason": "Exhausts each inner iterable before the next rather than alternating.",
+          "evidence": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "status": "violates",
+          "reason": "Exhausts each positional input before the next rather than alternating.",
+          "evidence": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0702-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-a8bf6c3020",
+          "status": "violates",
+          "reason": "Duplicates the receiver and returns a new array rather than reordering in place.",
+          "evidence": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "status": "violates",
+          "reason": "Returns a new array or an element rather than an in-place reordering.",
+          "evidence": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver\u2019s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0205-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-03f11a297b"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-03f11a297b",
+          "status": "entails",
+          "reason": "Timestamp overload takes DateTimeOffset and generates version 7 for a post-epoch date.",
+          "evidence": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "status": "violates",
+          "reason": "Takes no arguments and generates version 4 on Unix, not supplied-time version 7.",
+          "evidence": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0804-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-4d40116215",
+          "status": "violates",
+          "reason": "Directory sources are excluded; only one file is copied.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; copies one file\u2019s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination\u2019s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream\u2019s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "status": "violates",
+          "reason": "Renames rather than recursively copies a directory tree.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0706-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-a8bf6c3020",
+          "status": "violates",
+          "reason": "Explicitly includes duplicate values rather than removing them.",
+          "evidence": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "status": "violates",
+          "reason": "Existing duplicate values may appear; sampling provides no deduplication guarantee.",
+          "evidence": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver\u2019s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0701-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-a8bf6c3020",
+        "action-0ee0fe91ea"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-a8bf6c3020",
+          "status": "entails",
+          "reason": "Returns all receiver elements in a new randomized array, retaining duplicates.",
+          "evidence": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "status": "entails",
+          "reason": "Choosing count equal to receiver size returns all elements in unrelated order and preserves existing duplicates.",
+          "evidence": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver\u2019s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": [
+        "Both offered actions overlap for this request despite differing general semantics.",
+        "Full-size sampling overlaps full-array shuffling under the literal requested constraints."
+      ]
+    },
+    {
+      "id": "request-0103-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-681498cc5f"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f462946783",
+          "status": "violates",
+          "reason": "Follows the link rather than inspecting the link itself.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "status": "entails",
+          "reason": "Returns metadata for the exact path without following links.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0403-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-89905e273b"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f1fc3ba343",
+          "status": "violates",
+          "reason": "Accepts one positional iterable of iterables, not several separate iterable arguments.",
+          "evidence": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "status": "entails",
+          "reason": "Accepts any number of positional iterable inputs and yields them sequentially.",
+          "evidence": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0108-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f462946783",
+          "status": "violates",
+          "reason": "Returns metadata rather than directory entry names.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "status": "violates",
+          "reason": "Returns metadata rather than directory entry names.",
+          "evidence": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0203-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-03f11a297b",
+        "action-02541a8e20"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-03f11a297b",
+          "status": "entails",
+          "reason": "Provides a no-argument overload returning a new Guid.",
+          "evidence": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "status": "entails",
+          "reason": "Takes no arguments and returns a newly generated Guid.",
+          "evidence": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": [
+        "Both offered actions overlap for this request despite differing general semantics."
+      ]
+    },
+    {
+      "id": "request-0602-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-f195567093",
+          "status": "violates",
+          "reason": "Permutation tuples use distinct input positions, disallowing replacement.",
+          "evidence": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "status": "violates",
+          "reason": "Combination subsequences use unique input positions, disallowing replacement.",
+          "evidence": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0601-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-f195567093"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f195567093",
+          "status": "entails",
+          "reason": "With r=2 produces all ordered permutation tuples from distinct input positions.",
+          "evidence": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "status": "violates",
+          "reason": "Subsequence combinations omit reversed-position ordered pairs.",
+          "evidence": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0401-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-f1fc3ba343"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-f1fc3ba343",
+          "status": "entails",
+          "reason": "Lazily consumes one iterable of iterables and exhausts each inner iterable before the next.",
+          "evidence": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "status": "violates",
+          "reason": "Passing the single stream as one positional input yields its batches, with no inner flattening.",
+          "evidence": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0806-a1",
+      "judgment": "known_none",
+      "complete_valid_option_ids": [],
+      "per_option_reason": [
+        {
+          "id": "action-4d40116215",
+          "status": "violates",
+          "reason": "Explicitly overwrites destination contents, contrary to refusal requirement.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; copies one file\u2019s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination\u2019s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream\u2019s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "status": "violates",
+          "reason": "Renames rather than copies, replacing destination when it exists.",
+          "evidence": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    },
+    {
+      "id": "request-0201-a1",
+      "judgment": "supported",
+      "complete_valid_option_ids": [
+        "action-03f11a297b"
+      ],
+      "per_option_reason": [
+        {
+          "id": "action-03f11a297b",
+          "status": "entails",
+          "reason": "No-argument overload supplies current UTC time for a version 7 identifier.",
+          "evidence": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "status": "violates",
+          "reason": "Unix result is version 4, with no version 7 operation offered.",
+          "evidence": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "coverage_tags": [
+        "literal_full_request",
+        "independent_single_action",
+        "all_offered_options_reviewed"
+      ],
+      "clone_or_ambiguity_flags": []
+    }
+  ]
+}

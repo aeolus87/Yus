@@ -1,0 +1,39 @@
+{
+  "status": "source_only_supplement_checklist_sealed_before_candidate_access",
+  "candidate_accessed": false,
+  "manifest_sha256": "70503c1a0dd42079573e6b299f4028b6bc934a6e817d628972f866c2551d2698",
+  "verified": [
+    {
+      "path": "research/fresh256-v1/source-snapshots/ruby-array.rb",
+      "sha256": "876670cc2fb2a6873fd1e4f42a8f28326985a0ba0379392fc101e53d7cfa4049"
+    },
+    {
+      "path": "research/fresh256-v1/source-snapshots/dotnet-Guid.Unix.cs",
+      "sha256": "28cd0855de94bfd86349046dc58c1968981f553bac8b4628e2e0457228ee2eea"
+    },
+    {
+      "path": "research/fresh256-v1/source-snapshots/dotnet-Guid.Windows.cs",
+      "sha256": "a9894a8739e12a64aacef72ecff6829485b97f677d0d51a7070c8ddecd25f71e"
+    },
+    {
+      "path": "research/fresh256-v1/source-snapshots/ruby-bsearch.rdoc",
+      "sha256": "f0bc46402b2213c52a4fcd206fe4dcc462fa4b732345e23377230bda43445a24"
+    },
+    {
+      "path": "research/fresh256-v1/source-snapshots/go-gen_encoding_table.go",
+      "sha256": "cd0f5020e4a5aa9741411afb4ab1bf73b9e9f40cd950e2bb9b369a773fdd9033"
+    },
+    {
+      "path": "research/fresh256-v1/source-snapshots/python-itertoolsmodule.c",
+      "sha256": "bd8595cde326a60fdb6461ec0e3c3f00b3a0151374d6f838efbcee61f8281d92"
+    }
+  ],
+  "constraints": {
+    "ruby-array": "array.rb public shuffle(random:Random)->newarray and sample(no count scalar/nil;count nonnegative numeric newarray boundedlength;duplicates source values possible;randomkeyword). Internal customRNG protocol not fully established: must remain visible unknown, never unrestricted.",
+    "ruby-bsearch": "Sorted precondition unchecked; boolean false-beforetrue minimum versus numeric positive-zero-negative anymatch; modes not mixed even though unchecked; O(logn),noblockenumerator. nil implementation accepted but public boolean mode must not broaden to arbitrarypredicate.",
+    "dotnet-NewGuid": "Unix sets v4/variant;CSPRNG except TARGET_WASI uses GetRandomBytes. WindowsCoCreateGuid with genericException HResult on nonzero. No universalCSPRNG or absoluteunique guarantee. Version7inheritsrandomsource dependency.",
+    "go-encoding": "Generator exact querycomponent escapes all reserved;pathsegment retains $&+:=@ but escapes /;,?;unreserved ASCIIalphanum-_.~. Otherbytes percentescaped;queryspace+ vs pathspace%20. Generator notes incompleteRFCreservedcorrectness, so no fullRFCconformanceclaim.",
+    "python-implementation": "Combinations r Py_ssize_t allow_negativefalse converter;converterexceptiondetails remainunknown. Permutations requiresPyLong/int orNone, oversized ssize conversionerror,negativeValueError;inputtuplematerialized. Chain runtimeiterableerrors propagate;not source mutationfree if iterator/customhooks cause effects."
+  },
+  "boundary": "Only normative routing facts are prose requirements; allocation/ABI/internalalgorithm minutiae need explicit exclusion rationale, not exhaustive runtimeerror promises. Unknown delegated argument/RNG/error surfaces remain ledger-visible; no unsupported target can depend on unknown. Full native-contract qualification fails if material field is silently narrowed."
+}

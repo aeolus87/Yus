@@ -1,0 +1,64 @@
+{
+  "status": "sealed_independent_before_researcher_proposal_no_execution_authorized",
+  "inspected": [
+    "research/long-tool-input-v1/README.md",
+    "research/long-tool-input-v1/next-step-decision.json",
+    "research/long-tool-input-v1/independent-criteria.json",
+    "src/yus/runtime.py",
+    "src/yus/experiment_worker.py",
+    "src/yus/runtime_acceptance.py"
+  ],
+  "blindness": "Code read as text only. No pending proposal, old queries/labels/traces/reserved data, tokenizer, model or tests inspected/executed. Preserve this seal; append reasoned amendments before affected work.",
+  "next_gate": "Review the proposal against this seal. On approval authorize only source provenance collection, family reservation, faithful source prose authoring and independent semantic review. No tokens, queries or forwards at that gate.",
+  "bounded_collection": {
+    "size": "6 primary source families, reserved 2 calibration/4 held-out before collection or queries; 2 complete menus per family, one intended common-short and one intended256-only.12menus total; normally24\u201348 distinct options. Menus contain2\u20138 naturally related options. At most9 reserved families with replacements consumed in predeclared partition/order, one source review correction pass; stop/report shortfall rather than widen study silently.",
+    "family": "Same provider/product/specification lineage, forks and near-duplicate capability inventories stay in one partition. Explain family independence and cross-source similarities before requests.",
+    "provenance": "Official versioned primary docs/specs; save exact source bytes or immutable excerpts, URL/version/date/license/content hash and fact anchors. No generated prose as sole authority, old benchmark source reuse or live service invocation.",
+    "complete_menus": "Freeze menu membership and every original option source-only. Count missing docs, ambiguous options, exclusions and overflow in availability denominator. Never choose distractors from a request or remove inconvenient options.",
+    "prose": "Literal complete full prose with bidirectional claim/fact accounting. Preserve operation, input/output, types/units/enums/ranges/defaults/requiredness/conditions/negation/side effects and uncertainty. Independent reviewer sees sources and prose but no requests or intended targets; record omissions, inventions, disagreements and resolutions.",
+    "cohorts": "Short/long intentions become cohorts only after separately approved tokenizer audit: short every option<=48;256-only every option<=256 with at least one>48. Request<=128, each text<=2048characters, special tokens included. No truncation, hidden metadata, selective clause deletion or token-targeted rewriting. Missing slots cause documented qualification failure, not denominator substitution.",
+    "unknown": "Unknown is neither unrestricted nor known-none. Requests depending on unresolved capability are indeterminate, separately counted and excluded from scored targets; source ambiguity is not a refusal success."
+  },
+  "later_target_protocol": {
+    "sequence": "Independent source freeze approval -> separately approved tokenizer-only audit and eligibility freeze -> blinded query authoring -> independent complete-valid-set review -> target freeze -> quantitative gates/calibration/harness review -> explicit model-phase authorization. No forward before all gates.",
+    "author_blindness": "Query author sees frozen eligible prose, no intended answers, partition labels, scores or thresholds. Independent reviewer sees opaque IDs, requests, menus and source anchors, not author targets. Require complete valid sets: all single options individually satisfying the full request; no cross-option composition. Empty set requires known failure for every option. Resolve disagreement without model access before freeze.",
+    "counts": "Exactly8 requests per menu:6supported (including at least1multiple-valid) and2known-none.96total:32calibration/64held-out. Each held-out cohort24supported/8none. If source cannot support this structure, stop and amend prospectively; do not fabricate capabilities.",
+    "coverage": "Across each cohort include conjunction, negation, output-versus-input, conditional/range restrictions, lexical distractors and critical facts early/middle/late. Record tags source/target-only before scores. Check source and query near duplicates across families; freeze hashes and role separation."
+  },
+  "future_quality": {
+    "identity": "whole-prose-256-v1 binds exact representation bytes, pinned model/revision, request128/action256/character2048, pooling/scorer and profile schema. Old raw-text-v1 cutoff/profile incompatible. Same frozen encoder, no prefixes/extractor/chunks/512/training.",
+    "calibration": "One candidate threshold from calibration only: nextafter(max known-none top score,+infinity). No grid, subgroup threshold, rescue or final tuning. Fixed tie abstention. Lexical comparator separately calibrated by same rule, never a MiniLM profile.",
+    "gates_per_heldout_cohort": {
+      "supported_forced_correct_min": 22,
+      "supported_correct_accepted_min": 21,
+      "supported_wrong_accepted_max": 1,
+      "known_none_accepted_max": 0,
+      "errors_max": 0
+    },
+    "gate_interpretation": "These independent conservative count gates implement >=.90 forced,>=.85 useful,<=.05 wrongsupported,<=.05 unsupported at24/8 denominators. No pooled rescue. Count any selected valid-set member correct. Report counts/fractions/exact binomial intervals plus family clusters;8none is weak evidence and cases within families dependent. Passing is scoped pilot qualification, no general reliability or95%confidence claim.",
+    "comparison": "48 is availability comparator only for256-only menus. On identical short bytes require score difference<=1e-5 and identical decisions; exceptions fail compatibility. Report absolute long-only quality separately. No retest/retune after final outcomes."
+  },
+  "future_cost": {
+    "limits": {
+      "parameter_bytes_max": 100000000,
+      "serialized_weights_bytes_max": 100000000,
+      "peak_process_rss_bytes_max": 1000000000,
+      "cached_handler_p95_ms_max": 20,
+      "first_uncached_menu_p95_ms_max": 100,
+      "one_changed_option_p95_ms_max": 100,
+      "all_changed_options_p95_ms_max": 100,
+      "eviction_revisit_p95_ms_max": 100,
+      "cold_launch_to_exit_seconds_max": 30,
+      "model_phase_wall_seconds_max": 3600
+    },
+    "measurement": "Pin machine/device/OS/packages/dtypefloat32/batch8/cache256, synchronize around timing. Include validation and tokenization on hits, query encoding, options preparation, scoring, serialization/orchestration.3fresh-process cold trials each<=30s; report load+firstdecision separately. Fixed source-only2/4/8-option resource fixtures with30repetitions each for first/one-use, cached, one-changed, all-changed, >256distinct-text pressure and revisit. No fastest-run selection. Report n/median/p95/max, preparation costs and1/2/10/100use amortization.",
+    "memory": "Record checkpoint and parameter bytes, peak process RSS including cold children individually and maximum (not sum), device tensor/driver peaks separately, retained prose/cache object sizes, vector dimensions/count and eviction. Longer text does not add weights but may increase activation/validation/preparation; no cost claim from weights alone.",
+    "harness_review": "Before any forwards freeze fixtures, exact code/inputs/assets/package hashes and verify real changed text, cache identity/invalidation, no truncation, complete-set metrics, ties and order/ID invariance. Query-dependent work cannot be hidden as offline."
+  },
+  "code_findings": [
+    "runtime.py raw-text-v1/action48 needs distinct compatible256identity, not just a constant change.",
+    "experiment_worker.py has action48 validation, training/prefix paths; not approved256harness.",
+    "runtime_acceptance.py uses old single-gold fixtures/calibration and prewarmed timings; cannot be reused unchanged for complete sets and end-to-end cost."
+  ],
+  "approval_boundary": "No tokenizer/model/test/runtime execution authorized. Proposal, source freeze, tokenizer audit, complete targets and exact harness approvals are separate. Routine UI tests are a separate non-model phase."
+}

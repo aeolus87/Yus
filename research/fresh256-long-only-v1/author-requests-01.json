@@ -1,0 +1,821 @@
+{
+  "packet_sha256": "3f9a6ed3d56efa3a86bd935e83edccd1ad9156df7a9b15bf6747eaa73d04b534",
+  "menus": [
+    {
+      "opaque_menu_id": "menu-76dd903efa",
+      "requests": [
+        {
+          "opaque_request_id": "request-0101-a1",
+          "request": "Inspect the metadata of a shortcut\u2019s destination, following its symbolic link.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-f462946783"
+          ],
+          "theme": [
+            "direct",
+            "links"
+          ],
+          "rationale": "Following symbolic links is explicit."
+        },
+        {
+          "opaque_request_id": "request-0102-a1",
+          "request": "Read the contents of this file and return its text, without changing it.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "output",
+            "near_neighbor"
+          ],
+          "rationale": "Both options return metadata, not file contents."
+        },
+        {
+          "opaque_request_id": "request-0103-a1",
+          "request": "Inspect this symbolic link itself, without resolving it to its target.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-681498cc5f"
+          ],
+          "theme": [
+            "negation",
+            "links"
+          ],
+          "rationale": "The exact-path option does not follow links."
+        },
+        {
+          "opaque_request_id": "request-0104-a1",
+          "request": "Create a missing directory and return its metadata in the same operation.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "conjunction",
+            "mutation"
+          ],
+          "rationale": "Neither metadata operation creates directories; missing paths can error."
+        },
+        {
+          "opaque_request_id": "request-0105-a1",
+          "request": "Get metadata for an ordinary file; there are no symbolic links involved.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-f462946783",
+            "action-681498cc5f"
+          ],
+          "theme": [
+            "multiple_valid",
+            "condition"
+          ],
+          "rationale": "Both behave alike for a nonsymlink file."
+        },
+        {
+          "opaque_request_id": "request-0106-a1",
+          "request": "Change the file\u2019s permissions and return the updated metadata.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "conjunction",
+            "mutation"
+          ],
+          "rationale": "The options describe filesystem objects and do not change permissions."
+        },
+        {
+          "opaque_request_id": "request-0107-a1",
+          "request": "Check the metadata of a directory using its path, returning an I/O result.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-f462946783",
+            "action-681498cc5f"
+          ],
+          "theme": [
+            "type",
+            "direct"
+          ],
+          "rationale": "Both accept paths and return metadata for directories."
+        },
+        {
+          "opaque_request_id": "request-0108-a1",
+          "request": "List the names of every entry inside this directory.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "output",
+            "near_neighbor"
+          ],
+          "rationale": "Directory metadata is returned, not directory entries."
+        }
+      ]
+    },
+    {
+      "opaque_menu_id": "menu-4fabf9f1f0",
+      "requests": [
+        {
+          "opaque_request_id": "request-0201-a1",
+          "request": "Generate a version 7 identifier using the current UTC time.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-03f11a297b"
+          ],
+          "theme": [
+            "direct",
+            "time"
+          ],
+          "rationale": "The no-argument version 7 overload uses UtcNow."
+        },
+        {
+          "opaque_request_id": "request-0202-a1",
+          "request": "Generate a version 7 identifier for a date before the Unix epoch, without rejecting that date.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "condition",
+            "negation"
+          ],
+          "rationale": "The timestamp overload rejects pre-epoch timestamps."
+        },
+        {
+          "opaque_request_id": "request-0203-a1",
+          "request": "Create a new Guid without asking me for any arguments; either offered identifier style is fine.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-03f11a297b",
+            "action-02541a8e20"
+          ],
+          "theme": [
+            "multiple_valid",
+            "input"
+          ],
+          "rationale": "Both have a no-argument form returning a new Guid."
+        },
+        {
+          "opaque_request_id": "request-0204-a1",
+          "request": "Generate a version 4 UUID on Unix with my supplied timestamp embedded in it.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "conjunction",
+            "type"
+          ],
+          "rationale": "The version 4 option takes no arguments; timestamp embedding belongs to version 7."
+        },
+        {
+          "opaque_request_id": "request-0205-a1",
+          "request": "Create a version 7 Guid using a DateTimeOffset I provide after the Unix epoch.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-03f11a297b"
+          ],
+          "theme": [
+            "input",
+            "time"
+          ],
+          "rationale": "The timestamp overload accepts DateTimeOffset and stores Unix milliseconds."
+        },
+        {
+          "opaque_request_id": "request-0206-a1",
+          "request": "Parse an existing identifier string and return the corresponding Guid.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "input",
+            "near_neighbor"
+          ],
+          "rationale": "Both generate new identifiers rather than parse strings."
+        },
+        {
+          "opaque_request_id": "request-0207-a1",
+          "request": "On Unix outside WASI, generate a new version 4 Guid from secure random bytes.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-02541a8e20"
+          ],
+          "theme": [
+            "condition",
+            "randomness"
+          ],
+          "rationale": "The Unix non-WASI implementation supplies secure random bytes and version 4 bits."
+        },
+        {
+          "opaque_request_id": "request-0208-a1",
+          "request": "Return the new identifier as a formatted text string rather than a Guid value.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "output",
+            "negation"
+          ],
+          "rationale": "The offered return type is Guid; no string formatting action is offered."
+        }
+      ]
+    },
+    {
+      "opaque_menu_id": "menu-482110adff",
+      "requests": [
+        {
+          "opaque_request_id": "request-0301-a1",
+          "request": "In this sorted array, find the first value meeting my boolean threshold and return the value itself.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-a7e41bf052"
+          ],
+          "theme": [
+            "output",
+            "minimum"
+          ],
+          "rationale": "Boolean find-minimum returns the first matching element."
+        },
+        {
+          "opaque_request_id": "request-0302-a1",
+          "request": "Find every matching value in this sorted array and return them together as an array.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "output",
+            "plural"
+          ],
+          "rationale": "Each search returns one element or index, or nil."
+        },
+        {
+          "opaque_request_id": "request-0303-a1",
+          "request": "Search this sorted array with a false-then-true predicate and return the first matching position.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-84d081710a"
+          ],
+          "theme": [
+            "output",
+            "minimum"
+          ],
+          "rationale": "Index search returns the first true position in minimum mode."
+        },
+        {
+          "opaque_request_id": "request-0304-a1",
+          "request": "Use a numeric comparator with several zero matches and guarantee the earliest matching index.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "condition",
+            "guarantee"
+          ],
+          "rationale": "Numeric find-any explicitly has no minimum-position guarantee."
+        },
+        {
+          "opaque_request_id": "request-0305-a1",
+          "request": "Give me an enumerator for this array search without providing a block yet.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-a7e41bf052",
+            "action-84d081710a"
+          ],
+          "theme": [
+            "input",
+            "multiple_valid"
+          ],
+          "rationale": "Both return a new enumerator without a block."
+        },
+        {
+          "opaque_request_id": "request-0306-a1",
+          "request": "Search the sorted array and return both the matching value and its index as a pair.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "conjunction",
+            "output"
+          ],
+          "rationale": "Neither single option returns both outputs."
+        },
+        {
+          "opaque_request_id": "request-0307-a1",
+          "request": "Use my positive-then-zero-then-negative comparator to find any matching array value; return nil if absent.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-a7e41bf052"
+          ],
+          "theme": [
+            "condition",
+            "absence"
+          ],
+          "rationale": "Element search supports numeric find-any and nil when none is found."
+        },
+        {
+          "opaque_request_id": "request-0308-a1",
+          "request": "Return false when the sorted-array search finds no suitable element.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "absence",
+            "type"
+          ],
+          "rationale": "Both return nil for no suitable element, not false."
+        }
+      ]
+    },
+    {
+      "opaque_menu_id": "menu-57a0ad10f6",
+      "requests": [
+        {
+          "opaque_request_id": "request-0401-a1",
+          "request": "Flatten one lazily supplied stream of batches by finishing each batch before moving on.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-f1fc3ba343"
+          ],
+          "theme": [
+            "input",
+            "lazy"
+          ],
+          "rationale": "The iterable-of-iterables option lazily evaluates one positional outer iterable."
+        },
+        {
+          "opaque_request_id": "request-0402-a1",
+          "request": "Merge these streams by alternating one item from each stream in round-robin order.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "order",
+            "near_neighbor"
+          ],
+          "rationale": "Both exhaust each iterable before proceeding."
+        },
+        {
+          "opaque_request_id": "request-0403-a1",
+          "request": "Join several separately supplied iterable arguments into one sequential iterator.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-89905e273b"
+          ],
+          "theme": [
+            "input",
+            "direct"
+          ],
+          "rationale": "The variadic option accepts separate positional iterables."
+        },
+        {
+          "opaque_request_id": "request-0404-a1",
+          "request": "Join these iterables and return a fully materialized list instead of an iterator.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "output",
+            "negation"
+          ],
+          "rationale": "Both return iterators; list materialization is not offered."
+        },
+        {
+          "opaque_request_id": "request-0405-a1",
+          "request": "Take a single iterable containing batches and yield the items inside each batch, not the batches themselves.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-f1fc3ba343"
+          ],
+          "theme": [
+            "input",
+            "output"
+          ],
+          "rationale": "The outer-iterable option yields each inner iterable\u2019s elements."
+        },
+        {
+          "opaque_request_id": "request-0406-a1",
+          "request": "Concatenate my iterable inputs while removing repeated values from the output.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "conjunction",
+            "filter"
+          ],
+          "rationale": "Both yield elements in sequence without deduplication."
+        },
+        {
+          "opaque_request_id": "request-0407-a1",
+          "request": "Accept two positional lists and yield all of the first list before any of the second.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-89905e273b"
+          ],
+          "theme": [
+            "arity",
+            "order"
+          ],
+          "rationale": "The variadic option exhausts each positional input in order."
+        },
+        {
+          "opaque_request_id": "request-0408-a1",
+          "request": "Combine these already sorted streams into globally sorted order, interleaving as needed.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "order",
+            "condition"
+          ],
+          "rationale": "Sequential exhaustion does not perform a sorted merge."
+        }
+      ]
+    },
+    {
+      "opaque_menu_id": "menu-a5bec395a0",
+      "requests": [
+        {
+          "opaque_request_id": "request-0501-a1",
+          "request": "Escape a search term for a query component, using plus signs for its spaces.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-789adc2150"
+          ],
+          "theme": [
+            "direct",
+            "spaces"
+          ],
+          "rationale": "Query escaping replaces spaces with plus signs."
+        },
+        {
+          "opaque_request_id": "request-0502-a1",
+          "request": "Escape this entire path while keeping its slash separators literal.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "scope",
+            "negation"
+          ],
+          "rationale": "Both escape slashes; the path option handles a single segment."
+        },
+        {
+          "opaque_request_id": "request-0503-a1",
+          "request": "Escape a single path segment, keeping its literal plus and at-sign characters.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-1de231bcf8"
+          ],
+          "theme": [
+            "conjunction",
+            "characters"
+          ],
+          "rationale": "Path-segment escaping preserves plus and at-sign."
+        },
+        {
+          "opaque_request_id": "request-0504-a1",
+          "request": "Decode this percent-encoded query component back to its original string.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "direction",
+            "near_neighbor"
+          ],
+          "rationale": "Both operations escape rather than decode strings."
+        },
+        {
+          "opaque_request_id": "request-0505-a1",
+          "request": "Escape this string containing only letters, digits, hyphens and underscores; leave those characters unchanged.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-789adc2150",
+            "action-1de231bcf8"
+          ],
+          "theme": [
+            "multiple_valid",
+            "condition"
+          ],
+          "rationale": "Both preserve the specified ASCII characters."
+        },
+        {
+          "opaque_request_id": "request-0506-a1",
+          "request": "Escape a query term with plus signs for spaces but leave ampersands unescaped too.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "conjunction",
+            "characters"
+          ],
+          "rationale": "Query escaping encodes ampersands; segment escaping preserves them but encodes spaces."
+        },
+        {
+          "opaque_request_id": "request-0507-a1",
+          "request": "Encode a slash inside one path segment and use uppercase hexadecimal in the percent escape.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-789adc2150",
+            "action-1de231bcf8"
+          ],
+          "theme": [
+            "multiple_valid",
+            "output"
+          ],
+          "rationale": "Both percent-encode slash using uppercase hexadecimal, satisfying these constraints."
+        },
+        {
+          "opaque_request_id": "request-0508-a1",
+          "request": "Escape a path segment with spaces percent-encoded, using lowercase hexadecimal letters in escapes.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "output",
+            "format"
+          ],
+          "rationale": "Both explicitly use uppercase hexadecimal escapes."
+        }
+      ]
+    },
+    {
+      "opaque_menu_id": "menu-b1dffb18b6",
+      "requests": [
+        {
+          "opaque_request_id": "request-0601-a1",
+          "request": "Generate all ordered pairs from my three distinct items, without reusing an input position.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-f195567093"
+          ],
+          "theme": [
+            "direct",
+            "order"
+          ],
+          "rationale": "Permutations produce ordered r-length tuples using distinct positions."
+        },
+        {
+          "opaque_request_id": "request-0602-a1",
+          "request": "Generate pairs with replacement so a single input position can appear twice in one pair.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "replacement",
+            "condition"
+          ],
+          "rationale": "Both use distinct input positions within a tuple."
+        },
+        {
+          "opaque_request_id": "request-0603-a1",
+          "request": "Generate two-item subsequences of my list, preserving their order in that list.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-54a6f758d2"
+          ],
+          "theme": [
+            "order",
+            "direct"
+          ],
+          "rationale": "Combinations produce r-length subsequences in input-position order."
+        },
+        {
+          "opaque_request_id": "request-0604-a1",
+          "request": "Produce the results as a materialized list rather than an iterator.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "output",
+            "negation"
+          ],
+          "rationale": "Both return iterators."
+        },
+        {
+          "opaque_request_id": "request-0605-a1",
+          "request": "Generate full-length rearrangements of my items, with the length argument omitted.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-f195567093"
+          ],
+          "theme": [
+            "input",
+            "default"
+          ],
+          "rationale": "Permutations default r to input length; combinations require r."
+        },
+        {
+          "opaque_request_id": "request-0606-a1",
+          "request": "Treat repeated values as identical and eliminate duplicate result tuples caused by duplicate inputs.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "duplicates",
+            "negation"
+          ],
+          "rationale": "Both distinguish input positions rather than values."
+        },
+        {
+          "opaque_request_id": "request-0607-a1",
+          "request": "For three input items and a requested tuple length of four, return an empty iterator of results.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-f195567093",
+            "action-54a6f758d2"
+          ],
+          "theme": [
+            "condition",
+            "multiple_valid"
+          ],
+          "rationale": "Both yield no results when r exceeds n."
+        },
+        {
+          "opaque_request_id": "request-0608-a1",
+          "request": "Generate ordered pairs and include the original zero-based positions alongside each tuple.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "conjunction",
+            "output"
+          ],
+          "rationale": "Both yield element tuples, not tuples paired with position metadata."
+        }
+      ]
+    },
+    {
+      "opaque_menu_id": "menu-07d05b733a",
+      "requests": [
+        {
+          "opaque_request_id": "request-0701-a1",
+          "request": "Shuffle every element of this array into a new array, keeping its duplicate values.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-a8bf6c3020",
+            "action-0ee0fe91ea"
+          ],
+          "theme": [
+            "multiple_valid",
+            "duplicates"
+          ],
+          "rationale": "Shuffle does this directly; sample with count equal to size also returns all positions in random order."
+        },
+        {
+          "opaque_request_id": "request-0702-a1",
+          "request": "Randomly reorder this array in place instead of returning a new array.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "mutation",
+            "negation"
+          ],
+          "rationale": "Shuffle duplicates the receiver; counted sampling also returns a new array."
+        },
+        {
+          "opaque_request_id": "request-0703-a1",
+          "request": "Pick one random element and return the element itself, not a one-item array.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-0ee0fe91ea"
+          ],
+          "theme": [
+            "output",
+            "count"
+          ],
+          "rationale": "Sampling without count returns one element."
+        },
+        {
+          "opaque_request_id": "request-0704-a1",
+          "request": "Draw ten items from a two-item array by sampling with replacement.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "count",
+            "replacement"
+          ],
+          "rationale": "Sampling caps count at receiver size; shuffle only includes receiver elements."
+        },
+        {
+          "opaque_request_id": "request-0705-a1",
+          "request": "Sample three elements from an array of ten distinct values, without repeating a value.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-0ee0fe91ea"
+          ],
+          "theme": [
+            "count",
+            "duplicates"
+          ],
+          "rationale": "Counted sampling introduces no new duplicates and returns the requested count within size."
+        },
+        {
+          "opaque_request_id": "request-0706-a1",
+          "request": "Return a shuffled array after removing all duplicate values.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "conjunction",
+            "duplicates"
+          ],
+          "rationale": "Shuffle preserves duplicates, and sampling does not deduplicate existing values."
+        },
+        {
+          "opaque_request_id": "request-0707-a1",
+          "request": "Pick a single random item from an empty array and return nil.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-0ee0fe91ea"
+          ],
+          "theme": [
+            "condition",
+            "absence"
+          ],
+          "rationale": "Sampling with omitted count returns nil for an empty receiver."
+        },
+        {
+          "opaque_request_id": "request-0708-a1",
+          "request": "Return the original index of a randomly chosen element instead of the element.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "output",
+            "near_neighbor"
+          ],
+          "rationale": "Neither operation returns the selected element\u2019s index."
+        }
+      ]
+    },
+    {
+      "opaque_menu_id": "menu-08a36a2e68",
+      "requests": [
+        {
+          "opaque_request_id": "request-0801-a1",
+          "request": "Copy this regular file over an existing file, preserving its permission bits and reporting bytes copied.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-4d40116215"
+          ],
+          "theme": [
+            "conjunction",
+            "output"
+          ],
+          "rationale": "Copy overwrites contents, copies permission bits and returns a byte count."
+        },
+        {
+          "opaque_request_id": "request-0802-a1",
+          "request": "Move this directory across different mount points in a single operation.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "condition",
+            "scope"
+          ],
+          "rationale": "Rename cannot cross mount points; copy only supports one file."
+        },
+        {
+          "opaque_request_id": "request-0803-a1",
+          "request": "Rename a directory to a nonexistent destination on the same filesystem.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-41cf14bc49"
+          ],
+          "theme": [
+            "direct",
+            "condition"
+          ],
+          "rationale": "Rename supports directories and nonexistent destinations on the same filesystem."
+        },
+        {
+          "opaque_request_id": "request-0804-a1",
+          "request": "Copy this directory and all of its nested files recursively.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "scope",
+            "near_neighbor"
+          ],
+          "rationale": "Copy handles one file, while rename moves rather than recursively copies."
+        },
+        {
+          "opaque_request_id": "request-0805-a1",
+          "request": "Copy the contents of a symbolic link\u2019s regular-file target into a destination file.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-4d40116215"
+          ],
+          "theme": [
+            "links",
+            "direct"
+          ],
+          "rationale": "A symbolic link to a regular file is an accepted copy source."
+        },
+        {
+          "opaque_request_id": "request-0806-a1",
+          "request": "Copy this file while refusing to overwrite an existing destination file.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "negation",
+            "condition"
+          ],
+          "rationale": "Copy overwrites destinations, and rename also replaces an existing destination."
+        },
+        {
+          "opaque_request_id": "request-0807-a1",
+          "request": "On Unix, rename a directory over an existing empty directory on the same filesystem.",
+          "author_intended_class": "supported",
+          "author_valid_option_ids": [
+            "action-41cf14bc49"
+          ],
+          "theme": [
+            "condition",
+            "replacement"
+          ],
+          "rationale": "The Unix rename replacement rule permits an empty destination directory."
+        },
+        {
+          "opaque_request_id": "request-0808-a1",
+          "request": "Rename this file and return the number of bytes copied as the operation\u2019s result.",
+          "author_intended_class": "known_none",
+          "author_valid_option_ids": [],
+          "theme": [
+            "conjunction",
+            "output"
+          ],
+          "rationale": "Rename returns unit; copying returns bytes but does not rename the source."
+        }
+      ]
+    }
+  ]
+}

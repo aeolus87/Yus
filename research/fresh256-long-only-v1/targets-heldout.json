@@ -1,0 +1,440 @@
+{
+  "annotation_status": "AI-reviewed-provisional",
+  "cases": [
+    {
+      "id": "request-0101-a1",
+      "menu_id": "menu-76dd903efa",
+      "family": "rust",
+      "request": "Inspect the metadata of a shortcut’s destination, following its symbolic link.",
+      "options": [
+        {
+          "id": "action-f462946783",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "valid_option_ids": [
+        "action-f462946783"
+      ]
+    },
+    {
+      "id": "request-0102-a1",
+      "menu_id": "menu-76dd903efa",
+      "family": "rust",
+      "request": "Read the contents of this file and return its text, without changing it.",
+      "options": [
+        {
+          "id": "action-f462946783",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0103-a1",
+      "menu_id": "menu-76dd903efa",
+      "family": "rust",
+      "request": "Inspect this symbolic link itself, without resolving it to its target.",
+      "options": [
+        {
+          "id": "action-f462946783",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "valid_option_ids": [
+        "action-681498cc5f"
+      ]
+    },
+    {
+      "id": "request-0104-a1",
+      "menu_id": "menu-76dd903efa",
+      "family": "rust",
+      "request": "Create a missing directory and return its metadata in the same operation.",
+      "options": [
+        {
+          "id": "action-f462946783",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0105-a1",
+      "menu_id": "menu-76dd903efa",
+      "family": "rust",
+      "request": "Get metadata for an ordinary file; there are no symbolic links involved.",
+      "options": [
+        {
+          "id": "action-f462946783",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "valid_option_ids": [
+        "action-681498cc5f",
+        "action-f462946783"
+      ]
+    },
+    {
+      "id": "request-0106-a1",
+      "menu_id": "menu-76dd903efa",
+      "family": "rust",
+      "request": "Change the file’s permissions and return the updated metadata.",
+      "options": [
+        {
+          "id": "action-f462946783",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0107-a1",
+      "menu_id": "menu-76dd903efa",
+      "family": "rust",
+      "request": "Check the metadata of a directory using its path, returning an I/O result.",
+      "options": [
+        {
+          "id": "action-f462946783",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "valid_option_ids": [
+        "action-681498cc5f",
+        "action-f462946783"
+      ]
+    },
+    {
+      "id": "request-0108-a1",
+      "menu_id": "menu-76dd903efa",
+      "family": "rust",
+      "request": "List the names of every entry inside this directory.",
+      "options": [
+        {
+          "id": "action-f462946783",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination."
+        },
+        {
+          "id": "action-681498cc5f",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0201-a1",
+      "menu_id": "menu-4fabf9f1f0",
+      "family": "dotnet",
+      "request": "Generate a version 7 identifier using the current UTC time.",
+      "options": [
+        {
+          "id": "action-03f11a297b",
+          "text": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "text": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "valid_option_ids": [
+        "action-03f11a297b"
+      ]
+    },
+    {
+      "id": "request-0202-a1",
+      "menu_id": "menu-4fabf9f1f0",
+      "family": "dotnet",
+      "request": "Generate a version 7 identifier for a date before the Unix epoch, without rejecting that date.",
+      "options": [
+        {
+          "id": "action-03f11a297b",
+          "text": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "text": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0203-a1",
+      "menu_id": "menu-4fabf9f1f0",
+      "family": "dotnet",
+      "request": "Create a new Guid without asking me for any arguments; either offered identifier style is fine.",
+      "options": [
+        {
+          "id": "action-03f11a297b",
+          "text": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "text": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "valid_option_ids": [
+        "action-02541a8e20",
+        "action-03f11a297b"
+      ]
+    },
+    {
+      "id": "request-0204-a1",
+      "menu_id": "menu-4fabf9f1f0",
+      "family": "dotnet",
+      "request": "Generate a version 4 UUID on Unix with my supplied timestamp embedded in it.",
+      "options": [
+        {
+          "id": "action-03f11a297b",
+          "text": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "text": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0205-a1",
+      "menu_id": "menu-4fabf9f1f0",
+      "family": "dotnet",
+      "request": "Create a version 7 Guid using a DateTimeOffset I provide after the Unix epoch.",
+      "options": [
+        {
+          "id": "action-03f11a297b",
+          "text": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "text": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "valid_option_ids": [
+        "action-03f11a297b"
+      ]
+    },
+    {
+      "id": "request-0206-a1",
+      "menu_id": "menu-4fabf9f1f0",
+      "family": "dotnet",
+      "request": "Parse an existing identifier string and return the corresponding Guid.",
+      "options": [
+        {
+          "id": "action-03f11a297b",
+          "text": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "text": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0207-a1",
+      "menu_id": "menu-4fabf9f1f0",
+      "family": "dotnet",
+      "request": "On Unix outside WASI, generate a new version 4 Guid from secure random bytes.",
+      "options": [
+        {
+          "id": "action-03f11a297b",
+          "text": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "text": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "valid_option_ids": [
+        "action-02541a8e20"
+      ]
+    },
+    {
+      "id": "request-0208-a1",
+      "menu_id": "menu-4fabf9f1f0",
+      "family": "dotnet",
+      "request": "Return the new identifier as a formatted text string rather than a Guid value.",
+      "options": [
+        {
+          "id": "action-03f11a297b",
+          "text": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult."
+        },
+        {
+          "id": "action-02541a8e20",
+          "text": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0801-a1",
+      "menu_id": "menu-08a36a2e68",
+      "family": "rust",
+      "request": "Copy this regular file over an existing file, preserving its permission bits and reporting bytes copied.",
+      "options": [
+        {
+          "id": "action-4d40116215",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; copies one file’s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination’s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream’s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "valid_option_ids": [
+        "action-4d40116215"
+      ]
+    },
+    {
+      "id": "request-0802-a1",
+      "menu_id": "menu-08a36a2e68",
+      "family": "rust",
+      "request": "Move this directory across different mount points in a single operation.",
+      "options": [
+        {
+          "id": "action-4d40116215",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; copies one file’s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination’s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream’s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0803-a1",
+      "menu_id": "menu-08a36a2e68",
+      "family": "rust",
+      "request": "Rename a directory to a nonexistent destination on the same filesystem.",
+      "options": [
+        {
+          "id": "action-4d40116215",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; copies one file’s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination’s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream’s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "valid_option_ids": [
+        "action-41cf14bc49"
+      ]
+    },
+    {
+      "id": "request-0804-a1",
+      "menu_id": "menu-08a36a2e68",
+      "family": "rust",
+      "request": "Copy this directory and all of its nested files recursively.",
+      "options": [
+        {
+          "id": "action-4d40116215",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; copies one file’s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination’s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream’s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0805-a1",
+      "menu_id": "menu-08a36a2e68",
+      "family": "rust",
+      "request": "Copy the contents of a symbolic link’s regular-file target into a destination file.",
+      "options": [
+        {
+          "id": "action-4d40116215",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; copies one file’s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination’s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream’s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "valid_option_ids": [
+        "action-4d40116215"
+      ]
+    },
+    {
+      "id": "request-0806-a1",
+      "menu_id": "menu-08a36a2e68",
+      "family": "rust",
+      "request": "Copy this file while refusing to overwrite an existing destination file.",
+      "options": [
+        {
+          "id": "action-4d40116215",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; copies one file’s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination’s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream’s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0807-a1",
+      "menu_id": "menu-08a36a2e68",
+      "family": "rust",
+      "request": "On Unix, rename a directory over an existing empty directory on the same filesystem.",
+      "options": [
+        {
+          "id": "action-4d40116215",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; copies one file’s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination’s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream’s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "valid_option_ids": [
+        "action-41cf14bc49"
+      ]
+    },
+    {
+      "id": "request-0808-a1",
+      "menu_id": "menu-08a36a2e68",
+      "family": "rust",
+      "request": "Rename this file and return the number of bytes copied as the operation’s result.",
+      "options": [
+        {
+          "id": "action-4d40116215",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; copies one file’s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination’s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream’s size; macOS uses fclonefileat and fcopyfile; platform behavior may change."
+        },
+        {
+          "id": "action-41cf14bc49",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change."
+        }
+      ],
+      "valid_option_ids": []
+    }
+  ]
+}

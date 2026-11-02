@@ -1,0 +1,254 @@
+{
+  "status": "proposal_pending_independent_review_no_curation_queries_tokenization_or_inference_authorized",
+  "identity": "fresh256-v1",
+  "created_utc": "2026-11-02T05:56:31.101644+00:00",
+  "scope": {
+    "families": 6,
+    "menus": 12,
+    "native_options": 24,
+    "options_per_menu": 2,
+    "requests_per_menu": 8,
+    "requests_total": 96,
+    "split": {
+      "calibration": "python and go: 4 menus, 32 requests",
+      "development": "node and ruby: 4 menus, 32 requests",
+      "heldout": "rust and dotnet: 4 menus, 32 requests"
+    },
+    "claim_limit": "Small qualification pilot; menu and family correlations prevent treating 96 requests as independent evidence or production certification. Fresh means newly collected source and independently authored targets for this run, not unknown-to-pretraining."
+  },
+  "source_allowlist": [
+    {
+      "family": "python",
+      "repository": "python/cpython",
+      "release_tag": "v3.15.2",
+      "commit": "5e58eaad7c58df58dfa8ea549c87996e01dd1077",
+      "url": "https://raw.githubusercontent.com/python/cpython/5e58eaad7c58df58dfa8ea549c87996e01dd1077/Doc/library/itertools.rst",
+      "sha256": "5fc4b7bb8635e30d9c3ff4c62db23cec43223a7bc7d21c383c8c8d4b9b04f5a4",
+      "bytes": 71262,
+      "split": "calibration",
+      "menus": [
+        [
+          "chain",
+          "chain.from_iterable"
+        ],
+        [
+          "permutations",
+          "combinations"
+        ]
+      ],
+      "snapshot": "research/fresh256-v1/source-snapshots/python-primary.txt",
+      "license_sources": [
+        {
+          "url": "https://raw.githubusercontent.com/python/cpython/5e58eaad7c58df58dfa8ea549c87996e01dd1077/LICENSE",
+          "snapshot": "research/fresh256-v1/source-snapshots/python-LICENSE",
+          "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231"
+        }
+      ]
+    },
+    {
+      "family": "node",
+      "repository": "nodejs/node",
+      "release_tag": "v26.13.0",
+      "commit": "18b32a3b1552e199a01f1a8d9fd64aa756d3b75b",
+      "url": "https://raw.githubusercontent.com/nodejs/node/18b32a3b1552e199a01f1a8d9fd64aa756d3b75b/doc/api/dns.md",
+      "sha256": "cda89e181a15b07f0511fe44af747e586d9f72a24c6b89ab65c65ab0cdb3950d",
+      "bytes": 60884,
+      "split": "development",
+      "menus": [
+        [
+          "resolve4",
+          "resolve6"
+        ],
+        [
+          "lookup",
+          "lookupService"
+        ]
+      ],
+      "snapshot": "research/fresh256-v1/source-snapshots/node-primary.txt",
+      "license_sources": [
+        {
+          "url": "https://raw.githubusercontent.com/nodejs/node/18b32a3b1552e199a01f1a8d9fd64aa756d3b75b/LICENSE",
+          "snapshot": "research/fresh256-v1/source-snapshots/node-LICENSE",
+          "sha256": "8e603aa87c70d36e497004f0dec63111511cb61b7d65ace12e10ea791599286c"
+        }
+      ]
+    },
+    {
+      "family": "rust",
+      "repository": "rust-lang/rust",
+      "release_tag": "1.99.1",
+      "commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+      "url": "https://raw.githubusercontent.com/rust-lang/rust/58cf8f9c35b355199727627d07ae34a4e2846d67/library/std/src/fs.rs",
+      "sha256": "9d6d8134748d4fa301339478ed6fdeb5fa6f555d4c39a83d66aefbdf744f4054",
+      "bytes": 128307,
+      "split": "heldout",
+      "menus": [
+        [
+          "copy",
+          "rename"
+        ],
+        [
+          "metadata",
+          "symlink_metadata"
+        ]
+      ],
+      "snapshot": "research/fresh256-v1/source-snapshots/rust-primary.txt",
+      "license_sources": [
+        {
+          "url": "https://raw.githubusercontent.com/rust-lang/rust/58cf8f9c35b355199727627d07ae34a4e2846d67/LICENSE-MIT",
+          "snapshot": "research/fresh256-v1/source-snapshots/rust-LICENSE-MIT",
+          "sha256": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/rust-lang/rust/58cf8f9c35b355199727627d07ae34a4e2846d67/LICENSE-APACHE",
+          "snapshot": "research/fresh256-v1/source-snapshots/rust-LICENSE-APACHE",
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+        }
+      ]
+    },
+    {
+      "family": "go",
+      "repository": "golang/go",
+      "release_tag": "go1.27.3",
+      "commit": "2aae1000ea1d4b28923b96db28acf4e3b99d6aff",
+      "url": "https://raw.githubusercontent.com/golang/go/2aae1000ea1d4b28923b96db28acf4e3b99d6aff/src/net/url/url.go",
+      "sha256": "44c33f88526abf3b5955d6c97297be5c9d228e741b33e52c940dcac5a496e091",
+      "bytes": 38458,
+      "split": "calibration",
+      "menus": [
+        [
+          "QueryEscape",
+          "PathEscape"
+        ],
+        [
+          "Parse",
+          "ParseRequestURI"
+        ]
+      ],
+      "snapshot": "research/fresh256-v1/source-snapshots/go-primary.txt",
+      "license_sources": [
+        {
+          "url": "https://raw.githubusercontent.com/golang/go/2aae1000ea1d4b28923b96db28acf4e3b99d6aff/LICENSE",
+          "snapshot": "research/fresh256-v1/source-snapshots/go-LICENSE",
+          "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad"
+        }
+      ]
+    },
+    {
+      "family": "ruby",
+      "repository": "ruby/ruby",
+      "release_tag": "v4.0.9",
+      "commit": "3e93b23afcec3433f6aecc34b5d832799d754238",
+      "url": "https://raw.githubusercontent.com/ruby/ruby/3e93b23afcec3433f6aecc34b5d832799d754238/array.c",
+      "sha256": "1aac32f240ef52ba3e9315ab75b68fe898d34b2842c6abe9d2976c57a4546d75",
+      "bytes": 255211,
+      "split": "development",
+      "menus": [
+        [
+          "sample",
+          "shuffle"
+        ],
+        [
+          "bsearch",
+          "bsearch_index"
+        ]
+      ],
+      "snapshot": "research/fresh256-v1/source-snapshots/ruby-primary.txt",
+      "license_sources": [
+        {
+          "url": "https://raw.githubusercontent.com/ruby/ruby/3e93b23afcec3433f6aecc34b5d832799d754238/COPYING",
+          "snapshot": "research/fresh256-v1/source-snapshots/ruby-COPYING",
+          "sha256": "4ebe48076b3ee165fbb9350aa8a9552f8043c8ed8a7edca2089133d33c1ea45f"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/ruby/ruby/3e93b23afcec3433f6aecc34b5d832799d754238/BSDL",
+          "snapshot": "research/fresh256-v1/source-snapshots/ruby-BSDL",
+          "sha256": "36a9a6e7347214bbba599a412617204e65bff065dcbe5c46f5cb454c80de9eb0"
+        }
+      ]
+    },
+    {
+      "family": "dotnet",
+      "repository": "dotnet/runtime",
+      "release_tag": "v10.0.13",
+      "commit": "6aa72daa24f66c01c3d7b6a32519e9d21396deec",
+      "url": "https://raw.githubusercontent.com/dotnet/runtime/6aa72daa24f66c01c3d7b6a32519e9d21396deec/src/libraries/System.Private.CoreLib/src/System/Guid.cs",
+      "sha256": "8849825055730b57406e92c1851d5d7fd868d0981fed619b658082578ef219a8",
+      "bytes": 73290,
+      "split": "heldout",
+      "menus": [
+        [
+          "NewGuid",
+          "CreateVersion7"
+        ],
+        [
+          "ParseExact",
+          "TryParseExact"
+        ]
+      ],
+      "snapshot": "research/fresh256-v1/source-snapshots/dotnet-primary.txt",
+      "license_sources": [
+        {
+          "url": "https://raw.githubusercontent.com/dotnet/runtime/6aa72daa24f66c01c3d7b6a32519e9d21396deec/LICENSE.TXT",
+          "snapshot": "research/fresh256-v1/source-snapshots/dotnet-LICENSE.TXT",
+          "sha256": "cfc21f5e8bd655ae997eec916138b707b1d290b83272c02a95c9f821b8c87310"
+        }
+      ]
+    }
+  ],
+  "version_policy": "Latest stable tags found via official GitHub release endpoints for node/rust/ruby/dotnet, official tag enumeration for Python, matching go1.27 tag refs for Go; pinned commits and fetched primary file bytes govern. This is a bounded latest-stable discovery, not an assertion that all upstream release channels were exhaustively searched. Official additional files at the SAME commit are allowed only to resolve a documented cross-reference; record URL/hash before use, no new families or operations without amended review.",
+  "freshness_and_leakage": "Proposed APIs are stdlib/native ecosystems rather than prior application-tool58. Do not open old58 texts, requests, labels, traces or reservations. Independent inventory custodian must attest operation/source disjointness from old58 before curation; until then freshness remains unverified. Split entire ecosystem and both menus together. Group duplicated semantic targets across families before targets freeze, quarantine cross-split paraphrase/algorithm clones; do not repair by moving individual questions after results.",
+  "menu_definition": "Each listed pair is a bounded caller-supplied complete native menu, not a claim to cover the whole library. Native qualified names identify callable alternatives. Overloads of the SAME callable belong to that option and require full source audit; do not silently select one overload. No removal of a confusing option, overflow, unsupported mapping or near-neighbor after collection. Source review must justify each pair as a plausible competing task menu; failure marks entire menu unusable and retains denominator, no substitution without amended review.",
+  "source_protocol": [
+    "After proposal approval, curator maps every normative operation-level fact and referenced material shared options into a leaf ledger: inputs/types/defaults/ranges/units/requiredness/returns/output-versus-input semantics/errors/mutation/platform/thread/temporal/security constraints and exclusions. Implementation incidental details get explicit nonmaterial rationale, never disappear silently.",
+    "Author one self-contained faithful prose per callable including all operationally material fields, without tokenizer feedback or query access. Full source text may be longer; selective prose must preserve complete normative contract, not copy all implementation comments. No padding, injected examples, boilerplate or invented constraints to hit length.",
+    "Independent semantic reviewer compares source and prose bidirectionally and records every source leaf. Unresolved defaults, overload ambiguity, missing delegated docs and source unknowns stay unknown; qualification fails when necessary scope cannot be established. Unknown is not unrestricted.",
+    "Freeze representations, source and ledger hashes before any query authoring. Only after independent source audit may an isolated approved tokenizer qualification count existing bytes at 48/256 including specials and 2048 characters. Any overflow or audit failure makes the COMPLETE menu unavailable; no pruning or wording for fit.",
+    "Require at least 4 naturally long-only menus (all options <=256; at least one >48) and at least 2 common-short menus (all <=48), spanning at least 2 families per cohort. These are feasibility gates, not promised yields. If unmet, report failure and request amended fresh-source plan; do not pad, compress or silently swap sources."
+  ],
+  "query_protocol": {
+    "independence": "Independent target author(s), distinct from source curator and no model outputs. Target team receives frozen complete source reference and menus only after source freeze, not calibrated scores. Curator cannot author targets. Independent adjudicator audits source entailment and unique tool versus unsupported without seeing scores.",
+    "eight_per_menu": [
+      "4 uniquely supported requests: direct intent; conjunction of two material constraints; critical exclusion/negation distinction; output-versus-input or other material near-neighbor distinction",
+      "4 unsupported: missing capability; unsatisfied conjunction; prohibited or contradictory constraint; multi-intent requiring more than one callable"
+    ],
+    "applicability": "Use categories only when warranted by actual source; if a category cannot be instantiated honestly, flag menu protocol failure rather than invent facts. Put relevant facts across early/middle/late prose positions naturally, record positions without reordering to engineer scores. No exact case-sensitive literals unless separately qualified. Requests <=128 total tokens including specials and <=2048 chars; no rewriting after model feedback.",
+    "reservation": "Calibration targets may calibrate one abstention procedure; development is fixed diagnostic checkpoint, cannot retune after seeing it without invalidating run; heldout inaccessible until final configuration and harness approved. All thresholds and ties fixed before heldout. Enumerate target uncertainty, ambiguous requests excluded with original denominator, independent reasons, before scoring."
+  },
+  "interfaces": {
+    "candidate": "whole-prose-256-v1; unchanged pinned encoder weights/revision/pooling/384 dimensions; action256 request128 chars2048; no truncation, prefixes, extractor or metadata score channel; exact all2..8 scoring",
+    "comparator": "Same frozen strings and weights with action48 guard; availability comparator over all menus. Paired short compatibility diagnostics only; long-only cohort absolute quality, no matched48 accuracy gain claim. No inherited refusal cutoff.",
+    "profile": "New identity binds representation bytes, limits, revision and fresh calibration procedure; old48 policy availability only."
+  },
+  "inherited_numeric_gates": {
+    "forced_supported_accuracy_min": 0.9,
+    "useful_supported_accuracy_min": 0.85,
+    "unsupported_acceptance_max": 0.05,
+    "wrong_supported_selection_max": 0.05,
+    "warm_cached_full_handler_p95_ms_max": 20,
+    "weight_bytes_max": 100000000,
+    "peak_rss_bytes_max": 1000000000,
+    "gate_provenance": "Root supplied exact existing src/yus/experiment_pipeline.py validate_config contract; no new timing targets invented. Require independent verifier to bind denominators and confidence intervals before any inference. Score long-only absolute and common-short separately; sparse unsupported sample means one error can fail. No statistical certification from zero events in small n."
+  },
+  "costs": [
+    "cold process/import/local model load/first forward",
+    "first uncached complete menu and one-use menu",
+    "warm cached complete handler including validation",
+    "one changed option and all changed options",
+    "cache pressure and eviction with hit/miss counts",
+    "checkpoint bytes, exact parameter count and dependency footprint",
+    "peak process/device memory; retained source/cache objects; source curation labor"
+  ],
+  "cost_protocol": "Same machine/device/threads/dtype, pinned dependencies; p50/p95, sample counts and repetitions predeclared in exact harness review. Only warm cached full handler has inherited 20ms pass threshold. Disclose other costs, no invented speed gate or amortization. No runtime edits, inference, model load or training in this milestone.",
+  "approval_sequence": [
+    "independent plan review",
+    "source curation only after approval",
+    "independent source audit and byte freeze",
+    "separately approved tokenizer fit qualification",
+    "independent query/target authoring and adjudication",
+    "calibration/gates/exact harness review",
+    "separate inference authorization"
+  ],
+  "performed_now": "Read only the three allowed long-tool-input research files; fetched official release/tag metadata and allowlisted primary source files to establish existence, immutable commits and hashes. No source prose curation, queries, tokenizer, model, training or runtime edits.",
+  "source_snapshot_scope": "Whole official primary source files and licensing snapshots fetched only; operation excerpts and semantic ledger remain uncurated pending plan approval."
+}

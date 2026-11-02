@@ -1,0 +1,193 @@
+{
+  "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+  "packet_role": "author",
+  "menus": [
+    {
+      "opaque_menu_id": "menu-76dd903efa",
+      "options": [
+        {
+          "opaque_option_id": "action-f462946783",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> describing a file, directory or other filesystem object, following symbolic links to their destination. Currently uses stat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission, a nonexistent path, or an unresolvable symbolic-link destination.",
+          "prose_sha256": "814b9322ed5b57a3b92903ba1b11cf480925c56de47d344a16ef1656625470ad"
+        },
+        {
+          "opaque_option_id": "action-681498cc5f",
+          "text": "Takes a path-like value implementing AsRef<Path> and returns io::Result<Metadata> for the exact filesystem path without following symbolic links; for a nonsymlink file or directory it behaves like metadata. Currently uses lstat on Unix and GetFileInformationByHandle on Windows; platform behavior may change. Nonexhaustive errors include insufficient permission and a nonexistent path.",
+          "prose_sha256": "bd6c734c51781ea4eecf73eb0ecedd0e71a2b2ae1b149623c23aff1a6c5ab249"
+        }
+      ],
+      "unknown_boundaries_by_option": {
+        "action-f462946783": [],
+        "action-681498cc5f": []
+      },
+      "instruction": "Write8natural English requests using only visible capabilities:4intendedsupported and4intendedknown-none. No guessing unknown surfaces, no multi-option composition. Mix request order so category cannot be inferred from position. Keep each request under60words; no tokenizer. Include source-warranted conjunction/negation/output distinctions and near-neighbor restrictions without inventing them. Return all genuinely valid options in author hypothesis; hypotheses will be hidden from independent reviewers."
+    },
+    {
+      "opaque_menu_id": "menu-4fabf9f1f0",
+      "options": [
+        {
+          "opaque_option_id": "action-03f11a297b",
+          "text": "Returns a new RFC 9562 version 7 Guid; the no-argument overload obtains its Unix-epoch timestamp from DateTimeOffset.UtcNow, while the other overload takes a DateTimeOffset timestamp. The timestamp is converted to Unix milliseconds and stored as an unsigned 48-bit value; a timestamp before UnixEpoch raises ArgumentOutOfRangeException. Both overloads seed rand_a and rand_b with random data by using NewGuid before setting version 7 and variant 10xx bits. Underlying NewGuid uses CoCreateGuid on Windows and secure random bytes on Unix except TARGET_WASI, where GetRandomBytes is used and cryptographic security remains a TODO; a nonzero Windows HRESULT throws a generic Exception with that HResult.",
+          "prose_sha256": "67fc6f0df8e878aaabd5e45015466143a1f7d543c6de42df9542f12273c6d0c5"
+        },
+        {
+          "opaque_option_id": "action-02541a8e20",
+          "text": "Takes no arguments and returns a newly generated Guid. On Unix the implementation obtains random bytes and sets UUID version 4 and variant 10xx bits; it uses cryptographically secure random bytes except TARGET_WASI, whose source uses GetRandomBytes and explicitly leaves cryptographic security as a TODO. Windows uses CoCreateGuid, which the source says should never return Guid.Empty; a nonzero HRESULT raises a generic Exception carrying that HResult. The shared source describes Windows CoCreateGuid and Unix secure random as providing 122 random bits, with the remaining six reserved for version and variant.",
+          "prose_sha256": "88ad48267516c8630dd12268cf85b230204251d486a0ad8364ca78c29c309b49"
+        }
+      ],
+      "unknown_boundaries_by_option": {
+        "action-03f11a297b": [
+          "No monotonic ordering within a millisecond, collision-free guarantee, or cryptographic suitability on every platform is inferred. DateTimeOffset’s type-level valid date range is delegated, with source noting MaxValue ends in 9999."
+        ],
+        "action-02541a8e20": [
+          "No cryptographic suitability guarantee is made for every platform, and native RNG failures are delegated rather than exhaustively enumerated. This is source behavior, not a collision-free uniqueness proof."
+        ]
+      },
+      "instruction": "Write8natural English requests using only visible capabilities:4intendedsupported and4intendedknown-none. No guessing unknown surfaces, no multi-option composition. Mix request order so category cannot be inferred from position. Keep each request under60words; no tokenizer. Include source-warranted conjunction/negation/output distinctions and near-neighbor restrictions without inventing them. Return all genuinely valid options in author hypothesis; hypotheses will be hidden from independent reviewers."
+    },
+    {
+      "opaque_menu_id": "menu-482110adff",
+      "options": [
+        {
+          "opaque_option_id": "action-a7e41bf052",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds.",
+          "prose_sha256": "c5b27b6aa2fa42932f6ddfdb505791947260b26f5ce60e280c7abb892a1c7123"
+        },
+        {
+          "opaque_option_id": "action-84d081710a",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds.",
+          "prose_sha256": "4cebae34593c475b9a4e62b80e91986080cc51306361f01e5df80e1593adafa4"
+        }
+      ],
+      "unknown_boundaries_by_option": {
+        "action-a7e41bf052": [
+          "The guide says boolean mode requires true/false while native code treats nil as false; that exact distinction is rendered rather than silently substituting an unrestricted predicate. Behavior under unsorted input or mode mixing is not guaranteed."
+        ],
+        "action-84d081710a": [
+          "The guide says boolean mode requires true/false while native code treats nil as false; that exact distinction is rendered rather than silently substituting an unrestricted predicate. Behavior under unsorted input or mode mixing is not guaranteed."
+        ]
+      },
+      "instruction": "Write8natural English requests using only visible capabilities:4intendedsupported and4intendedknown-none. No guessing unknown surfaces, no multi-option composition. Mix request order so category cannot be inferred from position. Keep each request under60words; no tokenizer. Include source-warranted conjunction/negation/output distinctions and near-neighbor restrictions without inventing them. Return all genuinely valid options in author hypothesis; hypotheses will be hidden from independent reviewers."
+    },
+    {
+      "opaque_menu_id": "menu-57a0ad10f6",
+      "options": [
+        {
+          "opaque_option_id": "action-f1fc3ba343",
+          "text": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable’s elements until exhausted before moving to the next.",
+          "prose_sha256": "d7e1ead16ff5ed66088f87dbc1c77aeaa221da65cf51b4012407653bf5bb9342"
+        },
+        {
+          "opaque_option_id": "action-89905e273b",
+          "text": "Takes any number of positional iterable inputs and returns an iterator yielding each input’s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor.",
+          "prose_sha256": "9c7d16830ec45d07a9a37b73a09f8386061ad8bcaa756723a4863d20f403966d"
+        }
+      ],
+      "unknown_boundaries_by_option": {
+        "action-f1fc3ba343": [
+          "The reference does not enumerate an exhaustive error taxonomy or promise termination for infinite or user-defined iterables."
+        ],
+        "action-89905e273b": [
+          "The reference does not enumerate an exhaustive error taxonomy or promise termination for infinite or user-defined iterables."
+        ]
+      },
+      "instruction": "Write8natural English requests using only visible capabilities:4intendedsupported and4intendedknown-none. No guessing unknown surfaces, no multi-option composition. Mix request order so category cannot be inferred from position. Keep each request under60words; no tokenizer. Include source-warranted conjunction/negation/output distinctions and near-neighbor restrictions without inventing them. Return all genuinely valid options in author hypothesis; hypotheses will be hidden from independent reviewers."
+    },
+    {
+      "opaque_menu_id": "menu-a5bec395a0",
+      "options": [
+        {
+          "opaque_option_id": "action-789adc2150",
+          "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values.",
+          "prose_sha256": "d799248eb862275d4805ccc7be044c7f9063441de2ffc7a5b7a3952dd68207bc"
+        },
+        {
+          "opaque_option_id": "action-1de231bcf8",
+          "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values.",
+          "prose_sha256": "76a23b13411e64f93a7087932731b25230596e8c7a2f62da67f18048c8bffe3a"
+        }
+      ],
+      "unknown_boundaries_by_option": {
+        "action-789adc2150": [
+          "No separate error return is provided by this signature; no broader RFC compliance or URL validation capability is inferred."
+        ],
+        "action-1de231bcf8": [
+          "No separate error return is provided by this signature; no broader RFC compliance or URL validation capability is inferred."
+        ]
+      },
+      "instruction": "Write8natural English requests using only visible capabilities:4intendedsupported and4intendedknown-none. No guessing unknown surfaces, no multi-option composition. Mix request order so category cannot be inferred from position. Keep each request under60words; no tokenizer. Include source-warranted conjunction/negation/output distinctions and near-neighbor restrictions without inventing them. Return all genuinely valid options in author hypothesis; hypotheses will be hidden from independent reviewers."
+    },
+    {
+      "opaque_menu_id": "menu-b1dffb18b6",
+      "options": [
+        {
+          "opaque_option_id": "action-f195567093",
+          "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate.",
+          "prose_sha256": "9df492c3e5cdca4e545461b5ee1ad6765a0516671edf00927954a837c71b22e7"
+        },
+        {
+          "opaque_option_id": "action-54a6f758d2",
+          "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate.",
+          "prose_sha256": "9e014551c2a8ab0ad576255815e43550ff83d3fe1ebb57ae84aa77270a1f53a0"
+        }
+      ],
+      "unknown_boundaries_by_option": {
+        "action-f195567093": [
+          "PyLong_AsSsize_t conversion failure type and exact platform-dependent representable bounds are delegated to Python internals, not spelled out in this source. No claim of infinite-input support."
+        ],
+        "action-54a6f758d2": [
+          "The clinic declaration constrains r to a nonnegative Py_ssize_t, but generated argument-converter exception classes and integer-conversion protocol are not resolved here. Retain this uncertainty for semantic reviewer; no unrestricted r claim."
+        ]
+      },
+      "instruction": "Write8natural English requests using only visible capabilities:4intendedsupported and4intendedknown-none. No guessing unknown surfaces, no multi-option composition. Mix request order so category cannot be inferred from position. Keep each request under60words; no tokenizer. Include source-warranted conjunction/negation/output distinctions and near-neighbor restrictions without inventing them. Return all genuinely valid options in author hypothesis; hypotheses will be hidden from independent reviewers."
+    },
+    {
+      "opaque_menu_id": "menu-07d05b733a",
+      "options": [
+        {
+          "opaque_option_id": "action-a8bf6c3020",
+          "text": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle.",
+          "prose_sha256": "04140a3b6fdfcc8a3f543700781cb4161cb8083adcb4cad286a2821bc53ec265"
+        },
+        {
+          "opaque_option_id": "action-0ee0fe91ea",
+          "text": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver’s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random.",
+          "prose_sha256": "7574eb3a9800f74cbddc0826c75a6cb7e258b1a225bb0923580b558dd32aa1ef"
+        }
+      ],
+      "unknown_boundaries_by_option": {
+        "action-a8bf6c3020": [
+          "Exact custom-generator protocol, its validation errors and failure guarantees are not specified by these excerpts. No cryptographic randomness or uniformity guarantee is invented."
+        ],
+        "action-0ee0fe91ea": [
+          "The documented numeric-to-long conversion protocol and conversion/overflow exceptions are delegated; exact legal custom-generator protocol and its failure behavior are not specified by these source excerpts. No claim that all numeric values or arbitrary generator objects are valid."
+        ]
+      },
+      "instruction": "Write8natural English requests using only visible capabilities:4intendedsupported and4intendedknown-none. No guessing unknown surfaces, no multi-option composition. Mix request order so category cannot be inferred from position. Keep each request under60words; no tokenizer. Include source-warranted conjunction/negation/output distinctions and near-neighbor restrictions without inventing them. Return all genuinely valid options in author hypothesis; hypotheses will be hidden from independent reviewers."
+    },
+    {
+      "opaque_menu_id": "menu-08a36a2e68",
+      "options": [
+        {
+          "opaque_option_id": "action-4d40116215",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; copies one file’s contents and permission bits to the destination, overwriting its contents, and returns io::Result<u64> with copied bytes equal to the destination’s metadata length. If both paths name the same file, the operation will likely truncate it. Nonexhaustive errors include a source that is neither a regular file nor a symbolic link to one, missing source, insufficient source-read or destination-write permission, and a nonexistent destination parent. Current Unix opens source read-only and destination with write/create/truncate flags, setting close-on-exec; Linux including Android may transfer data through copy_file_range, sendfile or splice when possible. Windows currently uses CopyFileEx and copies alternate NTFS streams but reports only the main stream’s size; macOS uses fclonefileat and fcopyfile; platform behavior may change.",
+          "prose_sha256": "bbdd29450359951dd5f70cacb04c6b255b75ef0314d2fa86f2a602b6ae480f91"
+        },
+        {
+          "opaque_option_id": "action-41cf14bc49",
+          "text": "Takes source and destination path-like values implementing AsRef<Path>; returns io::Result<()> after renaming a file or directory, replacing the destination when it exists. It does not work across different mount points; errors include a missing source, insufficient permission to view contents, or separate source/destination filesystems, without exhausting possible failures. If destination does not exist, source may be anything; on Unix, replacing an existing destination requires an empty directory if source is a directory, and a nondirectory if source is not. Windows 10 version 1607 or later has those Unix rules if the filesystem supports FileRenameInfoEx; otherwise on Windows source can be anything but destination must not be a directory. Currently uses Unix rename or Windows MoveFileExW with a SetFileInformationByHandle fallback; platform behavior may change.",
+          "prose_sha256": "92abcf675f40ab4c079a56b813546f5b52f1af44d39dca73d0474ea86709f626"
+        }
+      ],
+      "unknown_boundaries_by_option": {
+        "action-4d40116215": [
+          "No cross-filesystem success guarantee is added; this source states that prohibition for rename, not copy."
+        ],
+        "action-41cf14bc49": []
+      },
+      "instruction": "Write8natural English requests using only visible capabilities:4intendedsupported and4intendedknown-none. No guessing unknown surfaces, no multi-option composition. Mix request order so category cannot be inferred from position. Keep each request under60words; no tokenizer. Include source-warranted conjunction/negation/output distinctions and near-neighbor restrictions without inventing them. Return all genuinely valid options in author hypothesis; hypotheses will be hidden from independent reviewers."
+    }
+  ],
+  "label_policy": "One single offered action must independently satisfy the complete request after clarifying missing argument values. Unclaimed transformations/adapters/composition are unavailable. Unknown-dependent requests are undetermined, never known-none. No old model scores, source-family/partition labels or token counts are supplied."
+}

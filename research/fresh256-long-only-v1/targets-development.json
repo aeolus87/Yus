@@ -1,0 +1,295 @@
+{
+  "annotation_status": "AI-reviewed-provisional",
+  "cases": [
+    {
+      "id": "request-0301-a1",
+      "menu_id": "menu-482110adff",
+      "family": "ruby",
+      "request": "In this sorted array, find the first value meeting my boolean threshold and return the value itself.",
+      "options": [
+        {
+          "id": "action-a7e41bf052",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "valid_option_ids": [
+        "action-a7e41bf052"
+      ]
+    },
+    {
+      "id": "request-0302-a1",
+      "menu_id": "menu-482110adff",
+      "family": "ruby",
+      "request": "Find every matching value in this sorted array and return them together as an array.",
+      "options": [
+        {
+          "id": "action-a7e41bf052",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0303-a1",
+      "menu_id": "menu-482110adff",
+      "family": "ruby",
+      "request": "Search this sorted array with a false-then-true predicate and return the first matching position.",
+      "options": [
+        {
+          "id": "action-a7e41bf052",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "valid_option_ids": [
+        "action-84d081710a"
+      ]
+    },
+    {
+      "id": "request-0304-a1",
+      "menu_id": "menu-482110adff",
+      "family": "ruby",
+      "request": "Use a numeric comparator with several zero matches and guarantee the earliest matching index.",
+      "options": [
+        {
+          "id": "action-a7e41bf052",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0305-a1",
+      "menu_id": "menu-482110adff",
+      "family": "ruby",
+      "request": "Give me an enumerator for this array search without providing a block yet.",
+      "options": [
+        {
+          "id": "action-a7e41bf052",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "valid_option_ids": [
+        "action-84d081710a",
+        "action-a7e41bf052"
+      ]
+    },
+    {
+      "id": "request-0306-a1",
+      "menu_id": "menu-482110adff",
+      "family": "ruby",
+      "request": "Search the sorted array and return both the matching value and its index as a pair.",
+      "options": [
+        {
+          "id": "action-a7e41bf052",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0307-a1",
+      "menu_id": "menu-482110adff",
+      "family": "ruby",
+      "request": "Use my positive-then-zero-then-negative comparator to find any matching array value; return nil if absent.",
+      "options": [
+        {
+          "id": "action-a7e41bf052",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "valid_option_ids": [
+        "action-a7e41bf052"
+      ]
+    },
+    {
+      "id": "request-0308-a1",
+      "menu_id": "menu-482110adff",
+      "family": "ruby",
+      "request": "Return false when the sorted-array search finds no suitable element.",
+      "options": [
+        {
+          "id": "action-a7e41bf052",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its element, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        },
+        {
+          "id": "action-84d081710a",
+          "text": "On an array receiver with a block, binary-searches for a suitable element and returns its integer index, or nil if none is found; without a block returns a new enumerator. The receiver should be sorted, although this is not checked; the search takes O(log n) operations. In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true. In find-any mode the block returns numbers with positive results before zeros before negatives; any zero-result position may be selected, with no minimum-position guarantee. The two block-result modes should not be mixed, though mixing is not checked; the implementation accepts numeric, true, false or nil block values and raises TypeError for other kinds."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0701-a1",
+      "menu_id": "menu-07d05b733a",
+      "family": "ruby",
+      "request": "Shuffle every element of this array into a new array, keeping its duplicate values.",
+      "options": [
+        {
+          "id": "action-a8bf6c3020",
+          "text": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "text": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver’s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "valid_option_ids": [
+        "action-0ee0fe91ea",
+        "action-a8bf6c3020"
+      ]
+    },
+    {
+      "id": "request-0702-a1",
+      "menu_id": "menu-07d05b733a",
+      "family": "ruby",
+      "request": "Randomly reorder this array in place instead of returning a new array.",
+      "options": [
+        {
+          "id": "action-a8bf6c3020",
+          "text": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "text": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver’s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0703-a1",
+      "menu_id": "menu-07d05b733a",
+      "family": "ruby",
+      "request": "Pick one random element and return the element itself, not a one-item array.",
+      "options": [
+        {
+          "id": "action-a8bf6c3020",
+          "text": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "text": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver’s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "valid_option_ids": [
+        "action-0ee0fe91ea"
+      ]
+    },
+    {
+      "id": "request-0704-a1",
+      "menu_id": "menu-07d05b733a",
+      "family": "ruby",
+      "request": "Draw ten items from a two-item array by sampling with replacement.",
+      "options": [
+        {
+          "id": "action-a8bf6c3020",
+          "text": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "text": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver’s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0705-a1",
+      "menu_id": "menu-07d05b733a",
+      "family": "ruby",
+      "request": "Sample three elements from an array of ten distinct values, without repeating a value.",
+      "options": [
+        {
+          "id": "action-a8bf6c3020",
+          "text": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "text": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver’s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "valid_option_ids": [
+        "action-0ee0fe91ea"
+      ]
+    },
+    {
+      "id": "request-0706-a1",
+      "menu_id": "menu-07d05b733a",
+      "family": "ruby",
+      "request": "Return a shuffled array after removing all duplicate values.",
+      "options": [
+        {
+          "id": "action-a8bf6c3020",
+          "text": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "text": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver’s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0707-a1",
+      "menu_id": "menu-07d05b733a",
+      "family": "ruby",
+      "request": "Pick a single random item from an empty array and return nil.",
+      "options": [
+        {
+          "id": "action-a8bf6c3020",
+          "text": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "text": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver’s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "valid_option_ids": [
+        "action-0ee0fe91ea"
+      ]
+    },
+    {
+      "id": "request-0708-a1",
+      "menu_id": "menu-07d05b733a",
+      "family": "ruby",
+      "request": "Return the original index of a randomly chosen element instead of the element.",
+      "options": [
+        {
+          "id": "action-a8bf6c3020",
+          "text": "On an array receiver, returns a new array containing all receiver elements in random order, including duplicate values. The optional random keyword supplies the random-number generator object and defaults to Random; the native implementation duplicates the receiver before shuffling. The shuffle implementation raises RuntimeError if it detects modification of its working array during the shuffle."
+        },
+        {
+          "id": "action-0ee0fe91ea",
+          "text": "On an array receiver, returns one random element when count is omitted, or nil for an empty array; supplying count returns a new array of random elements, with an empty receiver yielding an empty array. Count is a nonnegative numeric argument converted to a C long; negative count raises ArgumentError, and count is limited to the receiver’s size. Result order is unrelated to receiver order; existing duplicate values may appear, but no new duplicates are introduced. The optional random keyword supplies the random-number generator object and defaults to Random."
+        }
+      ],
+      "valid_option_ids": []
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+  "menus": [
+    {
+      "opaque_menu_id": "menu-76dd903efa",
+      "source_menu_id": "rust-menu-02",
+      "family": "rust",
+      "split": "heldout",
+      "cohort": "long_only",
+      "option_ids": {
+        "action-f462946783": "rust-metadata",
+        "action-681498cc5f": "rust-symlink_metadata"
+      }
+    },
+    {
+      "opaque_menu_id": "menu-4fabf9f1f0",
+      "source_menu_id": "dotnet-menu-01",
+      "family": "dotnet",
+      "split": "heldout",
+      "cohort": "long_only",
+      "option_ids": {
+        "action-03f11a297b": "dotnet-CreateVersion7",
+        "action-02541a8e20": "dotnet-NewGuid"
+      }
+    },
+    {
+      "opaque_menu_id": "menu-482110adff",
+      "source_menu_id": "ruby-menu-02",
+      "family": "ruby",
+      "split": "development",
+      "cohort": "long_only",
+      "option_ids": {
+        "action-a7e41bf052": "ruby-bsearch",
+        "action-84d081710a": "ruby-bsearch_index"
+      }
+    },
+    {
+      "opaque_menu_id": "menu-57a0ad10f6",
+      "source_menu_id": "python-menu-01",
+      "family": "python",
+      "split": "calibration",
+      "cohort": "short",
+      "option_ids": {
+        "action-f1fc3ba343": "python-chain-from_iterable",
+        "action-89905e273b": "python-chain"
+      }
+    },
+    {
+      "opaque_menu_id": "menu-a5bec395a0",
+      "source_menu_id": "go-menu-01",
+      "family": "go",
+      "split": "calibration",
+      "cohort": "long_only",
+      "option_ids": {
+        "action-789adc2150": "go-QueryEscape",
+        "action-1de231bcf8": "go-PathEscape"
+      }
+    },
+    {
+      "opaque_menu_id": "menu-b1dffb18b6",
+      "source_menu_id": "python-menu-02",
+      "family": "python",
+      "split": "calibration",
+      "cohort": "long_only",
+      "option_ids": {
+        "action-f195567093": "python-permutations",
+        "action-54a6f758d2": "python-combinations"
+      }
+    },
+    {
+      "opaque_menu_id": "menu-07d05b733a",
+      "source_menu_id": "ruby-menu-01",
+      "family": "ruby",
+      "split": "development",
+      "cohort": "long_only",
+      "option_ids": {
+        "action-a8bf6c3020": "ruby-shuffle",
+        "action-0ee0fe91ea": "ruby-sample"
+      }
+    },
+    {
+      "opaque_menu_id": "menu-08a36a2e68",
+      "source_menu_id": "rust-menu-01",
+      "family": "rust",
+      "split": "heldout",
+      "cohort": "long_only",
+      "option_ids": {
+        "action-4d40116215": "rust-copy",
+        "action-41cf14bc49": "rust-rename"
+      }
+    }
+  ],
+  "all_original12_source_menus": [
+    {
+      "id": "python-menu-01",
+      "family": "python",
+      "split": "calibration",
+      "option_ids": [
+        "python-chain",
+        "python-chain-from_iterable"
+      ],
+      "eligible": true,
+      "cohort": "short",
+      "exclusions": []
+    },
+    {
+      "id": "python-menu-02",
+      "family": "python",
+      "split": "calibration",
+      "option_ids": [
+        "python-permutations",
+        "python-combinations"
+      ],
+      "eligible": true,
+      "cohort": "long_only",
+      "exclusions": []
+    },
+    {
+      "id": "node-menu-01",
+      "family": "node",
+      "split": "development",
+      "option_ids": [
+        "node-resolve4",
+        "node-resolve6"
+      ],
+      "eligible": false,
+      "cohort": "unavailable",
+      "exclusions": [
+        {
+          "id": "node-resolve4",
+          "reasons": [
+            "token_overflow_256"
+          ]
+        },
+        {
+          "id": "node-resolve6",
+          "reasons": [
+            "token_overflow_256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "node-menu-02",
+      "family": "node",
+      "split": "development",
+      "option_ids": [
+        "node-lookup",
+        "node-lookupService"
+      ],
+      "eligible": false,
+      "cohort": "unavailable",
+      "exclusions": [
+        {
+          "id": "node-lookup",
+          "reasons": [
+            "character_overflow",
+            "token_overflow_256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rust-menu-01",
+      "family": "rust",
+      "split": "heldout",
+      "option_ids": [
+        "rust-copy",
+        "rust-rename"
+      ],
+      "eligible": true,
+      "cohort": "long_only",
+      "exclusions": []
+    },
+    {
+      "id": "rust-menu-02",
+      "family": "rust",
+      "split": "heldout",
+      "option_ids": [
+        "rust-metadata",
+        "rust-symlink_metadata"
+      ],
+      "eligible": true,
+      "cohort": "long_only",
+      "exclusions": []
+    },
+    {
+      "id": "go-menu-01",
+      "family": "go",
+      "split": "calibration",
+      "option_ids": [
+        "go-QueryEscape",
+        "go-PathEscape"
+      ],
+      "eligible": true,
+      "cohort": "long_only",
+      "exclusions": []
+    },
+    {
+      "id": "go-menu-02",
+      "family": "go",
+      "split": "calibration",
+      "option_ids": [
+        "go-Parse",
+        "go-ParseRequestURI"
+      ],
+      "eligible": false,
+      "cohort": "unavailable",
+      "exclusions": [
+        {
+          "id": "go-Parse",
+          "reasons": [
+            "token_overflow_256"
+          ]
+        },
+        {
+          "id": "go-ParseRequestURI",
+          "reasons": [
+            "token_overflow_256"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ruby-menu-01",
+      "family": "ruby",
+      "split": "development",
+      "option_ids": [
+        "ruby-sample",
+        "ruby-shuffle"
+      ],
+      "eligible": true,
+      "cohort": "long_only",
+      "exclusions": []
+    },
+    {
+      "id": "ruby-menu-02",
+      "family": "ruby",
+      "split": "development",
+      "option_ids": [
+        "ruby-bsearch",
+        "ruby-bsearch_index"
+      ],
+      "eligible": true,
+      "cohort": "long_only",
+      "exclusions": []
+    },
+    {
+      "id": "dotnet-menu-01",
+      "family": "dotnet",
+      "split": "heldout",
+      "option_ids": [
+        "dotnet-NewGuid",
+        "dotnet-CreateVersion7"
+      ],
+      "eligible": true,
+      "cohort": "long_only",
+      "exclusions": []
+    },
+    {
+      "id": "dotnet-menu-02",
+      "family": "dotnet",
+      "split": "heldout",
+      "option_ids": [
+        "dotnet-ParseExact",
+        "dotnet-TryParseExact"
+      ],
+      "eligible": false,
+      "cohort": "unavailable",
+      "exclusions": [
+        {
+          "id": "dotnet-ParseExact",
+          "reasons": [
+            "token_overflow_256"
+          ]
+        },
+        {
+          "id": "dotnet-TryParseExact",
+          "reasons": [
+            "token_overflow_256"
+          ]
+        }
+      ]
+    }
+  ],
+  "note": "Custodian only. Never supplied to query author or blinded target reviewers."
+}

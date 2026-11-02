@@ -1,0 +1,87 @@
+{
+  "status": "approved_new_protocol_query_authoring_only",
+  "proposal_sha256": "5393990e673cf7538c0b3a749ed010c89f8a1661ff86712ddea1e32cabcc40c2",
+  "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+  "basis": "Matches independentrecommendation;sourcebudgetadaptive exploratory selection explicitly disclosed,all7longunchanged,familyreservations preserved,12/24availabilitydenominator plus4unavailable retained. No passedv1claim orbackdating.",
+  "gates_confirmed": {
+    "calibration_long_supported": 8,
+    "calibration_long_none": 8,
+    "development": {
+      "supported": 8,
+      "none": 8,
+      "forced_min": 8,
+      "useful_min": 7,
+      "wrong_max": 0,
+      "none_accepted_max": 0,
+      "errors_max": 0
+    },
+    "heldout": {
+      "supported": 12,
+      "none": 12,
+      "forced_min": 11,
+      "useful_min": 11,
+      "wrong_max": 0,
+      "none_accepted_max": 0,
+      "errors_max": 0
+    }
+  },
+  "resource_gates": "Allpriorlimitsunchanged;harnessstillunqualified.",
+  "allowed_packet_scope": {
+    "menus": 8,
+    "options_per_menu": 2,
+    "requests_per_menu": 8,
+    "long_requests": 56,
+    "short_mechanism_requests": 8,
+    "total_requests": 64,
+    "custodian_mapping": "Private opaque menu/optionID to originals/split/prosehash; do not expose toauthor/reviewers.",
+    "author_packet_schema": {
+      "protocol_sha256": "string",
+      "packet_role": "author",
+      "menus": [
+        {
+          "opaque_menu_id": "string",
+          "options": [
+            {
+              "opaque_option_id": "string",
+              "text": "EXACTsourceprosebytes",
+              "prose_sha256": "string"
+            }
+          ],
+          "unknown_boundaries_by_option": "offline qualificationconstraints,not runtimeinput",
+          "instruction": "8requests,4intendedsupported/4intendednone;sourcewarrantedthemesonly,no scores/partitions"
+        }
+      ]
+    },
+    "author_output_schema": {
+      "opaque_menu_id": "string",
+      "requests": [
+        {
+          "opaque_request_id": "string",
+          "request": "rawtext",
+          "author_intended_class": "supported|known_none",
+          "author_valid_option_ids": "privateauthorhypothesis only",
+          "theme": "sourcewarrantedtag",
+          "rationale": "sourcegrounded,reviewersmustnotsee"
+        }
+      ]
+    },
+    "reviewer_packet_schema": {
+      "protocol_sha256": "string",
+      "opaque_menu_id": "string",
+      "options": "exactopaqueoptions/prose+unknownboundaries+sourceanchors",
+      "requests": "opaqueID+requesttext only, no authorlabels",
+      "reviewer_output": [
+        {
+          "opaque_request_id": "string",
+          "judgment": "supported|known_none|undetermined",
+          "complete_valid_option_ids": "list",
+          "per_option_reason": "entails all constraints|known violation|unknown,withanchors",
+          "coverage_tags": "list",
+          "clone_or_ambiguity_flags": "list"
+        }
+      ]
+    },
+    "target_seal": "Bind bothindependentreviews,disagreement/adjudicationlog,allattempts/rejections,exact64acceptedbytes,validsets,roleattestations,cloneaudit,counts andcustodianmappinghash beforetokenaudit/scores."
+  },
+  "no_execution": "No model/tokenizercalls,sourceedits,runtimechanges orharness/tests approved. Root may create exactopaqueauthorpacket undersealedprotocol and proceedwith independentauthor/reviewerroles."
+}

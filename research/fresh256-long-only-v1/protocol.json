@@ -1,0 +1,502 @@
+{
+  "status": "sealed_post_source_exploratory_protocol_before_query_authoring",
+  "protocol_id": "fresh256-long-only-v1",
+  "researcher_proposal_sha256": "5393990e673cf7538c0b3a749ed010c89f8a1661ff86712ddea1e32cabcc40c2",
+  "independent_recommendation_sha256": "3094cc4fec58e43c92cc605bbaeae7614cca725ab3dd73540d74ebf9487846af",
+  "adopted_proposal": {
+    "status": "new_exploratory_protocol_proposal_after_source_length_measurement_before_any_requests_or_scores_pending_independent_approval",
+    "protocol_id": "fresh256-long-only-v1",
+    "assessment": "Recommend a separately identified exploratory long-only pilot using every unchanged eligible long menu. The failed original protocol remains failed; a short-control family quota is not logically required to test absolute performance on long inputs, while one short fixture can only test guard-change compatibility. Retaining all eligible long menus avoids selecting after model outcomes and avoids padding another source family. This narrower design still cannot establish general long-context reliability.",
+    "design_timing_disclosure": {
+      "known_before_new_proposal": "All24source contracts and semantic audits; one approved tokenizer-only audit, including exact token lengths, availability and short/long cohort membership.",
+      "not_seen_or_done": "No request authoring, targets, labels, model weights loaded, embeddings, similarity scores, refusals, quality or resource measurements for these fresh sources.",
+      "selection": "Source-budget-adaptive eligibility selection is acknowledged. This new study is exploratory; it is not the original pre-length design passing or a fully preregistered source-independent confirmatory experiment. No backdating.",
+      "old_failure": "fresh256-v1 failed its prespecified >=2 short menus across >=2 short families: observed1menu/1family. Seven eligible long menus across5families and4unavailable menus do not repair that failure. No queries may be authored under failed fresh256-v1."
+    },
+    "immutable_bindings": {
+      "source_ledger": {
+        "path": "research/fresh256-v1/source-ledger-02.json",
+        "sha256": "76800a250a25c4291eb29ca37fcff1ee9ba92aba7f42e3baae35dafc9695cae1"
+      },
+      "token_audit": {
+        "path": "research/fresh256-v1/token-audit.json",
+        "sha256": "03f47c4223f0ca765cc047ef4dbdb7297721f7065be4799bdcc999c93ef6e213"
+      },
+      "source_proposal": {
+        "path": "research/fresh256-v1/researcher-proposal.json",
+        "sha256": "151f51b38b67907d214d8793853b09fa7e6a89f9f079a11cd4430ff185f3b944"
+      },
+      "initial_semantic_review": {
+        "path": "research/fresh256-v1/semantic-review-01.json",
+        "sha256": "fcead749339246b393db9851e5baaef8f7f9377924bf66426131029a5ab32966"
+      },
+      "correction_log": {
+        "path": "research/fresh256-v1/correction-log.json",
+        "sha256": "a1b9c96066962d93444c5031b643a3a5b3a03055d74b197b5a4c73643ef6d5b1"
+      },
+      "old_criteria": {
+        "path": "research/fresh256-v1/independent-criteria.json",
+        "sha256": "03ca9f403593f85e6eb2d78a37faa5b391dad9e3b88ed95125ca0b3eea2f89b4"
+      },
+      "prior_prospective_amendment": {
+        "path": "research/fresh256-v1/prospective-cohort-amendment.json",
+        "sha256": "96143599bc8119e29656e7ce9d8cecfef5b287887424812272621fd90e729fca"
+      }
+    },
+    "reuse_policy": "Reuse exact source-ledger-02 prose bytes,24operation IDs,12wholemenu memberships,6sourcefamilies and original reservations. Do not author or alter any source text, truncate, pad, summarize, move source families, replace unavailable options or build new quality menus. Source corrections exhausted; any later material defect makes its complete menu unqualified, triggers reporting/amended protocol rather than repair in this experiment.",
+    "availability_denominators": {
+      "original_families": 6,
+      "original_options": 24,
+      "original_complete_menus": 12,
+      "eligible256_complete_menus": 8,
+      "long_quality_complete_menus": 7,
+      "short_mechanism_complete_menus": 1,
+      "unavailable_complete_menus": 4,
+      "all_original_menu_records": [
+        {
+          "id": "python-menu-01",
+          "family": "python",
+          "split": "calibration",
+          "option_ids": [
+            "python-chain",
+            "python-chain-from_iterable"
+          ],
+          "eligible": true,
+          "cohort": "short",
+          "exclusions": []
+        },
+        {
+          "id": "python-menu-02",
+          "family": "python",
+          "split": "calibration",
+          "option_ids": [
+            "python-permutations",
+            "python-combinations"
+          ],
+          "eligible": true,
+          "cohort": "long_only",
+          "exclusions": []
+        },
+        {
+          "id": "node-menu-01",
+          "family": "node",
+          "split": "development",
+          "option_ids": [
+            "node-resolve4",
+            "node-resolve6"
+          ],
+          "eligible": false,
+          "cohort": "unavailable",
+          "exclusions": [
+            {
+              "id": "node-resolve4",
+              "reasons": [
+                "token_overflow_256"
+              ]
+            },
+            {
+              "id": "node-resolve6",
+              "reasons": [
+                "token_overflow_256"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "node-menu-02",
+          "family": "node",
+          "split": "development",
+          "option_ids": [
+            "node-lookup",
+            "node-lookupService"
+          ],
+          "eligible": false,
+          "cohort": "unavailable",
+          "exclusions": [
+            {
+              "id": "node-lookup",
+              "reasons": [
+                "character_overflow",
+                "token_overflow_256"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rust-menu-01",
+          "family": "rust",
+          "split": "heldout",
+          "option_ids": [
+            "rust-copy",
+            "rust-rename"
+          ],
+          "eligible": true,
+          "cohort": "long_only",
+          "exclusions": []
+        },
+        {
+          "id": "rust-menu-02",
+          "family": "rust",
+          "split": "heldout",
+          "option_ids": [
+            "rust-metadata",
+            "rust-symlink_metadata"
+          ],
+          "eligible": true,
+          "cohort": "long_only",
+          "exclusions": []
+        },
+        {
+          "id": "go-menu-01",
+          "family": "go",
+          "split": "calibration",
+          "option_ids": [
+            "go-QueryEscape",
+            "go-PathEscape"
+          ],
+          "eligible": true,
+          "cohort": "long_only",
+          "exclusions": []
+        },
+        {
+          "id": "go-menu-02",
+          "family": "go",
+          "split": "calibration",
+          "option_ids": [
+            "go-Parse",
+            "go-ParseRequestURI"
+          ],
+          "eligible": false,
+          "cohort": "unavailable",
+          "exclusions": [
+            {
+              "id": "go-Parse",
+              "reasons": [
+                "token_overflow_256"
+              ]
+            },
+            {
+              "id": "go-ParseRequestURI",
+              "reasons": [
+                "token_overflow_256"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ruby-menu-01",
+          "family": "ruby",
+          "split": "development",
+          "option_ids": [
+            "ruby-sample",
+            "ruby-shuffle"
+          ],
+          "eligible": true,
+          "cohort": "long_only",
+          "exclusions": []
+        },
+        {
+          "id": "ruby-menu-02",
+          "family": "ruby",
+          "split": "development",
+          "option_ids": [
+            "ruby-bsearch",
+            "ruby-bsearch_index"
+          ],
+          "eligible": true,
+          "cohort": "long_only",
+          "exclusions": []
+        },
+        {
+          "id": "dotnet-menu-01",
+          "family": "dotnet",
+          "split": "heldout",
+          "option_ids": [
+            "dotnet-NewGuid",
+            "dotnet-CreateVersion7"
+          ],
+          "eligible": true,
+          "cohort": "long_only",
+          "exclusions": []
+        },
+        {
+          "id": "dotnet-menu-02",
+          "family": "dotnet",
+          "split": "heldout",
+          "option_ids": [
+            "dotnet-ParseExact",
+            "dotnet-TryParseExact"
+          ],
+          "eligible": false,
+          "cohort": "unavailable",
+          "exclusions": [
+            {
+              "id": "dotnet-ParseExact",
+              "reasons": [
+                "token_overflow_256"
+              ]
+            },
+            {
+              "id": "dotnet-TryParseExact",
+              "reasons": [
+                "token_overflow_256"
+              ]
+            }
+          ]
+        }
+      ],
+      "reporting": "Always show all12menus/24options, all source and token/character exclusions, eligible option count distinct from complete-menu eligibility, and five selected long families of the original six. Node has no eligible complete menu, which is a coverage limit rather than a quality result. Never remove its retained eligible lookupService option from the original denominator."
+    },
+    "quality_menus": [
+      {
+        "menu_id": "python-menu-02",
+        "family": "python",
+        "split": "calibration",
+        "option_ids": [
+          "python-permutations",
+          "python-combinations"
+        ],
+        "option_prose_sha256": {
+          "python-permutations": "9df492c3e5cdca4e545461b5ee1ad6765a0516671edf00927954a837c71b22e7",
+          "python-combinations": "9e014551c2a8ab0ad576255815e43550ff83d3fe1ebb57ae84aa77270a1f53a0"
+        }
+      },
+      {
+        "menu_id": "rust-menu-01",
+        "family": "rust",
+        "split": "heldout",
+        "option_ids": [
+          "rust-copy",
+          "rust-rename"
+        ],
+        "option_prose_sha256": {
+          "rust-copy": "bbdd29450359951dd5f70cacb04c6b255b75ef0314d2fa86f2a602b6ae480f91",
+          "rust-rename": "92abcf675f40ab4c079a56b813546f5b52f1af44d39dca73d0474ea86709f626"
+        }
+      },
+      {
+        "menu_id": "rust-menu-02",
+        "family": "rust",
+        "split": "heldout",
+        "option_ids": [
+          "rust-metadata",
+          "rust-symlink_metadata"
+        ],
+        "option_prose_sha256": {
+          "rust-metadata": "814b9322ed5b57a3b92903ba1b11cf480925c56de47d344a16ef1656625470ad",
+          "rust-symlink_metadata": "bd6c734c51781ea4eecf73eb0ecedd0e71a2b2ae1b149623c23aff1a6c5ab249"
+        }
+      },
+      {
+        "menu_id": "go-menu-01",
+        "family": "go",
+        "split": "calibration",
+        "option_ids": [
+          "go-QueryEscape",
+          "go-PathEscape"
+        ],
+        "option_prose_sha256": {
+          "go-QueryEscape": "d799248eb862275d4805ccc7be044c7f9063441de2ffc7a5b7a3952dd68207bc",
+          "go-PathEscape": "76a23b13411e64f93a7087932731b25230596e8c7a2f62da67f18048c8bffe3a"
+        }
+      },
+      {
+        "menu_id": "ruby-menu-01",
+        "family": "ruby",
+        "split": "development",
+        "option_ids": [
+          "ruby-sample",
+          "ruby-shuffle"
+        ],
+        "option_prose_sha256": {
+          "ruby-sample": "7574eb3a9800f74cbddc0826c75a6cb7e258b1a225bb0923580b558dd32aa1ef",
+          "ruby-shuffle": "04140a3b6fdfcc8a3f543700781cb4161cb8083adcb4cad286a2821bc53ec265"
+        }
+      },
+      {
+        "menu_id": "ruby-menu-02",
+        "family": "ruby",
+        "split": "development",
+        "option_ids": [
+          "ruby-bsearch",
+          "ruby-bsearch_index"
+        ],
+        "option_prose_sha256": {
+          "ruby-bsearch": "c5b27b6aa2fa42932f6ddfdb505791947260b26f5ce60e280c7abb892a1c7123",
+          "ruby-bsearch_index": "4cebae34593c475b9a4e62b80e91986080cc51306361f01e5df80e1593adafa4"
+        }
+      },
+      {
+        "menu_id": "dotnet-menu-01",
+        "family": "dotnet",
+        "split": "heldout",
+        "option_ids": [
+          "dotnet-NewGuid",
+          "dotnet-CreateVersion7"
+        ],
+        "option_prose_sha256": {
+          "dotnet-NewGuid": "88ad48267516c8630dd12268cf85b230204251d486a0ad8364ca78c29c309b49",
+          "dotnet-CreateVersion7": "67fc6f0df8e878aaabd5e45015466143a1f7d543c6de42df9542f12273c6d0c5"
+        }
+      }
+    ],
+    "fixed_partitions": {
+      "calibration": {
+        "menus": [
+          "python-menu-02",
+          "go-menu-01"
+        ],
+        "families": [
+          "go",
+          "python"
+        ],
+        "requests": 16,
+        "supported": 8,
+        "known_none": 8,
+        "count_gates": null
+      },
+      "development": {
+        "menus": [
+          "ruby-menu-01",
+          "ruby-menu-02"
+        ],
+        "families": [
+          "ruby"
+        ],
+        "requests": 16,
+        "supported": 8,
+        "known_none": 8,
+        "count_gates": {
+          "forced_correct_min": 8,
+          "useful_correct_accepted_min": 7,
+          "wrong_supported_accepted_max": 0,
+          "known_none_accepted_max": 0,
+          "errors_max": 0
+        }
+      },
+      "heldout": {
+        "menus": [
+          "rust-menu-01",
+          "rust-menu-02",
+          "dotnet-menu-01"
+        ],
+        "families": [
+          "dotnet",
+          "rust"
+        ],
+        "requests": 24,
+        "supported": 12,
+        "known_none": 12,
+        "count_gates": {
+          "forced_correct_min": 11,
+          "useful_correct_accepted_min": 11,
+          "wrong_supported_accepted_max": 0,
+          "known_none_accepted_max": 0,
+          "errors_max": 0
+        }
+      }
+    },
+    "quality_request_totals": {
+      "menus": 7,
+      "requests": 56,
+      "supported": 28,
+      "known_none": 28,
+      "calibration_requests": 16,
+      "development_requests": 16,
+      "heldout_requests": 24
+    },
+    "short_mechanism_control": {
+      "menu_id": "python-menu-01",
+      "family": "python",
+      "original_split": "calibration",
+      "option_ids": [
+        "python-chain",
+        "python-chain-from_iterable"
+      ],
+      "requests": 8,
+      "role": "Only identical-prose48-versus256 mechanism compatibility. Not used to choose threshold; not a development/heldout short semantic-quality cohort; no short accuracy improvement or robust short-task quality claim.",
+      "measurement": "Same independently authored bounded requests in both interfaces, same weights/scorer and final new threshold, score absolute differences<=1e-5 for every option and identical decisions (including ties/abstention) required; zero mismatch tolerance. Guard-only identity compatibility remains separate from profile/threshold identity.",
+      "labels": "Independent source adjudication still required to keep requests meaningful, but labels cannot tune thresholds, serve a quality pass gate or rescue long performance.",
+      "request_accounting": "8 additional mechanism requests outside56long requests;64total newly authored requests across8eligible complete menus. Original12menu availability denominator retained."
+    },
+    "calibration": {
+      "data": "Only python-menu-02 and go-menu-01,8supported+8known-none. The one available short menu is reserved for mechanism compatibility only. This changed calibration scope is explicit and prospective before targets/scores.",
+      "rule": "One global candidate threshold = nextafter(max(top option similarity over the8calibration known-none requests), +infinity). Fixed tie abstention; accept only when score>=threshold and unique top under frozen tie rule. No inherited cutoff/profile, grid search, per-menu/family threshold, margin tuning or rescue.",
+      "supported_use": "Supported calibration requests are reported diagnostically and cannot alter threshold.",
+      "single_run": "Freeze exact ties/floatdtype/scoring/calibration code before forward. Run calibration once, development once. Development gates must pass before heldout exposure. Failure stops evaluation without heldout, no retuning.",
+      "transfer_limitation": "Calibration has2families; development hasonlyRuby, heldoutRust+.NET. This is sparse source-family transfer with2or3menus, not a broad calibration guarantee."
+    },
+    "query_and_target_protocol": {
+      "authorization": "This artifact requests design approval only. Query authoring starts only after independent approval of this new protocol and frozen eligibility/source bindings; source curator cannot author targets. No targets exist in this proposal.",
+      "blinding": "A separate independent query author receives frozen eligible prose with opaque IDs and complete menus, no calibration/development/heldout labels, token counts, intended gold, threshold or model output. Query author cannot consult old requests/labels/reserved data.",
+      "per_menu": "Exactly8 requests:4supported and4known-none. Supported themes: direct intent, material conjunction, negation/exclusion distinction, output-versus-input or another material near-neighbor distinction. Known-none themes: absent capability, failed conjunction, prohibited/contradictory constraint, multiple intents requiring multiple operations. Instantiate only when source warrants it; no invented task examples to fill quotas.",
+      "valid_sets": "An independent adjudicator sees opaque requests, frozen menus and source anchors, not author targets or scores. Derive the complete set of single options individually satisfying every request constraint. Any selected member counts correct. Multiple valid options must all be retained if genuinely warranted; no composition across options. Known-none requires documented non-support of every option, not missing information.",
+      "unknowns": "Requests depending on delegated converter errors, custom RNG protocols, unresolved legal port bounds or other ledger unknowns are indeterminate, never known-none. Count indeterminate/rejected authored attempts separately. If exact4supported/4none structure cannot be source-adjudicated for a menu, stop and report protocol shortfall before forward; no substitution or postscore target repair.",
+      "coverage": "Across long menus document source-warranted conjunctions, negation, output/input distinction, conditions/ranges, lexical distractors and early/middle/late fact positions. Preserve natural source order. Disclosure required for any absent type or absence of multiple-valid cases.",
+      "clone_audit": "Before target freeze, independent reviewer checks semantic/paraphrase/algorithm clones across families and partitions using sources and requests only. Distinct ecosystems are not automatically distinct tasks. No cross-split question migration; unresolved leakage blocks the proposed study rather than hidden pruning.",
+      "input_limits": "Request<=128tokens including specials and<=2048characters, raw text only. Tokenizer-only request validation requires separate approval; no source length rewriting.",
+      "freeze": "After source entailment/disagreement resolution and clone audit, bind request bytes, valid sets, tags, roles, provenance and counts before scores. Exact harness/gate review and explicit forward authorization remain separate."
+    },
+    "quality_definitions": {
+      "forced_correct": "On each supported request, no-refusal diagnostic top-ranked option is in complete valid set; deterministic tie handling must be frozen and tied outcomes separately reported.",
+      "useful": "Supported request gets an accepted correct option, denominator all supported requests.",
+      "wrong_supported": "Supported request gets an accepted option outside valid set, denominator all supported requests.",
+      "unsupported": "Known-none request gets any accepted option, denominator all known-none requests.",
+      "errors": "Input/worker/nonfinite/serialization errors are errors, never correct abstention. Input-interface rejection for long menus at48 is availability only.",
+      "gates": "Apply ratios forced>=.90,useful>=.85,wrong_supported<=.05,known_none_accepted<=.05,errors0 to development and heldout long cohorts separately using exact count gates recorded above. No pooling, menu/family rescues or retry after failure.",
+      "explicit_counts": "Development8supported/8none requires forced8,useful>=7,wrong0,noneaccepted0,errors0. Heldout12supported/12none requires forced>=11,useful>=11,wrong0,noneaccepted0,errors0."
+    },
+    "interface": {
+      "identity": "whole-prose-256-v1 research-only profile explicitly bound to exact source representation/protocol hash, request128/action256/character2048 and compatible profile schema.",
+      "model": "Same frozen all-MiniLM-L6-v2 revision1110a243fdf4706b3f48f1d95db1a4f5529b4d41,384-dimensional normalized mean pooling, exact scoring all caller options; same weights across interface comparisons.",
+      "forbidden": "No prefixes, learned head, extraction, hidden metadata score side channel, chunking, hierarchy, shortlist, truncation,512wrapper, training or runtime promotion.",
+      "old48": "Only input availability on long menus; an unsupported input is neither a wrong task prediction nor a successful semantic refusal. Paired scores/decisions only on unchanged short mechanism fixture."
+    },
+    "strict_resource_gates": {
+      "parameter_bytes_max": 100000000,
+      "serialized_weights_bytes_max": 100000000,
+      "peak_process_rss_bytes_max": 1000000000,
+      "cached_full_handler_p95_ms_max": 20,
+      "first_uncached_or_one_use_menu_p95_ms_max": 100,
+      "one_changed_option_p95_ms_max": 100,
+      "all_changed_options_p95_ms_max": 100,
+      "eviction_revisit_p95_ms_max": 100,
+      "each_cold_launch_to_exit_seconds_max": 30,
+      "model_phase_wall_seconds_max": 3600,
+      "provenance": "Quality ratios,20mscached,100MBweights and1GBRSS inherit earlier contract.100msnoncached,30scold and3600sphase are prior explicit engineering qualifications, not observed performance or original runtime requirements. No relaxation in this proposal."
+    },
+    "resource_harness_remaining": {
+      "review_before_forward": "Pin machine/device/OS/packages,CPUthreads,float32,batch8/cache256; exact code/assets/input hashes,local-only load,timing boundaries,synchronization,memory instrumentation and failure/timeout handling.",
+      "sampling": "Three fresh-process cold trials,each<=30s. Fixed source-only2/4/8-option resource fixtures with30repetitions per condition; report n,p50,p95,max and every trial, no fastest-run selection. End-to-end cachedhandler includes source validation/tokenization,query encoding,alloption scoring and serialization/orchestration.",
+      "conditions": "Cold/import/model load/firstforward separately; firstmenu and oneuse; warmcached; onechanged/allchanged;>256distinct-textpressure andevictionrevisit; checkpoint/parameter/dependency bytes; peak process/device memory and retained source/cache objects. Report cache hits/misses and no hidden amortization.",
+      "fixtures": "Resource-only4/8-option and cache-pressure fixtures require source-only deterministic construction and explicit independent approval; cannot silently enlarge quality menus, change existing source strings or masquerade as semantic-quality evidence. Changed-option/cache-invalidation cases must actually change key/text and be hash-bound before forward.",
+      "uncertainty": "Approval of this proposal does not establish a valid resource harness. If exact fixtures/boundaries cannot meet preserved invariants, report remaining qualification need before running."
+    },
+    "statistical_caveats": [
+      "Only3heldoutmenus,2heldoutfamilies,12supported and12known-none requests; cases share contracts and wording. Exact binomial intervals are descriptive under an independence assumption that is not literally satisfied; also show raw per-menu/per-family counts and dependence caveats.",
+      "Zero accepted known-none in12cases cannot substantiate a population false-accept rate<=5% with95%confidence; the5% empirical gate forces zero here and remains a scoped engineering screen.",
+      "Development2menus share oneRubyfamily. No confidence claim can treat them as independent source ecosystems.",
+      "All quality menus have2options. Later2/4/8resource fixtures provide cost coverage only,not semantic accuracy atlargermenus.",
+      "Post-length choice excludes4overflowmenus and the sole common-shortmenu from long quality. Generalization is conditional on this source-budget subset; source availability is8/12complete menus, not universal256support.",
+      "No heldoutshort semantic-quality evidence; onecalibrationfamily shortmechanism fixture supplies only a narrow compatibility check.",
+      "Fresh source collection does not establish absence from pretraining; source-disjointness from historical58 is the documented claim.",
+      "No old benchmark retest, production qualification, arbitrary-length support, broad tool universe or reliable logical-conjunction guarantee follows from passing this pilot."
+    ],
+    "approval_sequence": [
+      "independent new-protocol review (this request)",
+      "opaque independent request authoring and complete-valid-set adjudication/cloneaudit",
+      "target bytes and denominators freeze with separate request tokenizer validation approval",
+      "exact quantitative gates/calibration/harness/assets review",
+      "separate explicit model-phase authorization",
+      "calibration once then development; heldout onlyifdevelopmentpasses unchanged"
+    ],
+    "performed_for_this_proposal": "Read prior source-only criteria/amendment and completed token-audit results; wrote this separate proposal. No query authoring, source changes, tokenizer execution, model loading, inference or runtime edits."
+  },
+  "binding_clarifications": {
+    "reviewers": "Two independent complete-valid-set reviewers, neither request author nor source curator; each derives all valid options and per-option entailment/contradiction/unknown reasons from frozenprose+sourceanchors without authorlabels,otherreviewerlabels,scores orpartitionmapping. Preserve independentjudgments and disagreements; thirdadjudication only ifneeded, no models.",
+    "blinding": "Opaque packet strips explicit ecosystem/family/split/menu/callable IDs and tokenlengths but cannot erase identity implied by natural prose; state practicalpartialblinding honestly. Exactprose bytes stayunchanged. Rootcustodian alone retains mapping. Sourceanchors can reveal ecosystem duringjudgment; no claim perfectfamilyblindness.",
+    "author_attempts": "Exactly64initial requests,8permenu(4intendedsupported/4intendednone). Authorintendedlabels remainseparate andunseenbyreviewers. Unknown/ambiguous/clone/categoryfailure retained asrejectedattempt; one prospective pre-score targetclarificationpass maximum, only entailment/clarity,never observedscore. Preserve attempts; inability to deliver exact4/4permenu afterreview blocksstudy, no newmenus or silentdenominators.",
+    "mechanism": "Short8requests never enter threshold calibration or longqualitygates. Semanticreview keeps them meaningful;48/256score<=1e-5 and identicaldecisions under samefreshthreshold/tierule required.",
+    "scope": "Only requestauthoring+independent targetreview authorized now; no tokenizer/modelcalls. Separate exactrequesttokenaudit approval then target/harnessfreeze and explicitforwardauthorization. Originalfresh256-v1 remainsfailed unchanged."
+  }
+}

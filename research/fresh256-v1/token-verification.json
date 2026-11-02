@@ -1,0 +1,43 @@
+{
+  "status": "verified_saved_count_arithmetic_v1_failed",
+  "audit_sha256": "03f47c4223f0ca765cc047ef4dbdb7297721f7065be4799bdcc999c93ef6e213",
+  "ledger_sha256": "76800a250a25c4291eb29ca37fcff1ee9ba92aba7f42e3baae35dafc9695cae1",
+  "method": "Independent arithmetic replay from saved untruncatedtoken counts; no tokenizer reexecution, no tokenIDreproduction claimed. Verified24exactsourceprosehashes,characterlengths,unknownboundaries,peroptioneligibility,reasons,all12menu membership/cohorts,partitioncounts,feasibilitylogic and executionbindings.",
+  "counts": {
+    "short": {
+      "menus": 1,
+      "families": 1
+    },
+    "long_only": {
+      "menus": 7,
+      "families": 5
+    },
+    "unavailable": {
+      "menus": 4,
+      "families": 3
+    }
+  },
+  "partition_cohort_counts": {
+    "calibration": {
+      "short": 1,
+      "long_only": 2,
+      "unavailable": 1
+    },
+    "development": {
+      "short": 0,
+      "long_only": 2,
+      "unavailable": 2
+    },
+    "heldout": {
+      "short": 0,
+      "long_only": 3,
+      "unavailable": 1
+    }
+  },
+  "feasibility_failed_reasons": [
+    "at_least2_short_menus",
+    "at_least2_short_families"
+  ],
+  "conclusion": "fresh256-v1 failed its preregistered source feasibility. No queryauthoring or modelcalls authorized under that protocol. Preserve allfailureartifacts unchanged.",
+  "limitation": "SavedtokenIDhashes and integercounts cannot independently reproduce tokenization without a second approvedtokenizer execution; this verification checks source binding and arithmetic only."
+}

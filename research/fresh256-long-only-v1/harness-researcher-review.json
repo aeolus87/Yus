@@ -1,0 +1,60 @@
+{
+  "status": "code_review_completed_with_bounded_findings_not_execution_approval",
+  "scope": "Read only listed Python source and inherited runtime helper code. No new target/request/reference/label/score artifacts accessed; no tokenizer, model, tests or subprocesses executed. Target peer review and model authorization remain independent.",
+  "code_sha256": {
+    "src/yus/fresh256_runtime.py": "ca06af700a0870f62a5da1512797f4dad0e819931fc3f4ef48edb022ab5df997",
+    "src/yus/fresh256_worker.py": "a1147c2ad479f7984703415051682bd8887d6cbc1b1e08477a1b6f8b46c343eb",
+    "src/yus/fresh256_pilot.py": "aac363a82375d4d2d64bcf74a0a1722ba6da9d2076318b9216f5114ee6c9ec22",
+    "tests/test_fresh256_runtime.py": "0d5e69a7d64e240a295fce9f57b9155a9fdf1f68fcebee84ede85d89aad1de68",
+    "src/yus/runtime.py": "f78331fb9f077a29060024f2abe2b1b1ef22788bccf9acdd25363c6b7cf2cad0"
+  },
+  "findings": [
+    {
+      "id": "R1",
+      "severity": "medium",
+      "path": "src/yus/fresh256_pilot.py",
+      "location": "run.child wall check and subprocess timeout; final result wall_seconds",
+      "issue": "3600-second phase limit is checked only before launching each child. A child can start with less than its120/180/30-second timeout remaining, exceed3600 seconds, and still produce a result with all cost_gates true. No final phase-wall pass gate exists.",
+      "recommended_change": "Compute remaining phase time before every subprocess and cap timeout by remaining budget. Also record/gate total phase wall<=3600 before declaring phase1 screens passed. On timeout retain failure and partial outputs; no retry.",
+      "execution_significance": "Enforces an already specified bound; no change to source, targets, threshold or quality gate."
+    },
+    {
+      "id": "R2",
+      "severity": "medium",
+      "path": "src/yus/fresh256_worker.py",
+      "location": "main approval validation and arbitrary --job modes/cases/fixture",
+      "issue": "Worker verifies approval status and only its own code hash, then accepts arbitrary job JSON with score/compatibility cases or cost fixture. It does not bind job bytes, protocol digest, requested mode or case/fixture hashes to approved phase1 inputs. The reviewed parent currently constructs only phase1 jobs and hashes frozen files, so there is no observed heldout decode in that path; direct worker invocation has a broader input boundary than the claimed phase1-only authorization.",
+      "recommended_change": "Either explicitly restrict approved execution to the exact reviewed parent entrypoint and hash-bound generated job manifest, or validate protocol+mode+case/fixture bindings against the approved phase1 manifest inside worker before importing torch/model creation. Do not deserialize heldout targets to validate this.",
+      "execution_significance": "A scope/integrity gap, not an allegation of current data leakage. Independent verifier should specify the approved entrypoint and frozen job provenance before launch."
+    },
+    {
+      "id": "R3",
+      "severity": "low",
+      "path": "src/yus/fresh256_runtime.py",
+      "location": "FreshRouter.describe",
+      "issue": "The inherited backend.describe reports max_option_tokens48 although this router enforces256. The result additionally reports option_limit256 and research_interface, yielding conflicting limit metadata. The underlying validation/encoding path itself correctly uses the instance option limit.",
+      "recommended_change": "Override inherited max_option_tokens with self.option_limit, and clearly label preprocessing/interface metadata so saved run records cannot be mistaken for an action48 execution.",
+      "execution_significance": "Reporting correctness; no model or scoring change."
+    }
+  ],
+  "positive_checks": [
+    "FreshProfile rejects inherited/mismatched profiles, binds protocol digest and model/revision/request128/action256/character2048 identity; no inherited threshold is used.",
+    "FreshRouter uses original _MiniLM float32/eval/frozen-parameter inference, requires native max_seq_length256, validates options even on cache hits, scores all options, keys cache by text and interface limits, and creates no classifier/head.",
+    "Phase1 parent source reads only calibration/development/mechanism target filenames. It hashes frozen inputs without deserializing a heldout shard; no heldout target decode or scoring path appears in this source.",
+    "Calibration derives a single nextafter(max8calibrationknown-none top,+infinity) threshold; development cannot tune it. Supported and none denominators are checked for8/8.",
+    "metrics counts selection against complete valid sets and separately reports supported refusal, wrong accepted, known-none acceptance/refusal. Tie abstention remains inherited; forced ranking conservatively counts ties incorrect, as explicit in fake-backend test.",
+    "Compatibility uses same model backend, identical strings and fresh threshold, compares all option scores<=1e-5 plus choice/reason/forced ID. It does not claim short semantic-quality accuracy.",
+    "First response is timed before any request in each fresh child. Repeated empty-cache measurements clear the option cache but intentionally retain a warm process; separate three cold-process trials prevent presenting empty-cache timing as process startup.",
+    "Cached/changed timing includes token validation, option encoding misses, query encoding, all-option scoring, decision construction and JSON serialization, with device synchronization around interval. Setup preparation is timed and reported separately.",
+    "Fixed cost fixture requires two options in base and alternate with disjoint source texts; one-changed preserves one base text, all-changed switches both. No heldout cost fixture is decoded here.",
+    "The report labels2optioncalibrationcost scope, excludes unrun4/8/pressure/eviction and device-peak qualification, and leaves final status blocked even when phase1 screens pass. MPS end-memory snapshot is explicitly not a device peak.",
+    "Child failures abort into a failure report instead of crediting failed cases as refusal successes; errors0 in completed metrics is therefore conditional on successful scoring."
+  ],
+  "important_limits": [
+    "This review did not inspect target content, fixture content, phase1-plan or model-execution approval JSON; their semantic and exact input binding remains verifier work.",
+    "In-process handler intervals do not include process launch/IPC for each request; only cold-launch-to-response/exit measures that wider boundary. Final reporting must preserve this distinction.",
+    "No numerical accuracy, refusal, timing, memory or inference result has been observed by this reviewer. Fake-backend tests cover contract mechanics, not actual model quality.",
+    "Phase1 is intentionally incomplete cost qualification. Even a screen pass supplies no4/8optionsemantic or resource guarantee, cachepressure/eviction result, retained-cache-object size audit, device peak or heldout result."
+  ],
+  "recommendation": "Resolve R1 and make R2 approved entrypoint/job binding explicit before forwards; fix R3 before saving execution metadata. Then obtain independent exact-hash harness/target/model-phase authorization. This artifact does not authorize execution."
+}

@@ -1,0 +1,199 @@
+{
+  "status": "sole_source_factual_correction_pass_completed_pending_independent_reaudit",
+  "original": {
+    "path": "research/fresh256-v1/source-ledger-01.json",
+    "sha256": "a1e042c86210f1d1cea19a9062132269110f1ff3fdba2d12f53e949e38e4eda4"
+  },
+  "corrected": {
+    "path": "research/fresh256-v1/source-ledger-02.json",
+    "sha256": "76800a250a25c4291eb29ca37fcff1ee9ba92aba7f42e3baae35dafc9695cae1"
+  },
+  "independent_review": {
+    "path": "research/fresh256-v1/semantic-review-01.json",
+    "sha256": "fcead749339246b393db9851e5baaef8f7f9377924bf66426131029a5ab32966"
+  },
+  "supplement_checklist_sha256": "4b69dae645ba58b645c48d49c069d2e965e80a60332c52c5ef7aad59eaeacc49",
+  "script": {
+    "path": "research/fresh256-v1/preparation/correct_source_ledger.py",
+    "sha256": "0aa65054995e72e912cfebf2b27f999b43bda01cdf3991dba68ef4276bbbb48a"
+  },
+  "changed_option_ids": [
+    "go-Parse",
+    "node-lookup",
+    "node-resolve4",
+    "node-resolve6",
+    "ruby-bsearch",
+    "ruby-bsearch_index"
+  ],
+  "changes": [
+    {
+      "option_id": "node-resolve4",
+      "fact_id": "node-resolve4-f01",
+      "source_claim_id": "node-resolve4-s01",
+      "before": "Takes a hostname string, optional options object, and required callback function; asynchronously queries DNS servers over the network for IPv4 A records, bypassing /etc/hosts and the operating-system lookup configuration.",
+      "after": "Takes a hostname string, optional options object, and required callback function; asynchronously queries DNS servers over the network for IPv4 A records, bypassing /etc/hosts and the operating-system lookup configuration. DNS servers’ IP addresses and ports are configurable through dns.setServers using RFC 5952 formatted addresses; omitted port means 53. If the first configured server returns NOTFOUND, subsequent servers are not tried; fallback servers are used only after earlier timeout or another error.",
+      "added_anchors": [
+        {
+          "source_key": "node",
+          "path": "research/fresh256-v1/source-snapshots/node-primary.txt",
+          "sha256": "cda89e181a15b07f0511fe44af747e586d9f72a24c6b89ab65c65ab0cdb3950d",
+          "start_line": 941,
+          "end_line": 945,
+          "quote": "* `servers` {string\\[]} array of [RFC 5952][] formatted addresses\n\nSets the IP address and port of servers to be used when performing DNS\nresolution. The `servers` argument is an array of [RFC 5952][] formatted\naddresses. If the port is the IANA default DNS port (53) it can be omitted."
+        },
+        {
+          "source_key": "node",
+          "path": "research/fresh256-v1/source-snapshots/node-primary.txt",
+          "sha256": "cda89e181a15b07f0511fe44af747e586d9f72a24c6b89ab65c65ab0cdb3950d",
+          "start_line": 961,
+          "end_line": 970,
+          "quote": "The [`dns.setServers()`][] method affects only [`dns.resolve()`][],\n`dns.resolve*()` and [`dns.reverse()`][] (and specifically _not_\n[`dns.lookup()`][]).\n\nThis method works much like\n[resolve.conf](https://man7.org/linux/man-pages/man5/resolv.conf.5.html).\nThat is, if attempting to resolve with the first server provided results in a\n`NOTFOUND` error, the `resolve()` method will _not_ attempt to resolve with\nsubsequent servers provided. Fallback DNS servers will only be used if the\nearlier ones time out or result in some other error."
+        }
+      ],
+      "reason": "Independent review requests material configured-server/port and NOTFOUND-versus-other-error fallback boundary; this is resolution environment, not an additional callable argument."
+    },
+    {
+      "option_id": "node-resolve6",
+      "fact_id": "node-resolve6-f01",
+      "source_claim_id": "node-resolve6-s01",
+      "before": "Takes a hostname string, optional options object, and required callback function; asynchronously queries DNS servers over the network for IPv6 AAAA records, bypassing /etc/hosts and the operating-system lookup configuration.",
+      "after": "Takes a hostname string, optional options object, and required callback function; asynchronously queries DNS servers over the network for IPv6 AAAA records, bypassing /etc/hosts and the operating-system lookup configuration. DNS servers’ IP addresses and ports are configurable through dns.setServers using RFC 5952 formatted addresses; omitted port means 53. If the first configured server returns NOTFOUND, subsequent servers are not tried; fallback servers are used only after earlier timeout or another error.",
+      "added_anchors": [
+        {
+          "source_key": "node",
+          "path": "research/fresh256-v1/source-snapshots/node-primary.txt",
+          "sha256": "cda89e181a15b07f0511fe44af747e586d9f72a24c6b89ab65c65ab0cdb3950d",
+          "start_line": 941,
+          "end_line": 945,
+          "quote": "* `servers` {string\\[]} array of [RFC 5952][] formatted addresses\n\nSets the IP address and port of servers to be used when performing DNS\nresolution. The `servers` argument is an array of [RFC 5952][] formatted\naddresses. If the port is the IANA default DNS port (53) it can be omitted."
+        },
+        {
+          "source_key": "node",
+          "path": "research/fresh256-v1/source-snapshots/node-primary.txt",
+          "sha256": "cda89e181a15b07f0511fe44af747e586d9f72a24c6b89ab65c65ab0cdb3950d",
+          "start_line": 961,
+          "end_line": 970,
+          "quote": "The [`dns.setServers()`][] method affects only [`dns.resolve()`][],\n`dns.resolve*()` and [`dns.reverse()`][] (and specifically _not_\n[`dns.lookup()`][]).\n\nThis method works much like\n[resolve.conf](https://man7.org/linux/man-pages/man5/resolv.conf.5.html).\nThat is, if attempting to resolve with the first server provided results in a\n`NOTFOUND` error, the `resolve()` method will _not_ attempt to resolve with\nsubsequent servers provided. Fallback DNS servers will only be used if the\nearlier ones time out or result in some other error."
+        }
+      ],
+      "reason": "Independent review requests material configured-server/port and NOTFOUND-versus-other-error fallback boundary; this is resolution environment, not an additional callable argument."
+    },
+    {
+      "option_id": "node-lookup",
+      "fact_id": "node-lookup-f05",
+      "source_claim_id": "node-lookup-s05",
+      "before": "The optional order string is verbatim for unsorted resolver order, ipv4first, or ipv6first; default verbatim can be changed by dns.setDefaultResultOrder or --dns-result-order.",
+      "after": "The optional order string is verbatim for unsorted resolver order, ipv4first, or ipv6first; default verbatim can be changed by dns.setDefaultResultOrder or --dns-result-order. The setting from dns.setDefaultResultOrder takes precedence over --dns-result-order; calling it from the main thread does not change worker threads’ default DNS orders.",
+      "added_anchors": [
+        {
+          "source_key": "node",
+          "path": "research/fresh256-v1/source-snapshots/node-primary.txt",
+          "sha256": "cda89e181a15b07f0511fe44af747e586d9f72a24c6b89ab65c65ab0cdb3950d",
+          "start_line": 900,
+          "end_line": 912,
+          "quote": "* `order` {string} must be `'ipv4first'`, `'ipv6first'` or `'verbatim'`.\n\nSet the default value of `order` in [`dns.lookup()`][] and\n[`dnsPromises.lookup()`][]. The value could be:\n\n* `ipv4first`: sets default `order` to `ipv4first`.\n* `ipv6first`: sets default `order` to `ipv6first`.\n* `verbatim`: sets default `order` to `verbatim`.\n\nThe default is `verbatim` and [`dns.setDefaultResultOrder()`][] have higher\npriority than [`--dns-result-order`][]. When using [worker threads][],\n[`dns.setDefaultResultOrder()`][] from the main thread won't affect the default\ndns orders in workers."
+        }
+      ],
+      "reason": "Independent review requests global result-order precedence and worker-thread scope."
+    },
+    {
+      "option_id": "node-lookup",
+      "fact_id": "node-lookup-f08",
+      "source_claim_id": "node-lookup-s08",
+      "before": "The call runs synchronous getaddrinfo on libuv’s threadpool despite the asynchronous JavaScript interface, with possible threadpool performance consequences; on most POSIX-like systems nsswitch.conf and resolv.conf affect resolution, and editing them affects other programs too.",
+      "after": "The call runs synchronous getaddrinfo on libuv’s threadpool despite the asynchronous JavaScript interface, with possible threadpool performance consequences; on most POSIX-like systems nsswitch.conf and resolv.conf affect resolution, and editing them affects other programs too. dns.setServers does not affect this lookup operation.",
+      "added_anchors": [
+        {
+          "source_key": "node",
+          "path": "research/fresh256-v1/source-snapshots/node-primary.txt",
+          "sha256": "cda89e181a15b07f0511fe44af747e586d9f72a24c6b89ab65c65ab0cdb3950d",
+          "start_line": 961,
+          "end_line": 963,
+          "quote": "The [`dns.setServers()`][] method affects only [`dns.resolve()`][],\n`dns.resolve*()` and [`dns.reverse()`][] (and specifically _not_\n[`dns.lookup()`][])."
+        }
+      ],
+      "reason": "Independent review requests explicit separation from DNS-server configuration affecting resolve operations."
+    },
+    {
+      "option_id": "go-Parse",
+      "fact_id": "go-Parse-f01",
+      "source_claim_id": "go-Parse-s01",
+      "before": "Takes a raw URL string and returns a *URL plus error; permits relative paths without hosts and absolute URLs starting with a scheme, but a hostname/path without a scheme is invalid and may not produce an error because parsing is ambiguous.",
+      "after": "Takes a raw URL string and returns a *URL plus error; permits relative paths without hosts and absolute URLs starting with a scheme, but a hostname/path without a scheme is invalid and may not produce an error because parsing is ambiguous. Empty input is accepted as an empty URL, and the literal * is accepted with Path set to *.",
+      "added_anchors": [
+        {
+          "source_key": "go",
+          "path": "research/fresh256-v1/source-snapshots/go-primary.txt",
+          "sha256": "44c33f88526abf3b5955d6c97297be5c9d228e741b33e52c940dcac5a496e091",
+          "start_line": 399,
+          "end_line": 412,
+          "quote": "func Parse(rawURL string) (*URL, error) {\n\t// Cut off #frag\n\tu, frag, _ := strings.Cut(rawURL, \"#\")\n\turl, err := parse(u, false)\n\tif err != nil {\n\t\treturn nil, &Error{\"parse\", u, err}\n\t}\n\tif frag == \"\" {\n\t\treturn url, nil\n\t}\n\tif err = url.setFragment(frag); err != nil {\n\t\treturn nil, &Error{\"parse\", rawURL, err}\n\t}\n\treturn url, nil"
+        },
+        {
+          "source_key": "go",
+          "path": "research/fresh256-v1/source-snapshots/go-primary.txt",
+          "sha256": "44c33f88526abf3b5955d6c97297be5c9d228e741b33e52c940dcac5a496e091",
+          "start_line": 432,
+          "end_line": 509,
+          "quote": "func parse(rawURL string, viaRequest bool) (*URL, error) {\n\tvar rest string\n\tvar err error\n\n\tif stringContainsCTLByte(rawURL) {\n\t\treturn nil, errors.New(\"net/url: invalid control character in URL\")\n\t}\n\n\tif rawURL == \"\" && viaRequest {\n\t\treturn nil, errors.New(\"empty url\")\n\t}\n\turl := new(URL)\n\n\tif rawURL == \"*\" {\n\t\turl.Path = \"*\"\n\t\treturn url, nil\n\t}\n\n\t// Split off possible leading \"http:\", \"mailto:\", etc.\n\t// Cannot contain escaped characters.\n\tif url.Scheme, rest, err = getScheme(rawURL); err != nil {\n\t\treturn nil, err\n\t}\n\turl.Scheme = strings.ToLower(url.Scheme)\n\n\tif strings.HasSuffix(rest, \"?\") && strings.Count(rest, \"?\") == 1 {\n\t\turl.ForceQuery = true\n\t\trest = rest[:len(rest)-1]\n\t} else {\n\t\trest, url.RawQuery, _ = strings.Cut(rest, \"?\")\n\t}\n\n\tif !strings.HasPrefix(rest, \"/\") {\n\t\tif url.Scheme != \"\" {\n\t\t\t// We consider rootless paths per RFC 3986 as opaque.\n\t\t\turl.Opaque = rest\n\t\t\treturn url, nil\n\t\t}\n\t\tif viaRequest {\n\t\t\treturn nil, errors.New(\"invalid URI for request\")\n\t\t}\n\n\t\t// Avoid confusion with malformed schemes, like cache_object:foo/bar.\n\t\t// See golang.org/issue/16822.\n\t\t//\n\t\t// RFC 3986, §3.3:\n\t\t// In addition, a URI reference (Section 4.1) may be a relative-path reference,\n\t\t// in which case the first path segment cannot contain a colon (\":\") character.\n\t\tif segment, _, _ := strings.Cut(rest, \"/\"); strings.Contains(segment, \":\") {\n\t\t\t// First path segment has colon. Not allowed in relative URL.\n\t\t\treturn nil, errors.New(\"first path segment in URL cannot contain colon\")\n\t\t}\n\t}\n\n\tif (url.Scheme != \"\" || !viaRequest && !strings.HasPrefix(rest, \"///\")) && strings.HasPrefix(rest, \"//\") {\n\t\tvar authority string\n\t\tauthority, rest = rest[2:], \"\"\n\t\tif i := strings.Index(authority, \"/\"); i >= 0 {\n\t\t\tauthority, rest = authority[:i], authority[i:]\n\t\t}\n\t\turl.User, url.Host, err = parseAuthority(url.Scheme, authority)\n\t\tif err != nil {\n\t\t\treturn nil, err\n\t\t}\n\t} else if url.Scheme != \"\" && strings.HasPrefix(rest, \"/\") {\n\t\t// OmitHost is set to true when rawURL has an empty host (authority).\n\t\t// See golang.org/issue/46059.\n\t\turl.OmitHost = true\n\t}\n\n\t// Set Path and, optionally, RawPath.\n\t// RawPath is a hint of the encoding of Path. We don't want to set it if\n\t// the default escaping of Path is equivalent, to help make sure that people\n\t// don't rely on it in general.\n\tif err := url.setPath(rest); err != nil {\n\t\treturn nil, err\n\t}\n\treturn url, nil"
+        }
+      ],
+      "reason": "Independent review requests the material empty-input and literal-star accepted-domain cases, already contrasted by request-URI behavior."
+    },
+    {
+      "option_id": "ruby-bsearch",
+      "fact_id": "ruby-bsearch-f03",
+      "source_claim_id": "ruby-bsearch-s03",
+      "before": "In find-minimum mode the block returns true or false with all false results before all true results; it returns the first qualifying position’s result.",
+      "after": "In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the first array element for which the block returns true.",
+      "added_anchors": [
+        {
+          "source_key": "ruby",
+          "path": "research/fresh256-v1/source-snapshots/ruby-primary.txt",
+          "sha256": "1aac32f240ef52ba3e9315ab75b68fe898d34b2842c6abe9d2976c57a4546d75",
+          "start_line": 3605,
+          "end_line": 3627,
+          "quote": "/*\n *  call-seq:\n *    bsearch {|element| ... } -> found_element or nil\n *    bsearch -> new_enumerator\n *\n *  Returns the element from +self+ found by a binary search,\n *  or +nil+ if the search found no suitable element.\n *\n *  See {Binary Searching}[rdoc-ref:language/bsearch.rdoc].\n *\n *  Related: see {Methods for Fetching}[rdoc-ref:Array@Methods+for+Fetching].\n */\n\nstatic VALUE\nrb_ary_bsearch(VALUE ary)\n{\n    VALUE index_result = rb_ary_bsearch_index(ary);\n\n    if (FIXNUM_P(index_result)) {\n        return rb_ary_entry(ary, FIX2LONG(index_result));\n    }\n    return index_result;\n}"
+        }
+      ],
+      "reason": "Independent review requests unambiguous element return, replacing position-result wording that might mean a boolean block result."
+    },
+    {
+      "option_id": "ruby-bsearch_index",
+      "fact_id": "ruby-bsearch_index-f03",
+      "source_claim_id": "ruby-bsearch_index-s03",
+      "before": "In find-minimum mode the block returns true or false with all false results before all true results; it returns the first qualifying position’s result.",
+      "after": "In find-minimum mode the block returns true or false with all false results before all true results; the operation returns the integer index of the first array element for which the block returns true.",
+      "added_anchors": [
+        {
+          "source_key": "ruby",
+          "path": "research/fresh256-v1/source-snapshots/ruby-primary.txt",
+          "sha256": "1aac32f240ef52ba3e9315ab75b68fe898d34b2842c6abe9d2976c57a4546d75",
+          "start_line": 3629,
+          "end_line": 3637,
+          "quote": "/*\n *  call-seq:\n *    bsearch_index {|element| ... } -> integer or nil\n *    bsearch_index -> new_enumerator\n *\n *  Returns the integer index of the element from +self+ found by a binary search,\n *  or +nil+ if the search found no suitable element.\n *\n *  See {Binary Searching}[rdoc-ref:language/bsearch.rdoc]."
+        },
+        {
+          "source_key": "ruby",
+          "path": "research/fresh256-v1/source-snapshots/ruby-primary.txt",
+          "sha256": "1aac32f240ef52ba3e9315ab75b68fe898d34b2842c6abe9d2976c57a4546d75",
+          "start_line": 3643,
+          "end_line": 3686,
+          "quote": "rb_ary_bsearch_index(VALUE ary)\n{\n    long low = 0, high = RARRAY_LEN(ary), mid;\n    int smaller = 0, satisfied = 0;\n    VALUE v, val;\n\n    RETURN_ENUMERATOR(ary, 0, 0);\n    while (low < high) {\n        mid = low + ((high - low) / 2);\n        val = rb_ary_entry(ary, mid);\n        v = rb_yield(val);\n        if (FIXNUM_P(v)) {\n            if (v == INT2FIX(0)) return INT2FIX(mid);\n            smaller = (SIGNED_VALUE)v < 0; /* Fixnum preserves its sign-bit */\n        }\n        else if (v == Qtrue) {\n            satisfied = 1;\n            smaller = 1;\n        }\n        else if (!RTEST(v)) {\n            smaller = 0;\n        }\n        else if (rb_obj_is_kind_of(v, rb_cNumeric)) {\n            const VALUE zero = INT2FIX(0);\n            switch (rb_cmpint(rb_funcallv(v, id_cmp, 1, &zero), v, zero)) {\n              case 0: return INT2FIX(mid);\n              case 1: smaller = 0; break;\n              case -1: smaller = 1;\n            }\n        }\n        else {\n            rb_raise(rb_eTypeError, \"wrong argument type %\"PRIsVALUE\n                     \" (must be numeric, true, false or nil)\",\n                     rb_obj_class(v));\n        }\n        if (smaller) {\n            high = mid;\n        }\n        else {\n            low = mid + 1;\n        }\n    }\n    if (!satisfied) return Qnil;\n    return INT2FIX(low);"
+        }
+      ],
+      "reason": "Independent review requests unambiguous integer-index return, replacing position-result wording that might mean a boolean block result."
+    }
+  ],
+  "counts_preserved": {
+    "options": 24,
+    "menus": 12,
+    "families": 6,
+    "facts": 115
+  },
+  "menus_sources_splits_unknowns_preserved": true,
+  "correction_passes_used": 1,
+  "remaining": 0,
+  "scope": "Only independently requested source omissions and element/index ambiguity were corrected. No source replacement, token feedback, length measurement, shortening, padding, query authoring, tokenizer, model, runtime edits or inference. Facts/claim IDs remain unchanged; prose deterministically rebuilt from facts.",
+  "remaining_defects_policy": "Any remaining material defect must remain unqualified; no second correction is authorized."
+}
