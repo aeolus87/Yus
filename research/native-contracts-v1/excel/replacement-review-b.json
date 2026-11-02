@@ -1,0 +1,71 @@
+{
+  "reviewer": "B",
+  "stage": "M2 pre-score data adjudication",
+  "qualification": "AI-only provisional; no qualification clearance",
+  "read_scope": [
+    "docs/CONTRACT.md (previously read in this reviewer session)",
+    "research/native-contracts-v1/excel/replacement-blind-input.json"
+  ],
+  "method": "Literal visible contracts; mandatory operation and preservation constraints. No source implementation, author labels, adjudication note, network, model or tokenizer calls. Original review preserved.",
+  "summary": {
+    "known_none": 1
+  },
+  "cases": [
+    {
+      "id": "excel_cal_attempt_22",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Adds an empty worksheet; does not clear values in an existing selected row."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renames a worksheet and updates references; does not remove cell values."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies a whole worksheet with its contents; does not clear the selected row values."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes the entire sheet and everything on it, violating preservation of the row and formatting."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Inserts empty rows or columns, changing structure rather than clearing values from the selected row."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Deletes whole rows or columns, violating the explicit requirement to keep the row itself in place."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Creates a new empty workbook; does not clear values in the existing selected row while retaining its formatting."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns the workbook file; cannot remove its selected row values."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "status": "known_none",
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": [
+        "Ordinary clear-values operation; explicit row and formatting preservation distinguish it from deleting the row. Missing workbook/sheet/selection identifiers are askable and do not drive the label."
+      ]
+    }
+  ]
+}

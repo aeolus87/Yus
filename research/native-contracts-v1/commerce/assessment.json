@@ -1,0 +1,40 @@
+{
+  "component": "commercetools-commerce-mcp",
+  "domain": "support_commerce",
+  "status": "held_dependency_license_not_qualified",
+  "repository": "commercetools/commerce-mcp",
+  "revision": "bd0e48b5b8d09f879a9d9664e5642253fc998fea",
+  "adapter_license": "MIT; retained LICENSE",
+  "dependency": {
+    "name": "@commercetools/tools-core",
+    "version": "0.6.2",
+    "declared_range": "^0.6.2",
+    "exact_version_source": "pinned pnpm-lock.yaml",
+    "integrity": "sha512-hpmi0swuIgKvO3WppdQydJi0dOl0AYG9jJEcCfh4EZDYXS12b6brjqLvt5v+i+J2wU0TZqDONS6xNalG552DmQ==",
+    "integrity_verified_against_download": true,
+    "tarball_url": "https://registry.npmjs.org/@commercetools/tools-core/-/tools-core-0.6.2.tgz",
+    "tarball_sha256": "eef69c0137c7aa3825a616e007ab9d9488a7d89a514f1f6e92afb75fda7c1abf",
+    "tarball_bytes": 444847,
+    "declared_license": "UNLICENSED in npm metadata and archive package/package.json",
+    "distribution": "local tarball Git-ignored; no core implementation or descriptions redistributed"
+  },
+  "reason": "Native description and parameters come from definitionHandlers.getToolDefinition(op) in tools-core, not from adapter resource names. Adapter MIT license cannot automatically license external UNLICENSED definitions. No contracts invented from README.",
+  "naturally_related_target_menu": [
+    "read_orders",
+    "create_orders",
+    "update_orders",
+    "read_inventory",
+    "create_inventory",
+    "update_inventory",
+    "read_products",
+    "read_product_search"
+  ],
+  "target_menu_status": "source-first intended bounded selection, names derived from adapter; not qualified offered tools or rendered contracts",
+  "source_grouping": "One connected commerce provider/adapter/core lineage. Context customer/store/associate/admin variants share operation capabilities and cannot be split as independent groups.",
+  "representativeness": "Real provider adapter for commerce workflows; this inspection does not prove operation correctness, complete API semantics, token fit or label quality.",
+  "next_required_evidence": "Explicit license permission covering tools-core 0.6.2 native definitions, then complete pinned descriptions and schemas including context-specific restrictions. Resolve same component before collecting requests. No upstream contact implied.",
+  "model_calls": 0,
+  "tokenizer_calls": 0,
+  "requests_authored": 0,
+  "qualified_components": 0
+}

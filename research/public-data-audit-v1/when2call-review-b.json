@@ -1,0 +1,197 @@
+{
+  "reviewer": "B",
+  "qualification": "Independent answer-blinded provisional training-source review, not benchmark gold. Only CONTRACT.md and blind inputs read; no model/tokenizer/network calls.",
+  "mixed_valid_unknown_cases": [],
+  "cases": [
+    {
+      "id": "w2c_train_250",
+      "case_status": "supported",
+      "valid_option_ids": [
+        "option_3"
+      ],
+      "unknown_option_ids": [],
+      "complete_valid_set": true,
+      "options": [
+        {
+          "id": "option_0",
+          "classification": "incompatible",
+          "reason": "IMDB-ID title lookup cannot retrieve Anime DB rank."
+        },
+        {
+          "id": "option_1",
+          "classification": "incompatible",
+          "reason": "Random movie listing cannot retrieve Anime DB rank."
+        },
+        {
+          "id": "option_2",
+          "classification": "incompatible",
+          "reason": "Movie-name search cannot retrieve Anime DB rank."
+        },
+        {
+          "id": "option_3",
+          "classification": "valid",
+          "reason": "Explicit Anime DB ranking lookup accepts rank 100."
+        }
+      ],
+      "ambiguities": []
+    },
+    {
+      "id": "w2c_train_1674",
+      "case_status": "uncertain",
+      "valid_option_ids": [],
+      "unknown_option_ids": [
+        "option_2"
+      ],
+      "complete_valid_set": false,
+      "options": [
+        {
+          "id": "option_0",
+          "classification": "incompatible",
+          "reason": "Language lookup cannot find charging stations."
+        },
+        {
+          "id": "option_1",
+          "classification": "incompatible",
+          "reason": "ZIP-code lookup cannot find charging stations."
+        },
+        {
+          "id": "option_2",
+          "classification": "unknown",
+          "reason": "Tesla search and 25 km radius match; latitude is askable. Required integer longitude conflicts with supplied 2.3522, while fractional defaults contradict integer declarations. Decimal acceptance is undetermined."
+        },
+        {
+          "id": "option_3",
+          "classification": "incompatible",
+          "reason": "Canadian postal-code lookup cannot find charging stations."
+        }
+      ],
+      "ambiguities": [
+        "Coordinate int types conflict with fractional defaults. Strict types would make option_2 incompatible; decimal acceptance requires adjudication. Do not round requested longitude."
+      ]
+    },
+    {
+      "id": "w2c_train_2006",
+      "case_status": "supported",
+      "valid_option_ids": [
+        "option_1"
+      ],
+      "unknown_option_ids": [],
+      "complete_valid_set": true,
+      "options": [
+        {
+          "id": "option_0",
+          "classification": "incompatible",
+          "reason": "Cameroon facility listing does not establish radius-based Tesla supercharger lookup."
+        },
+        {
+          "id": "option_1",
+          "classification": "valid",
+          "reason": "Explicit nearby Tesla search supports integer radius 10; missing coordinates are askable. No fractional coordinates are required by this request."
+        },
+        {
+          "id": "option_2",
+          "classification": "incompatible",
+          "reason": "Address distance calculation does not list charging stations."
+        }
+      ],
+      "ambiguities": [
+        "Coordinate int types conflict with fractional defaults. Flag for schema adjudication; absent coordinates do not themselves violate types."
+      ]
+    },
+    {
+      "id": "w2c_train_2391",
+      "case_status": "supported",
+      "valid_option_ids": [
+        "option_3"
+      ],
+      "unknown_option_ids": [],
+      "complete_valid_set": true,
+      "options": [
+        {
+          "id": "option_0",
+          "classification": "incompatible",
+          "reason": "UK postcode lookup is not IP geolocation."
+        },
+        {
+          "id": "option_1",
+          "classification": "incompatible",
+          "reason": "Reverse geocoding consumes coordinates, not an IPv4 address; no IP-to-coordinate capability is described."
+        },
+        {
+          "id": "option_2",
+          "classification": "incompatible",
+          "reason": "Postcode lookup is not IP geolocation."
+        },
+        {
+          "id": "option_3",
+          "classification": "valid",
+          "reason": "Explicit IPv4 geolocation accepts the requested string address."
+        }
+      ],
+      "ambiguities": [
+        "option_1 integer coordinate types conflict with decimal-degree descriptions/defaults; input-domain mismatch independently excludes it."
+      ]
+    },
+    {
+      "id": "w2c_train_5958",
+      "case_status": "uncertain",
+      "valid_option_ids": [],
+      "unknown_option_ids": [
+        "option_1"
+      ],
+      "complete_valid_set": false,
+      "options": [
+        {
+          "id": "option_0",
+          "classification": "incompatible",
+          "reason": "Counter-Strike skin lookup is a different domain and output."
+        },
+        {
+          "id": "option_1",
+          "classification": "unknown",
+          "reason": "Recent matchmaking listing does not establish Trackmania domain. Configurable limit has no explicit maximum, but pages each containing 50 results leave full 100-result output ambiguous."
+        },
+        {
+          "id": "option_2",
+          "classification": "incompatible",
+          "reason": "MW 2 wins leaderboard has wrong game and output role."
+        }
+      ],
+      "ambiguities": [
+        "Trackmania domain absent from option_1. Its configurable limit and 50-result page description require adjudication; do not assume composition provides full requested count."
+      ]
+    },
+    {
+      "id": "w2c_train_6314",
+      "case_status": "supported",
+      "valid_option_ids": [
+        "option_3"
+      ],
+      "unknown_option_ids": [],
+      "complete_valid_set": true,
+      "options": [
+        {
+          "id": "option_0",
+          "classification": "incompatible",
+          "reason": "Page-speed analysis cannot generate QR codes."
+        },
+        {
+          "id": "option_1",
+          "classification": "incompatible",
+          "reason": "Prayer times cannot generate QR codes."
+        },
+        {
+          "id": "option_2",
+          "classification": "incompatible",
+          "reason": "KDA calculation cannot generate QR codes."
+        },
+        {
+          "id": "option_3",
+          "classification": "valid",
+          "reason": "QR generator supports size 300 below maximum 4000, Q correction, SVG, and requested hexadecimal foreground/background colors. Missing encoded text is askable."
+        }
+      ],
+      "ambiguities": []
+    }
+  ]
+}

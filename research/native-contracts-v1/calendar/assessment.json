@@ -1,0 +1,34 @@
+{
+  "component": "gelse-caldav",
+  "domain": "scheduling_productivity",
+  "status": "candidate_source_static_rendering_requires_review_and_token_fit",
+  "repository": "gelse/caldav-mcp",
+  "revision": "d95eaece29dd910abe3b19cd5719eecd4ef5bcc7",
+  "license": "MIT, Copyright (c) 2026 gelse; preserved sources/LICENSE",
+  "tools_selected": 8,
+  "selection": "Source-first eight basic discovery/list/get/search/freebusy/create/update/delete operations, before authoring requests. Other tools not enumerated as menu distractors to meet a score.",
+  "character_overflows": 0,
+  "token_fit": "not measured; full texts kept without truncation",
+  "rendering": "Deterministic AST complete native docstrings and all public parameter declarations/defaults/annotations, plus explicitly exposed source helper constraints; frozen before requests. Internal injected parameters removed using upstream signature-filter rule. Static handler contract, not a captured runtime tools/list schema.",
+  "readiness_holds": [
+    "Independent source-fidelity review required, including whether helper-enriched rendering is accepted by frozen contract.",
+    "Pinned tokenizer 256-token eligibility pending; any overflow preserved and excluded prospectively, never trimmed.",
+    "No runtime tools/list capture or upstream execution; native wire output schema absent from static public return annotation. Do not assert JSON list/map wire output.",
+    "Pro mode and simple-mode shared code differ in fanout, configuration and output envelopes. Text exposes this; no arbitrary cross-mode behavior claim.",
+    "Complete source-group overlap against prior fitting/evaluation exposures remains to be audited.",
+    "No native requests or human gold labels supplied. Artificial request creation is not done here."
+  ],
+  "source_grouping": "One connected CalDAV event operations component; list/get/search/freebusy/write aliases and same provider variants stay together. CalDAV servers in other repos with copied contracts or exposed same operation family need overlap review. All eight tools cannot count as eight independent components.",
+  "representativeness": "Native calendar MCP integration supports everyday scheduling workflows. Snapshot is not proof of production deployment, API execution reliability or representative request distribution.",
+  "notable_information": [
+    "search native docstring excludes date ranges and recommends get_events; preserved in full.",
+    "Implementation search also includes categories whereas docstring names summary/description/location; divergence exposed, not silently edited.",
+    "Missing UID/calendar/dates are caller-follow-up arguments, not automatic incapability.",
+    "Writes require writable server registration; no live action invoked.",
+    "Output-role questions need source evidence visible in text; absent wire schema remains unknown, not a fabricated negative."
+  ],
+  "model_calls": 0,
+  "tokenizer_calls": 0,
+  "requests_authored": 0,
+  "qualified_components": 0
+}

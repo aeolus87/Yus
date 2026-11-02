@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-03",
+  "purpose": "M2 bounded public training-data discovery, not benchmark qualification",
+  "model_calls": 0,
+  "official_test_rows_opened": 0,
+  "sources": [
+    {
+      "dataset": "mangopy/ToolRet-Training-20w",
+      "revision": "fdf5a317455b1e60785de7ba587496aa6cc878e4",
+      "sample_url": "https://datasets-server.huggingface.co/rows?dataset=mangopy%2FToolRet-Training-20w&config=ToolRet-Training-20w&split=train&offset=0&length=6",
+      "sample_rows": 6,
+      "provenance": "Viewer first six training rows; viewer is not revision-pinned. Discovery only, not immutable qualified samples.",
+      "sample_sha256": "8286b70a718bc92d59d005a563c8a650fb8c8749c2957682cb4c3e2becfb506d",
+      "metadata_sha256": "b4b28e7f8c56927fec675e8bd69d824868ae5e1e69cea4e8cd51e25478a8aa17",
+      "card_sha256": "9b6b32531814a13b13c11a927504601da6047546f22950757e9bc2cbe5cc69c9"
+    },
+    {
+      "dataset": "nvidia/When2Call",
+      "revision": "0582f7749df63a96fdc3070932e83e72396ace53",
+      "sample_url": "https://huggingface.co/datasets/nvidia/When2Call/resolve/0582f7749df63a96fdc3070932e83e72396ace53/train/when2call_train_sft.jsonl",
+      "sample_rows": 6,
+      "provenance": "First six lines of revision-pinned train_sft JSONL; remainder not read.",
+      "sample_sha256": "89c4f0f774d54b7856307488a5512eb2b73b50d0385682024e05efcb4da60322",
+      "metadata_sha256": "48a48bdb1f81dc80844868fe5623627a293734475bb721bdf575ae2ab321a3f6",
+      "card_sha256": "14217217ba73b9421b5c8ac9b35b0c210836212ea007b65ec866513fdb67aa75"
+    }
+  ]
+}

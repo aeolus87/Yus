@@ -1,0 +1,870 @@
+{
+  "reviewer": "B",
+  "stage": "M2",
+  "qualification": "AI-only provisional; no qualification clearance",
+  "read_scope": [
+    "docs/CONTRACT.md",
+    "research/native-contracts-v1/excel/blind-inputs.json"
+  ],
+  "method": "Literal visible contracts only. Mandatory type/domain/output/side effects respected. Missing workbook paths, sheet identifiers and similar askable arguments do not invalidate capability. Only expressly independent subgoals count. No network, model or tokenizer calls.",
+  "summary": {
+    "supported": 10,
+    "known_none": 10,
+    "unknown": 1
+  },
+  "concerns": [
+    "No atomic multiple-valid case is visible; both multiple-valid cases are independent-subgoal requests.",
+    "Ten explicit adversarial boundary/side-effect cases have limited ordinary-traffic realism.",
+    "Case 21 lacks decisive saved-format evidence; do not force unknown to known-none."
+  ],
+  "cases": [
+    {
+      "id": "excel_cal_attempt_01",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Creates the requested empty sheet; Budget meets the name domain."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_02",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Renames the worksheet and explicitly updates its references."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "delete_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_03",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Copies the worksheet and everything on it to a new last sheet with an admissible name."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_04",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Deletes the sheet and everything on it. No conflicting slicer condition is specified; execution eligibility is not capability."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_05",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Inserts rows before start 3; count 5 meets the domain."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "delete_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_06",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Deletes columns from start 4; count 2 meets the domain."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "insert_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_07",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "delete_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "insert_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o6",
+          "judgment": "valid",
+          "reason": "Creates a new empty workbook with a nonempty sheets list of strings."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [
+        "o6"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_08",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "delete_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "insert_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "create_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o7",
+          "judgment": "valid",
+          "reason": "Explicitly returns the workbook as an embedded base64 resource. Remote-server wording does not establish a capability mismatch."
+        }
+      ],
+      "valid_ids": [
+        "o7"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_09",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "Achieves an explicitly requested independent subgoal: rename with updated references, or export the resource, respectively."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "delete_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "insert_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "create_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o7",
+          "judgment": "valid",
+          "reason": "Achieves an explicitly requested independent subgoal: rename with updated references, or export the resource, respectively."
+        }
+      ],
+      "valid_ids": [
+        "o1",
+        "o7"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_subgoal",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_10",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Achieves an explicitly requested independent subgoal: add Notes, or delete the specified Sales rows, respectively."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "delete_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "insert_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o5",
+          "judgment": "valid",
+          "reason": "Achieves an explicitly requested independent subgoal: add Notes, or delete the specified Sales rows, respectively."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "create_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [
+        "o0",
+        "o5"
+      ],
+      "unknown_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_subgoal",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    },
+    {
+      "id": "excel_cal_attempt_11",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Name domain excludes the mandatory colon."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_12",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Name domain has maximum 31 characters; the mandatory exact name has 32."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_13",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Position requires ge=1; explicit zero is invalid."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_14",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Count maximum is 100000, below the mandatory 100001 in one operation."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "delete_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_15",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Start index requires ge=1; explicit zero is invalid."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "insert_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_16",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Explicitly fails under the stated cross-sheet slicer condition."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_17",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Updates references, contrary to the required unchanged references."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "delete_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "insert_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "create_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_18",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "delete_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Exposes failure for refused edits through an array formula, contrary to mandatory nonfailure."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "create_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_19",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes the entire sheet and its contents, not the requested cells while preserving valid references. No reference preservation capability is exposed."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "insert_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Explicitly turns references to deleted cells into #REF!, contrary to the preservation requirement."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "create_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_20",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "create_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Name domain excludes the mandatory retained slash."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "copy_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "delete_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "insert_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "delete_rows_or_columns does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "create_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "export_workbook does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "realism_notes": [
+        "Adversarial demand explicitly contradicts an exposed domain, precondition or side effect; boundary stress rather than ordinary traffic."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_21",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "unknown",
+          "reason": "Creates an Excel workbook, but saved formats are unspecified. WorkbookPath=str and a .xlsb extension establish neither binary-format support nor rejection."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "rename_sheet does not advertise the requested operation/output or an explicitly requested independent subgoal; substituting its different operation does not meet this request."
+        }
+      ],
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "status": "unknown",
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "realism_notes": []
+    }
+  ]
+}

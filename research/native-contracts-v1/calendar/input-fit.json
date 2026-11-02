@@ -1,0 +1,66 @@
+{
+  "method": "tokenizers only, offline pinned tokenizer; no model import/load/scoring",
+  "tokenizers_version": "0.23.3",
+  "tokenizer_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "tokenizer_sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+  "truncation": false,
+  "padding": false,
+  "checks": [
+    {
+      "id": "caldav_list_calendars",
+      "tokens_with_specials": 89,
+      "characters": 298,
+      "fits": true,
+      "text_sha256": "917ee47893b7f7a75f2e16c2ff28d9777a99427b5c68194fc5969bf640a5db3c"
+    },
+    {
+      "id": "caldav_get_events",
+      "tokens_with_specials": 215,
+      "characters": 813,
+      "fits": true,
+      "text_sha256": "80dda4a5dcfb367cb5ef0019e812a2dbac4b4121f17f7995c677d212d5b5bcf3"
+    },
+    {
+      "id": "caldav_get_event_by_uid",
+      "tokens_with_specials": 163,
+      "characters": 587,
+      "fits": true,
+      "text_sha256": "850e7cf0e5f6f8cdb23f22368af5396818ce863d000372087590c2c5e8e55152"
+    },
+    {
+      "id": "caldav_search_events",
+      "tokens_with_specials": 252,
+      "characters": 1062,
+      "fits": true,
+      "text_sha256": "40bc305f1f3b17433e7ab5dff157d6fb8619584c129323cfe6d5ab0b24f10eb1"
+    },
+    {
+      "id": "caldav_get_freebusy",
+      "tokens_with_specials": 220,
+      "characters": 838,
+      "fits": true,
+      "text_sha256": "e9c26deac18b420548d37a4f6ac85f9330726b5748fb9bd6d0ce7f544bf54692"
+    },
+    {
+      "id": "caldav_create_event",
+      "tokens_with_specials": 327,
+      "characters": 1169,
+      "fits": false,
+      "text_sha256": "7e06236375c68f48ba588bca642bc9c194d78c2ef928bb9f292702383fb4e0e6"
+    },
+    {
+      "id": "caldav_update_event",
+      "tokens_with_specials": 268,
+      "characters": 970,
+      "fits": false,
+      "text_sha256": "b53f2e8899a22ccbb3522e8abba86609460b16c793553433c4be5b895a5bf967"
+    },
+    {
+      "id": "caldav_delete_event",
+      "tokens_with_specials": 161,
+      "characters": 583,
+      "fits": true,
+      "text_sha256": "9fe5d975b2112b4d16a71c7943110f657ee546b883cd2ed7f897028e767a58cb"
+    }
+  ]
+}

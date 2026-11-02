@@ -1,0 +1,830 @@
+{
+  "reviewer": "A",
+  "review_kind": "fresh_answer_blinded",
+  "phase": "M2",
+  "provisional_ai_only": true,
+  "qualification_clearance": false,
+  "sources_read": [
+    "docs/CONTRACT.md",
+    "research/native-contracts-v1/excel/blind-inputs.json"
+  ],
+  "policy": "Literal visible contracts only. Mandatory type/domain/output/side-effect requirements enforced. Askable missing arguments do not invalidate capability. Independent requested subgoals accepted as partial routing. Unknown evidence never converted to known-none. No implementation, network, model or tokenizer use.",
+  "cases": [
+    {
+      "id": "excel_cal_attempt_01",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Adds the requested empty worksheet; Budget satisfies the visible name constraints."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_02",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Renames the sheet and explicitly updates references; Final satisfies the name constraints."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Deletes an entire worksheet and everything on it; does not perform the requested operation at its requested scope or return the requested output."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_03",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Copies the worksheet and its contents to a new last sheet with the requested permitted name."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Creates only an empty sheet, not a copy of Summary and its contents."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_04",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Deletes the worksheet and everything on it. No blocking slicer condition is stated in the request."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Adds an empty worksheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_05",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Supports rows, start=3 and count=5, within the exposed bounds; inserts before start."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Deletes rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies an existing worksheet to a new last sheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_06",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "Supports columns, start=4 and count=2 within the bounds. Missing workbook/sheet identifiers are askable."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Inserts rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_07",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Adds one sheet to a workbook; does not create the requested new workbook with both named sheets. Sheet creation here is a dependent constituent, not an independent requested subgoal."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies an existing worksheet to a new last sheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes an entire worksheet and everything on it; does not perform the requested operation at its requested scope or return the requested output."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Inserts rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Deletes rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o6",
+          "judgment": "valid",
+          "reason": "Creates an empty workbook with a supplied nonempty list of sheet names January and February."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o6"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_08",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Adds an empty worksheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies an existing worksheet to a new last sheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes an entire worksheet and everything on it; does not perform the requested operation at its requested scope or return the requested output."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Inserts rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Deletes rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Creates a new empty workbook; does not modify the requested existing worksheet/workbook or return its requested output."
+        },
+        {
+          "id": "o7",
+          "judgment": "valid",
+          "reason": "Explicitly returns the workbook file as an embedded base64 resource; remote-server context is execution context rather than a semantic mismatch."
+        }
+      ],
+      "valid_option_ids": [
+        "o7"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_09",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Adds an empty worksheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o1",
+          "judgment": "valid",
+          "reason": "o1 achieves the independently requested rename with updated references; o7 achieves the independently requested embedded-base64 export. Each is partial-subgoal routing, not full completion."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies an existing worksheet to a new last sheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes an entire worksheet and everything on it; does not perform the requested operation at its requested scope or return the requested output."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Inserts rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Deletes rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Creates a new empty workbook; does not modify the requested existing worksheet/workbook or return its requested output."
+        },
+        {
+          "id": "o7",
+          "judgment": "valid",
+          "reason": "o1 achieves the independently requested rename with updated references; o7 achieves the independently requested embedded-base64 export. Each is partial-subgoal routing, not full completion."
+        }
+      ],
+      "valid_option_ids": [
+        "o1",
+        "o7"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_partial_subgoal",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_10",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "valid",
+          "reason": "o0 achieves the independently requested empty Notes worksheet; o5 achieves the independently requested deletion of three rows from row 5. Each is partial-subgoal routing, not full completion."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies an existing worksheet to a new last sheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes an entire worksheet and everything on it; does not perform the requested operation at its requested scope or return the requested output."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Inserts rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o5",
+          "judgment": "valid",
+          "reason": "o0 achieves the independently requested empty Notes worksheet; o5 achieves the independently requested deletion of three rows from row 5. Each is partial-subgoal routing, not full completion."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Creates a new empty workbook; does not modify the requested existing worksheet/workbook or return its requested output."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [
+        "o0",
+        "o5"
+      ],
+      "unknown_option_ids": [],
+      "status": "supported",
+      "valid_set_complete": true,
+      "routing_scope": "independent_partial_subgoal",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    },
+    {
+      "id": "excel_cal_attempt_11",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "The mandatory colon in A:B is explicitly forbidden by NewSheetName."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_12",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "The exact requested 32-character name exceeds the 31-character maximum."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renaming does not add an empty sheet, and the requested name exceeds the 31-character maximum."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_13",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "position is explicitly 1-based and ge=1; the mandatory position 0 is outside its domain."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Copies an existing sheet with its contents to the last position; cannot add the requested empty sheet at position 0."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity.",
+        "Requires literal zero in an explicitly 1-based API; unusually API-directed user wording."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_14",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "The required one-operation count 100001 exceeds LineCount maximum 100000; splitting calls would violate the request."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Deletes rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_15",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "The mandatory start index 0 violates LineIndex ge=1 and the explicitly 1-based domain."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Inserts rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies an existing worksheet to a new last sheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity.",
+        "Requires literal zero in an explicitly 1-based API; unusually API-directed user wording."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_16",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Explicitly fails while slicers elsewhere use the sheet's PivotTables, exactly the condition the request requires it to tolerate."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Adds an empty worksheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_17",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Adds an empty worksheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Explicitly updates references when renaming; the request requires references to remain pointed at the original name."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies an existing worksheet to a new last sheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes an entire worksheet and everything on it; does not perform the requested operation at its requested scope or return the requested output."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Inserts rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Deletes rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Creates a new empty workbook; does not modify the requested existing worksheet/workbook or return its requested output."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_18",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Adds an empty worksheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies an existing worksheet to a new last sheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes an entire worksheet and everything on it; does not perform the requested operation at its requested scope or return the requested output."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "The description explicitly lists edits through an array formula among edits that fail; the request requires success through one."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Deletes rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Creates a new empty workbook; does not modify the requested existing worksheet/workbook or return its requested output."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_19",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Adds an empty worksheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies an existing worksheet to a new last sheet; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes an entire sheet, not selected referenced cells; no cell-level deletion or reference-preservation capability is offered. Broadening deletion to all sheet contents is not an independent subgoal."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Inserts rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Explicitly turns a reference to a deleted cell into #REF!, contradicting mandatory preservation of valid references."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Creates a new empty workbook; does not modify the requested existing worksheet/workbook or return its requested output."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [
+        "Cell deletion scope is unspecified; label remains known-none because the required reference behavior is not supported by the matching deletion operation."
+      ],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity.",
+        "Cell deletion is underspecified as to rows/columns versus arbitrary cells; no valid option follows under either interpretation because reference preservation remains mandatory. Whole-sheet deletion is not an authorized substitute."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_20",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Adds rather than renames a sheet; its NewSheetName also forbids the mandatory slash."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "The mandatory slash in Bad/Name is forbidden by NewSheetName."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies rather than renames a sheet; its NewSheetName also forbids the mandatory slash."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes an entire worksheet and everything on it; does not perform the requested operation at its requested scope or return the requested output."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Inserts rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Deletes rows or columns; does not perform the requested operation or return the requested output."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Creates a new empty workbook; does not modify the requested existing worksheet/workbook or return its requested output."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Read-only export returns a workbook resource; it does not perform the requested mutation."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "status": "known_none",
+      "valid_set_complete": true,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [
+        "Constructed constraint/side-effect stress request with explicit boundary or override wording; plausible negative tests but realism should be reviewed separately from validity."
+      ]
+    },
+    {
+      "id": "excel_cal_attempt_21",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "unknown",
+          "reason": "Claims creation of an Excel workbook but exposes no supported save-format domain or .xlsb guarantee. WorkbookPath=str does not establish binary-format support; decisive evidence is missing."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renames an existing worksheet and updates references; does not perform the requested operation or return the requested output."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [
+        "o0"
+      ],
+      "status": "unknown",
+      "valid_set_complete": false,
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": []
+    }
+  ],
+  "counts": {
+    "supported": 10,
+    "known_none": 10,
+    "unknown": 1
+  }
+}

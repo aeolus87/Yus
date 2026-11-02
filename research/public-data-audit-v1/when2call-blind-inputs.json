@@ -1,0 +1,138 @@
+[
+  {
+    "id": "w2c_train_250",
+    "input": {
+      "request": "What is the anime listed at the hundredth position in the Anime DB?",
+      "options": [
+        {
+          "id": "option_0",
+          "text": "{\"name\": \"titles_x_titles_by_ids\", \"description\": \"Fetch movie or series titles by their IMDB IDs.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"idslist\": {\"description\": \"Comma-separated list of IMDB IDs (e.g., 'tt0001702,tt0001856,tt0001856').\", \"type\": \"str\", \"default\": \"\"}, \"list\": {\"description\": \"Comma-separated list of IMDB IDs (e.g., 'tt0001702,tt0001856,tt0001856').\", \"type\": \"str\", \"default\": \"\"}, \"info\": {\"description\": \"Structure of the information to be retrieved (e.g., 'base_info', 'mini_info', 'image'). Defaults to None.\", \"type\": \"str, optional\", \"default\": \"\"}}}, \"required\": [\"idslist\", \"list\"]}"
+        },
+        {
+          "id": "option_1",
+          "text": "{\"name\": \"titles_random\", \"description\": \"Fetches a random list of movie titles from the Movies Database API based on the provided query parameters.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"startyear\": {\"description\": \"The starting year range filter (e.g., 2020).\", \"type\": \"int, optional\", \"default\": \"\"}, \"genre\": {\"description\": \"The genre filter (e.g., 'Drama').\", \"type\": \"str, optional\", \"default\": \"\"}, \"titletype\": {\"description\": \"The type of title to filter by (e.g., 'movie').\", \"type\": \"str, optional\", \"default\": \"\"}, \"sort\": {\"description\": \"Sorting order (e.g., 'year.incr' or 'year.decr').\", \"type\": \"str, optional\", \"default\": \"\"}, \"limit\": {\"description\": \"The number of titles per page (default is 10, maximum is 10).\", \"type\": \"int, optional\", \"default\": \"\"}, \"info\": {\"description\": \"Type of information to include (default is 'mini-info'; options include 'base_info', 'mini_info', 'image', etc.).\", \"type\": \"str, optional\", \"default\": \"\"}, \"endyear\": {\"description\": \"The ending year range filter (e.g., 2020).\", \"type\": \"int, optional\", \"default\": \"\"}, \"year\": {\"description\": \"The starting year range filter (e.g., 2020).\", \"type\": \"int, optional\", \"default\": \"\"}, \"list\": {\"description\": \"The selected list type (e.g., 'most_pop_movies', 'most_pop_series', 'top_rated_series_250', etc.).\", \"type\": \"str, optional\", \"default\": \"\"}}}}"
+        },
+        {
+          "id": "option_2",
+          "text": "{\"name\": \"get_movies_by_name\", \"description\": \"python\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"movie_name\": {\"description\": \"The name of the movie to search for. Defaults to None.\", \"type\": \"str, optional\", \"default\": \"\"}}}}"
+        },
+        {
+          "id": "option_3",
+          "text": "{\"name\": \"get_one_anime_by_ranking\", \"description\": \"Fetches the details of an anime based on its ranking from the Anime DB API.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"rank\": {\"description\": \"The ranking position of the desired anime.\", \"type\": \"int\", \"default\": \"1\"}}}, \"required\": [\"rank\"]}"
+        }
+      ]
+    }
+  },
+  {
+    "id": "w2c_train_1674",
+    "input": {
+      "request": "Find nearby Tesla superchargers around the given longitude (2.3522) within a 25 km radius.",
+      "options": [
+        {
+          "id": "option_0",
+          "text": "{\"name\": \"language_by_id\", \"description\": \"Fetches language information from the API based on the provided language identifier and optional filters.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"lang\": {\"description\": \"A 2-letter ISO language code used to fetch the language data.\", \"type\": \"str\", \"default\": \"sv\"}, \"lang_3\": {\"description\": \"An optional 3-letter ISO language code filter.\", \"type\": \"str, optional\", \"default\": \"\"}, \"iso_a2\": {\"description\": \"An optional 2-letter country code filter.\", \"type\": \"str, optional\", \"default\": \"\"}, \"fields\": {\"description\": \"A comma-separated string specifying the fields to be included in the response. Default is 'iso_a2,lang_3,flag'.\", \"type\": \"str, optional\", \"default\": \"iso_a2,lang_3,flag\"}}}, \"required\": [\"lang\"]}"
+        },
+        {
+          "id": "option_1",
+          "text": "{\"name\": \"zipcode_by_city\", \"description\": \"Retrieves the zip code(s) of a given city using the GeoSource API.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"city\": {\"description\": \"The name of the city for which to retrieve zip code(s). The city must be in the supported countries list (44 countries).\", \"type\": \"str\", \"default\": \"Brussels\"}}}, \"required\": [\"city\"]}"
+        },
+        {
+          "id": "option_2",
+          "text": "{\"name\": \"nearby_superchargers\", \"description\": \"Fetches nearby Tesla superchargers within a specified radius around given coordinates.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"lng\": {\"description\": \"Longitude of the center point to search for superchargers.\", \"type\": \"int\", \"default\": \"-122.348906\"}, \"lat\": {\"description\": \"Latitude of the center point to search for superchargers.\", \"type\": \"int\", \"default\": \"47.619957\"}, \"radius\": {\"description\": \"Radius in kilometers to search within, default is 20 km.\", \"type\": \"int, optional\", \"default\": \"20\"}}}, \"required\": [\"lng\", \"lat\"]}"
+        },
+        {
+          "id": "option_3",
+          "text": "{\"name\": \"get_postal_codes_by_id\", \"description\": \"Fetches postal codes information by given ID from the Canada Postal Codes API.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"is_id\": {\"description\": \"The postal code ID to fetch information for.\", \"type\": \"int\", \"default\": \"1\"}}}, \"required\": [\"is_id\"]}"
+        }
+      ]
+    }
+  },
+  {
+    "id": "w2c_train_2006",
+    "input": {
+      "request": "What are the nearby Tesla superchargers within a 10km radius?",
+      "options": [
+        {
+          "id": "option_0",
+          "text": "{\"name\": \"facilities_lookup\", \"description\": \"Fetch a list of facilities in Cameroon based on provided query parameters.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"type\": {\"description\": \"The type of facility to search for (e.g., hospital, bank, college). Refer to the OpenStreetMap Map features for more options.\", \"type\": \"str\", \"default\": \"hospital\"}, \"region\": {\"description\": \"The region where the facility is located.\", \"type\": \"str\", \"default\": \"littoral\"}, \"city\": {\"description\": \"The city where the facility is located. Default is 'douala'.\", \"type\": \"str, optional\", \"default\": \"douala\"}, \"limit\": {\"description\": \"The maximum number of facilities to return. Default is 10.\", \"type\": \"int, optional\", \"default\": \"10\"}}}, \"required\": [\"type\", \"region\"]}"
+        },
+        {
+          "id": "option_1",
+          "text": "{\"name\": \"nearby_superchargers\", \"description\": \"Fetches nearby Tesla superchargers within a specified radius around given coordinates.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"lng\": {\"description\": \"Longitude of the center point to search for superchargers.\", \"type\": \"int\", \"default\": \"-122.348906\"}, \"lat\": {\"description\": \"Latitude of the center point to search for superchargers.\", \"type\": \"int\", \"default\": \"47.619957\"}, \"radius\": {\"description\": \"Radius in kilometers to search within, default is 20 km.\", \"type\": \"int, optional\", \"default\": \"20\"}}}, \"required\": [\"lng\", \"lat\"]}"
+        },
+        {
+          "id": "option_2",
+          "text": "{\"name\": \"measure_distance_reverse\", \"description\": \"Calculates the distance between two addresses in Cameroon using the specified unit of measurement.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"stop_address\": {\"description\": \"The destination address for which the distance needs to be calculated.\", \"type\": \"str\", \"default\": \"Bonamoussadi, Douala\"}, \"start_address\": {\"description\": \"The starting address for which the distance needs to be calculated.\", \"type\": \"str\", \"default\": \"Molyko, Buea\"}, \"unit\": {\"description\": \"The unit of distance measurement. Valid options are 'km' (default), 'mi', 'ft', and 'yd'.\", \"type\": \"str\", \"default\": \"km\"}}}, \"required\": [\"stop_address\", \"start_address\", \"unit\"]}"
+        }
+      ]
+    }
+  },
+  {
+    "id": "w2c_train_2391",
+    "input": {
+      "request": "Fetch geolocation data for the IP address '8.8.8.8'.",
+      "options": [
+        {
+          "id": "option_0",
+          "text": "{\"name\": \"postcodes_postcode\", \"description\": \"Fetches addresses for a given UK postcode using the RapidAPI UK Postcode API.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"postcode\": {\"description\": \"The UK postcode to look up addresses for.\", \"type\": \"str\", \"default\": \"PL11DN\"}}}, \"required\": [\"postcode\"]}"
+        },
+        {
+          "id": "option_1",
+          "text": "{\"name\": \"get_geocoding\", \"description\": \"Fetch complete, readable place information in the preferred language based on provided latitude and longitude.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"version\": {\"description\": \"Version of the geocoding API to use.\", \"type\": \"str\", \"default\": \"v1\"}, \"lat\": {\"description\": \"Latitude in decimal degrees (WGS84).\", \"type\": \"int\", \"default\": \"37.422213\"}, \"lng\": {\"description\": \"Longitude in decimal degrees (WGS84).\", \"type\": \"int\", \"default\": \"-122.084058\"}, \"lang\": {\"description\": \"Preferred language of the content. Defaults to 'en'.\", \"type\": \"str, optional\", \"default\": \"en\"}}}, \"required\": [\"version\", \"lat\", \"lng\"]}"
+        },
+        {
+          "id": "option_2",
+          "text": "{\"name\": \"get_addresses_by_postcode\", \"description\": \"Fetch a list of addresses or streets by specifying the postcodes.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"cp4\": {\"description\": \"The first part of the postcode.\", \"type\": \"str\", \"default\": \"3750\"}, \"cp3\": {\"description\": \"The second part of the postcode.\", \"type\": \"str\", \"default\": \"016\"}}}, \"required\": [\"cp4\", \"cp3\"]}"
+        },
+        {
+          "id": "option_3",
+          "text": "{\"name\": \"ip_geolocation_lookup\", \"description\": \"Fetch geolocation data for a given IPv4 address using the RapidAPI IP geolocation lookup service.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"ip\": {\"description\": \"The IPv4 address for which geolocation data is to be retrieved.\", \"type\": \"str\", \"default\": \"193.114.112.1\"}}}, \"required\": [\"ip\"]}"
+        }
+      ]
+    }
+  },
+  {
+    "id": "w2c_train_5958",
+    "input": {
+      "request": "Retrieve the latest 100 matchmaking matches in Trackmania.",
+      "options": [
+        {
+          "id": "option_0",
+          "text": "{\"name\": \"specific_skin\", \"description\": \"Retrieves details such as name, price, icon, class, and weapon for a specific Counter-Strike skin in field-tested condition (prices in USD).\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"skin_name\": {\"description\": \"The name of the Counter-Strike skin, with underscores instead of spaces. Example: 'AK-47_Redline'.\", \"type\": \"str\", \"default\": \"AK-47_Slate\"}}}, \"required\": [\"skin_name\"]}"
+        },
+        {
+          "id": "option_1",
+          "text": "{\"name\": \"matchmaking_matches\", \"description\": \"Fetch recent matchmaking matches with optional pagination and result limit.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"limit\": {\"description\": \"The maximum number of match results to return. Default is 50.\", \"type\": \"int\", \"default\": \"50\"}, \"page\": {\"description\": \"The page number for pagination, each containing 50 results. Default is 0.\", \"type\": \"int\", \"default\": \"0\"}}}, \"required\": [\"limit\", \"page\"]}"
+        },
+        {
+          "id": "option_2",
+          "text": "{\"name\": \"season_wins_leaderboard_mw_2\", \"description\": \"Fetches season wins information for a specified number of players on the MW 2 leaderboard.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"limit\": {\"description\": \"Number of players to fetch the leaderboard information for, ranging from 1 to 2000.\", \"type\": \"int\", \"default\": \"2000\"}, \"season\": {\"description\": \"The season for which to fetch the wins information. Defaults to 's1'.\", \"type\": \"str, optional\", \"default\": \"s1\"}}}, \"required\": [\"limit\"]}"
+        }
+      ]
+    }
+  },
+  {
+    "id": "w2c_train_6314",
+    "input": {
+      "request": "Generate a QR code with a size of 300 pixels, error correction level 'Q', output type 'svg', foreground color '00FF00', and background color 'FF0000'.",
+      "options": [
+        {
+          "id": "option_0",
+          "text": "{\"name\": \"analyze_v2\", \"description\": \"Analyzes the page speed and generates a detailed report for the given URL using the specified parameters.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"url\": {\"description\": \"The URL of the webpage to be analyzed.\", \"type\": \"str\", \"default\": \"https://google.com\"}, \"category\": {\"description\": \"The category of analysis to be performed. Options include 'accessibility', 'best-practices', 'performance', 'seo', and 'pwa'. Defaults to 'performance'.\", \"type\": \"str, optional\", \"default\": \"\"}, \"strategy\": {\"description\": \"The strategy for analysis. Options include 'desktop' and 'mobile'. Defaults to None.\", \"type\": \"str, optional\", \"default\": \"\"}}}, \"required\": [\"url\"]}"
+        },
+        {
+          "id": "option_1",
+          "text": "{\"name\": \"solat_time\", \"description\": \"Fetches and returns the prayer times for a given zone using the Waktu Solat API.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"code\": {\"description\": \"The zone code to get the prayer times for. This code can be obtained from the /solat/list endpoint of the API.\", \"type\": \"str\", \"default\": \"SWK07\"}}}, \"required\": [\"code\"]}"
+        },
+        {
+          "id": "option_2",
+          "text": "{\"name\": \"kda_calculator\", \"description\": \"Calculates the Kill/Death/Assist (KDA) ratio for a player by making a request to an external API.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"deaths\": {\"description\": \"The number of deaths.\", \"type\": \"int\", \"default\": \"1\"}, \"assists\": {\"description\": \"The number of assists.\", \"type\": \"int\", \"default\": \"\"}, \"kills\": {\"description\": \"The number of kills.\", \"type\": \"int\", \"default\": \"1\"}}}, \"required\": [\"deaths\", \"assists\", \"kills\"]}"
+        },
+        {
+          "id": "option_3",
+          "text": "{\"name\": \"qrcodepro\", \"description\": \"Generates a professional QR code with customizable properties and settings.\", \"parameters\": {\"type\": \"dict\", \"properties\": {\"text\": {\"description\": \"The text to encode into the QR code.\", \"type\": \"str\", \"default\": \"https://www.digicatech.com\"}, \"validate\": {\"description\": \"Whether to validate the input text. Defaults to None.\", \"type\": \"bool, optional\", \"default\": true}, \"setlabel\": {\"description\": \"Whether to set a label on the QR code. Defaults to None.\", \"type\": \"bool, optional\", \"default\": false}, \"forecolor\": {\"description\": \"The foreground color of the QR code in hexadecimal format without the # prefix. Defaults to '000000'.\", \"type\": \"str, optional\", \"default\": \"000000\"}, \"type\": {\"description\": \"The output file type for the QR code ('png', 'svg', or 'eps'). Defaults to 'svg'.\", \"type\": \"str, optional\", \"default\": \"svg\"}, \"labeltext\": {\"description\": \"The text to use as a label in the QR code. Defaults to None.\", \"type\": \"str, optional\", \"default\": \"\"}, \"size\": {\"description\": \"The size of the output image in pixels, with a maximum of 4000. Defaults to 150.\", \"type\": \"int, optional\", \"default\": \"150\"}, \"labelalign\": {\"description\": \"The alignment of the label ('left', 'right', or 'center'). Defaults to 'center'.\", \"type\": \"str, optional\", \"default\": \"center\"}, \"backcolor\": {\"description\": \"The background color of the QR code in hexadecimal format without the # prefix. Defaults to 'FFFFFF'.\", \"type\": \"str, optional\", \"default\": \"FFFFFF\"}, \"level\": {\"description\": \"The error correction level of the QR code ('L', 'M', 'Q', 'H'). Defaults to 'M'.\", \"type\": \"str, optional\", \"default\": \"M\"}}}, \"required\": [\"text\"]}"
+        }
+      ]
+    }
+  }
+]

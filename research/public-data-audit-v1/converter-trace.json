@@ -1,0 +1,12 @@
+{
+  "scope": "synthetic minimal field-selection trace, not proof released data built with this revision",
+  "branch": "cannot_answer",
+  "published_converter_selects": "answers.tool_call",
+  "trace_actual": {
+    "name": "removed_tool",
+    "arguments": {}
+  },
+  "semantic_expected_field": "answers.cannot_answer",
+  "trace_expected": "No offered tool supports this.",
+  "other_code_concern": "create_raw_train_data.py assigns rewritten_question to toolcall_question; may inherit missing parameter or None. Not executed; released-data provenance unproven."
+}

@@ -1,0 +1,76 @@
+{
+  "review_kind": "independent_source_only",
+  "reviewer": "native_source_verifier",
+  "date": "2026-11-03",
+  "decision": "hold_source_fidelity_and_input_feasibility",
+  "scope": "Calendar static source fidelity only; no requests, labels, model loads, scoring, network or upstream execution. Root measures tokens separately.",
+  "integrity": {
+    "files_verified": 10,
+    "checks": "All manifest byte lengths, SHA256 and Git blob SHA1 match. Extractor replay in memory exactly equals all eight records. No normalized-description collisions. All texts below 2048 characters.",
+    "license": "Preserved MIT notice Copyright (c) 2026 gelse.",
+    "limit": "Local snapshot consistency verified; remote commit-tree authenticity not independently checked offline."
+  },
+  "native_fidelity": {
+    "complete_docstrings": true,
+    "public_parameters": "Every selected public parameter, annotation, requiredness and default retained. Removing injected client/cal agrees with _filter_public_params for these selected decorator configurations.",
+    "annotations": "All selected native annotation dictionaries retained, including update idempotence and delete destructive/nonidempotent hints.",
+    "helper_enrichment": "Source-first deterministic relevant schema bounds and operation semantics are compatible with frozen rendering rule when explicitly visible before requests. It does not create a wrapper operation. Hand-authored BOUNDS prose is deterministic but must be reviewed against each helper and kept fixed; not a capture of runtime tools/list.",
+    "verified": "Search bounds/sanitization/categories/case-insensitive substring behavior; default date window and recurrence expansion; create default one-hour duration; text field bounds, priority 0..9, supplied recurrence parsing and attendee splitting/validation; nonempty-only updates and duration removal; read-only registration gate.",
+    "return_role": "ToolResult(status,message,data) is real handler result, not proven wire output schema. Simple read payloads and pro aggregated entries differ."
+  },
+  "blocking_source_defects": [
+    {
+      "id": "pro_read_calendar_precondition_missing",
+      "severity": "narrow_pre_authoring_rendering_hold",
+      "source": "sources/caldav_mcp/tools/__init__.py lines 418-450",
+      "fact": "Pro read tools with nonempty calendar_name also require config.remote.calendar dotted addressing, reject a plain name, and narrow fanout to that calendar. COMMON_CAL mentions dotted paths only for writes and otherwise says reads fan out over accessible scopes.",
+      "required_resolution": "Expose the supplied-read-address requirement and scoped fanout in fixed common contract text, then rerender and recheck eligibility before authoring. Do not silently amend labels later.",
+      "scope": "This does not invalidate native provenance or ordinary event-operation capability. It is an available decisive precondition absent from current supplied text."
+    }
+  ],
+  "nonblocking_holds": [
+    {
+      "topic": "wire output and mode",
+      "fact": "Static text flags absent wire schema but does not enumerate mode-specific payload shapes. Pro-mode lookup absence is handled differently from simple NOT_FOUND; query and list envelopes vary.",
+      "label_rule": "Do not label exact wire JSON list/map/container/count/status behavior from hidden handler payload or wrapper internals. Expose relevant source facts prospectively if such cases are desired."
+    },
+    {
+      "topic": "optional recurrence",
+      "fact": "Empty rrule is accepted/skipped. Current prose says RRULE must parse to a nonempty recurrence rule.",
+      "label_rule": "Interpret constraint only when supplied nonempty; preferably clarify that qualification during required rendering correction. Empty optional recurrence is not an incompatibility."
+    },
+    {
+      "topic": "sanitization and times",
+      "fact": "Whitespace-only update strings sanitize empty and do not change fields; whitespace-only datetime parses now, unlike omitted query start selecting midnight. Parser supports enumerated ISO-like formats, not every ISO8601 form.",
+      "label_rule": "Do not infer broad ISO8601 support or whitespace edge semantics beyond frozen text. Ordinary documented dates/times are usable."
+    },
+    {
+      "topic": "attendees",
+      "fact": "Email parameters produce attendee properties; no visible invitation delivery guarantee.",
+      "label_rule": "Do not equate setting attendees with sending invitations."
+    },
+    {
+      "topic": "configuration",
+      "fact": "Server timezone resolver has UTC fallback but startup configuration validation may reject invalid settings before resolver.",
+      "label_rule": "Do not make live startup, account/access, or invalid-TZ recovery claims."
+    }
+  ],
+  "grouping": {
+    "component": "gelse-caldav",
+    "partition": "calibration_candidate_only",
+    "rule": "All selected operations, omitted today/week/move aliases and same-provider versions/copies stay together. Eight operations are one component. Provider overlap and historical fitting exposure still require inventory audit; broad shared CalDAV concepts alone need not connect unrelated implementations."
+  },
+  "clearance": "No current calendar authoring clearance: full eight-tool menu fails root tokenizer eligibility, independently of narrow source-fidelity issue. Preserve this failed source/menu attempt. Any future source or rendering revision is prospective and must be reviewed before request authoring, not used to silently rescue the present menu. No model clearance. Commerce license hold remains uncleared.",
+  "commerce_license_hold": "Not cleared by this review. Calendar MIT evidence provides no clearance for commerce source dependencies.",
+  "artifact_sha256": {
+    "assessment.json": "95416c3c70c96cd8082a318bf11e0803b11e4bed07b5d258e292b51fedaf2519",
+    "source-manifest.json": "6823d4e2eb2aabfb168fe48dee69e056c41602e073470f6917f1baf100484413",
+    "extract_contracts.py": "9d479842aa8d766c0c6540026cd4dfa28d21134160bfc4e1bb130831b1486470",
+    "contracts.json": "85e621bf3e2e0211f52a14babc677a2145f83ffcd09ba1734a0e7f3b97283f1c"
+  },
+  "root_input_fit_evidence": {
+    "path": "input-fit.json",
+    "reported_by_root": "create_event 327 and update_event 268 tokens overflow; six others fit 89\u2013252. Full eight-tool menu cannot qualify as rendered.",
+    "reviewer_scope": "Counts not independently recomputed here; no trimming, source correction or request authoring performed."
+  }
+}

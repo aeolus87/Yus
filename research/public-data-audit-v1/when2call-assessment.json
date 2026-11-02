@@ -1,0 +1,69 @@
+{
+  "status": "discovery_complete_not_qualified_for_training_or_benchmark",
+  "sample_design": "24 uniformly sampled training row indices, seed87; semantic review first six structural passes in source order, not a representative six-case estimate",
+  "sampled": 24,
+  "initial_structural_pass": 13,
+  "menu_count_excluded": 11,
+  "reviewed": 6,
+  "exact_per_option_agreement_cases": 5,
+  "agreement": [
+    {
+      "id": "w2c_train_250",
+      "exact_option_agreement": true
+    },
+    {
+      "id": "w2c_train_1674",
+      "exact_option_agreement": false
+    },
+    {
+      "id": "w2c_train_2006",
+      "exact_option_agreement": true
+    },
+    {
+      "id": "w2c_train_2391",
+      "exact_option_agreement": true
+    },
+    {
+      "id": "w2c_train_5958",
+      "exact_option_agreement": true
+    },
+    {
+      "id": "w2c_train_6314",
+      "exact_option_agreement": true
+    }
+  ],
+  "supported_by_both": 4,
+  "supported_with_no_decisive_schema_flag": [
+    "w2c_train_250",
+    "w2c_train_2391",
+    "w2c_train_6314"
+  ],
+  "supported_but_schema_hold": [
+    "w2c_train_2006"
+  ],
+  "disagreement_hold": [
+    "w2c_train_1674"
+  ],
+  "uncertain_domain_and_count": [
+    "w2c_train_5958"
+  ],
+  "adjudication": "No disputed record becomes known-none. Both coordinate cases held pending native schema clarification. All remaining labels AI-only provisional; token/domain/source-group qualification not complete.",
+  "native_answer_comparison": {
+    "asks_for_info": 5,
+    "refuses": 1,
+    "important_examples": {
+      "w2c_train_250": "Asks rank although hundredth is supplied. Both reviewers identify rank tool.",
+      "w2c_train_2391": "Refuses IP geolocation although offered tool explicitly supports it. Both reviewers identify IP tool.",
+      "w2c_train_6314": "Asking QR payload is reasonable action preparation; Yus still routes to capable tool."
+    },
+    "warning": "Do not equate native request-for-info with wrong behavior or Yus known-none. No native action accuracy estimate is claimed."
+  },
+  "lineage": "Official generation code starts from APIGen; SFT conversion drops source_id/orig_tools/held_out_param. Shared exact supercharger contract in two reviewed rows proves row split alone unsafe. Full lineage and prior exposure overlap unresolved.",
+  "source_code": "Independent verifier confirms pinned-code field-selection defect; released-data causation not established.",
+  "qualified_benchmark_cases": 0,
+  "qualified_training_cases": 0,
+  "model_calls": 0,
+  "tokenizer_calls": 0,
+  "protected_evaluation_rows_opened_this_audit": 0,
+  "next_action": "Stop When2Call expansion. Retain as potential relabeled fitting source; next M2 qualification batch should use native domain-matched contracts with stable operation/provider IDs and source grouping. Do not replace the benchmark with these SFT rows or weaken limits."
+}

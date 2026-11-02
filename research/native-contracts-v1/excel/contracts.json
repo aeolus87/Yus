@@ -1,0 +1,148 @@
+[
+  {
+    "id": "excel_create_sheet",
+    "native_name": "create_sheet",
+    "text": "create_sheet(path: WorkbookPath, new_name: NewSheetName, position: Annotated[int | None, Field(ge=1, description='1-based. Default: last.')]=None) -> Changed\nAdd an empty worksheet.\nAnnotations: read_only=false; destructive=false; idempotent=false; open_world=false\nTypes:\nNewSheetName = Annotated[str, Field(description=\"1-31 characters, none of [ ] : * ? / \\\\.\")]\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema.",
+    "source_path": "src/excel_mcp/server/sheet_tools.py",
+    "source_symbol": "register.create_sheet",
+    "source_lines": [
+      30,
+      38
+    ],
+    "source_component": "excel-workbook-sheet",
+    "domain": "documents_data",
+    "partition": "calibration_candidate_only",
+    "characters": 443,
+    "text_sha256": "08604bce623a0559e5dcbb7f91b1e1b641a3d6317668560e1d4cd95ebc8f5de8",
+    "fidelity": "Full cleaned native docstring, full Python signature and recursively expanded input aliases; native annotations. Static source rendering, not captured tools/list JSON.",
+    "holds": []
+  },
+  {
+    "id": "excel_rename_sheet",
+    "native_name": "rename_sheet",
+    "text": "rename_sheet(path: WorkbookPath, sheet: SheetName, new_name: NewSheetName) -> Changed\nRename a worksheet; references to it are updated as in Excel.\nAnnotations: read_only=false; destructive=false; idempotent=false; open_world=false\nTypes:\nNewSheetName = Annotated[str, Field(description=\"1-31 characters, none of [ ] : * ? / \\\\.\")]\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema.",
+    "source_path": "src/excel_mcp/server/sheet_tools.py",
+    "source_symbol": "register.rename_sheet",
+    "source_lines": [
+      41,
+      45
+    ],
+    "source_component": "excel-workbook-sheet",
+    "domain": "documents_data",
+    "partition": "calibration_candidate_only",
+    "characters": 425,
+    "text_sha256": "85c3a1bf8b8dc06bdbab7afbc6dc6eaf97639739130abf465cef6e2cbad3d3bc",
+    "fidelity": "Full cleaned native docstring, full Python signature and recursively expanded input aliases; native annotations. Static source rendering, not captured tools/list JSON.",
+    "holds": []
+  },
+  {
+    "id": "excel_copy_sheet",
+    "native_name": "copy_sheet",
+    "text": "copy_sheet(path: WorkbookPath, sheet: SheetName, new_name: NewSheetName) -> Changed\nCopy a worksheet to a new last sheet, with everything on it, as Excel does.\nSelf-references point at the copy; tables get new names (Sales2); PivotTables share\nthe original's data.\nAnnotations: read_only=false; destructive=false; idempotent=false; open_world=false\nTypes:\nNewSheetName = Annotated[str, Field(description=\"1-31 characters, none of [ ] : * ? / \\\\.\")]\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema.",
+    "source_path": "src/excel_mcp/server/sheet_tools.py",
+    "source_symbol": "register.copy_sheet",
+    "source_lines": [
+      48,
+      57
+    ],
+    "source_component": "excel-workbook-sheet",
+    "domain": "documents_data",
+    "partition": "calibration_candidate_only",
+    "characters": 542,
+    "text_sha256": "8350fbe038faee2675639dfca3319ab12815c58fd78b4b540fabd20655846a6f",
+    "fidelity": "Full cleaned native docstring, full Python signature and recursively expanded input aliases; native annotations. Static source rendering, not captured tools/list JSON.",
+    "holds": [
+      "copy implementation can report skipped objects and has workspace max_copy_cells not in advertised signature; do not label unconditional full-copy guarantees"
+    ]
+  },
+  {
+    "id": "excel_delete_sheet",
+    "native_name": "delete_sheet",
+    "text": "delete_sheet(path: WorkbookPath, sheet: SheetName) -> Changed\nDelete a sheet and everything on it. Fails while slicers elsewhere use its\nPivotTables or tables.\nAnnotations: read_only=false; destructive=true; idempotent=false; open_world=false\nTypes:\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema.",
+    "source_path": "src/excel_mcp/server/sheet_tools.py",
+    "source_symbol": "register.delete_sheet",
+    "source_lines": [
+      60,
+      65
+    ],
+    "source_component": "excel-workbook-sheet",
+    "domain": "documents_data",
+    "partition": "calibration_candidate_only",
+    "characters": 343,
+    "text_sha256": "10c8aee8df554b3c407e8e06cac0b42f81acfb8fda3d996cb16b663821140813",
+    "fidelity": "Full cleaned native docstring, full Python signature and recursively expanded input aliases; native annotations. Static source rendering, not captured tools/list JSON.",
+    "holds": []
+  },
+  {
+    "id": "excel_insert_rows_or_columns",
+    "native_name": "insert_rows_or_columns",
+    "text": "insert_rows_or_columns(path: WorkbookPath, sheet: SheetName, axis: AxisParam, start: LineIndex, count: LineCount=1) -> Changed\nInsert empty rows or columns before `start`. All references move as in Excel;\nedits Excel refuses (through an array formula, PivotTable or table header) fail.\nAnnotations: read_only=false; destructive=false; idempotent=false; open_world=false\nTypes:\nAxis = Literal[\"rows\", \"columns\"]\nAxisParam = Axis\nLineCount = Annotated[int, Field(ge=1, le=100_000)]\nLineIndex = Annotated[int, Field(ge=1, description=\"1-based row, or column number (A=1).\")]\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema.",
+    "source_path": "src/excel_mcp/server/sheet_tools.py",
+    "source_symbol": "register.insert_rows_or_columns",
+    "source_lines": [
+      68,
+      88
+    ],
+    "source_component": "excel-workbook-sheet",
+    "domain": "documents_data",
+    "partition": "calibration_candidate_only",
+    "characters": 665,
+    "text_sha256": "990a68f7279c88fb77bcc904d82e54d83b686e4566891a77b570fb167fc7265f",
+    "fidelity": "Full cleaned native docstring, full Python signature and recursively expanded input aliases; native annotations. Static source rendering, not captured tools/list JSON.",
+    "holds": []
+  },
+  {
+    "id": "excel_delete_rows_or_columns",
+    "native_name": "delete_rows_or_columns",
+    "text": "delete_rows_or_columns(path: WorkbookPath, sheet: SheetName, axis: AxisParam, start: LineIndex, count: LineCount=1) -> Changed\nDelete rows or columns from `start`. References move as in insert_rows_or_columns;\none to a deleted cell becomes #REF!.\nAnnotations: read_only=false; destructive=true; idempotent=false; open_world=false\nTypes:\nAxis = Literal[\"rows\", \"columns\"]\nAxisParam = Axis\nLineCount = Annotated[int, Field(ge=1, le=100_000)]\nLineIndex = Annotated[int, Field(ge=1, description=\"1-based row, or column number (A=1).\")]\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema.",
+    "source_path": "src/excel_mcp/server/sheet_tools.py",
+    "source_symbol": "register.delete_rows_or_columns",
+    "source_lines": [
+      91,
+      111
+    ],
+    "source_component": "excel-workbook-sheet",
+    "domain": "documents_data",
+    "partition": "calibration_candidate_only",
+    "characters": 625,
+    "text_sha256": "0e51ac5ecc3a7f8cbe4014b468c6402225596269556cccc1eb86a901a3a26816",
+    "fidelity": "Full cleaned native docstring, full Python signature and recursively expanded input aliases; native annotations. Static source rendering, not captured tools/list JSON.",
+    "holds": []
+  },
+  {
+    "id": "excel_create_workbook",
+    "native_name": "create_workbook",
+    "text": "create_workbook(path: WorkbookPath, sheets: Annotated[list[str] | None, Field(min_length=1, description=\"Default: ['Sheet1'].\")]=None, overwrite: Annotated[bool, Field(description='Replace an existing file (else an error).')]=False) -> Changed\nCreate a new, empty Excel workbook.\nAnnotations: read_only=false; destructive=true; idempotent=false; open_world=false\nTypes:\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema.",
+    "source_path": "src/excel_mcp/server/workbook_tools.py",
+    "source_symbol": "register.create_workbook",
+    "source_lines": [
+      26,
+      41
+    ],
+    "source_component": "excel-workbook-sheet",
+    "domain": "documents_data",
+    "partition": "calibration_candidate_only",
+    "characters": 447,
+    "text_sha256": "8bcd73459531e375c7dcc1d35cca99b6411db91a9894127eec73696749cb2a51",
+    "fidelity": "Full cleaned native docstring, full Python signature and recursively expanded input aliases; native annotations. Static source rendering, not captured tools/list JSON.",
+    "holds": []
+  },
+  {
+    "id": "excel_export_workbook",
+    "native_name": "export_workbook",
+    "text": "export_workbook(path: WorkbookPath) -> CallToolResult\nReturn the workbook file as an embedded base64 resource (remote servers).\nAnnotations: read_only=true; destructive=false; idempotent=true; open_world=false\nTypes:\nWorkbookPath = str",
+    "source_path": "src/excel_mcp/server/workbook_tools.py",
+    "source_symbol": "register.export_workbook",
+    "source_lines": [
+      81,
+      97
+    ],
+    "source_component": "excel-workbook-sheet",
+    "domain": "documents_data",
+    "partition": "calibration_candidate_only",
+    "characters": 235,
+    "text_sha256": "60c74154fdbfbc4bdd7716a3bb06a5564ccf9baf6909fca523c4e830ae3894a4",
+    "fidelity": "Full cleaned native docstring, full Python signature and recursively expanded input aliases; native annotations. Static source rendering, not captured tools/list JSON.",
+    "holds": []
+  }
+]

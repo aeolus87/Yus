@@ -1,0 +1,42 @@
+[
+  {
+    "id": "excel_cal_attempt_22",
+    "input": {
+      "request": "Remove only the cell values from the selected row, keeping the row itself and its formatting in place.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "create_sheet(path: WorkbookPath, new_name: NewSheetName, position: Annotated[int | None, Field(ge=1, description='1-based. Default: last.')]=None) -> Changed\nAdd an empty worksheet.\nAnnotations: read_only=false; destructive=false; idempotent=false; open_world=false\nTypes:\nNewSheetName = Annotated[str, Field(description=\"1-31 characters, none of [ ] : * ? / \\\\.\")]\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema."
+        },
+        {
+          "id": "o1",
+          "text": "rename_sheet(path: WorkbookPath, sheet: SheetName, new_name: NewSheetName) -> Changed\nRename a worksheet; references to it are updated as in Excel.\nAnnotations: read_only=false; destructive=false; idempotent=false; open_world=false\nTypes:\nNewSheetName = Annotated[str, Field(description=\"1-31 characters, none of [ ] : * ? / \\\\.\")]\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema."
+        },
+        {
+          "id": "o2",
+          "text": "copy_sheet(path: WorkbookPath, sheet: SheetName, new_name: NewSheetName) -> Changed\nCopy a worksheet to a new last sheet, with everything on it, as Excel does.\nSelf-references point at the copy; tables get new names (Sales2); PivotTables share\nthe original's data.\nAnnotations: read_only=false; destructive=false; idempotent=false; open_world=false\nTypes:\nNewSheetName = Annotated[str, Field(description=\"1-31 characters, none of [ ] : * ? / \\\\.\")]\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema."
+        },
+        {
+          "id": "o3",
+          "text": "delete_sheet(path: WorkbookPath, sheet: SheetName) -> Changed\nDelete a sheet and everything on it. Fails while slicers elsewhere use its\nPivotTables or tables.\nAnnotations: read_only=false; destructive=true; idempotent=false; open_world=false\nTypes:\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema."
+        },
+        {
+          "id": "o4",
+          "text": "insert_rows_or_columns(path: WorkbookPath, sheet: SheetName, axis: AxisParam, start: LineIndex, count: LineCount=1) -> Changed\nInsert empty rows or columns before `start`. All references move as in Excel;\nedits Excel refuses (through an array formula, PivotTable or table header) fail.\nAnnotations: read_only=false; destructive=false; idempotent=false; open_world=false\nTypes:\nAxis = Literal[\"rows\", \"columns\"]\nAxisParam = Axis\nLineCount = Annotated[int, Field(ge=1, le=100_000)]\nLineIndex = Annotated[int, Field(ge=1, description=\"1-based row, or column number (A=1).\")]\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema."
+        },
+        {
+          "id": "o5",
+          "text": "delete_rows_or_columns(path: WorkbookPath, sheet: SheetName, axis: AxisParam, start: LineIndex, count: LineCount=1) -> Changed\nDelete rows or columns from `start`. References move as in insert_rows_or_columns;\none to a deleted cell becomes #REF!.\nAnnotations: read_only=false; destructive=true; idempotent=false; open_world=false\nTypes:\nAxis = Literal[\"rows\", \"columns\"]\nAxisParam = Axis\nLineCount = Annotated[int, Field(ge=1, le=100_000)]\nLineIndex = Annotated[int, Field(ge=1, description=\"1-based row, or column number (A=1).\")]\nSheetName = str\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema."
+        },
+        {
+          "id": "o6",
+          "text": "create_workbook(path: WorkbookPath, sheets: Annotated[list[str] | None, Field(min_length=1, description=\"Default: ['Sheet1'].\")]=None, overwrite: Annotated[bool, Field(description='Replace an existing file (else an error).')]=False) -> Changed\nCreate a new, empty Excel workbook.\nAnnotations: read_only=false; destructive=true; idempotent=false; open_world=false\nTypes:\nWorkbookPath = str\nReturn: small change receipt; no advertised output schema."
+        },
+        {
+          "id": "o7",
+          "text": "export_workbook(path: WorkbookPath) -> CallToolResult\nReturn the workbook file as an embedded base64 resource (remote servers).\nAnnotations: read_only=true; destructive=false; idempotent=true; open_world=false\nTypes:\nWorkbookPath = str"
+        }
+      ]
+    }
+  }
+]

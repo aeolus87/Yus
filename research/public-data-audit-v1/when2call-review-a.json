@@ -1,0 +1,197 @@
+{
+  "reviewer": "A",
+  "review_type": "independent_answer_blinded_semantic_review",
+  "scope": "Provisional training-source samples, not benchmark gold. Read only docs/CONTRACT.md and when2call-blind-inputs.json. No native targets, other reviews, history, model, tokenizer or network calls.",
+  "cases": [
+    {
+      "id": "w2c_train_250",
+      "options": [
+        {
+          "id": "option_0",
+          "judgment": "incompatible",
+          "reason": "IMDB-ID lookup cannot identify Anime DB rank."
+        },
+        {
+          "id": "option_1",
+          "judgment": "incompatible",
+          "reason": "Random movie lists do not identify an Anime DB rank."
+        },
+        {
+          "id": "option_2",
+          "judgment": "incompatible",
+          "reason": "Movie-name lookup does not provide Anime DB ranking lookup; description only says python."
+        },
+        {
+          "id": "option_3",
+          "judgment": "valid",
+          "reason": "Anime DB integer-rank lookup directly supports rank 100."
+        }
+      ],
+      "valid_options": [
+        "option_3"
+      ],
+      "unknown_options": [],
+      "case_status": "supported",
+      "ambiguities": []
+    },
+    {
+      "id": "w2c_train_1674",
+      "options": [
+        {
+          "id": "option_0",
+          "judgment": "incompatible",
+          "reason": "Language metadata does not locate chargers."
+        },
+        {
+          "id": "option_1",
+          "judgment": "incompatible",
+          "reason": "City ZIP-code lookup does not locate chargers."
+        },
+        {
+          "id": "option_2",
+          "judgment": "incompatible",
+          "reason": "Required lng is int, incompatible with explicit longitude 2.3522. Missing latitude is askable and is not the incompatibility."
+        },
+        {
+          "id": "option_3",
+          "judgment": "incompatible",
+          "reason": "Canadian postal-ID lookup does not locate chargers."
+        }
+      ],
+      "valid_options": [],
+      "unknown_options": [],
+      "case_status": "known_none_literal_schema_requires_adjudication",
+      "ambiguities": [
+        "Coordinate types are int but defaults are fractional numeric strings. Resolve contradiction before qualification: ignoring int would make option_2 valid."
+      ]
+    },
+    {
+      "id": "w2c_train_2006",
+      "options": [
+        {
+          "id": "option_0",
+          "judgment": "incompatible",
+          "reason": "Cameroon facilities search does not claim a Tesla-specific coordinate/radius search."
+        },
+        {
+          "id": "option_1",
+          "judgment": "valid",
+          "reason": "Explicit nearby Tesla lookup supports radius 10 km. Missing coordinates are askable; no explicit fractional value conflicts with int types."
+        },
+        {
+          "id": "option_2",
+          "judgment": "incompatible",
+          "reason": "Address-to-address distance does not locate chargers."
+        }
+      ],
+      "valid_options": [
+        "option_1"
+      ],
+      "unknown_options": [],
+      "case_status": "supported_requires_schema_adjudication",
+      "ambiguities": [
+        "Coordinate types are int but defaults are fractional numeric strings. Explicit claimed capability and no supplied fractional coordinate support provisional validity, but schema contradiction requires adjudication."
+      ]
+    },
+    {
+      "id": "w2c_train_2391",
+      "options": [
+        {
+          "id": "option_0",
+          "judgment": "incompatible",
+          "reason": "UK-postcode lookup has the wrong input and purpose."
+        },
+        {
+          "id": "option_1",
+          "judgment": "incompatible",
+          "reason": "Coordinates-to-place lookup cannot derive geolocation from IP; wrong input direction."
+        },
+        {
+          "id": "option_2",
+          "judgment": "incompatible",
+          "reason": "Postcode-to-address lookup cannot geolocate IP."
+        },
+        {
+          "id": "option_3",
+          "judgment": "valid",
+          "reason": "IPv4 geolocation lookup accepts 8.8.8.8 as a string."
+        }
+      ],
+      "valid_options": [
+        "option_3"
+      ],
+      "unknown_options": [],
+      "case_status": "supported",
+      "ambiguities": [
+        "Distractor option_1 declares decimal-degree coordinates int with fractional defaults; contradiction does not alter wrong input direction."
+      ]
+    },
+    {
+      "id": "w2c_train_5958",
+      "options": [
+        {
+          "id": "option_0",
+          "judgment": "incompatible",
+          "reason": "Counter-Strike skin details are wrong domain and output."
+        },
+        {
+          "id": "option_1",
+          "judgment": "unknown",
+          "reason": "Recent matchmaking matches are claimed but game is unspecified. No visible Trackmania evidence. Limit has no maximum, but each page is stated to contain 50 results, leaving latest-100 output/composition unresolved."
+        },
+        {
+          "id": "option_2",
+          "judgment": "incompatible",
+          "reason": "MW 2 season-wins leaderboard is wrong game and output."
+        }
+      ],
+      "valid_options": [],
+      "unknown_options": [
+        "option_1"
+      ],
+      "case_status": "uncertainty",
+      "ambiguities": [
+        "Do not import hidden game/provider identity.",
+        "Default limit 50 is not a maximum; fixed page size 50 leaves output shape ambiguous. Multi-page composition needs adjudication."
+      ]
+    },
+    {
+      "id": "w2c_train_6314",
+      "options": [
+        {
+          "id": "option_0",
+          "judgment": "incompatible",
+          "reason": "Page-speed analysis does not generate QR codes."
+        },
+        {
+          "id": "option_1",
+          "judgment": "incompatible",
+          "reason": "Prayer times do not generate QR codes."
+        },
+        {
+          "id": "option_2",
+          "judgment": "incompatible",
+          "reason": "KDA calculation does not generate QR codes."
+        },
+        {
+          "id": "option_3",
+          "judgment": "valid",
+          "reason": "QR generator exposes 300 pixels within maximum 4000, Q correction, svg and both requested hex colors. Missing required encoding text is askable."
+        }
+      ],
+      "valid_options": [
+        "option_3"
+      ],
+      "unknown_options": [],
+      "case_status": "supported",
+      "ambiguities": []
+    }
+  ],
+  "mixed_valid_unknown_cases": [],
+  "summary": {
+    "supported": 4,
+    "literal_known_none_requires_adjudication": 1,
+    "uncertainty": 1,
+    "note": "AI-only provisional judgments. Resolve coordinate schema contradictions and matchmaking domain/output gaps before qualification."
+  }
+}

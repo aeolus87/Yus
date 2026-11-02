@@ -1,0 +1,65 @@
+{
+  "reviewer": "A",
+  "review_kind": "fresh_answer_blinded_replacement",
+  "provisional_ai_only": true,
+  "qualification_clearance": false,
+  "sources_read": [
+    "docs/CONTRACT.md",
+    "research/native-contracts-v1/excel/replacement-blind-input.json"
+  ],
+  "cases": [
+    {
+      "id": "excel_cal_attempt_22",
+      "option_judgments": [
+        {
+          "id": "o0",
+          "judgment": "incompatible",
+          "reason": "Adds a new empty worksheet; does not remove values from the selected existing row."
+        },
+        {
+          "id": "o1",
+          "judgment": "incompatible",
+          "reason": "Renames a worksheet; does not remove row cell values."
+        },
+        {
+          "id": "o2",
+          "judgment": "incompatible",
+          "reason": "Copies a worksheet and its contents; does not clear selected-row values."
+        },
+        {
+          "id": "o3",
+          "judgment": "incompatible",
+          "reason": "Deletes the sheet and everything on it, contradicting retention of the selected row and its formatting."
+        },
+        {
+          "id": "o4",
+          "judgment": "incompatible",
+          "reason": "Inserts empty rows or columns; does not clear values from the selected existing row."
+        },
+        {
+          "id": "o5",
+          "judgment": "incompatible",
+          "reason": "Deletes rows or columns themselves, contradicting the mandatory preservation of the row; no values-only clearing mode is exposed."
+        },
+        {
+          "id": "o6",
+          "judgment": "incompatible",
+          "reason": "Creates a new empty workbook; does not clear only values from the selected existing row while preserving it and its formatting."
+        },
+        {
+          "id": "o7",
+          "judgment": "incompatible",
+          "reason": "Read-only export cannot remove any cell values."
+        }
+      ],
+      "valid_option_ids": [],
+      "unknown_option_ids": [],
+      "valid_set_complete": true,
+      "status": "known_none",
+      "routing_scope": "atomic_full_request",
+      "ambiguity_flags": [],
+      "artificial_or_unrealistic_flags": [],
+      "notes": "Ordinary values-only clearing request with explicit preservation requirements. Missing workbook, sheet and row identifiers are askable; no offered operation claims values-only clearing. No independent subgoal permits deleting or replacing the selected row."
+    }
+  ]
+}

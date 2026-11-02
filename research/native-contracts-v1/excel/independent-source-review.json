@@ -1,0 +1,76 @@
+{
+  "review_kind": "independent_source_only",
+  "reviewer": "native_source_verifier",
+  "date": "2026-11-03",
+  "scope": "Excel snapshot and rendering only; no requests, labels, models, scoring, upstream imports, upstream execution or network access.",
+  "decision": "source_usable_for_calibration_authoring_after_input_eligibility_check",
+  "blocking_source_defects": [],
+  "provenance": {
+    "repository": "haris-musa/excel-mcp-server",
+    "revision": "7cc548b6a607c2441884db61205e4aac55642c58",
+    "license": "MIT",
+    "license_notice_preserved": true,
+    "local_integrity": "All seven files match manifest byte lengths, SHA256 and Git blob SHA1; tree-pins agrees with manifest. All eight rendered text hashes and character lengths match.",
+    "limit": "Offline review verifies pinned snapshot consistency, not independent remote commit/tree authenticity."
+  },
+  "rendering": {
+    "deterministic_replay": "Local extractor replay in memory exactly equals all eight contracts; upstream modules never imported.",
+    "description": "Full cleaned native docstrings retained.",
+    "inputs": "Full Python signatures, defaults, inline Annotated Field expressions and recursive aliases retained, including row/column literal domain, 1-based index, count 1..100000, new-sheet name description and create-workbook minimum sheet-list length.",
+    "side_effects": "Reader/writer/destroyer hints match registry; create-workbook overwrite field and destructive annotation retained. Operation direction and copy/reference/slicer preconditions retained.",
+    "return_role": "Changed identified as a small change receipt with no advertised output schema, consistent with registry. Export explicitly returns workbook as embedded base64 resource.",
+    "static_caveat": "This is source-first Python rendering, not captured tools/list JSON. Registry intentionally strips some generated schema minima/defaults/nullability. Rendering conservatively retains source-declared constraints and does not claim wire equivalence.",
+    "characters_max": 665,
+    "characters_eligible": true,
+    "normalized_duplicate_collisions": 0,
+    "token_eligibility": "Not measured here. Pinned baseline tokenizer count including special tokens must be recorded before request authoring/freeze. Tokenizer-only counting is consistent with active M2 source/input qualification; no model load or scoring authorized."
+  },
+  "holds": [
+    {
+      "tool": "copy_sheet",
+      "fact": "Native visible contract claims everything is copied, while source body accepts skipped objects and max_copy_cells.",
+      "consequence": "Avoid unconditional all-object/full-copy guarantees and exact size guarantees; hidden limits cannot supply known-negative labels. Basic advertised worksheet-copy routing remains usable."
+    },
+    {
+      "tool": "export_workbook",
+      "fact": "Visible description establishes embedded base64 resource; implementation reveals XLSX MIME, URI and mixed text/resource content not rendered.",
+      "consequence": "Do not label exact MIME/URI/container multiplicity or conversion-format requests using omitted implementation details. Base64 workbook export versus workbook mutation is visible."
+    },
+    {
+      "tool": "create_workbook",
+      "fact": "Source body validates each sheet name, but sheets parameter is list[str], unlike NewSheetName alias on sheet tools.",
+      "consequence": "Do not transfer hidden name restrictions into known labels for create_workbook. Missing decisive evidence is unknown."
+    },
+    {
+      "tool": "all",
+      "fact": "XML character validation, workspace path/access configuration and runtime Excel limits are not full visible contract text.",
+      "consequence": "Do not author labels dependent on these hidden limits. Their omission is not a blocker to ordinary capability routing."
+    }
+  ],
+  "omitted_tools": {
+    "names": [
+      "describe_sheet",
+      "describe_workbook",
+      "set_workbook_settings",
+      "list_workbooks",
+      "import_workbook"
+    ],
+    "assessment": "Eight selected operations are native subset, not fabricated wrappers. Omitted operations are not offered options and cannot be silently treated as available; absence alone does not establish incompatibility of an offered option. Preserve source-attempt inventory and selection rationale. All omitted and selected workbook/sheet family aliases/versions must remain in the same partition."
+  },
+  "grouping": {
+    "component": "excel-workbook-sheet",
+    "partition": "calibration_candidate_only",
+    "assessment": "One component for all eight operations is appropriate. Reserve exposed aliases, versions and related workbook/sheet native contracts together. No confirmation novelty or cross-repository disjointness established by this review.",
+    "contamination": "No authored requests or labels inspected. Existing historical benchmark overlap must be checked/logged by source inventory; provider conventions and broad semantic-template overlap must be disclosed. Semantic text contains no gold/reviewer reasons; audit metadata stays separate from eventual encoder exports."
+  },
+  "authoring_clearance": {
+    "allowed": "After tokenizer/input eligibility and source-group reservation, author provisional calibration qualification examples using only frozen visible contract facts. Ordinary operations, direction, explicit input bounds and declared side effects/output roles are usable.",
+    "not_cleared": "No gold labels or benchmark qualification granted. Full valid sets require two fresh answer-blinded per-option reviews and adjudication; AI-only judgments remain provisional. Unknown is not known-none. Do not force hidden implementation details into encoder text or labels."
+  },
+  "artifact_sha256": {
+    "manifest.json": "a02368d8352d9d8673dff6d22e330a5ae2f05c302d43fbd20c38d7e87f5c9d05",
+    "tree-pins.json": "e888f93fc55d484ace40659873670f21c907d94af61296513c9c9b4946560f00",
+    "extract_contracts.py": "473969de82762a5baaf31ef938f98df421b49e701042d6bdee4130cb8827bc3c",
+    "contracts.json": "0271fa87c1f7645f1bf32c3cbee325249864aa1136838ab115f3bba43fc3c5f5"
+  }
+}
