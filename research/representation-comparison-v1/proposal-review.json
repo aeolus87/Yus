@@ -1,0 +1,63 @@
+{
+  "version": "independent-proposal-review-v1",
+  "reviewed_at_utc": "2026-11-02T04:59:20.528061+00:00",
+  "status": "approved_only_with_binding_clarifications_below",
+  "proposal_sha256": "ed5e225fcb9960b28aeafbc8cfe383932813481c91e614969dbf155e4831a80b",
+  "criteria_sha256": "a4f4038b77f38bd695d4955b405d9fe6de5b4745b7949006f717c169cf5a37dd",
+  "access_attestation": "Only previously authorized source packet/rule/inventory, sealed independent criteria and researcher proposal were read. No candidate, queries, occurrences, labels, model traces or outcomes were accessed.",
+  "decision": "The common-ledger design is acceptable as one fixed packaging-only comparison. Curator may proceed only using the proposal together with every binding clarification in this review as the exact protocol. This approval does not establish a generally optimal concise sentence or structured representation and authorizes no model work.",
+  "binding_clarifications": [
+    {
+      "id": "B1",
+      "rule": "Every fact value must independently express its subject, input/output/scope role whenever material, complete relation and qualifiers. The semantic meaning of name and role must already be entailed by that value. Read prose with names/roles hidden during audit. If keys contribute any capability/restriction/type/domain/condition absent from value, fail semantic parity and correct the shared ledger, never only one renderer. Fields with both input and output roles must explicitly preserve both roles in the value even though role is a single fixed-vocabulary tag."
+    },
+    {
+      "id": "B2",
+      "rule": "Exactly reuse each ordered value without paraphrase in both arms. Prose is values joined with semicolon-space and one final period under a fixed punctuation rule; named facts are minified JSON array using fixed name,role,value key order and JSON serialization policy. Freeze renderer code and its hash before ledger curation. Freeze source-derived naming policy and role enum before curation; actual contract-specific names arise once from source and must never be optimized against token counts. Missing ordering conventions for operation/scope facts must be fixed in code before curation, not improvised per contract."
+    },
+    {
+      "id": "B3",
+      "rule": "Count the full tokenizer input, including meaningful names/roles, keys, all delimiters, escaping, any wrappers and special tokens actually supplied by the pinned encoder adapter. Both arms have the same wrapper and special-token policy. No content dictionary, abbreviations needing a legend, hidden per-contract metadata or sidecar may convey missing routing meaning. Report native readiness sidecar separately, with any selector-visible portion counted."
+    },
+    {
+      "id": "B4",
+      "rule": "The actual tokenizer is the existing pinned MiniLM WordPiece uncased tokenizer, not tiktoken/BPE. Record the exact tokenizer/model identity, revision or file hashes, library version, normalization settings, adapter code hash and special-token policy. Use no truncation, maximum-length clipping or estimates. Verify repeat encoding produces identical full token IDs/counts and preserve a token-ID digest and exact serialized UTF-8 hash. WordPiece uncasing/normalization means decode need not reproduce original text; do not require impossible exact textual round-trip. Acknowledge primary Hugging Face MiniLM/WordPiece documentation in the protocol; BPE discussion is conceptual only and cannot support actual accounting."
+    },
+    {
+      "id": "B5",
+      "rule": "Audit semantic validity separately for prose and named_facts even though they share a ledger. Joint ledger correctness does not establish rendering correctness. Keep all 58 contract records and all 221 field dispositions. An unresolved critical meaning makes the affected arm unqualified; an unknown preserved faithfully must not be silently converted into an unrestricted domain. Identify whether each unknown prevents semantic qualification and why."
+    },
+    {
+      "id": "B6",
+      "rule": "Report the four paired qualification categories using all 58 contracts, and field/fact preservation denominators including failures and overflows. The 81/110/36 membership numbers are protocol declarations at this source-only stage, not independently verified facts. Later authorized mechanical accounting must validate them against frozen membership and report unmatched/ambiguous members in full-menu denominators. A menu qualifies only when every member qualifies. Do not inspect membership during curation."
+    },
+    {
+      "id": "B7",
+      "rule": "Describe results as this fixed literal-value prose serializer versus this fixed minified name/role/value JSON serializer. Structural overhead or a negative outcome cannot justify claims about every possible named-fact format. Historical prose is an immutable historical reference, not the matched current prose arm. The shared ledger must preserve the existing critical inventory plus independently confirmed material facts, rather than discard difficult facts to equalize length."
+    }
+  ],
+  "review_findings": [
+    {
+      "topic": "source semantic fidelity",
+      "result": "acceptable with B1/B5",
+      "reason": "Proposal preserves domains, roles, conditions, output capabilities, defaults and conflicts, with explicit field/subclaim accounting. Keys can otherwise silently carry semantics absent from prose."
+    },
+    {
+      "topic": "equal budget",
+      "result": "acceptable with B2/B3/B4",
+      "reason": "Full serialization accounting is appropriate. Tokenizer identity and normalization must match the real encoder; lossless tokenization must not be assumed."
+    },
+    {
+      "topic": "independence and denominators",
+      "result": "acceptable with B6",
+      "reason": "Independent criteria were sealed before proposal access. Later membership accounting must remain separate from source-only curation."
+    },
+    {
+      "topic": "claim scope",
+      "result": "acceptable with B7",
+      "reason": "This controls ledger meaning and isolates one fixed packaging choice; it does not search an unrestricted space of concise formats."
+    }
+  ],
+  "authorized_next_step": "Freeze renderer, ordering/naming rules and tokenizer-accounting policy implementing B1-B7, then perform one fresh source-only all-contract curation. Independently audit complete source-to-ledger and both renderings before a single factual correction round. No inference, training, query inspection or runtime activation.",
+  "approval_condition": "The parent must explicitly pass this review alongside the proposal to the curator. If any binding clarification is rejected or changed, obtain verifier review before curation."
+}

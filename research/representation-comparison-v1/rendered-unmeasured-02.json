@@ -1,0 +1,642 @@
+{
+  "contracts": [
+    {
+      "id": "contract-001",
+      "arms": {
+        "prose": {
+          "text": "Add two integer inputs and return their sum."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Add two integer inputs and return their sum\",\"role\":\"operation\",\"value\":\"Add two integer inputs and return their sum\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-002",
+      "arms": {
+        "prose": {
+          "text": "Retrieve all matches played in a selected WTA tournament; Input tournament year is an integer; not every tournament is held every year."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve all matches played in a selected WTA tournament\",\"role\":\"operation\",\"value\":\"Retrieve all matches played in a selected WTA tournament\"},{\"name\":\"Input tournament year is an integer\",\"role\":\"input\",\"value\":\"Input tournament year is an integer; not every tournament is held every year\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-003",
+      "arms": {
+        "prose": {
+          "text": "Fetch the latest 100 headlines; Input country filter is an ISO 3166-1 alpha-2 string; experimental and best used with the language filter; Input headline-search language is a string; listed allowed values include [\"af\",\"ar\",\"bg\",\"bn\",\"ca\",\"cn\",\"cs\",\"cy\",\"da\",\"de\",\"el\",\"en\",\"es\",\"et\",\"fa\",\"fi\",\"fr\",\"gu\",\"he\",\"hi\",\"hr\",\"hu\",\"id\",\"it\",\"ja\",\"kn\",\"ko\",\"lt\",\"lv\",\"mk\",\"ml\",\"mr\",\"ne\",\"nl\",\"no\",\"pa\",\"pl\",\"pt\",\"ro\",\"ru\",\"sk\",\"sl\",\"so\",\"sq\",\"sv\",\"sw\",\"ta\",\"te\",\"th\",\"tl\",\"tr\",\"tw\",\"uk\",\"ur\",\"vi\"]; Input media mode is a string; \"True\" includes the article’s main image and a comma-separated string of all article images in the output; Input article-topic filter is a string accepting [\"news\",\"sport\",\"tech\",\"world\",\"finance\",\"politics\",\"business\",\"economics\",\"entertainment\",\"beauty\",\"travel\",\"music\",\"food\",\"science\"]; experimental and some articles have no topic assigned."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch the latest 100 headlines\",\"role\":\"operation\",\"value\":\"Fetch the latest 100 headlines\"},{\"name\":\"Input country filter is an ISO 3166-1 alpha-2 string\",\"role\":\"input\",\"value\":\"Input country filter is an ISO 3166-1 alpha-2 string; experimental and best used with the language filter\"},{\"name\":\"Input headline-search language is a string\",\"role\":\"input\",\"value\":\"Input headline-search language is a string; listed allowed values include [\\\"af\\\",\\\"ar\\\",\\\"bg\\\",\\\"bn\\\",\\\"ca\\\",\\\"cn\\\",\\\"cs\\\",\\\"cy\\\",\\\"da\\\",\\\"de\\\",\\\"el\\\",\\\"en\\\",\\\"es\\\",\\\"et\\\",\\\"fa\\\",\\\"fi\\\",\\\"fr\\\",\\\"gu\\\",\\\"he\\\",\\\"hi\\\",\\\"hr\\\",\\\"hu\\\",\\\"id\\\",\\\"it\\\",\\\"ja\\\",\\\"kn\\\",\\\"ko\\\",\\\"lt\\\",\\\"lv\\\",\\\"mk\\\",\\\"ml\\\",\\\"mr\\\",\\\"ne\\\",\\\"nl\\\",\\\"no\\\",\\\"pa\\\",\\\"pl\\\",\\\"pt\\\",\\\"ro\\\",\\\"ru\\\",\\\"sk\\\",\\\"sl\\\",\\\"so\\\",\\\"sq\\\",\\\"sv\\\",\\\"sw\\\",\\\"ta\\\",\\\"te\\\",\\\"th\\\",\\\"tl\\\",\\\"tr\\\",\\\"tw\\\",\\\"uk\\\",\\\"ur\\\",\\\"vi\\\"]\"},{\"name\":\"Input media mode is a string\",\"role\":\"input\",\"value\":\"Input media mode is a string; \\\"True\\\" includes the article’s main image and a comma-separated string of all article images in the output\"},{\"name\":\"Input article-topic filter is a string accepting [\\\"news\\\",\\\"sport\\\",\\\"tech\\\",\\\"world\\\",\\\"finance\\\",\\\"politics\\\",\\\"business\\\",\\\"economics\\\",\\\"entertainment\\\",\\\"beauty\\\",\\\"travel\\\",\\\"music\\\",\\\"food\\\",\\\"science\\\"]\",\"role\":\"input\",\"value\":\"Input article-topic filter is a string accepting [\\\"news\\\",\\\"sport\\\",\\\"tech\\\",\\\"world\\\",\\\"finance\\\",\\\"politics\\\",\\\"business\\\",\\\"economics\\\",\\\"entertainment\\\",\\\"beauty\\\",\\\"travel\\\",\\\"music\\\",\\\"food\\\",\\\"science\\\"]; experimental and some articles have no topic assigned\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-004",
+      "arms": {
+        "prose": {
+          "text": "Fetch past Azure events using a RapidAPI key; The Azure past-events operation mentions a RapidAPI key, but this scoped schema declares no key field; key binding is unknown; Input event-results page number is an integer."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch past Azure events using a RapidAPI key\",\"role\":\"operation\",\"value\":\"Fetch past Azure events using a RapidAPI key\"},{\"name\":\"RapidAPI key binding\",\"role\":\"scope\",\"value\":\"The Azure past-events operation mentions a RapidAPI key, but this scoped schema declares no key field; key binding is unknown\"},{\"name\":\"Input event-results page number is an integer\",\"role\":\"input\",\"value\":\"Input event-results page number is an integer\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-005",
+      "arms": {
+        "prose": {
+          "text": "Search for social profile links by query or keywords; Optional input social-network selection is a comma-delimited string."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Search for social profile links by query or keywords\",\"role\":\"operation\",\"value\":\"Search for social profile links by query or keywords\"},{\"name\":\"Optional input social-network selection is a comma-delimited string\",\"role\":\"input\",\"value\":\"Optional input social-network selection is a comma-delimited string\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-006",
+      "arms": {
+        "prose": {
+          "text": "Search products and return matching products; Mandatory input product-category filter is a string; exact allowed values [\"electronics\",\"clothing\",\"books\",\"home\",\"toys\"]; Optional input product-color filter is a string; red, blue and green are examples, not an exhaustive domain; Optional input product-size filter is a string; S, M, L and XL are examples, not an exhaustive domain."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Search products and return matching products\",\"role\":\"operation\",\"value\":\"Search products and return matching products\"},{\"name\":\"Mandatory input product-category filter is a string\",\"role\":\"input\",\"value\":\"Mandatory input product-category filter is a string; exact allowed values [\\\"electronics\\\",\\\"clothing\\\",\\\"books\\\",\\\"home\\\",\\\"toys\\\"]\"},{\"name\":\"Optional input product-color filter is a string\",\"role\":\"input\",\"value\":\"Optional input product-color filter is a string; red, blue and green are examples, not an exhaustive domain\"},{\"name\":\"Optional input product-size filter is a string\",\"role\":\"input\",\"value\":\"Optional input product-size filter is a string; S, M, L and XL are examples, not an exhaustive domain\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-007",
+      "arms": {
+        "prose": {
+          "text": "Check product availability, stock levels and bulk availability; Input stock-availability color filter is a string; Input stock-availability sizes are an array of strings; S, M and L are examples, not an exhaustive domain."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Check product availability, stock levels and bulk availability\",\"role\":\"operation\",\"value\":\"Check product availability, stock levels and bulk availability\"},{\"name\":\"Input stock-availability color filter is a string\",\"role\":\"input\",\"value\":\"Input stock-availability color filter is a string\"},{\"name\":\"Input stock-availability sizes are an array of strings\",\"role\":\"input\",\"value\":\"Input stock-availability sizes are an array of strings; S, M and L are examples, not an exhaustive domain\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-008",
+      "arms": {
+        "prose": {
+          "text": "Search for one-way flights to a destination; This operation is nontransactional; Primitive types and enumerated domains are unspecified for these scoped slots: departure date, destination airport, destination city, origin airport, origin city, outbound arrival time, outbound departure time, price; Optional input and output result airlines: Name of airline; exact categorical domain [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]; Required input and output result departure date: Start date for the trip; Output result destination airport: Airport at the ending city for the trip; Required input and output result destination city: Ending city for the trip; Output result number stops: Number of layovers in the flight; exact categorical domain [\"0\",\"1\"]; Output result origin airport: Airport at the starting city for the trip; Required input and output result origin city: Starting city for the trip; Output result outbound arrival time: Arrival time for the outbound leg flight; Output result outbound departure time: Departure time for the outbound leg flight; Optional input and output result passengers: Number of passengers in the booking; exact categorical domain [\"1\",\"2\",\"3\",\"4\"]; Output result price: Price of the booking per passenger; Optional input and output result refundable: Whether the booking is refundable or not; exact categorical domain [\"True\",\"False\"]; Optional input and output result seating class: Seating class for the booking; exact categorical domain [\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Search for one-way flights to a destination\",\"role\":\"operation\",\"value\":\"Search for one-way flights to a destination\"},{\"name\":\"Nontransactional operation\",\"role\":\"scope\",\"value\":\"This operation is nontransactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: departure date, destination airport, destination city, origin airport, origin city, outbound arrival time, outbound departure time, price\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"Optional input and output result airlines: Name of airline; exact categorical domain [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"Required input and output result departure date: Start date for the trip\"},{\"name\":\"destination airport\",\"role\":\"output\",\"value\":\"Output result destination airport: Airport at the ending city for the trip\"},{\"name\":\"destination city\",\"role\":\"input\",\"value\":\"Required input and output result destination city: Ending city for the trip\"},{\"name\":\"number stops\",\"role\":\"output\",\"value\":\"Output result number stops: Number of layovers in the flight; exact categorical domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"origin airport\",\"role\":\"output\",\"value\":\"Output result origin airport: Airport at the starting city for the trip\"},{\"name\":\"origin city\",\"role\":\"input\",\"value\":\"Required input and output result origin city: Starting city for the trip\"},{\"name\":\"outbound arrival time\",\"role\":\"output\",\"value\":\"Output result outbound arrival time: Arrival time for the outbound leg flight\"},{\"name\":\"outbound departure time\",\"role\":\"output\",\"value\":\"Output result outbound departure time: Departure time for the outbound leg flight\"},{\"name\":\"passengers\",\"role\":\"input\",\"value\":\"Optional input and output result passengers: Number of passengers in the booking; exact categorical domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\"]\"},{\"name\":\"price\",\"role\":\"output\",\"value\":\"Output result price: Price of the booking per passenger\"},{\"name\":\"refundable\",\"role\":\"input\",\"value\":\"Optional input and output result refundable: Whether the booking is refundable or not; exact categorical domain [\\\"True\\\",\\\"False\\\"]\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"Optional input and output result seating class: Seating class for the booking; exact categorical domain [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\",\\\"First Class\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-009",
+      "arms": {
+        "prose": {
+          "text": "Calculate recommended daily calorie intake and macronutrient distribution from personal characteristics and fitness goals; Input activity level is an integer from 1 to 5, where 1 means sedentary and 5 extremely active; Input age is an integer in years; Input fitness goal is a string: \"lose\", \"maintain\" or \"gain\"; Input height is floating-point centimeters; Input biological sex is a string: \"male\" or \"female\"; Input body weight is floating-point kilograms."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Calculate recommended daily calorie intake and macronutrient distribution from personal characteristics and fitness goals\",\"role\":\"operation\",\"value\":\"Calculate recommended daily calorie intake and macronutrient distribution from personal characteristics and fitness goals\"},{\"name\":\"Input activity level is an integer from 1 to 5, where 1 means sedentary and 5 extremely active\",\"role\":\"input\",\"value\":\"Input activity level is an integer from 1 to 5, where 1 means sedentary and 5 extremely active\"},{\"name\":\"Input age is an integer in years\",\"role\":\"input\",\"value\":\"Input age is an integer in years\"},{\"name\":\"Input fitness goal is a string: \\\"lose\\\", \\\"maintain\\\" or \\\"gain\\\"\",\"role\":\"input\",\"value\":\"Input fitness goal is a string: \\\"lose\\\", \\\"maintain\\\" or \\\"gain\\\"\"},{\"name\":\"Input height is floating-point centimeters\",\"role\":\"input\",\"value\":\"Input height is floating-point centimeters\"},{\"name\":\"Input biological sex is a string: \\\"male\\\" or \\\"female\\\"\",\"role\":\"input\",\"value\":\"Input biological sex is a string: \\\"male\\\" or \\\"female\\\"\"},{\"name\":\"Input body weight is floating-point kilograms\",\"role\":\"input\",\"value\":\"Input body weight is floating-point kilograms\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-010",
+      "arms": {
+        "prose": {
+          "text": "Fetch media information for a baseball team; Input baseball-team identifier is an integer."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch media information for a baseball team\",\"role\":\"operation\",\"value\":\"Fetch media information for a baseball team\"},{\"name\":\"Input baseball-team identifier is an integer\",\"role\":\"input\",\"value\":\"Input baseball-team identifier is an integer\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-011",
+      "arms": {
+        "prose": {
+          "text": "Fetch statistics for an MMA event; Input MMA-event identifier is an integer."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch statistics for an MMA event\",\"role\":\"operation\",\"value\":\"Fetch statistics for an MMA event\"},{\"name\":\"Input MMA-event identifier is an integer\",\"role\":\"input\",\"value\":\"Input MMA-event identifier is an integer\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-012",
+      "arms": {
+        "prose": {
+          "text": "Retrieve current local time and UTC offset hour and minute for a location; Optional input response-format selection is a string with unspecified allowed values; Input location query is a string accepting city name, coordinates or IP address."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve current local time and UTC offset hour and minute for a location\",\"role\":\"operation\",\"value\":\"Retrieve current local time and UTC offset hour and minute for a location\"},{\"name\":\"Optional input response-format selection is a string with unspecified allowed values\",\"role\":\"input\",\"value\":\"Optional input response-format selection is a string with unspecified allowed values\"},{\"name\":\"Input location query is a string accepting city name, coordinates or IP address\",\"role\":\"input\",\"value\":\"Input location query is a string accepting city name, coordinates or IP address\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-013",
+      "arms": {
+        "prose": {
+          "text": "Multiply two integer inputs and return their product."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Multiply two integer inputs and return their product\",\"role\":\"operation\",\"value\":\"Multiply two integer inputs and return their product\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-014",
+      "arms": {
+        "prose": {
+          "text": "Reserve a round-trip flight; This operation is transactional; Primitive types and enumerated domains are unspecified for these scoped slots: departure date, destination airport, destination city, inbound arrival time, inbound departure time, origin airport, origin city, outbound arrival time, outbound departure time, price, return date; Required input and output result airlines: Name of airline; exact categorical domain [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]; Required input and output result departure date: Start date for the trip; Output result destination airport: Airport at the ending city for the trip; Required input and output result destination city: Ending city for the trip; Output result inbound arrival time: Arrival time for the return leg flight; Required input and output result inbound departure time: Departure time for the return leg flight; Output result number stops: Number of layovers in the flight; exact categorical domain [\"0\",\"1\"]; Output result origin airport: Airport at the starting city for the trip; Required input and output result origin city: Starting city for the trip; Output result outbound arrival time: Arrival time for the outbound leg flight; Required input and output result outbound departure time: Departure time for the outbound leg flight; Optional input and output result passengers: Number of passengers in the booking; exact categorical domain [\"1\",\"2\",\"3\",\"4\"]; Output result price: Price of the booking per passenger; Optional input and output result refundable: Whether the booking is refundable or not; exact categorical domain [\"True\",\"False\"]; Required input and output result return date: Date of the return flight; Optional input and output result seating class: Seating class for the booking; exact categorical domain [\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Reserve a round-trip flight\",\"role\":\"operation\",\"value\":\"Reserve a round-trip flight\"},{\"name\":\"Transactional operation\",\"role\":\"scope\",\"value\":\"This operation is transactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: departure date, destination airport, destination city, inbound arrival time, inbound departure time, origin airport, origin city, outbound arrival time, outbound departure time, price, return date\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"Required input and output result airlines: Name of airline; exact categorical domain [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"Required input and output result departure date: Start date for the trip\"},{\"name\":\"destination airport\",\"role\":\"output\",\"value\":\"Output result destination airport: Airport at the ending city for the trip\"},{\"name\":\"destination city\",\"role\":\"input\",\"value\":\"Required input and output result destination city: Ending city for the trip\"},{\"name\":\"inbound arrival time\",\"role\":\"output\",\"value\":\"Output result inbound arrival time: Arrival time for the return leg flight\"},{\"name\":\"inbound departure time\",\"role\":\"input\",\"value\":\"Required input and output result inbound departure time: Departure time for the return leg flight\"},{\"name\":\"number stops\",\"role\":\"output\",\"value\":\"Output result number stops: Number of layovers in the flight; exact categorical domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"origin airport\",\"role\":\"output\",\"value\":\"Output result origin airport: Airport at the starting city for the trip\"},{\"name\":\"origin city\",\"role\":\"input\",\"value\":\"Required input and output result origin city: Starting city for the trip\"},{\"name\":\"outbound arrival time\",\"role\":\"output\",\"value\":\"Output result outbound arrival time: Arrival time for the outbound leg flight\"},{\"name\":\"outbound departure time\",\"role\":\"input\",\"value\":\"Required input and output result outbound departure time: Departure time for the outbound leg flight\"},{\"name\":\"passengers\",\"role\":\"input\",\"value\":\"Optional input and output result passengers: Number of passengers in the booking; exact categorical domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\"]\"},{\"name\":\"price\",\"role\":\"output\",\"value\":\"Output result price: Price of the booking per passenger\"},{\"name\":\"refundable\",\"role\":\"input\",\"value\":\"Optional input and output result refundable: Whether the booking is refundable or not; exact categorical domain [\\\"True\\\",\\\"False\\\"]\"},{\"name\":\"return date\",\"role\":\"input\",\"value\":\"Required input and output result return date: Date of the return flight\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"Optional input and output result seating class: Seating class for the booking; exact categorical domain [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\",\\\"First Class\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-015",
+      "arms": {
+        "prose": {
+          "text": "Fetch a product’s information from the API; Input product identifier is an integer."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch a product’s information from the API\",\"role\":\"operation\",\"value\":\"Fetch a product’s information from the API\"},{\"name\":\"Input product identifier is an integer\",\"role\":\"input\",\"value\":\"Input product identifier is an integer\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-016",
+      "arms": {
+        "prose": {
+          "text": "Fetch a location’s weather forecast; Optional input forecast duration is an integer from 1 through 16 days; Input forecast location is a city or location name string."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch a location’s weather forecast\",\"role\":\"operation\",\"value\":\"Fetch a location’s weather forecast\"},{\"name\":\"Optional input forecast duration is an integer from 1 through 16 days\",\"role\":\"input\",\"value\":\"Optional input forecast duration is an integer from 1 through 16 days\"},{\"name\":\"Input forecast location is a city or location name string\",\"role\":\"input\",\"value\":\"Input forecast location is a city or location name string\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-017",
+      "arms": {
+        "prose": {
+          "text": "Fetch current weather data for a location; Input location latitude is a string; Input location longitude is a string."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch current weather data for a location\",\"role\":\"operation\",\"value\":\"Fetch current weather data for a location\"},{\"name\":\"Input location latitude is a string\",\"role\":\"input\",\"value\":\"Input location latitude is a string\"},{\"name\":\"Input location longitude is a string\",\"role\":\"input\",\"value\":\"Input location longitude is a string\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-018",
+      "arms": {
+        "prose": {
+          "text": "Retrieve the last matches played by a football manager; Input football-manager identifier is an integer; Input last-match-results page is a zero-based integer."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve the last matches played by a football manager\",\"role\":\"operation\",\"value\":\"Retrieve the last matches played by a football manager\"},{\"name\":\"Input football-manager identifier is an integer\",\"role\":\"input\",\"value\":\"Input football-manager identifier is an integer\"},{\"name\":\"Input last-match-results page is a zero-based integer\",\"role\":\"input\",\"value\":\"Input last-match-results page is a zero-based integer\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-019",
+      "arms": {
+        "prose": {
+          "text": "Transfer money from one bank account to another user’s account; This operation is transactional; Primitive types and enumerated domains are unspecified for these scoped slots: amount, recipient account name; Required input and output result account type: The account type of the user; exact categorical domain [\"checking\",\"savings\"]; Required input and output result amount: The amount of money to transfer; Required input and output result recipient account name: The account name of the recipient who is to receive the transfered money; Optional input and output result recipient account type: The account type of the recipient whom the user is transfering money to; exact categorical domain [\"checking\",\"savings\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Transfer money from one bank account to another user’s account\",\"role\":\"operation\",\"value\":\"Transfer money from one bank account to another user’s account\"},{\"name\":\"Transactional operation\",\"role\":\"scope\",\"value\":\"This operation is transactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: amount, recipient account name\"},{\"name\":\"account type\",\"role\":\"input\",\"value\":\"Required input and output result account type: The account type of the user; exact categorical domain [\\\"checking\\\",\\\"savings\\\"]\"},{\"name\":\"amount\",\"role\":\"input\",\"value\":\"Required input and output result amount: The amount of money to transfer\"},{\"name\":\"recipient account name\",\"role\":\"input\",\"value\":\"Required input and output result recipient account name: The account name of the recipient who is to receive the transfered money\"},{\"name\":\"recipient account type\",\"role\":\"input\",\"value\":\"Optional input and output result recipient account type: The account type of the recipient whom the user is transfering money to; exact categorical domain [\\\"checking\\\",\\\"savings\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-020",
+      "arms": {
+        "prose": {
+          "text": "Verify the existence of YouTube videos; Input video publisher is a string naming the channel or individual; Input video hashtags are an array of strings; Input YouTube video title is an exact-title string."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Verify the existence of YouTube videos\",\"role\":\"operation\",\"value\":\"Verify the existence of YouTube videos\"},{\"name\":\"Input video publisher is a string naming the channel or individual\",\"role\":\"input\",\"value\":\"Input video publisher is a string naming the channel or individual\"},{\"name\":\"Input video hashtags are an array of strings\",\"role\":\"input\",\"value\":\"Input video hashtags are an array of strings\"},{\"name\":\"Input YouTube video title is an exact-title string\",\"role\":\"input\",\"value\":\"Input YouTube video title is an exact-title string\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-021",
+      "arms": {
+        "prose": {
+          "text": "Search available houses and allow results to be sorted by rating; Optional input laundry-service requirement is a string; exact allowed values [\"True\",\"False\",\"dontcare\"]; Optional input house occupancy is an integer number of adults; Input minimum house review-rating filter is a string representing 1–5 stars; \"dontcare\" means no preference; exact allowed values [\"1\",\"2\",\"3\",\"4\",\"5\",\"dontcare\"]; Input house-search location is a string in City, State or City, Country format."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Search available houses and allow results to be sorted by rating\",\"role\":\"operation\",\"value\":\"Search available houses and allow results to be sorted by rating\"},{\"name\":\"Optional input laundry-service requirement is a string\",\"role\":\"input\",\"value\":\"Optional input laundry-service requirement is a string; exact allowed values [\\\"True\\\",\\\"False\\\",\\\"dontcare\\\"]\"},{\"name\":\"Optional input house occupancy is an integer number of adults\",\"role\":\"input\",\"value\":\"Optional input house occupancy is an integer number of adults\"},{\"name\":\"Input minimum house review-rating filter is a string representing 1–5 stars\",\"role\":\"input\",\"value\":\"Input minimum house review-rating filter is a string representing 1–5 stars; \\\"dontcare\\\" means no preference; exact allowed values [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\",\\\"5\\\",\\\"dontcare\\\"]\"},{\"name\":\"Input house-search location is a string in City, State or City, Country format\",\"role\":\"input\",\"value\":\"Input house-search location is a string in City, State or City, Country format\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-022",
+      "arms": {
+        "prose": {
+          "text": "Find a bus journey between cities; This operation is nontransactional; Primitive types and enumerated domains are unspecified for these scoped slots: fare, from location, from station, leaving date, leaving time, to location, to station; Output result fare: Fare per ticket for journey; Required input and output result from location: City where bus is leaving from; Output result from station: Station where bus is leaving from; Required input and output result leaving date: Date of bus leaving for journey; Output result leaving time: Time of bus leaving for journey; Required input and output result to location: City where bus is going to; Output result to station: Station where bus is going to; Output result transfers: Number of transfers in journey; exact categorical domain [\"0\",\"1\"]; Optional input and output result travelers: Number of travelers for journey; exact categorical domain [\"1\",\"2\",\"3\",\"4\",\"5\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Find a bus journey between cities\",\"role\":\"operation\",\"value\":\"Find a bus journey between cities\"},{\"name\":\"Nontransactional operation\",\"role\":\"scope\",\"value\":\"This operation is nontransactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: fare, from location, from station, leaving date, leaving time, to location, to station\"},{\"name\":\"fare\",\"role\":\"output\",\"value\":\"Output result fare: Fare per ticket for journey\"},{\"name\":\"from location\",\"role\":\"input\",\"value\":\"Required input and output result from location: City where bus is leaving from\"},{\"name\":\"from station\",\"role\":\"output\",\"value\":\"Output result from station: Station where bus is leaving from\"},{\"name\":\"leaving date\",\"role\":\"input\",\"value\":\"Required input and output result leaving date: Date of bus leaving for journey\"},{\"name\":\"leaving time\",\"role\":\"output\",\"value\":\"Output result leaving time: Time of bus leaving for journey\"},{\"name\":\"to location\",\"role\":\"input\",\"value\":\"Required input and output result to location: City where bus is going to\"},{\"name\":\"to station\",\"role\":\"output\",\"value\":\"Output result to station: Station where bus is going to\"},{\"name\":\"transfers\",\"role\":\"output\",\"value\":\"Output result transfers: Number of transfers in journey; exact categorical domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"travelers\",\"role\":\"input\",\"value\":\"Optional input and output result travelers: Number of travelers for journey; exact categorical domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\",\\\"5\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-023",
+      "arms": {
+        "prose": {
+          "text": "Check an order’s current status by order identifier and product name."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Check an order’s current status by order identifier and product name\",\"role\":\"operation\",\"value\":\"Check an order’s current status by order identifier and product name\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-024",
+      "arms": {
+        "prose": {
+          "text": "Fetch Receita Federal data by tax ID; Optional input maximum age of fetched data is an integer; age units are unspecified."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch Receita Federal data by tax ID\",\"role\":\"operation\",\"value\":\"Fetch Receita Federal data by tax ID\"},{\"name\":\"Optional input maximum age of fetched data is an integer\",\"role\":\"input\",\"value\":\"Optional input maximum age of fetched data is an integer; age units are unspecified\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-025",
+      "arms": {
+        "prose": {
+          "text": "Add a text item to the to-do list for tracking and further processing."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Add a text item to the to-do list for tracking and further processing\",\"role\":\"operation\",\"value\":\"Add a text item to the to-do list for tracking and further processing\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-026",
+      "arms": {
+        "prose": {
+          "text": "Search for round-trip flights to a destination; This operation is nontransactional; Primitive types and enumerated domains are unspecified for these scoped slots: departure date, destination airport, destination city, inbound arrival time, inbound departure time, origin airport, origin city, outbound arrival time, outbound departure time, price, return date; Optional input and output result airlines: Name of airline; exact categorical domain [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]; Required input and output result departure date: Start date for the trip; Output result destination airport: Airport at the ending city for the trip; Required input and output result destination city: Ending city for the trip; Output result inbound arrival time: Arrival time for the return leg flight; Output result inbound departure time: Departure time for the return leg flight; Output result number stops: Number of layovers in the flight; exact categorical domain [\"0\",\"1\"]; Output result origin airport: Airport at the starting city for the trip; Required input and output result origin city: Starting city for the trip; Output result outbound arrival time: Arrival time for the outbound leg flight; Output result outbound departure time: Departure time for the outbound leg flight; Optional input and output result passengers: Number of passengers in the booking; exact categorical domain [\"1\",\"2\",\"3\",\"4\"]; Output result price: Price of the booking per passenger; Optional input and output result refundable: Whether the booking is refundable or not; exact categorical domain [\"True\",\"False\"]; Required input and output result return date: Date of the return flight; Optional input and output result seating class: Seating class for the booking; exact categorical domain [\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Search for round-trip flights to a destination\",\"role\":\"operation\",\"value\":\"Search for round-trip flights to a destination\"},{\"name\":\"Nontransactional operation\",\"role\":\"scope\",\"value\":\"This operation is nontransactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: departure date, destination airport, destination city, inbound arrival time, inbound departure time, origin airport, origin city, outbound arrival time, outbound departure time, price, return date\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"Optional input and output result airlines: Name of airline; exact categorical domain [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"Required input and output result departure date: Start date for the trip\"},{\"name\":\"destination airport\",\"role\":\"output\",\"value\":\"Output result destination airport: Airport at the ending city for the trip\"},{\"name\":\"destination city\",\"role\":\"input\",\"value\":\"Required input and output result destination city: Ending city for the trip\"},{\"name\":\"inbound arrival time\",\"role\":\"output\",\"value\":\"Output result inbound arrival time: Arrival time for the return leg flight\"},{\"name\":\"inbound departure time\",\"role\":\"output\",\"value\":\"Output result inbound departure time: Departure time for the return leg flight\"},{\"name\":\"number stops\",\"role\":\"output\",\"value\":\"Output result number stops: Number of layovers in the flight; exact categorical domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"origin airport\",\"role\":\"output\",\"value\":\"Output result origin airport: Airport at the starting city for the trip\"},{\"name\":\"origin city\",\"role\":\"input\",\"value\":\"Required input and output result origin city: Starting city for the trip\"},{\"name\":\"outbound arrival time\",\"role\":\"output\",\"value\":\"Output result outbound arrival time: Arrival time for the outbound leg flight\"},{\"name\":\"outbound departure time\",\"role\":\"output\",\"value\":\"Output result outbound departure time: Departure time for the outbound leg flight\"},{\"name\":\"passengers\",\"role\":\"input\",\"value\":\"Optional input and output result passengers: Number of passengers in the booking; exact categorical domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\"]\"},{\"name\":\"price\",\"role\":\"output\",\"value\":\"Output result price: Price of the booking per passenger\"},{\"name\":\"refundable\",\"role\":\"input\",\"value\":\"Optional input and output result refundable: Whether the booking is refundable or not; exact categorical domain [\\\"True\\\",\\\"False\\\"]\"},{\"name\":\"return date\",\"role\":\"input\",\"value\":\"Required input and output result return date: Date of the return flight\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"Optional input and output result seating class: Seating class for the booking; exact categorical domain [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\",\\\"First Class\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-027",
+      "arms": {
+        "prose": {
+          "text": "Fetch fixtures and results for a cricket series using RapidAPI; Input cricket-series identifier is an integer."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch fixtures and results for a cricket series using RapidAPI\",\"role\":\"operation\",\"value\":\"Fetch fixtures and results for a cricket series using RapidAPI\"},{\"name\":\"Input cricket-series identifier is an integer\",\"role\":\"input\",\"value\":\"Input cricket-series identifier is an integer\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-028",
+      "arms": {
+        "prose": {
+          "text": "Retrieve all tennis tournaments to be played in a selected year and category, including venue, surface and winners; Input tournament-category selection is a string; its description lists no options, so the allowed domain is unknown; Input tournament year is a string."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve all tennis tournaments to be played in a selected year and category, including venue, surface and winners\",\"role\":\"operation\",\"value\":\"Retrieve all tennis tournaments to be played in a selected year and category, including venue, surface and winners\"},{\"name\":\"Input tournament-category selection is a string\",\"role\":\"input\",\"value\":\"Input tournament-category selection is a string; its description lists no options, so the allowed domain is unknown\"},{\"name\":\"Input tournament year is a string\",\"role\":\"input\",\"value\":\"Input tournament year is a string\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-029",
+      "arms": {
+        "prose": {
+          "text": "Check an order’s current status by order identifier and product name."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Check an order’s current status by order identifier and product name\",\"role\":\"operation\",\"value\":\"Check an order’s current status by order identifier and product name\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-030",
+      "arms": {
+        "prose": {
+          "text": "Retrieve a city name by ZIP code using Ziptastic."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve a city name by ZIP code using Ziptastic\",\"role\":\"operation\",\"value\":\"Retrieve a city name by ZIP code using Ziptastic\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-031",
+      "arms": {
+        "prose": {
+          "text": "Find events in a city; This operation is nontransactional; Primitive types and enumerated domains are unspecified for these scoped slots: address of location, city of event, date, event location, event name, subcategory, time; Output result address of location: Street address of event location; Required input and output result category: Type of event; exact categorical domain [\"Music\",\"Sports\"]; Required input and output result city of event: City where event is happening; Optional input and output result date: Date of occurrence of event; Output result event location: Name of event location; Output result event name: Name of event; Optional input and output result subcategory: Subcategory of event, either a music genre or sport name; Output result time: Time when the event is scheduled to start."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Find events in a city\",\"role\":\"operation\",\"value\":\"Find events in a city\"},{\"name\":\"Nontransactional operation\",\"role\":\"scope\",\"value\":\"This operation is nontransactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: address of location, city of event, date, event location, event name, subcategory, time\"},{\"name\":\"address of location\",\"role\":\"output\",\"value\":\"Output result address of location: Street address of event location\"},{\"name\":\"category\",\"role\":\"input\",\"value\":\"Required input and output result category: Type of event; exact categorical domain [\\\"Music\\\",\\\"Sports\\\"]\"},{\"name\":\"city of event\",\"role\":\"input\",\"value\":\"Required input and output result city of event: City where event is happening\"},{\"name\":\"date\",\"role\":\"input\",\"value\":\"Optional input and output result date: Date of occurrence of event\"},{\"name\":\"event location\",\"role\":\"output\",\"value\":\"Output result event location: Name of event location\"},{\"name\":\"event name\",\"role\":\"output\",\"value\":\"Output result event name: Name of event\"},{\"name\":\"subcategory\",\"role\":\"input\",\"value\":\"Optional input and output result subcategory: Subcategory of event, either a music genre or sport name\"},{\"name\":\"time\",\"role\":\"output\",\"value\":\"Output result time: Time when the event is scheduled to start\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-032",
+      "arms": {
+        "prose": {
+          "text": "Add two integer inputs and return their sum."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Add two integer inputs and return their sum\",\"role\":\"operation\",\"value\":\"Add two integer inputs and return their sum\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-033",
+      "arms": {
+        "prose": {
+          "text": "Fetch live, detailed team and player statistics for a basketball match using RapidAPI; Input basketball-match identifier is an integer."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch live, detailed team and player statistics for a basketball match using RapidAPI\",\"role\":\"operation\",\"value\":\"Fetch live, detailed team and player statistics for a basketball match using RapidAPI\"},{\"name\":\"Input basketball-match identifier is an integer\",\"role\":\"input\",\"value\":\"Input basketball-match identifier is an integer\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-034",
+      "arms": {
+        "prose": {
+          "text": "Predict changes in forest area; Optional boolean input enables or excludes human-activity impacts in the forest-area prediction; Input forest-prediction geographic location is a string; Input forecast horizon is an integer number of future years."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Predict changes in forest area\",\"role\":\"operation\",\"value\":\"Predict changes in forest area\"},{\"name\":\"Optional boolean input enables or excludes human-activity impacts in the forest-area prediction\",\"role\":\"input\",\"value\":\"Optional boolean input enables or excludes human-activity impacts in the forest-area prediction\"},{\"name\":\"Input forest-prediction geographic location is a string\",\"role\":\"input\",\"value\":\"Input forest-prediction geographic location is a string\"},{\"name\":\"Input forecast horizon is an integer number of future years\",\"role\":\"input\",\"value\":\"Input forecast horizon is an integer number of future years\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-035",
+      "arms": {
+        "prose": {
+          "text": "Fetch local weather data using World Weather Online; Optional string input selects whether weather alerts are included: \"yes\" or \"no\"; Optional string input selects whether Air Quality Index data are included: \"yes\" or \"no\"; Optional string input selects response format; \"json\" and \"xml\" are examples, not an exhaustive domain; Optional string input selects output language; its domain is unspecified; Optional integer input selects weather-forecast duration in days; Input weather location is a string accepting city name, town name or geographic coordinates; Optional string input selects weather-update interval; \"1\" means hourly updates as an example, not an exhaustive domain."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch local weather data using World Weather Online\",\"role\":\"operation\",\"value\":\"Fetch local weather data using World Weather Online\"},{\"name\":\"Optional string input selects whether weather alerts are included: \\\"yes\\\" or \\\"no\\\"\",\"role\":\"input\",\"value\":\"Optional string input selects whether weather alerts are included: \\\"yes\\\" or \\\"no\\\"\"},{\"name\":\"Optional string input selects whether Air Quality Index data are included: \\\"yes\\\" or \\\"no\\\"\",\"role\":\"input\",\"value\":\"Optional string input selects whether Air Quality Index data are included: \\\"yes\\\" or \\\"no\\\"\"},{\"name\":\"Optional string input selects response format\",\"role\":\"input\",\"value\":\"Optional string input selects response format; \\\"json\\\" and \\\"xml\\\" are examples, not an exhaustive domain\"},{\"name\":\"Optional string input selects output language\",\"role\":\"input\",\"value\":\"Optional string input selects output language; its domain is unspecified\"},{\"name\":\"Optional integer input selects weather-forecast duration in days\",\"role\":\"input\",\"value\":\"Optional integer input selects weather-forecast duration in days\"},{\"name\":\"Input weather location is a string accepting city name, town name or geographic coordinates\",\"role\":\"input\",\"value\":\"Input weather location is a string accepting city name, town name or geographic coordinates\"},{\"name\":\"Optional string input selects weather-update interval\",\"role\":\"input\",\"value\":\"Optional string input selects weather-update interval; \\\"1\\\" means hourly updates as an example, not an exhaustive domain\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-036",
+      "arms": {
+        "prose": {
+          "text": "Generate a QR code image using API Ninjas; Optional input QR background color is a 6-digit hexadecimal string; Input QR payload is a string to encode; Optional input QR foreground color is a 6-digit hexadecimal string; Input QR output image format is a string: \"png\", \"jpg\", \"jpeg\", \"eps\" or \"svg\"; Optional input QR image size is an integer; output is square with size × size dimensions and dimension units unspecified."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Generate a QR code image using API Ninjas\",\"role\":\"operation\",\"value\":\"Generate a QR code image using API Ninjas\"},{\"name\":\"Optional input QR background color is a 6-digit hexadecimal string\",\"role\":\"input\",\"value\":\"Optional input QR background color is a 6-digit hexadecimal string\"},{\"name\":\"Input QR payload is a string to encode\",\"role\":\"input\",\"value\":\"Input QR payload is a string to encode\"},{\"name\":\"Optional input QR foreground color is a 6-digit hexadecimal string\",\"role\":\"input\",\"value\":\"Optional input QR foreground color is a 6-digit hexadecimal string\"},{\"name\":\"Input QR output image format is a string: \\\"png\\\", \\\"jpg\\\", \\\"jpeg\\\", \\\"eps\\\" or \\\"svg\\\"\",\"role\":\"input\",\"value\":\"Input QR output image format is a string: \\\"png\\\", \\\"jpg\\\", \\\"jpeg\\\", \\\"eps\\\" or \\\"svg\\\"\"},{\"name\":\"Optional input QR image size is an integer\",\"role\":\"input\",\"value\":\"Optional input QR image size is an integer; output is square with size × size dimensions and dimension units unspecified\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-037",
+      "arms": {
+        "prose": {
+          "text": "Buy tickets for a bus journey; This operation is transactional; Primitive types and enumerated domains are unspecified for these scoped slots: fare, from location, from station, leaving date, leaving time, to location, to station; Output result fare: Fare per ticket for journey; Required input and output result from location: City where bus is leaving from; Output result from station: Station where bus is leaving from; Required input and output result leaving date: Date of bus leaving for journey; Required input and output result leaving time: Time of bus leaving for journey; Required input and output result to location: City where bus is going to; Output result to station: Station where bus is going to; Output result transfers: Number of transfers in journey; exact categorical domain [\"0\",\"1\"]; Required input and output result travelers: Number of travelers for journey; exact categorical domain [\"1\",\"2\",\"3\",\"4\",\"5\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Buy tickets for a bus journey\",\"role\":\"operation\",\"value\":\"Buy tickets for a bus journey\"},{\"name\":\"Transactional operation\",\"role\":\"scope\",\"value\":\"This operation is transactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: fare, from location, from station, leaving date, leaving time, to location, to station\"},{\"name\":\"fare\",\"role\":\"output\",\"value\":\"Output result fare: Fare per ticket for journey\"},{\"name\":\"from location\",\"role\":\"input\",\"value\":\"Required input and output result from location: City where bus is leaving from\"},{\"name\":\"from station\",\"role\":\"output\",\"value\":\"Output result from station: Station where bus is leaving from\"},{\"name\":\"leaving date\",\"role\":\"input\",\"value\":\"Required input and output result leaving date: Date of bus leaving for journey\"},{\"name\":\"leaving time\",\"role\":\"input\",\"value\":\"Required input and output result leaving time: Time of bus leaving for journey\"},{\"name\":\"to location\",\"role\":\"input\",\"value\":\"Required input and output result to location: City where bus is going to\"},{\"name\":\"to station\",\"role\":\"output\",\"value\":\"Output result to station: Station where bus is going to\"},{\"name\":\"transfers\",\"role\":\"output\",\"value\":\"Output result transfers: Number of transfers in journey; exact categorical domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"travelers\",\"role\":\"input\",\"value\":\"Required input and output result travelers: Number of travelers for journey; exact categorical domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\",\\\"5\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-038",
+      "arms": {
+        "prose": {
+          "text": "Search for one-way flights; Input preferred airline is a string; \"dontcare\" means no preference; exact allowed values [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\",\"South African Airways\",\"LOT Polish Airlines\",\"LATAM Brasil\",\"dontcare\"]; Input outbound departure date is a YYYY-MM-DD string; Input destination is a string accepting IATA code, airport name or city name; Input number of flight tickets is an integer; Input origin is a string accepting IATA code, airport name or city name; Input cabin seating class is a string; exact allowed values [\"Economy\",\"Premium Economy\",\"Business\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Search for one-way flights\",\"role\":\"operation\",\"value\":\"Search for one-way flights\"},{\"name\":\"Input preferred airline is a string\",\"role\":\"input\",\"value\":\"Input preferred airline is a string; \\\"dontcare\\\" means no preference; exact allowed values [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\",\\\"South African Airways\\\",\\\"LOT Polish Airlines\\\",\\\"LATAM Brasil\\\",\\\"dontcare\\\"]\"},{\"name\":\"Input outbound departure date is a YYYY-MM-DD string\",\"role\":\"input\",\"value\":\"Input outbound departure date is a YYYY-MM-DD string\"},{\"name\":\"Input destination is a string accepting IATA code, airport name or city name\",\"role\":\"input\",\"value\":\"Input destination is a string accepting IATA code, airport name or city name\"},{\"name\":\"Input number of flight tickets is an integer\",\"role\":\"input\",\"value\":\"Input number of flight tickets is an integer\"},{\"name\":\"Input origin is a string accepting IATA code, airport name or city name\",\"role\":\"input\",\"value\":\"Input origin is a string accepting IATA code, airport name or city name\"},{\"name\":\"Input cabin seating class is a string\",\"role\":\"input\",\"value\":\"Input cabin seating class is a string; exact allowed values [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-039",
+      "arms": {
+        "prose": {
+          "text": "Retrieve an IP address’s ZIP code using ip-api.com."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve an IP address’s ZIP code using ip-api.com\",\"role\":\"operation\",\"value\":\"Retrieve an IP address’s ZIP code using ip-api.com\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-040",
+      "arms": {
+        "prose": {
+          "text": "Fetch special competition view data using RapidAPI."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch special competition view data using RapidAPI\",\"role\":\"operation\",\"value\":\"Fetch special competition view data using RapidAPI\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-041",
+      "arms": {
+        "prose": {
+          "text": "Retrieve detailed product information, including color and size availability; Input product-color variant is a string; Red, Blue and Green are examples, not an exhaustive domain; Input product-size variant is a string; S, M, L and XL are examples, not an exhaustive domain."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve detailed product information, including color and size availability\",\"role\":\"operation\",\"value\":\"Retrieve detailed product information, including color and size availability\"},{\"name\":\"Input product-color variant is a string\",\"role\":\"input\",\"value\":\"Input product-color variant is a string; Red, Blue and Green are examples, not an exhaustive domain\"},{\"name\":\"Input product-size variant is a string\",\"role\":\"input\",\"value\":\"Input product-size variant is a string; S, M, L and XL are examples, not an exhaustive domain\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-042",
+      "arms": {
+        "prose": {
+          "text": "Check the amount of money in a user’s bank account; This operation is nontransactional; Primitive types and enumerated domains are unspecified for these scoped slots: balance; Required input and output result account type: The account type of the user; exact categorical domain [\"checking\",\"savings\"]; Output result balance: The amount of money held in a bank account at a given time."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Check the amount of money in a user’s bank account\",\"role\":\"operation\",\"value\":\"Check the amount of money in a user’s bank account\"},{\"name\":\"Nontransactional operation\",\"role\":\"scope\",\"value\":\"This operation is nontransactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: balance\"},{\"name\":\"account type\",\"role\":\"input\",\"value\":\"Required input and output result account type: The account type of the user; exact categorical domain [\\\"checking\\\",\\\"savings\\\"]\"},{\"name\":\"balance\",\"role\":\"output\",\"value\":\"Output result balance: The amount of money held in a bank account at a given time\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-043",
+      "arms": {
+        "prose": {
+          "text": "Fetch trending stickers or creators from the Mojitok sticker store; Input response inclusion is a string selecting \"STICKER_PACK\" or \"CREATOR\" information."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch trending stickers or creators from the Mojitok sticker store\",\"role\":\"operation\",\"value\":\"Fetch trending stickers or creators from the Mojitok sticker store\"},{\"name\":\"Input response inclusion is a string selecting \\\"STICKER_PACK\\\" or \\\"CREATOR\\\" information\",\"role\":\"input\",\"value\":\"Input response inclusion is a string selecting \\\"STICKER_PACK\\\" or \\\"CREATOR\\\" information\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-044",
+      "arms": {
+        "prose": {
+          "text": "Add two floating-point inputs and return their sum."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Add two floating-point inputs and return their sum\",\"role\":\"operation\",\"value\":\"Add two floating-point inputs and return their sum\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-045",
+      "arms": {
+        "prose": {
+          "text": "Search inventory products by criteria; Product color and size defaults are \"any\", outside their declared enums; \"any\" is not added to either allowed input domain, and the default-versus-domain conflict remains unresolved; Input product-category filter is a string; exact allowed values [\"electronics\",\"clothing\",\"books\",\"home appliances\",\"toys\"]; Input product-color filter is a string; exact allowed values [\"red\",\"blue\",\"green\",\"black\",\"white\",\"yellow\"]; Input product-size filter is a string, typically for clothing or shoes; exact allowed values [\"small\",\"medium\",\"large\",\"XL\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Search inventory products by criteria\",\"role\":\"operation\",\"value\":\"Search inventory products by criteria\"},{\"name\":\"Product filter default conflict\",\"role\":\"scope\",\"value\":\"Product color and size defaults are \\\"any\\\", outside their declared enums; \\\"any\\\" is not added to either allowed input domain, and the default-versus-domain conflict remains unresolved\"},{\"name\":\"Input product-category filter is a string\",\"role\":\"input\",\"value\":\"Input product-category filter is a string; exact allowed values [\\\"electronics\\\",\\\"clothing\\\",\\\"books\\\",\\\"home appliances\\\",\\\"toys\\\"]\"},{\"name\":\"Input product-color filter is a string\",\"role\":\"input\",\"value\":\"Input product-color filter is a string; exact allowed values [\\\"red\\\",\\\"blue\\\",\\\"green\\\",\\\"black\\\",\\\"white\\\",\\\"yellow\\\"]\"},{\"name\":\"Input product-size filter is a string, typically for clothing or shoes\",\"role\":\"input\",\"value\":\"Input product-size filter is a string, typically for clothing or shoes; exact allowed values [\\\"small\\\",\\\"medium\\\",\\\"large\\\",\\\"XL\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-046",
+      "arms": {
+        "prose": {
+          "text": "Buy tickets for an event; This operation is transactional; Primitive types and enumerated domains are unspecified for these scoped slots: address of location, city of event, date, event location, event name, time; Output result address of location: Street address of event location; Required input and output result city of event: City where event is happening; Required input and output result date: Date of occurrence of event; Output result event location: Name of event location; Required input and output result event name: Name of event; Required input and output result number of seats: Number of seats to find event tickets for; exact categorical domain [\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\"]; Output result time: Time when the event is scheduled to start."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Buy tickets for an event\",\"role\":\"operation\",\"value\":\"Buy tickets for an event\"},{\"name\":\"Transactional operation\",\"role\":\"scope\",\"value\":\"This operation is transactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: address of location, city of event, date, event location, event name, time\"},{\"name\":\"address of location\",\"role\":\"output\",\"value\":\"Output result address of location: Street address of event location\"},{\"name\":\"city of event\",\"role\":\"input\",\"value\":\"Required input and output result city of event: City where event is happening\"},{\"name\":\"date\",\"role\":\"input\",\"value\":\"Required input and output result date: Date of occurrence of event\"},{\"name\":\"event location\",\"role\":\"output\",\"value\":\"Output result event location: Name of event location\"},{\"name\":\"event name\",\"role\":\"input\",\"value\":\"Required input and output result event name: Name of event\"},{\"name\":\"number of seats\",\"role\":\"input\",\"value\":\"Required input and output result number of seats: Number of seats to find event tickets for; exact categorical domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\",\\\"5\\\",\\\"6\\\",\\\"7\\\",\\\"8\\\",\\\"9\\\"]\"},{\"name\":\"time\",\"role\":\"output\",\"value\":\"Output result time: Time when the event is scheduled to start\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-047",
+      "arms": {
+        "prose": {
+          "text": "Retrieve a YouTube video’s rating by title and publisher."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve a YouTube video’s rating by title and publisher\",\"role\":\"operation\",\"value\":\"Retrieve a YouTube video’s rating by title and publisher\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-048",
+      "arms": {
+        "prose": {
+          "text": "Reserve a one-way flight; This operation is transactional; Primitive types and enumerated domains are unspecified for these scoped slots: departure date, destination airport, destination city, origin airport, origin city, outbound arrival time, outbound departure time, price; Required input and output result airlines: Name of airline; exact categorical domain [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]; Required input and output result departure date: Start date for the trip; Output result destination airport: Airport at the ending city for the trip; Required input and output result destination city: Ending city for the trip; Output result number stops: Number of layovers in the flight; exact categorical domain [\"0\",\"1\"]; Output result origin airport: Airport at the starting city for the trip; Required input and output result origin city: Starting city for the trip; Output result outbound arrival time: Arrival time for the outbound leg flight; Output result outbound departure time: Departure time for the outbound leg flight; Optional input and output result passengers: Number of passengers in the booking; exact categorical domain [\"1\",\"2\",\"3\",\"4\"]; Output result price: Price of the booking per passenger; Optional input and output result refundable: Whether the booking is refundable or not; exact categorical domain [\"True\",\"False\"]; Optional input and output result seating class: Seating class for the booking; exact categorical domain [\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Reserve a one-way flight\",\"role\":\"operation\",\"value\":\"Reserve a one-way flight\"},{\"name\":\"Transactional operation\",\"role\":\"scope\",\"value\":\"This operation is transactional\"},{\"name\":\"Unspecified slot types and domains\",\"role\":\"scope\",\"value\":\"Primitive types and enumerated domains are unspecified for these scoped slots: departure date, destination airport, destination city, origin airport, origin city, outbound arrival time, outbound departure time, price\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"Required input and output result airlines: Name of airline; exact categorical domain [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"Required input and output result departure date: Start date for the trip\"},{\"name\":\"destination airport\",\"role\":\"output\",\"value\":\"Output result destination airport: Airport at the ending city for the trip\"},{\"name\":\"destination city\",\"role\":\"input\",\"value\":\"Required input and output result destination city: Ending city for the trip\"},{\"name\":\"number stops\",\"role\":\"output\",\"value\":\"Output result number stops: Number of layovers in the flight; exact categorical domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"origin airport\",\"role\":\"output\",\"value\":\"Output result origin airport: Airport at the starting city for the trip\"},{\"name\":\"origin city\",\"role\":\"input\",\"value\":\"Required input and output result origin city: Starting city for the trip\"},{\"name\":\"outbound arrival time\",\"role\":\"output\",\"value\":\"Output result outbound arrival time: Arrival time for the outbound leg flight\"},{\"name\":\"outbound departure time\",\"role\":\"output\",\"value\":\"Output result outbound departure time: Departure time for the outbound leg flight\"},{\"name\":\"passengers\",\"role\":\"input\",\"value\":\"Optional input and output result passengers: Number of passengers in the booking; exact categorical domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\"]\"},{\"name\":\"price\",\"role\":\"output\",\"value\":\"Output result price: Price of the booking per passenger\"},{\"name\":\"refundable\",\"role\":\"input\",\"value\":\"Optional input and output result refundable: Whether the booking is refundable or not; exact categorical domain [\\\"True\\\",\\\"False\\\"]\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"Optional input and output result seating class: Seating class for the booking; exact categorical domain [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\",\\\"First Class\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-049",
+      "arms": {
+        "prose": {
+          "text": "Search round-trip flights; Flight departure and return dates remain selectable; descriptions default departure to today and return to seven days from today, while both schema defaults are null, so default execution semantics are unresolved; Input preferred airline is a string; \"dontcare\" means no preference; exact allowed values [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\",\"South African Airways\",\"LOT Polish Airlines\",\"LATAM Brasil\",\"dontcare\"]; Input outbound departure date is a YYYY-MM-DD string; Input destination is a string accepting IATA airport code or city name; Input number of flight tickets is an integer; Input origin is a string accepting IATA airport code or city name; Input return date is a YYYY-MM-DD string; Input cabin seating class is a string; exact allowed values [\"Economy\",\"Premium Economy\",\"Business\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Search round-trip flights\",\"role\":\"operation\",\"value\":\"Search round-trip flights\"},{\"name\":\"Flight date default conflict\",\"role\":\"scope\",\"value\":\"Flight departure and return dates remain selectable; descriptions default departure to today and return to seven days from today, while both schema defaults are null, so default execution semantics are unresolved\"},{\"name\":\"Input preferred airline is a string\",\"role\":\"input\",\"value\":\"Input preferred airline is a string; \\\"dontcare\\\" means no preference; exact allowed values [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\",\\\"South African Airways\\\",\\\"LOT Polish Airlines\\\",\\\"LATAM Brasil\\\",\\\"dontcare\\\"]\"},{\"name\":\"Input outbound departure date is a YYYY-MM-DD string\",\"role\":\"input\",\"value\":\"Input outbound departure date is a YYYY-MM-DD string\"},{\"name\":\"Input destination is a string accepting IATA airport code or city name\",\"role\":\"input\",\"value\":\"Input destination is a string accepting IATA airport code or city name\"},{\"name\":\"Input number of flight tickets is an integer\",\"role\":\"input\",\"value\":\"Input number of flight tickets is an integer\"},{\"name\":\"Input origin is a string accepting IATA airport code or city name\",\"role\":\"input\",\"value\":\"Input origin is a string accepting IATA airport code or city name\"},{\"name\":\"Input return date is a YYYY-MM-DD string\",\"role\":\"input\",\"value\":\"Input return date is a YYYY-MM-DD string\"},{\"name\":\"Input cabin seating class is a string\",\"role\":\"input\",\"value\":\"Input cabin seating class is a string; exact allowed values [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-050",
+      "arms": {
+        "prose": {
+          "text": "Fetch information about an IP address using Toolbench; Optional string input selects response language; the allowed domain is unspecified."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch information about an IP address using Toolbench\",\"role\":\"operation\",\"value\":\"Fetch information about an IP address using Toolbench\"},{\"name\":\"Optional string input selects response language\",\"role\":\"input\",\"value\":\"Optional string input selects response language; the allowed domain is unspecified\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-051",
+      "arms": {
+        "prose": {
+          "text": "Book a selected house; Input house-reservation start date is a YYYY-MM-DD string; Input house-reservation end date is a YYYY-MM-DD string; Input reservation occupancy is an integer number of adults; Input house location is a City, State string."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Book a selected house\",\"role\":\"operation\",\"value\":\"Book a selected house\"},{\"name\":\"Input house-reservation start date is a YYYY-MM-DD string\",\"role\":\"input\",\"value\":\"Input house-reservation start date is a YYYY-MM-DD string\"},{\"name\":\"Input house-reservation end date is a YYYY-MM-DD string\",\"role\":\"input\",\"value\":\"Input house-reservation end date is a YYYY-MM-DD string\"},{\"name\":\"Input reservation occupancy is an integer number of adults\",\"role\":\"input\",\"value\":\"Input reservation occupancy is an integer number of adults\"},{\"name\":\"Input house location is a City, State string\",\"role\":\"input\",\"value\":\"Input house location is a City, State string\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-052",
+      "arms": {
+        "prose": {
+          "text": "Multiply two integer inputs and return their product."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Multiply two integer inputs and return their product\",\"role\":\"operation\",\"value\":\"Multiply two integer inputs and return their product\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-053",
+      "arms": {
+        "prose": {
+          "text": "Fetch a list of cricket teams from Cricbuzz; Input cricket-team type is a string: \"international\", \"league\", \"domestic\" or \"women\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch a list of cricket teams from Cricbuzz\",\"role\":\"operation\",\"value\":\"Fetch a list of cricket teams from Cricbuzz\"},{\"name\":\"Input cricket-team type is a string: \\\"international\\\", \\\"league\\\", \\\"domestic\\\" or \\\"women\\\"\",\"role\":\"input\",\"value\":\"Input cricket-team type is a string: \\\"international\\\", \\\"league\\\", \\\"domestic\\\" or \\\"women\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-054",
+      "arms": {
+        "prose": {
+          "text": "Retrieve detailed product information, including color and size availability; Input product-color variant is a string for requesting specific color details; Input product-size selection is a string; \"all sizes\" requests all size details."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve detailed product information, including color and size availability\",\"role\":\"operation\",\"value\":\"Retrieve detailed product information, including color and size availability\"},{\"name\":\"Input product-color variant is a string for requesting specific color details\",\"role\":\"input\",\"value\":\"Input product-color variant is a string for requesting specific color details\"},{\"name\":\"Input product-size selection is a string\",\"role\":\"input\",\"value\":\"Input product-size selection is a string; \\\"all sizes\\\" requests all size details\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-055",
+      "arms": {
+        "prose": {
+          "text": "Fetch hosts that ran an EcoIndex analysis, ordered by number of requests; Optional input analysis-date lower filter is a YYYY-MM-DD string; Optional input analysis-date upper filter is a YYYY-MM-DD string; Optional input analysis-results page number is an integer; Optional input partial-host-name filter is a string; Optional input number of results per page is an integer; Input analysis-engine version is a string selecting \"v0\" or \"v1\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch hosts that ran an EcoIndex analysis, ordered by number of requests\",\"role\":\"operation\",\"value\":\"Fetch hosts that ran an EcoIndex analysis, ordered by number of requests\"},{\"name\":\"Optional input analysis-date lower filter is a YYYY-MM-DD string\",\"role\":\"input\",\"value\":\"Optional input analysis-date lower filter is a YYYY-MM-DD string\"},{\"name\":\"Optional input analysis-date upper filter is a YYYY-MM-DD string\",\"role\":\"input\",\"value\":\"Optional input analysis-date upper filter is a YYYY-MM-DD string\"},{\"name\":\"Optional input analysis-results page number is an integer\",\"role\":\"input\",\"value\":\"Optional input analysis-results page number is an integer\"},{\"name\":\"Optional input partial-host-name filter is a string\",\"role\":\"input\",\"value\":\"Optional input partial-host-name filter is a string\"},{\"name\":\"Optional input number of results per page is an integer\",\"role\":\"input\",\"value\":\"Optional input number of results per page is an integer\"},{\"name\":\"Input analysis-engine version is a string selecting \\\"v0\\\" or \\\"v1\\\"\",\"role\":\"input\",\"value\":\"Input analysis-engine version is a string selecting \\\"v0\\\" or \\\"v1\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-056",
+      "arms": {
+        "prose": {
+          "text": "Fetch actors and actresses by specified birth day and month from the Online Movie Database via RapidAPI; Input birth day is an integer; Input birth month is an integer."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Fetch actors and actresses by specified birth day and month from the Online Movie Database via RapidAPI\",\"role\":\"operation\",\"value\":\"Fetch actors and actresses by specified birth day and month from the Online Movie Database via RapidAPI\"},{\"name\":\"Input birth day is an integer\",\"role\":\"input\",\"value\":\"Input birth day is an integer\"},{\"name\":\"Input birth month is an integer\",\"role\":\"input\",\"value\":\"Input birth month is an integer\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-057",
+      "arms": {
+        "prose": {
+          "text": "Retrieve an IP address’s latitude and longitude using ip-api.com."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Retrieve an IP address’s latitude and longitude using ip-api.com\",\"role\":\"operation\",\"value\":\"Retrieve an IP address’s latitude and longitude using ip-api.com\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-058",
+      "arms": {
+        "prose": {
+          "text": "Query product availability, stock updates, size availability, color availability and bulk availability; Inventory wording mentions stock updates, while the color and size inputs describe checking updates and quantity describes querying availability; whether stock mutation is available is unresolved and no mutation capability is inferred; Input stock-update-check color filter is a string; Red, Blue and Green are examples, not an exhaustive domain; Input bulk-availability quantity is an integer number of items being queried; Input stock-update-check sizes are an array of strings; S, M and L are examples, not an exhaustive domain."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Query product availability, stock updates, size availability, color availability and bulk availability\",\"role\":\"operation\",\"value\":\"Query product availability, stock updates, size availability, color availability and bulk availability\"},{\"name\":\"Inventory stock updates ambiguity\",\"role\":\"scope\",\"value\":\"Inventory wording mentions stock updates, while the color and size inputs describe checking updates and quantity describes querying availability; whether stock mutation is available is unresolved and no mutation capability is inferred\"},{\"name\":\"Input stock-update-check color filter is a string\",\"role\":\"input\",\"value\":\"Input stock-update-check color filter is a string; Red, Blue and Green are examples, not an exhaustive domain\"},{\"name\":\"Input bulk-availability quantity is an integer number of items being queried\",\"role\":\"input\",\"value\":\"Input bulk-availability quantity is an integer number of items being queried\"},{\"name\":\"Input stock-update-check sizes are an array of strings\",\"role\":\"input\",\"value\":\"Input stock-update-check sizes are an array of strings; S, M and L are examples, not an exhaustive domain\"}]"
+        }
+      }
+    }
+  ]
+}

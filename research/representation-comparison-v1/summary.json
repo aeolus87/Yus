@@ -1,0 +1,118 @@
+{
+  "status": "fixed_packaging_comparison_complete_no_model_improvement_claim",
+  "findings": {
+    "prose": {
+      "semantic_pass": 56,
+      "semantic_fail": 1,
+      "semantic_unresolved": 1,
+      "within48_regardless_of_semantics": 33,
+      "overflow_regardless_of_semantics": 25,
+      "qualified_contracts": 33,
+      "coverage": {
+        "matched_occurrences": 81,
+        "all_options": 110,
+        "all_menus": 36,
+        "qualified_occurrences": 40,
+        "unmatched_options": 29,
+        "fully_qualified_menus": [
+          "case-05",
+          "case-08",
+          "case-21",
+          "case-23",
+          "case-25",
+          "case-31"
+        ]
+      }
+    },
+    "named_facts": {
+      "semantic_pass": 56,
+      "semantic_fail": 1,
+      "semantic_unresolved": 1,
+      "within48_regardless_of_semantics": 6,
+      "overflow_regardless_of_semantics": 52,
+      "qualified_contracts": 6,
+      "coverage": {
+        "matched_occurrences": 81,
+        "all_options": 110,
+        "all_menus": 36,
+        "qualified_occurrences": 6,
+        "unmatched_options": 29,
+        "fully_qualified_menus": [
+          "case-21",
+          "case-23"
+        ]
+      }
+    }
+  },
+  "denominators": {
+    "contracts": 58,
+    "fields": 221,
+    "source_leaves": 1919,
+    "facts": 273,
+    "matched_occurrences": 81,
+    "all_options": 110,
+    "all_menus": 36
+  },
+  "semantic_review": {
+    "pass_both_arms": 56,
+    "failed_contracts": [
+      "contract-049"
+    ],
+    "unresolved_contracts": [
+      "contract-058"
+    ],
+    "reason": "049 has three incorrect default-to-fact mappings;058 has unresolved stock mutation scope. Neither is qualified; no second correction."
+  },
+  "token_statistics": {
+    "prose": {
+      "median_all58": 44.0,
+      "min_all58": 11,
+      "max_all58": 424,
+      "unknown_tokens": 0
+    },
+    "named_facts": {
+      "median_all58": 145.5,
+      "min_all58": 43,
+      "max_all58": 960,
+      "unknown_tokens": 0
+    }
+  },
+  "example": {
+    "contract": "contract-001",
+    "sentence": "Add two integer inputs and return their sum.",
+    "sentence_tokens": 11,
+    "named_json_tokens": 43
+  },
+  "paired_qualification_counts": {
+    "both_qualify": 6,
+    "prose_only": 27,
+    "named_facts_only": 0,
+    "neither_qualifies": 25
+  },
+  "critical_examples": {
+    "contract-034": {
+      "prose": 48,
+      "named_facts": 183
+    },
+    "contract-035": {
+      "prose": 138,
+      "named_facts": 435
+    },
+    "contract-055": {
+      "prose": 109,
+      "named_facts": 379
+    }
+  },
+  "historical_context": "Current prose covers the same six complete menus as the previous rule, with33 rather than34 qualified contracts under a different, more explicit projection/audit. This is not a matched historical format improvement estimate.",
+  "interpretation": "For these exact common values and serializers, named JSON consumes more input tokens and qualifies fewer contracts/menus. Not proof against every structured representation; no accuracy, refusal, latency or generalization result.",
+  "tokenizer_execution_note": "The tokenizer emitted a762>512 warning for an overlong accounting string. No model received it, no clipping occurred, and all overflow results remain recorded. Maximum selector strings: prose424 and JSON960 tokens. Uncased normalization can erase literal distinctions despite0UNK; text review does not establish encoder comprehension.",
+  "model_inference": false,
+  "training": false,
+  "runtime_changed": false,
+  "legacy_labels_or_splits_changed": false,
+  "bindings": {
+    "research/representation-comparison-v1/comparison.json": "6e5fb27763309d5f873e4b602b54a1c8cc92522542cc22acf5931dd9c430b519",
+    "research/representation-comparison-v1/finalsemantic-review-02.json": "9d347725595e98b87b7d76e179f9efaa5167f66105ef00e8456b17c49ed9bb05",
+    "research/representation-comparison-v1/semantic-seal.json": "121b97268c471ecd480c6c213b512236bd55aeb46c53f5fc368e463c75eee071"
+  }
+}

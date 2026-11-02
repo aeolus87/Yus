@@ -1,0 +1,49 @@
+{
+  "status": "frozen_before_ledger_curation_no_model_work",
+  "question": "Packaging-only: exact shared self-contained values as compact clauses versus minified name/role/value JSON. Not an optimization of all possible formats.",
+  "mandatory_inputs": [
+    "researcher-proposal.json",
+    "proposal-review.json",
+    "independent-criteria.json"
+  ],
+  "bindings": {
+    "research/representation-comparison-v1/researcher-proposal.json": "ed5e225fcb9960b28aeafbc8cfe383932813481c91e614969dbf155e4831a80b",
+    "research/representation-comparison-v1/proposal-review.json": "316d71dd2b28c955d45d0a0da733b8a49b6a779bc546c6ee666ce12d37c24fc6",
+    "research/representation-comparison-v1/independent-criteria.json": "a4f4038b77f38bd695d4955b405d9fe6de5b4745b7949006f717c169cf5a37dd",
+    "src/yus/representation_comparison.py": "289b3b0d055e52d31650b2db16cf23df2621fadc4b42f30911584b317ce3d919",
+    "research/compact-contract-v1/source-packet.json": "493c90b3ee45fc8ada4007749c8cbe31ed7e878891a98bb1063e6f17c5222dc2"
+  },
+  "naming_policy": "Readable source-derived concept per fact, no invented shorthand or external dictionary. Name and role add no semantics beyond the self-contained value. Never inspect token lengths during curation.",
+  "ordering": "First operation fact(s), then scope facts, then fields in source packet order, within each field source clause order. Merge equivalent facts into earlier fact with all anchors and field links retained. Sequential f001 IDs in render order.",
+  "roles": [
+    "operation",
+    "input",
+    "output",
+    "restriction",
+    "condition",
+    "scope"
+  ],
+  "rendering": "Exact code in bound representation_comparison.py. No wrapper/prefix. Prose joins unmodified values with semicolon-space and appends final period. JSON array has fixed name,role,value key order, ensure_ascii=False, minified separators. Full JSON fed to tokenizer.",
+  "ledger_schema": "Proposal concrete_output_schema except renderings/tokenization/qualification produced mechanically later; source_refs are existing evidence IDs. field_audit subclaims and scope_audit jointly account for EVERY normalized contract leaf using exact JSON pointers and typed source_value. Include empty containers. No query/map/model access.",
+  "audit_schema": "Each leaf entry has pointer, source_value, meaning, disposition fact/readiness_only/unresolved, fact_ids, specific reason. Every native field has source_pointer and subclaims. scope_audit covers all remaining contract leaves. Unknowns faithfully rendered; independently decide whether each prevents qualification.",
+  "tokenization": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "algorithm": "Bert WordPiece uncased, not BPE/tiktoken",
+    "add_special_tokens": true,
+    "truncation": false,
+    "limit": 48,
+    "accounting": "Exact serialized UTF8 hash, full repeat-encoded token ID digest and counts. No textual decode equality required. Record tokenizer file hashes and package versions at execution; no encoder weights loaded."
+  },
+  "primary_tokenizer_sources": [
+    "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/blob/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json",
+    "https://huggingface.co/docs/tokenizers/api/normalizers#tokenizers.normalizers.BertNormalizer",
+    "https://huggingface.co/docs/transformers/model_doc/bert#transformers.BertTokenizer"
+  ],
+  "guardrails": [
+    "One all58/221 source-only ledger, independent bidirectional semantic audit for both arms, one factual correction maximum with originals retained.",
+    "No edits for overflow or comparative token advantage; no length feedback to curator.",
+    "No inference, training, query/label reading, historical edits, runtime activation or new SDK contract.",
+    "Mechanical menu accounting only after ledger/render/semantic freeze, projecting IDs without requests or labels. All58/81/110/36 denominators including failures."
+  ]
+}

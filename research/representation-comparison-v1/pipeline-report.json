@@ -1,0 +1,58 @@
+{
+  "status": "blocked",
+  "experiment_kind": "representation_comparison",
+  "reason": "Source-only comparison completed: sentences qualify 33/58 definitions versus named JSON 6/58. No new model test is qualified.",
+  "scope": "Prefer the reviewed sentence subset for this fixed 48-token input; preserve named facts internally for audit. Only 6/36 complete menus qualify, the same six as before. Qualify a fresh-source input and evaluation plan for long tools before another model run. No accuracy or speed was measured.",
+  "comparison_counts": {
+    "contracts": 58,
+    "fields": 221,
+    "prose_qualified": 33,
+    "named_facts_qualified": 6,
+    "prose_full_menus": 6,
+    "named_facts_full_menus": 2
+  },
+  "stages": [
+    {
+      "stage": "protocol_review",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "source_ledger",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "semantic_review",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "token_accounting",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "menu_coverage",
+      "status": "passed",
+      "seconds": null
+    },
+    {
+      "stage": "test_readiness",
+      "status": "blocked",
+      "seconds": null
+    }
+  ],
+  "checks": {
+    "source_and_all_field_accounting_complete": true,
+    "same_fact_values_both_arms": true,
+    "no_truncation": true,
+    "all_contracts_semantically_qualified": false,
+    "new_model_test_qualified": false
+  },
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "model_inference": false,
+  "model_trained": false,
+  "runtime_activated": false
+}

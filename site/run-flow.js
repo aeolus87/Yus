@@ -12,13 +12,23 @@ const definitions=[
  ['Check new examples',['development-baseline','development-candidate','calibration'],'Check examples that were not used to teach the model.'],
  ['Final test',['evaluation-baseline','evaluation-candidate'],'Measure the original and new models on the reserved final test.']
 ];
-function name(r){const n=r.name||'';if(n.startsWith('input-diagnostic-'))return 'Frozen input trace';if(n.startsWith('requirement-pilot-'))return 'Requirement evidence pilot';if(n.startsWith('training-audit-'))return 'Training reliability audit';if(n.startsWith('frozen-picker-'))return `Refusal check · attempt ${Number(n.split('-').at(-1))}`;if(n.startsWith('applicability-bce-'))return `Model experiment #${Number(n.split('-').at(-1))}`;if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('seed-contract-repair-'))return 'Data check · repaired seed';if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
+function name(r){const n=r.name||'';if(n.startsWith('representation-comparison-'))return 'Sentences vs named facts';if(n.startsWith('input-diagnostic-'))return 'Frozen input trace';if(n.startsWith('requirement-pilot-'))return 'Requirement evidence pilot';if(n.startsWith('training-audit-'))return 'Training reliability audit';if(n.startsWith('frozen-picker-'))return `Refusal check · attempt ${Number(n.split('-').at(-1))}`;if(n.startsWith('applicability-bce-'))return `Model experiment #${Number(n.split('-').at(-1))}`;if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('seed-contract-repair-'))return 'Data check · repaired seed';if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
 function state(stages){return stages.some(s=>s.status==='failed')?'failed':stages.some(s=>s.status==='blocked')?'blocked':stages.length&&stages.every(s=>s.status==='passed')?'passed':stages.length?'pending':'unreached';}
 function step(title,raw,description){return {title,raw,description,status:state(raw),seconds:raw.length&&raw.every(s=>typeof s.seconds==='number')?raw.reduce((a,s)=>a+s.seconds,0):null};}
 function flow(r){let nodes=[],note='Follow the arrows. Click a step for details. These are grouped phases; individual scoring jobs can be interleaved.';
  if(r.kind==='engineering_smoke'){
  const defs=[['Lock the setup',['freeze'],definitions[2][2]],['Try a tiny practice batch',['smoke'],'Use artificial requests to test learning, saving and loading. This measures the machinery, not accuracy.']];
  if(r.stages.some(s=>s.name.startsWith('smoke-score')||s.name==='smoke-binding'))defs.push(['Remember the saved model',['smoke-binding'],'Record the saved model fingerprint so later checks use the same files.'],['Check the original model',['smoke-score-baseline'],'Load and score the original model in a fresh process.'],['Check the saved test model',['smoke-score-candidate'],'Load and score the saved practice model in a fresh process.']);
+ nodes=defs.map(([t,keys,d])=>step(t,r.stages.filter(s=>keys.includes(s.name)),d));
+ }else if((r.name||'').startsWith('representation-comparison-')){
+ note='Source-only input checks. No model was scored or trained.';
+ const defs=[
+ ['Agree on preservation rules',['protocol_review'],'Researcher and independent verifier freeze one shared fact list and equal token accounting before curation.'],
+ ['Write source-backed facts',['source_ledger'],'Account for every original definition and field without looking at requests, answers or token lengths.'],
+ ['Independently check meaning',['semantic_review'],'Check operations, types, allowed values, conditions and unknowns in both formats. Software accounting alone cannot prove meaning.'],
+ ['Count complete inputs',['token_accounting'],'Count exact sentences and full named-fact JSON, including keys and special tokens. Nothing is cut short.'],
+ ['Check complete menus',['menu_coverage'],'Every original action must qualify for a full menu to qualify. Missing definitions and overflows stay visible.'],
+ ['Qualify a new model test',['test_readiness'],'No model was run. A separate fresh-source evaluation design must be reviewed before testing again.']];
  nodes=defs.map(([t,keys,d])=>step(t,r.stages.filter(s=>keys.includes(s.name)),d));
  }else if((r.name||'').startsWith('input-diagnostic-')){
  const defs=[

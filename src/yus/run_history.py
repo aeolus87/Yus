@@ -91,6 +91,13 @@ def standard_run(directory,repo):
             if number(value) is not None:metrics.append({'label':'Audit: '+key.replace('_',' '),'value':value,'unit':'count'})
         code_hash=files.get(str(repo/'src/yus/requirement_pilot.py')) or files.get(str(repo/'src/yus/training_label_audit.py'))
     trace_rows=[]
+    if (report or {}).get('experiment_kind')=='representation_comparison':
+        result=safe(report.get('reason'))
+        labels={'contracts':'Tool definitions checked','fields':'Fields checked','prose_qualified':'Reviewed sentences that fit','named_facts_qualified':'Reviewed named facts that fit','prose_full_menus':'Complete menus: sentences','named_facts_full_menus':'Complete menus: named facts'}
+        for key,label in labels.items():
+            value=report.get('comparison_counts',{}).get(key)
+            if number(value) is not None:metrics.append({'label':label,'value':value,'unit':'count'})
+        code_hash=files.get(str(repo/'src/yus/representation_comparison.py'))
     if (report or {}).get('experiment_kind')=='compact_input_sensitivity':
         result=safe(report.get('reason'))
         diagnostic=report.get('diagnostic',{})

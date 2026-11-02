@@ -1,0 +1,40 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "tokenizer_class": "BertTokenizer",
+  "normalizer": {
+    "type": "BertNormalizer",
+    "clean_text": true,
+    "handle_chinese_chars": true,
+    "strip_accents": null,
+    "lowercase": true
+  },
+  "special_tokens": {
+    "unk_token": "[UNK]",
+    "sep_token": "[SEP]",
+    "pad_token": "[PAD]",
+    "cls_token": "[CLS]",
+    "mask_token": "[MASK]"
+  },
+  "tokenizer_files_sha256": {
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+    "tokenizer_config.json": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+    "config.json": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41"
+  },
+  "packages": {
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3"
+  },
+  "add_special_tokens": true,
+  "truncation": false,
+  "wrapper": "",
+  "token_limit": 48,
+  "renderer_sha256": "289b3b0d055e52d31650b2db16cf23df2621fadc4b42f30911584b317ce3d919",
+  "measurement_code_sha256": "5ca5a0d064b481d112161afc10a4fa229b18fc71c76702472a892b00543852eb",
+  "encoder_weights_loaded": false,
+  "text_decode_roundtrip_required": false,
+  "tokenizer_limitation": "Uncasing/normalization may erase literal distinctions. Text-level semantic review is not proof of encoder comprehension.",
+  "unk_token_id": 100
+}

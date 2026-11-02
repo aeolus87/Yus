@@ -148,3 +148,17 @@ def test_input_trace_exposes_individual_choices_without_raw_requests_or_accuracy
     assert detail['trace_rows']==[{'id':'d1','reference_kind':'supported','old_choice':'a','enriched_choice':'a','old_reference_hit':True,'enriched_reference_hit':True}]
     assert 'private request' not in json.dumps(detail)
     assert all('accuracy' not in m['label'].lower() for m in detail['metrics'])
+
+def test_representation_audit_publishes_only_input_counts_not_source_text(tmp_path):
+    history,directory=fixture(tmp_path,'research_gates_passed')
+    report=json.loads((directory/'report.json').read_text())
+    report.update(experiment_kind='representation_comparison',reason='Source-only packaging audit',
+        comparison_counts={'contracts':58,'fields':221,'prose_qualified':2,'named_facts_qualified':0,
+                           'prose_full_menus':0,'named_facts_full_menus':0,'private_text':'native secret'},
+        ledger={'source':'native secret'})
+    save(directory/'report.json',report);history.sync(force=True)
+    detail=history.detail(history.list()['runs'][0]['id'])
+    assert detail['outcome']=='Source-only packaging audit'
+    assert len(detail['metrics'])==6
+    assert detail['metrics'][0]=={'label':'Tool definitions checked','value':58,'unit':'count'}
+    assert 'native secret' not in json.dumps(detail)

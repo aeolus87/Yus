@@ -1,0 +1,704 @@
+{
+  "version": "independent-representation-comparison-v1",
+  "status": "sealed_before_candidate_or_proposal_access",
+  "sealed_at_utc": "2026-11-02T04:57:56.311754+00:00",
+  "author_role": "independent verifier",
+  "scope": "Offline source-only comparison of compact sentences and named capability facts. Availability after clarification, not immediate call execution. No training, runtime changes, inference or performance claims.",
+  "allowed_inputs": [
+    {
+      "path": "research/compact-contract-v1/source-packet.json",
+      "sha256": "493c90b3ee45fc8ada4007749c8cbe31ed7e878891a98bb1063e6f17c5222dc2"
+    },
+    {
+      "path": "research/compact-contract-v1/rule.json",
+      "sha256": "f26241a15ccecf9574748ddfbfbd88e483bff14977f155d69204e1320c4c546f"
+    },
+    {
+      "path": "research/compact-contract-v1/independent-inventory.json",
+      "sha256": "90a83ee0201c9d50f7be0bf286310cecbd7107201cf1c40e3da71374fbd2d208"
+    }
+  ],
+  "access_attestation": {
+    "read_only_inputs": [
+      "source-packet.json",
+      "rule.json",
+      "independent-inventory.json"
+    ],
+    "not_accessed": [
+      "queries",
+      "occurrences",
+      "labels",
+      "model traces",
+      "outcomes",
+      "researcher proposal",
+      "candidate representations"
+    ],
+    "note": "Directory filenames were inventoried; no forbidden file contents were accessed."
+  },
+  "population": {
+    "contracts": 58,
+    "scoped_fields": 221,
+    "selection": "Every exact source contract, including duplicate tool names, difficult schemas, unresolved semantics and overflows. Never merge by tool name or remove a contract because it fails."
+  },
+  "semantic_gates": [
+    {
+      "id": "S1",
+      "criterion": "Retain exact operation, object, outputs, transaction/search distinction, temporal scope and every explicit operation or scope restriction. Do not upgrade retrieval to mutation or result-only attributes to input filters."
+    },
+    {
+      "id": "S2",
+      "criterion": "Retain each declared filter, sort, output addition, selectable response format/language, time granularity, forecasting horizon/factor and optional/default-off mode. A default is not a fixed limitation."
+    },
+    {
+      "id": "S3",
+      "criterion": "Retain restrictive domains and exact permitted enum/categorical alternatives, ranges and bounds, integer versus float/real distinction, relevant collection/item types, formats and conditional restrictions. Neither examples nor defaults establish an exhaustive allowed domain. A shortened range is valid only when logically identical to the explicitly listed values, preserving holes and endpoints."
+    },
+    {
+      "id": "S4",
+      "criterion": "Every fact must be entailed by the quoted source in its exact scoped intent. Quote overlap is insufficient: review qualifiers, negation, direction, input/result roles, units and field associations. Never import sibling-intent capabilities."
+    },
+    {
+      "id": "S5",
+      "criterion": "Missing types/requiredness/domain and conflicting descriptions/defaults remain unknown or unresolved. Do not fabricate booleans from string True/False, infer numerical types for SGD slots, invent requiredness, repair malformed schemas or resolve source contradictions by assumption."
+    },
+    {
+      "id": "S6",
+      "criterion": "Compare both representations against the same source inventory and source evidence, not against one another alone. All critical facts require explicit retained/lost/contradicted/unresolved dispositions and exact representation spans or counted named-key paths. Inventory judgments may be challenged only with source evidence and an audit record, never candidate length or outcome feedback."
+    }
+  ],
+  "field_accounting": {
+    "required": "All 221 fields exactly once per representation, attached to original contract and fingerprint. Record routing, readiness-only or unresolved; source evidence, reason and representation evidence required. Operation facts also separately checked.",
+    "readiness_only_test": "Only exact argument names/wire encodings, binding a particular target already specified by the operation, required-value binding and defaults may be deferred when no capability or restrictive domain is lost. Integer target-ID domain remains routing-relevant. A field with both routing and readiness information must retain routing information.",
+    "sidecar_test": "Full native contract remains unchanged for execution provenance. Report all sidecar-only facts and bytes/tokens separately. If a selector needs sidecar information to recover a capability, restriction, type, enum or condition, that information belongs in the routing budget; sidecar access cannot rescue a semantic failure."
+  },
+  "budget_and_false_compression": {
+    "limit_tokens_per_contract": 48,
+    "comparison_unit": "Exact complete selector-visible per-contract representation, serialized deterministically without truncation.",
+    "counted": "Values plus named keys, punctuation, separators, braces, role/type tags, contract/tool name when made visible, shorthand definitions and any per-contract meaning-bearing metadata. Both arms use identical pinned tokenizer and equal common-wrapper policy. Publish exact strings and per-contract counts.",
+    "shared_information": "Common dictionaries, schemas, tag legends and decoder instructions that convey semantics must be included in total selector input accounting. Predeclare amortization and also report unamortized cost; do not call a contract <=48 if it relies on uncounted per-contract facts elsewhere. An opaque tag requiring a lookup is not self-contained semantic preservation.",
+    "unqualified": "Over 48, unresolved critical meaning, missing critical fact, unsupported claim, missing field disposition, uncounted semantic key/dictionary/sidecar or unverifiable serialization. No truncation, selective enum removal, silent fallback or relabeling critical information as readiness to qualify.",
+    "fairness": "Use one frozen source-backed representation per contract in each arm. No query-adaptive rendering, outcome-informed editing, different tokenizer, decoder, wrapper, hidden expansion or source access advantage."
+  },
+  "comparison_record": {
+    "per_contract": [
+      "id",
+      "source_fingerprint",
+      "arm",
+      "exact_visible_serialization",
+      "tokenizer_id_and_revision",
+      "token_count",
+      "operation_review",
+      "critical_fact_reviews",
+      "all_field_dispositions",
+      "readiness_sidecar_account",
+      "unknowns_and_conflicts",
+      "unsupported_claims",
+      "semantic_pass",
+      "budget_pass",
+      "qualification",
+      "failure_reasons"
+    ],
+    "paired_outcomes": [
+      "both qualify",
+      "sentence only qualifies",
+      "named facts only qualify",
+      "neither qualifies"
+    ],
+    "claim_rule": "A gain requires semantic preservation and honest equal-budget qualification. Smaller text with lost meaning is not a gain. Report readability/structure judgments separately from token or semantic results."
+  },
+  "later_mechanical_denominators": {
+    "freeze_before_analysis": true,
+    "contract_denominator": 58,
+    "field_denominator": 221,
+    "requirements": "Report all 58 arm results and paired outcomes, all 221 field dispositions, source critical-fact denominators, overflows, semantic failures and unresolveds. Later full-menu applicability must count every intended menu and every member, including unmatched/ambiguous native matches and any menu with an unqualified member. Use a predeclared all-members-qualified menu rule; report complete and partial coverage separately. Never compute main coverage only among survivors or only among successfully matched rows. Exact fingerprint equality alone does not prove API identity or source independence.",
+    "forbidden_here": "No query/label/model evaluation is authorized by this criteria seal."
+  },
+  "source_risk_probes": [
+    "003: latest 100; country ISO code and experimental conjunction caveat; full declared languages/topics; media outputs.",
+    "006 versus 045: distinct category/color/size enums; default any outside enum does not enlarge domain.",
+    "008/014/026/048: exact flight intent and role scope, airline/passenger/class enums, stops/output information and return-leg distinctions.",
+    "009/013/044: integer versus float, units and explicit activity/goal/sex restrictions.",
+    "016/018: 1..16 day forecast and zero-based pagination.",
+    "021: rating sorting in operation and minimum-rating filtering in field both retained; no invented sort argument.",
+    "028: incomplete category options remain unknown; atpgs default does not fill list.",
+    "034/035: human impact can be enabled; alerts/AQI/output language/update interval are capabilities despite defaults; examples not exhaustive enums.",
+    "036: six-digit hex foreground/background, square size and exact format choices.",
+    "019/022/031/037/042/046: categorical sets and per-ticket/per-account meanings; result-only address/station/time/fare does not become filtering.",
+    "038/049: function schemas differ from SGD flight schemas; date formats and airport/city choices; dynamic dates conflict with null defaults remains visible in audit.",
+    "040: header host/referer defaults do not imply host restriction.",
+    "055: date interval, partial hostname, pagination/size, v0/v1 and request-count ordering.",
+    "058: bulk quantity and collection sizes; stock updates wording does not authorize invented write semantics."
+  ],
+  "frozen_population": [
+    {
+      "id": "contract-001",
+      "source_fingerprint": "018864ff44686702e0db49b2728d011d1d8fe366be85b18142f998dd7f42042c",
+      "field_ids": [
+        "parameter:a",
+        "parameter:b"
+      ]
+    },
+    {
+      "id": "contract-002",
+      "source_fingerprint": "04f01c246c433e111431eea551537ab327c10fc28831c5211bc79f99bf990964",
+      "field_ids": [
+        "parameter:tournament_id",
+        "parameter:year"
+      ]
+    },
+    {
+      "id": "contract-003",
+      "source_fingerprint": "093ec0fb3d2a27b9ead4ca65fcf2af270e1e199448e54743c58c95b1fe486242",
+      "field_ids": [
+        "parameter:country",
+        "parameter:lang",
+        "parameter:media",
+        "parameter:topic"
+      ]
+    },
+    {
+      "id": "contract-004",
+      "source_fingerprint": "17f9d099a277898a229583c6dcca67cedd051a0ca35e54f7691b34dd53405639",
+      "field_ids": [
+        "parameter:page"
+      ]
+    },
+    {
+      "id": "contract-005",
+      "source_fingerprint": "1ec058865355b7a2c6d6a2c21daf0db499586830d32affcc1757f79c360a80ca",
+      "field_ids": [
+        "parameter:query",
+        "parameter:social_networks"
+      ]
+    },
+    {
+      "id": "contract-006",
+      "source_fingerprint": "2245f36bb25eaaae9f352bb4e1148337f7c23cb3468768c0bbb8ed95a28f18a7",
+      "field_ids": [
+        "parameter:category",
+        "parameter:color",
+        "parameter:size"
+      ]
+    },
+    {
+      "id": "contract-007",
+      "source_fingerprint": "26a61398d33925ff0adf9c2d8b806a1de23ee4e8977e51b6b064bb98574a75f8",
+      "field_ids": [
+        "parameter:color",
+        "parameter:product_id",
+        "parameter:sizes"
+      ]
+    },
+    {
+      "id": "contract-008",
+      "source_fingerprint": "307b42f48174218726da8a259b49c4301ea4827b151d2bbe5348a34b2b16c6f1",
+      "field_ids": [
+        "slot:airlines",
+        "slot:departure_date",
+        "slot:destination_airport",
+        "slot:destination_city",
+        "slot:number_stops",
+        "slot:origin_airport",
+        "slot:origin_city",
+        "slot:outbound_arrival_time",
+        "slot:outbound_departure_time",
+        "slot:passengers",
+        "slot:price",
+        "slot:refundable",
+        "slot:seating_class"
+      ]
+    },
+    {
+      "id": "contract-009",
+      "source_fingerprint": "3154616574987a8c6e0223811219fb64c909a79fb63b768b595b4e4400e19d0d",
+      "field_ids": [
+        "parameter:activity_level",
+        "parameter:age",
+        "parameter:goal",
+        "parameter:height_cm",
+        "parameter:sex",
+        "parameter:weight_kg"
+      ]
+    },
+    {
+      "id": "contract-010",
+      "source_fingerprint": "327cfc0b095a4986368f0dbf9439e29f4b11b358dbd46fd90a4c50ec2da19960",
+      "field_ids": [
+        "parameter:is_id"
+      ]
+    },
+    {
+      "id": "contract-011",
+      "source_fingerprint": "3f987244d053e5fa0a89be74529a7b2efe661d15249327ac4202ea7f6391271e",
+      "field_ids": [
+        "parameter:is_id"
+      ]
+    },
+    {
+      "id": "contract-012",
+      "source_fingerprint": "405fc1da7ee66871e15fb8050ba62ecf2ea462aafbc351cfda8b4a3b52fda6ca",
+      "field_ids": [
+        "parameter:format",
+        "parameter:q"
+      ]
+    },
+    {
+      "id": "contract-013",
+      "source_fingerprint": "4263c0254118eb9e81fcc17bf6bd67f5a9869e97fdb04a636538b40631d74ba3",
+      "field_ids": [
+        "parameter:a",
+        "parameter:b"
+      ]
+    },
+    {
+      "id": "contract-014",
+      "source_fingerprint": "45a03fdae83eb15bc649120fee1f0ce1c3063d5047a3bef5eb2bf8327d96031b",
+      "field_ids": [
+        "slot:airlines",
+        "slot:departure_date",
+        "slot:destination_airport",
+        "slot:destination_city",
+        "slot:inbound_arrival_time",
+        "slot:inbound_departure_time",
+        "slot:number_stops",
+        "slot:origin_airport",
+        "slot:origin_city",
+        "slot:outbound_arrival_time",
+        "slot:outbound_departure_time",
+        "slot:passengers",
+        "slot:price",
+        "slot:refundable",
+        "slot:return_date",
+        "slot:seating_class"
+      ]
+    },
+    {
+      "id": "contract-015",
+      "source_fingerprint": "4d17d26be5767afaad28162e30443c99944700f39d7586354633d1a4fcf53080",
+      "field_ids": [
+        "parameter:is_id"
+      ]
+    },
+    {
+      "id": "contract-016",
+      "source_fingerprint": "500acd3b6275bbbd507dbc9aa7f8988272e337f3d8ed9fc9eb60b40c94808f1b",
+      "field_ids": [
+        "parameter:days",
+        "parameter:location"
+      ]
+    },
+    {
+      "id": "contract-017",
+      "source_fingerprint": "5cc8a3bb0acce21d6f9ebfb64cf13c4b46664666f6e475cba888aef56fc5ec5c",
+      "field_ids": [
+        "parameter:lat",
+        "parameter:lon"
+      ]
+    },
+    {
+      "id": "contract-018",
+      "source_fingerprint": "5d1bf4ba81226b47e33657e5e0697f0f45c63a0e2330936ebb565420b5be2f70",
+      "field_ids": [
+        "parameter:is_id",
+        "parameter:page"
+      ]
+    },
+    {
+      "id": "contract-019",
+      "source_fingerprint": "5e8a346b1a4ff26c3c2b62bda16b010d35b653c032ef7696c50a0f8167bc8598",
+      "field_ids": [
+        "slot:account_type",
+        "slot:amount",
+        "slot:recipient_account_name",
+        "slot:recipient_account_type"
+      ]
+    },
+    {
+      "id": "contract-020",
+      "source_fingerprint": "6034dec2cac09bc3f00fc5264dbcbfa268a8ebc21c36b95fde6a9fd8f484f535",
+      "field_ids": [
+        "parameter:publisher",
+        "parameter:tags",
+        "parameter:title"
+      ]
+    },
+    {
+      "id": "contract-021",
+      "source_fingerprint": "62794a7ce605f5ad59452c5db14d9b7b57c3aae040a11fbbf382f65432cfddfa",
+      "field_ids": [
+        "parameter:has_laundry_service",
+        "parameter:number_of_adults",
+        "parameter:rating",
+        "parameter:where_to"
+      ]
+    },
+    {
+      "id": "contract-022",
+      "source_fingerprint": "6d974d994aaf417986c4f1d02f098396946dd0f4f01454f735edbb3e91210073",
+      "field_ids": [
+        "slot:fare",
+        "slot:from_location",
+        "slot:from_station",
+        "slot:leaving_date",
+        "slot:leaving_time",
+        "slot:to_location",
+        "slot:to_station",
+        "slot:transfers",
+        "slot:travelers"
+      ]
+    },
+    {
+      "id": "contract-023",
+      "source_fingerprint": "7104bf03f397a3db825220d1065366ce6047e53a644c71238950afaa92dbe958",
+      "field_ids": [
+        "parameter:order_id",
+        "parameter:product"
+      ]
+    },
+    {
+      "id": "contract-024",
+      "source_fingerprint": "71acf1a25cfd9552cf7974935f608335b5f1a3046e95b6d7194f8f4518a77183",
+      "field_ids": [
+        "parameter:maxage",
+        "parameter:taxid"
+      ]
+    },
+    {
+      "id": "contract-025",
+      "source_fingerprint": "74c56d7a1f25c3a776bb20dae18ac8cb5899738e005b9dce1f29a1e454aeb543",
+      "field_ids": [
+        "parameter:content"
+      ]
+    },
+    {
+      "id": "contract-026",
+      "source_fingerprint": "7ae82601f447a9091ab31f69da32020e485a63b7bdaa0e57b9ccc5682f5865d4",
+      "field_ids": [
+        "slot:airlines",
+        "slot:departure_date",
+        "slot:destination_airport",
+        "slot:destination_city",
+        "slot:inbound_arrival_time",
+        "slot:inbound_departure_time",
+        "slot:number_stops",
+        "slot:origin_airport",
+        "slot:origin_city",
+        "slot:outbound_arrival_time",
+        "slot:outbound_departure_time",
+        "slot:passengers",
+        "slot:price",
+        "slot:refundable",
+        "slot:return_date",
+        "slot:seating_class"
+      ]
+    },
+    {
+      "id": "contract-027",
+      "source_fingerprint": "7b5da6a52380c7abef0dd1ab4394433cb114c92b1fa4225489595f91e949b0e9",
+      "field_ids": [
+        "parameter:series_id"
+      ]
+    },
+    {
+      "id": "contract-028",
+      "source_fingerprint": "809ad38ff9a4eab4825cf38217a16793120219b3901a1190571c058b5b6bffa7",
+      "field_ids": [
+        "parameter:category",
+        "parameter:year"
+      ]
+    },
+    {
+      "id": "contract-029",
+      "source_fingerprint": "8474903b3ade2e1818aa8c9d814c6d424a183af6b7f8d7175466b0758008de47",
+      "field_ids": [
+        "parameter:order_id",
+        "parameter:product"
+      ]
+    },
+    {
+      "id": "contract-030",
+      "source_fingerprint": "8a3457fc3140b54df9036fa227d55cf9423d97fcee1983e0ddf73ef9952c640f",
+      "field_ids": [
+        "parameter:zipcode"
+      ]
+    },
+    {
+      "id": "contract-031",
+      "source_fingerprint": "8e46ddf7b346093e2b25181e4777a4168c5b90c37c0f061909081cd5f50e38eb",
+      "field_ids": [
+        "slot:address_of_location",
+        "slot:category",
+        "slot:city_of_event",
+        "slot:date",
+        "slot:event_location",
+        "slot:event_name",
+        "slot:subcategory",
+        "slot:time"
+      ]
+    },
+    {
+      "id": "contract-032",
+      "source_fingerprint": "9239aada95b498230c9e8cbe8bc142031b1b33a911920dfb8ec1fcce8dbd708a",
+      "field_ids": [
+        "parameter:a",
+        "parameter:b"
+      ]
+    },
+    {
+      "id": "contract-033",
+      "source_fingerprint": "924aaa25eb9522c7019046a462afaed88d577ade564b0645c13f55fc0a20b439",
+      "field_ids": [
+        "parameter:matchid"
+      ]
+    },
+    {
+      "id": "contract-034",
+      "source_fingerprint": "9293e8b9d033fafe93b6c3abdfa63fe5ecfbac4f8bdf428a86553e938c0c7ea4",
+      "field_ids": [
+        "parameter:include_humans",
+        "parameter:location",
+        "parameter:num_years"
+      ]
+    },
+    {
+      "id": "contract-035",
+      "source_fingerprint": "9caf241a2bfd07424c999ece6e0760df4e32ef6b1d3f01504da3e312adffd1ed",
+      "field_ids": [
+        "parameter:alerts",
+        "parameter:aqi",
+        "parameter:format",
+        "parameter:lang",
+        "parameter:num_of_days",
+        "parameter:q",
+        "parameter:tp"
+      ]
+    },
+    {
+      "id": "contract-036",
+      "source_fingerprint": "9e40343650f0f53fe5d3597f6fa38d56cc21d4c3d5820a5c71ca46bcae6f9290",
+      "field_ids": [
+        "parameter:bg_color",
+        "parameter:data",
+        "parameter:fg_color",
+        "parameter:format",
+        "parameter:size"
+      ]
+    },
+    {
+      "id": "contract-037",
+      "source_fingerprint": "a03c3a5a616fce9b3d43f43cb25dd12b34a2cd4b81e528bf6d651018a9b81948",
+      "field_ids": [
+        "slot:fare",
+        "slot:from_location",
+        "slot:from_station",
+        "slot:leaving_date",
+        "slot:leaving_time",
+        "slot:to_location",
+        "slot:to_station",
+        "slot:transfers",
+        "slot:travelers"
+      ]
+    },
+    {
+      "id": "contract-038",
+      "source_fingerprint": "a63e599b9265722fd8ea3ee0a37538933dc82fcd91897dff3f0182b7049fcaaa",
+      "field_ids": [
+        "parameter:airlines",
+        "parameter:departure_date",
+        "parameter:destination_airport",
+        "parameter:number_of_tickets",
+        "parameter:origin_airport",
+        "parameter:seating_class"
+      ]
+    },
+    {
+      "id": "contract-039",
+      "source_fingerprint": "a66480fff8ff460df21b2d0a712ea550f870d1deff387d8911a05d56d0d3aa42",
+      "field_ids": [
+        "parameter:ip"
+      ]
+    },
+    {
+      "id": "contract-040",
+      "source_fingerprint": "a9f3feda67b5876bf14737b7493433559fc0f339bddb81a348bc2e357123a1e9",
+      "field_ids": [
+        "parameter:host",
+        "parameter:referer"
+      ]
+    },
+    {
+      "id": "contract-041",
+      "source_fingerprint": "ab516af8e9da477a3c1d27c3f9e920687d01bed22503e57e14e7ccfdf165d5d8",
+      "field_ids": [
+        "parameter:color",
+        "parameter:product_id",
+        "parameter:size"
+      ]
+    },
+    {
+      "id": "contract-042",
+      "source_fingerprint": "b2f837640830cff61385d469391c22d49b5e8a630ac747a483679012aa7f26a9",
+      "field_ids": [
+        "slot:account_type",
+        "slot:balance"
+      ]
+    },
+    {
+      "id": "contract-043",
+      "source_fingerprint": "ba2e0fde3bdb571d5fe736069634b00b8f41ae7a869fbdf1087496c3976b7f77",
+      "field_ids": [
+        "parameter:include"
+      ]
+    },
+    {
+      "id": "contract-044",
+      "source_fingerprint": "c51fc892acd1d7f4723642fac6690e3bc783ce6ecb8ed1e7a0fcfa1bb72d301c",
+      "field_ids": [
+        "parameter:a",
+        "parameter:b"
+      ]
+    },
+    {
+      "id": "contract-045",
+      "source_fingerprint": "c71794d980b0ae3295679dfa4a9042a2a286e62e793cebe75c52fc297d15001c",
+      "field_ids": [
+        "parameter:category",
+        "parameter:color",
+        "parameter:size"
+      ]
+    },
+    {
+      "id": "contract-046",
+      "source_fingerprint": "c7ee736a7453b5e80846323cf48e61d996b31172c60aa2521196f8f7dcdcba5b",
+      "field_ids": [
+        "slot:address_of_location",
+        "slot:city_of_event",
+        "slot:date",
+        "slot:event_location",
+        "slot:event_name",
+        "slot:number_of_seats",
+        "slot:time"
+      ]
+    },
+    {
+      "id": "contract-047",
+      "source_fingerprint": "ca28eff7a8d325cb49a6e16fd67be7223925372b7cd90e52b8c7507e79f0cdfa",
+      "field_ids": [
+        "parameter:publisher",
+        "parameter:title"
+      ]
+    },
+    {
+      "id": "contract-048",
+      "source_fingerprint": "d01e1a8c5c48cc18f10462300f7eab99c82c76b51854c73f7c5205476b14c4ac",
+      "field_ids": [
+        "slot:airlines",
+        "slot:departure_date",
+        "slot:destination_airport",
+        "slot:destination_city",
+        "slot:number_stops",
+        "slot:origin_airport",
+        "slot:origin_city",
+        "slot:outbound_arrival_time",
+        "slot:outbound_departure_time",
+        "slot:passengers",
+        "slot:price",
+        "slot:refundable",
+        "slot:seating_class"
+      ]
+    },
+    {
+      "id": "contract-049",
+      "source_fingerprint": "d4a08812a18a0b51e4c4b44da4cd03e72da5f2a409c42d47fe8d370f77816f79",
+      "field_ids": [
+        "parameter:airlines",
+        "parameter:departure_date",
+        "parameter:destination_airport",
+        "parameter:number_of_tickets",
+        "parameter:origin_airport",
+        "parameter:return_date",
+        "parameter:seating_class"
+      ]
+    },
+    {
+      "id": "contract-050",
+      "source_fingerprint": "d858a0430d5d19bfbb371c819f96241b69b9efbd1dcfeb88605940a76a8d97e9",
+      "field_ids": [
+        "parameter:lang",
+        "parameter:query"
+      ]
+    },
+    {
+      "id": "contract-051",
+      "source_fingerprint": "df74d2585c5af292f53abdfeb2150b11e49eb81f22d8fa213b6b1e4a0f62e4c6",
+      "field_ids": [
+        "parameter:check_in_date",
+        "parameter:check_out_date",
+        "parameter:number_of_adults",
+        "parameter:where_to"
+      ]
+    },
+    {
+      "id": "contract-052",
+      "source_fingerprint": "e28d3c07727ca0d3582aa289b963d0e0b39818fac5b4ca6211287ebeb3e323d1",
+      "field_ids": [
+        "parameter:a",
+        "parameter:b"
+      ]
+    },
+    {
+      "id": "contract-053",
+      "source_fingerprint": "e6b677660eec4430684a8e7a4e29b2f81cecd0c532323d3383d8c2cfd20bb17f",
+      "field_ids": [
+        "parameter:type"
+      ]
+    },
+    {
+      "id": "contract-054",
+      "source_fingerprint": "e838b490618d2eb0441a824ffa2e38b226d17987011b55864d00eff1a6299003",
+      "field_ids": [
+        "parameter:color",
+        "parameter:product_id",
+        "parameter:size"
+      ]
+    },
+    {
+      "id": "contract-055",
+      "source_fingerprint": "ecacdbae267dd5062cdeb10f90f0448559a7aef448c8bae728ffc293fc8b4fd5",
+      "field_ids": [
+        "parameter:date_from",
+        "parameter:date_to",
+        "parameter:page",
+        "parameter:q",
+        "parameter:size",
+        "parameter:version"
+      ]
+    },
+    {
+      "id": "contract-056",
+      "source_fingerprint": "ee183decaa14dc838473eb53c746e9f7e2be6df5acd3da63e38fe6002b08f1a2",
+      "field_ids": [
+        "parameter:day",
+        "parameter:month"
+      ]
+    },
+    {
+      "id": "contract-057",
+      "source_fingerprint": "f6cf5db290359e68dc1733c8983678a8d12ccc2a8948ddc2a830e11f7a7a01c1",
+      "field_ids": [
+        "parameter:ip"
+      ]
+    },
+    {
+      "id": "contract-058",
+      "source_fingerprint": "f88e8a2a415cc536a6546480ac2d2a963ec2f9091f0e0f3c19095483a758cf0f",
+      "field_ids": [
+        "parameter:color",
+        "parameter:product_id",
+        "parameter:quantity",
+        "parameter:sizes"
+      ]
+    }
+  ],
+  "next_step": "Wait for explicit proposal-review request. Review proposed protocol against this sealed file before any candidate construction or outcome inspection."
+}

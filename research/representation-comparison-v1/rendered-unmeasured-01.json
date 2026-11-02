@@ -1,0 +1,642 @@
+{
+  "contracts": [
+    {
+      "id": "contract-001",
+      "arms": {
+        "prose": {
+          "text": "Operation add: Performs the addition of two integers and returns the result; Input a: The first integer to be added.; input a has declared type \"integer\"; Input b: The second integer to be added.; input b has declared type \"integer\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"add\",\"role\":\"operation\",\"value\":\"Operation add: Performs the addition of two integers and returns the result\"},{\"name\":\"a\",\"role\":\"input\",\"value\":\"Input a: The first integer to be added.; input a has declared type \\\"integer\\\"\"},{\"name\":\"b\",\"role\":\"input\",\"value\":\"Input b: The second integer to be added.; input b has declared type \\\"integer\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-002",
+      "arms": {
+        "prose": {
+          "text": "Operation tournament results by id and year wta: Retrieves all the matches played in a selected WTA tournament for a given year; Input tournament id: The ID of the tournament. You can retrieve this list from the WTA endpoint.; input tournament id has declared type \"str\"; Input year: The year of the tournament. Please note that not all tournaments are held every year.; input year has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"tournament results by id and year wta\",\"role\":\"operation\",\"value\":\"Operation tournament results by id and year wta: Retrieves all the matches played in a selected WTA tournament for a given year\"},{\"name\":\"tournament id\",\"role\":\"input\",\"value\":\"Input tournament id: The ID of the tournament. You can retrieve this list from the WTA endpoint.; input tournament id has declared type \\\"str\\\"\"},{\"name\":\"year\",\"role\":\"input\",\"value\":\"Input year: The year of the tournament. Please note that not all tournaments are held every year.; input year has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-003",
+      "arms": {
+        "prose": {
+          "text": "Operation v1 latest headlines: Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information; Input country: The country to which you want to narrow your search, specified using ISO 3166-1 alpha-2 codes. This parameter is experimental and is best used in conjunction with the 'lang' parameter.; input country has declared type \"str\"; Input lang: Specifies the language of the search. Allowed values include 'af', 'ar', 'bg', 'bn', 'ca', 'cn', 'cs', 'cy', 'da', 'de', 'el', 'en', 'es', 'et', 'fa', 'fi', 'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'kn', 'ko', 'lt', 'lv', 'mk', 'ml', 'mr', 'ne', 'nl', 'no', 'pa', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'so', 'sq', 'sv', 'sw', 'ta', 'te', 'th', 'tl', 'tr', 'tw', 'uk', 'ur', 'vi'. Defaults to 'en'.; input lang has declared type \"str\"; Input media: If set to 'True', adds additional media information to the output, including the main image and a comma-separated string of all images used in an article. Defaults to 'True'.; input media has declared type \"str\"; Input topic: The topic to which you want to restrict the articles. Accepted values are 'news', 'sport', 'tech', 'world', 'finance', 'politics', 'business', 'economics', 'entertainment', 'beauty', 'travel', 'music', 'food', 'science'. This parameter is experimental and not all articles may have a topic assigned.; input topic has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"v1 latest headlines\",\"role\":\"operation\",\"value\":\"Operation v1 latest headlines: Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information\"},{\"name\":\"country\",\"role\":\"input\",\"value\":\"Input country: The country to which you want to narrow your search, specified using ISO 3166-1 alpha-2 codes. This parameter is experimental and is best used in conjunction with the 'lang' parameter.; input country has declared type \\\"str\\\"\"},{\"name\":\"lang\",\"role\":\"input\",\"value\":\"Input lang: Specifies the language of the search. Allowed values include 'af', 'ar', 'bg', 'bn', 'ca', 'cn', 'cs', 'cy', 'da', 'de', 'el', 'en', 'es', 'et', 'fa', 'fi', 'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'kn', 'ko', 'lt', 'lv', 'mk', 'ml', 'mr', 'ne', 'nl', 'no', 'pa', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'so', 'sq', 'sv', 'sw', 'ta', 'te', 'th', 'tl', 'tr', 'tw', 'uk', 'ur', 'vi'. Defaults to 'en'.; input lang has declared type \\\"str\\\"\"},{\"name\":\"media\",\"role\":\"input\",\"value\":\"Input media: If set to 'True', adds additional media information to the output, including the main image and a comma-separated string of all images used in an article. Defaults to 'True'.; input media has declared type \\\"str\\\"\"},{\"name\":\"topic\",\"role\":\"input\",\"value\":\"Input topic: The topic to which you want to restrict the articles. Accepted values are 'news', 'sport', 'tech', 'world', 'finance', 'politics', 'business', 'economics', 'entertainment', 'beauty', 'travel', 'music', 'food', 'science'. This parameter is experimental and not all articles may have a topic assigned.; input topic has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-004",
+      "arms": {
+        "prose": {
+          "text": "Operation getpastevents: Fetches past Azure events from the specified page using the given RapidAPI key; The Azure past-events operation mentions a RapidAPI key, but this scoped schema declares no key field; key binding is unknown; Input page: The page number to fetch the past events from.; input page has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"getpastevents\",\"role\":\"operation\",\"value\":\"Operation getpastevents: Fetches past Azure events from the specified page using the given RapidAPI key\"},{\"name\":\"RapidAPI key binding\",\"role\":\"scope\",\"value\":\"The Azure past-events operation mentions a RapidAPI key, but this scoped schema declares no key field; key binding is unknown\"},{\"name\":\"page\",\"role\":\"input\",\"value\":\"Input page: The page number to fetch the past events from.; input page has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-005",
+      "arms": {
+        "prose": {
+          "text": "Operation search social links: Search for social profile links based on a given query or keywords; Input query: The search query or keywords to find social profile links.; input query has declared type \"str\"; Input social networks: A comma-delimited list of social networks to search for.; input social networks has declared type \"str, optional\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"search social links\",\"role\":\"operation\",\"value\":\"Operation search social links: Search for social profile links based on a given query or keywords\"},{\"name\":\"query\",\"role\":\"input\",\"value\":\"Input query: The search query or keywords to find social profile links.; input query has declared type \\\"str\\\"\"},{\"name\":\"social networks\",\"role\":\"input\",\"value\":\"Input social networks: A comma-delimited list of social networks to search for.; input social networks has declared type \\\"str, optional\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-006",
+      "arms": {
+        "prose": {
+          "text": "Operation product search: Search for products by applying filters such as category, color, and size. Returns a list of products that match the criteria; Input category: The category of the product, which is a mandatory filter in the search. For example, 'electronics', 'clothing', or 'books'.; input category has declared type \"string\"; input category has exact allowed enum [\"electronics\",\"clothing\",\"books\",\"home\",\"toys\"]; Input color: The color of the product. This is an optional filter to narrow down the search results. For example, 'red', 'blue', or 'green'.; input color has declared type \"string\"; Input size: The size of the product. This is an optional filter that can be used to find products of a specific size. For example, 'S', 'M', 'L', 'XL'.; input size has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"product search\",\"role\":\"operation\",\"value\":\"Operation product search: Search for products by applying filters such as category, color, and size. Returns a list of products that match the criteria\"},{\"name\":\"category\",\"role\":\"input\",\"value\":\"Input category: The category of the product, which is a mandatory filter in the search. For example, 'electronics', 'clothing', or 'books'.; input category has declared type \\\"string\\\"; input category has exact allowed enum [\\\"electronics\\\",\\\"clothing\\\",\\\"books\\\",\\\"home\\\",\\\"toys\\\"]\"},{\"name\":\"color\",\"role\":\"input\",\"value\":\"Input color: The color of the product. This is an optional filter to narrow down the search results. For example, 'red', 'blue', or 'green'.; input color has declared type \\\"string\\\"\"},{\"name\":\"size\",\"role\":\"input\",\"value\":\"Input size: The size of the product. This is an optional filter that can be used to find products of a specific size. For example, 'S', 'M', 'L', 'XL'.; input size has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-007",
+      "arms": {
+        "prose": {
+          "text": "Operation inventory management: Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability; Input color: The specific color to check for stock availability.; input color has declared type \"string\"; Input product id: The unique identifier of the product.; input product id has declared type \"string\"; Input sizes: A list of sizes to check for stock availability, e.g., ['S', 'M', 'L'].; input sizes has declared type \"array\"; input sizes declares items {\"type\":\"string\"}."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"inventory management\",\"role\":\"operation\",\"value\":\"Operation inventory management: Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability\"},{\"name\":\"color\",\"role\":\"input\",\"value\":\"Input color: The specific color to check for stock availability.; input color has declared type \\\"string\\\"\"},{\"name\":\"product id\",\"role\":\"input\",\"value\":\"Input product id: The unique identifier of the product.; input product id has declared type \\\"string\\\"\"},{\"name\":\"sizes\",\"role\":\"input\",\"value\":\"Input sizes: A list of sizes to check for stock availability, e.g., ['S', 'M', 'L'].; input sizes has declared type \\\"array\\\"; input sizes declares items {\\\"type\\\":\\\"string\\\"}\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-008",
+      "arms": {
+        "prose": {
+          "text": "Operation Flights 1 SearchOnewayFlight: Search for one-way flights to a destination; The SearchOnewayFlight intent is nontransactional; airlines is optional input and output result: Name of airline; airlines has exact categorical input and output domain [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]; departure date is required input and output result: Start date for the trip; departure date is noncategorical, with no enumerated domain and no declared primitive type; destination airport is output result: Airport at the ending city for the trip; destination airport is noncategorical, with no enumerated domain and no declared primitive type; destination city is required input and output result: Ending city for the trip; destination city is noncategorical, with no enumerated domain and no declared primitive type; number stops is output result: Number of layovers in the flight; number stops has exact categorical output domain [\"0\",\"1\"]; origin airport is output result: Airport at the starting city for the trip; origin airport is noncategorical, with no enumerated domain and no declared primitive type; origin city is required input and output result: Starting city for the trip; origin city is noncategorical, with no enumerated domain and no declared primitive type; outbound arrival time is output result: Arrival time for the outbound leg flight; outbound arrival time is noncategorical, with no enumerated domain and no declared primitive type; outbound departure time is output result: Departure time for the outbound leg flight; outbound departure time is noncategorical, with no enumerated domain and no declared primitive type; passengers is optional input and output result: Number of passengers in the booking; passengers has exact categorical input and output domain [\"1\",\"2\",\"3\",\"4\"]; price is output result: Price of the booking per passenger; price is noncategorical, with no enumerated domain and no declared primitive type; refundable is optional input and output result: Whether the booking is refundable or not; refundable has exact categorical input and output domain [\"True\",\"False\"]; seating class is optional input and output result: Seating class for the booking; seating class has exact categorical input and output domain [\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Flights 1 SearchOnewayFlight\",\"role\":\"operation\",\"value\":\"Operation Flights 1 SearchOnewayFlight: Search for one-way flights to a destination\"},{\"name\":\"SearchOnewayFlight transaction scope\",\"role\":\"scope\",\"value\":\"The SearchOnewayFlight intent is nontransactional\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"airlines is optional input and output result: Name of airline; airlines has exact categorical input and output domain [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"departure date is required input and output result: Start date for the trip; departure date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"destination airport\",\"role\":\"output\",\"value\":\"destination airport is output result: Airport at the ending city for the trip; destination airport is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"destination city\",\"role\":\"input\",\"value\":\"destination city is required input and output result: Ending city for the trip; destination city is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"number stops\",\"role\":\"output\",\"value\":\"number stops is output result: Number of layovers in the flight; number stops has exact categorical output domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"origin airport\",\"role\":\"output\",\"value\":\"origin airport is output result: Airport at the starting city for the trip; origin airport is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"origin city\",\"role\":\"input\",\"value\":\"origin city is required input and output result: Starting city for the trip; origin city is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"outbound arrival time\",\"role\":\"output\",\"value\":\"outbound arrival time is output result: Arrival time for the outbound leg flight; outbound arrival time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"outbound departure time\",\"role\":\"output\",\"value\":\"outbound departure time is output result: Departure time for the outbound leg flight; outbound departure time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"passengers\",\"role\":\"input\",\"value\":\"passengers is optional input and output result: Number of passengers in the booking; passengers has exact categorical input and output domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\"]\"},{\"name\":\"price\",\"role\":\"output\",\"value\":\"price is output result: Price of the booking per passenger; price is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"refundable\",\"role\":\"input\",\"value\":\"refundable is optional input and output result: Whether the booking is refundable or not; refundable has exact categorical input and output domain [\\\"True\\\",\\\"False\\\"]\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"seating class is optional input and output result: Seating class for the booking; seating class has exact categorical input and output domain [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\",\\\"First Class\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-009",
+      "arms": {
+        "prose": {
+          "text": "Operation calculate calorie intake: Calculates the recommended daily calorie intake and macronutrient distribution based on personal characteristics and goals; Input activity level: Activity level on a scale of 1 to 5 (1 = sedentary, 5 = extremely active).; input activity level has declared type \"int\"; Input age: Age in years.; input age has declared type \"int\"; Input goal: Fitness goal, either 'lose', 'maintain', or 'gain'.; input goal has declared type \"str\"; Input height cm: Height in centimeters.; input height cm has declared type \"float\"; Input sex: Biological sex, either 'male' or 'female'.; input sex has declared type \"str\"; Input weight kg: Body weight in kilograms.; input weight kg has declared type \"float\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"calculate calorie intake\",\"role\":\"operation\",\"value\":\"Operation calculate calorie intake: Calculates the recommended daily calorie intake and macronutrient distribution based on personal characteristics and goals\"},{\"name\":\"activity level\",\"role\":\"input\",\"value\":\"Input activity level: Activity level on a scale of 1 to 5 (1 = sedentary, 5 = extremely active).; input activity level has declared type \\\"int\\\"\"},{\"name\":\"age\",\"role\":\"input\",\"value\":\"Input age: Age in years.; input age has declared type \\\"int\\\"\"},{\"name\":\"goal\",\"role\":\"input\",\"value\":\"Input goal: Fitness goal, either 'lose', 'maintain', or 'gain'.; input goal has declared type \\\"str\\\"\"},{\"name\":\"height cm\",\"role\":\"input\",\"value\":\"Input height cm: Height in centimeters.; input height cm has declared type \\\"float\\\"\"},{\"name\":\"sex\",\"role\":\"input\",\"value\":\"Input sex: Biological sex, either 'male' or 'female'.; input sex has declared type \\\"str\\\"\"},{\"name\":\"weight kg\",\"role\":\"input\",\"value\":\"Input weight kg: Body weight in kilograms.; input weight kg has declared type \\\"float\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-010",
+      "arms": {
+        "prose": {
+          "text": "Operation teammedia: Fetches media information for a specific baseball team using the given team ID; Input identifier: The team ID for which to retrieve the media.; input identifier has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"teammedia\",\"role\":\"operation\",\"value\":\"Operation teammedia: Fetches media information for a specific baseball team using the given team ID\"},{\"name\":\"identifier\",\"role\":\"input\",\"value\":\"Input identifier: The team ID for which to retrieve the media.; input identifier has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-011",
+      "arms": {
+        "prose": {
+          "text": "Operation eventstatistics: Fetch statistics for a specific MMA event using the given event ID; Input identifier: The ID of the MMA event for which to fetch statistics.; input identifier has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"eventstatistics\",\"role\":\"operation\",\"value\":\"Operation eventstatistics: Fetch statistics for a specific MMA event using the given event ID\"},{\"name\":\"identifier\",\"role\":\"input\",\"value\":\"Input identifier: The ID of the MMA event for which to fetch statistics.; input identifier has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-012",
+      "arms": {
+        "prose": {
+          "text": "Operation time zone api: Retrieves the current local time and UTC offset hour and minute for a specified location; The time-zone response format is selectable, but its allowed values are unspecified; Input format: Desired response format, default is None.; input format has declared type \"str, optional\"; Input q: Location query such as city name, coordinates, or IP address.; input q has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"time zone api\",\"role\":\"operation\",\"value\":\"Operation time zone api: Retrieves the current local time and UTC offset hour and minute for a specified location\"},{\"name\":\"Response format domain\",\"role\":\"scope\",\"value\":\"The time-zone response format is selectable, but its allowed values are unspecified\"},{\"name\":\"format\",\"role\":\"input\",\"value\":\"Input format: Desired response format, default is None.; input format has declared type \\\"str, optional\\\"\"},{\"name\":\"q\",\"role\":\"input\",\"value\":\"Input q: Location query such as city name, coordinates, or IP address.; input q has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-013",
+      "arms": {
+        "prose": {
+          "text": "Operation CalcProduct: Calculates the product of two numeric values; Input a: The first multiplicand in the multiplication operation.; input a has declared type \"integer\"; Input b: The second multiplicand in the multiplication operation.; input b has declared type \"integer\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"CalcProduct\",\"role\":\"operation\",\"value\":\"Operation CalcProduct: Calculates the product of two numeric values\"},{\"name\":\"a\",\"role\":\"input\",\"value\":\"Input a: The first multiplicand in the multiplication operation.; input a has declared type \\\"integer\\\"\"},{\"name\":\"b\",\"role\":\"input\",\"value\":\"Input b: The second multiplicand in the multiplication operation.; input b has declared type \\\"integer\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-014",
+      "arms": {
+        "prose": {
+          "text": "Operation Flights 1 ReserveRoundtripFlights: Reserve a round-trip flight; The ReserveRoundtripFlights intent is transactional; airlines is required input and output result: Name of airline; airlines has exact categorical input and output domain [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]; departure date is required input and output result: Start date for the trip; departure date is noncategorical, with no enumerated domain and no declared primitive type; destination airport is output result: Airport at the ending city for the trip; destination airport is noncategorical, with no enumerated domain and no declared primitive type; destination city is required input and output result: Ending city for the trip; destination city is noncategorical, with no enumerated domain and no declared primitive type; inbound arrival time is output result: Arrival time for the return leg flight; inbound arrival time is noncategorical, with no enumerated domain and no declared primitive type; inbound departure time is required input and output result: Departure time for the return leg flight; inbound departure time is noncategorical, with no enumerated domain and no declared primitive type; number stops is output result: Number of layovers in the flight; number stops has exact categorical output domain [\"0\",\"1\"]; origin airport is output result: Airport at the starting city for the trip; origin airport is noncategorical, with no enumerated domain and no declared primitive type; origin city is required input and output result: Starting city for the trip; origin city is noncategorical, with no enumerated domain and no declared primitive type; outbound arrival time is output result: Arrival time for the outbound leg flight; outbound arrival time is noncategorical, with no enumerated domain and no declared primitive type; outbound departure time is required input and output result: Departure time for the outbound leg flight; outbound departure time is noncategorical, with no enumerated domain and no declared primitive type; passengers is optional input and output result: Number of passengers in the booking; passengers has exact categorical input and output domain [\"1\",\"2\",\"3\",\"4\"]; price is output result: Price of the booking per passenger; price is noncategorical, with no enumerated domain and no declared primitive type; refundable is optional input and output result: Whether the booking is refundable or not; refundable has exact categorical input and output domain [\"True\",\"False\"]; return date is required input and output result: Date of the return flight; return date is noncategorical, with no enumerated domain and no declared primitive type; seating class is optional input and output result: Seating class for the booking; seating class has exact categorical input and output domain [\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Flights 1 ReserveRoundtripFlights\",\"role\":\"operation\",\"value\":\"Operation Flights 1 ReserveRoundtripFlights: Reserve a round-trip flight\"},{\"name\":\"ReserveRoundtripFlights transaction scope\",\"role\":\"scope\",\"value\":\"The ReserveRoundtripFlights intent is transactional\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"airlines is required input and output result: Name of airline; airlines has exact categorical input and output domain [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"departure date is required input and output result: Start date for the trip; departure date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"destination airport\",\"role\":\"output\",\"value\":\"destination airport is output result: Airport at the ending city for the trip; destination airport is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"destination city\",\"role\":\"input\",\"value\":\"destination city is required input and output result: Ending city for the trip; destination city is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"inbound arrival time\",\"role\":\"output\",\"value\":\"inbound arrival time is output result: Arrival time for the return leg flight; inbound arrival time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"inbound departure time\",\"role\":\"input\",\"value\":\"inbound departure time is required input and output result: Departure time for the return leg flight; inbound departure time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"number stops\",\"role\":\"output\",\"value\":\"number stops is output result: Number of layovers in the flight; number stops has exact categorical output domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"origin airport\",\"role\":\"output\",\"value\":\"origin airport is output result: Airport at the starting city for the trip; origin airport is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"origin city\",\"role\":\"input\",\"value\":\"origin city is required input and output result: Starting city for the trip; origin city is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"outbound arrival time\",\"role\":\"output\",\"value\":\"outbound arrival time is output result: Arrival time for the outbound leg flight; outbound arrival time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"outbound departure time\",\"role\":\"input\",\"value\":\"outbound departure time is required input and output result: Departure time for the outbound leg flight; outbound departure time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"passengers\",\"role\":\"input\",\"value\":\"passengers is optional input and output result: Number of passengers in the booking; passengers has exact categorical input and output domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\"]\"},{\"name\":\"price\",\"role\":\"output\",\"value\":\"price is output result: Price of the booking per passenger; price is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"refundable\",\"role\":\"input\",\"value\":\"refundable is optional input and output result: Whether the booking is refundable or not; refundable has exact categorical input and output domain [\\\"True\\\",\\\"False\\\"]\"},{\"name\":\"return date\",\"role\":\"input\",\"value\":\"return date is required input and output result: Date of the return flight; return date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"seating class is optional input and output result: Seating class for the booking; seating class has exact categorical input and output domain [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\",\\\"First Class\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-015",
+      "arms": {
+        "prose": {
+          "text": "Operation get product: Fetches a product's information from the API using the given product ID; Input identifier: The ID of the product to retrieve information for.; input identifier has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"get product\",\"role\":\"operation\",\"value\":\"Operation get product: Fetches a product's information from the API using the given product ID\"},{\"name\":\"identifier\",\"role\":\"input\",\"value\":\"Input identifier: The ID of the product to retrieve information for.; input identifier has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-016",
+      "arms": {
+        "prose": {
+          "text": "Operation getweatherforecast: Fetches the weather forecast for a given location over a specified number of days; Input days: The number of days of forecast data to retrieve. Defaults to 3. The range of days is from 1 to 16.; input days has declared type \"int, optional\"; Input location: The name of the city or location for which to retrieve the weather forecast.; input location has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"getweatherforecast\",\"role\":\"operation\",\"value\":\"Operation getweatherforecast: Fetches the weather forecast for a given location over a specified number of days\"},{\"name\":\"days\",\"role\":\"input\",\"value\":\"Input days: The number of days of forecast data to retrieve. Defaults to 3. The range of days is from 1 to 16.; input days has declared type \\\"int, optional\\\"\"},{\"name\":\"location\",\"role\":\"input\",\"value\":\"Input location: The name of the city or location for which to retrieve the weather forecast.; input location has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-017",
+      "arms": {
+        "prose": {
+          "text": "Operation current weather data of a location: Fetch the current weather data for a given location based on longitude and latitude; Input lat: The latitude of the location.; input lat has declared type \"str\"; Input lon: The longitude of the location.; input lon has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"current weather data of a location\",\"role\":\"operation\",\"value\":\"Operation current weather data of a location: Fetch the current weather data for a given location based on longitude and latitude\"},{\"name\":\"lat\",\"role\":\"input\",\"value\":\"Input lat: The latitude of the location.; input lat has declared type \\\"str\\\"\"},{\"name\":\"lon\",\"role\":\"input\",\"value\":\"Input lon: The longitude of the location.; input lon has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-018",
+      "arms": {
+        "prose": {
+          "text": "Operation managerlastmatches: Gets the list of the last matches played by a football manager, paginated by the given page number; Input identifier: The ID of the manager whose last matches you want to retrieve.; input identifier has declared type \"int\"; Input page: The zero-based page number of the results you want to retrieve.; input page has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"managerlastmatches\",\"role\":\"operation\",\"value\":\"Operation managerlastmatches: Gets the list of the last matches played by a football manager, paginated by the given page number\"},{\"name\":\"identifier\",\"role\":\"input\",\"value\":\"Input identifier: The ID of the manager whose last matches you want to retrieve.; input identifier has declared type \\\"int\\\"\"},{\"name\":\"page\",\"role\":\"input\",\"value\":\"Input page: The zero-based page number of the results you want to retrieve.; input page has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-019",
+      "arms": {
+        "prose": {
+          "text": "Operation Banks 1 TransferMoney: Transfer money from one bank account to another user's account; The TransferMoney intent is transactional; account type is required input and output result: The account type of the user; account type has exact categorical input and output domain [\"checking\",\"savings\"]; amount is required input and output result: The amount of money to transfer; amount is noncategorical, with no enumerated domain and no declared primitive type; recipient account name is required input and output result: The account name of the recipient who is to receive the transfered money; recipient account name is noncategorical, with no enumerated domain and no declared primitive type; recipient account type is optional input and output result: The account type of the recipient whom the user is transfering money to; recipient account type has exact categorical input and output domain [\"checking\",\"savings\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Banks 1 TransferMoney\",\"role\":\"operation\",\"value\":\"Operation Banks 1 TransferMoney: Transfer money from one bank account to another user's account\"},{\"name\":\"TransferMoney transaction scope\",\"role\":\"scope\",\"value\":\"The TransferMoney intent is transactional\"},{\"name\":\"account type\",\"role\":\"input\",\"value\":\"account type is required input and output result: The account type of the user; account type has exact categorical input and output domain [\\\"checking\\\",\\\"savings\\\"]\"},{\"name\":\"amount\",\"role\":\"input\",\"value\":\"amount is required input and output result: The amount of money to transfer; amount is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"recipient account name\",\"role\":\"input\",\"value\":\"recipient account name is required input and output result: The account name of the recipient who is to receive the transfered money; recipient account name is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"recipient account type\",\"role\":\"input\",\"value\":\"recipient account type is optional input and output result: The account type of the recipient whom the user is transfering money to; recipient account type has exact categorical input and output domain [\\\"checking\\\",\\\"savings\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-020",
+      "arms": {
+        "prose": {
+          "text": "Operation youtube.check videos: Verify the existence of YouTube videos based on their title, publisher, and associated tags; Input publisher: The name of the channel or individual who published the video.; input publisher has declared type \"string\"; Input tags: An array of strings representing the hashtags associated with the video.; input tags has declared type \"array\"; input tags declares items {\"type\":\"string\"}; Input title: The exact title of the YouTube video to check.; input title has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"youtube.check videos\",\"role\":\"operation\",\"value\":\"Operation youtube.check videos: Verify the existence of YouTube videos based on their title, publisher, and associated tags\"},{\"name\":\"publisher\",\"role\":\"input\",\"value\":\"Input publisher: The name of the channel or individual who published the video.; input publisher has declared type \\\"string\\\"\"},{\"name\":\"tags\",\"role\":\"input\",\"value\":\"Input tags: An array of strings representing the hashtags associated with the video.; input tags has declared type \\\"array\\\"; input tags declares items {\\\"type\\\":\\\"string\\\"}\"},{\"name\":\"title\",\"role\":\"input\",\"value\":\"Input title: The exact title of the YouTube video to check.; input title has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-021",
+      "arms": {
+        "prose": {
+          "text": "Operation Hotels 2 SearchHouse: Search for available houses at a specified location, optionally filtering by amenities such as laundry service and by the number of adults. Results can be sorted by rating; Input has laundry service: Indicates if the house must have laundry service available.; input has laundry service has declared type \"string\"; input has laundry service has exact allowed enum [\"True\",\"False\",\"dontcare\"]; Input number of adults: The number of adults that the house needs to accommodate.; input number of adults has declared type \"integer\"; Input rating: The minimum review rating (1-5 stars) that the house must have. Use 'dontcare' for no preference.; input rating has declared type \"string\"; input rating has exact allowed enum [\"1\",\"2\",\"3\",\"4\",\"5\",\"dontcare\"]; Input where to: The location of the house to search for, in the format of 'City, State' or 'City, Country'.; input where to has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Hotels 2 SearchHouse\",\"role\":\"operation\",\"value\":\"Operation Hotels 2 SearchHouse: Search for available houses at a specified location, optionally filtering by amenities such as laundry service and by the number of adults. Results can be sorted by rating\"},{\"name\":\"has laundry service\",\"role\":\"input\",\"value\":\"Input has laundry service: Indicates if the house must have laundry service available.; input has laundry service has declared type \\\"string\\\"; input has laundry service has exact allowed enum [\\\"True\\\",\\\"False\\\",\\\"dontcare\\\"]\"},{\"name\":\"number of adults\",\"role\":\"input\",\"value\":\"Input number of adults: The number of adults that the house needs to accommodate.; input number of adults has declared type \\\"integer\\\"\"},{\"name\":\"rating\",\"role\":\"input\",\"value\":\"Input rating: The minimum review rating (1-5 stars) that the house must have. Use 'dontcare' for no preference.; input rating has declared type \\\"string\\\"; input rating has exact allowed enum [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\",\\\"5\\\",\\\"dontcare\\\"]\"},{\"name\":\"where to\",\"role\":\"input\",\"value\":\"Input where to: The location of the house to search for, in the format of 'City, State' or 'City, Country'.; input where to has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-022",
+      "arms": {
+        "prose": {
+          "text": "Operation Buses 1 FindBus: Find a bus journey for a given pair of cities; The FindBus intent is nontransactional; fare is output result: Fare per ticket for journey; fare is noncategorical, with no enumerated domain and no declared primitive type; from location is required input and output result: City where bus is leaving from; from location is noncategorical, with no enumerated domain and no declared primitive type; from station is output result: Station where bus is leaving from; from station is noncategorical, with no enumerated domain and no declared primitive type; leaving date is required input and output result: Date of bus leaving for journey; leaving date is noncategorical, with no enumerated domain and no declared primitive type; leaving time is output result: Time of bus leaving for journey; leaving time is noncategorical, with no enumerated domain and no declared primitive type; to location is required input and output result: City where bus is going to; to location is noncategorical, with no enumerated domain and no declared primitive type; to station is output result: Station where bus is going to; to station is noncategorical, with no enumerated domain and no declared primitive type; transfers is output result: Number of transfers in journey; transfers has exact categorical output domain [\"0\",\"1\"]; travelers is optional input and output result: Number of travelers for journey; travelers has exact categorical input and output domain [\"1\",\"2\",\"3\",\"4\",\"5\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Buses 1 FindBus\",\"role\":\"operation\",\"value\":\"Operation Buses 1 FindBus: Find a bus journey for a given pair of cities\"},{\"name\":\"FindBus transaction scope\",\"role\":\"scope\",\"value\":\"The FindBus intent is nontransactional\"},{\"name\":\"fare\",\"role\":\"output\",\"value\":\"fare is output result: Fare per ticket for journey; fare is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"from location\",\"role\":\"input\",\"value\":\"from location is required input and output result: City where bus is leaving from; from location is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"from station\",\"role\":\"output\",\"value\":\"from station is output result: Station where bus is leaving from; from station is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"leaving date\",\"role\":\"input\",\"value\":\"leaving date is required input and output result: Date of bus leaving for journey; leaving date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"leaving time\",\"role\":\"output\",\"value\":\"leaving time is output result: Time of bus leaving for journey; leaving time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"to location\",\"role\":\"input\",\"value\":\"to location is required input and output result: City where bus is going to; to location is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"to station\",\"role\":\"output\",\"value\":\"to station is output result: Station where bus is going to; to station is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"transfers\",\"role\":\"output\",\"value\":\"transfers is output result: Number of transfers in journey; transfers has exact categorical output domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"travelers\",\"role\":\"input\",\"value\":\"travelers is optional input and output result: Number of travelers for journey; travelers has exact categorical input and output domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\",\\\"5\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-023",
+      "arms": {
+        "prose": {
+          "text": "Operation order status check: Check the current status of an order by providing the order's unique identifier and the product name; Input order id: The unique identifier of the order. This is typically an alphanumeric code.; input order id has declared type \"string\"; Input product: The name of the product ordered. For example, 'iPhone 12' or 'Samsung Galaxy S21'.; input product has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"order status check\",\"role\":\"operation\",\"value\":\"Operation order status check: Check the current status of an order by providing the order's unique identifier and the product name\"},{\"name\":\"order id\",\"role\":\"input\",\"value\":\"Input order id: The unique identifier of the order. This is typically an alphanumeric code.; input order id has declared type \\\"string\\\"\"},{\"name\":\"product\",\"role\":\"input\",\"value\":\"Input product: The name of the product ordered. For example, 'iPhone 12' or 'Samsung Galaxy S21'.; input product has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-024",
+      "arms": {
+        "prose": {
+          "text": "Operation consulta receita federal: Fetch data from the Receita Federal using a given tax ID; Input maxage: The maximum age of the data to be fetched. Defaults to 30.; input maxage has declared type \"int, optional\"; Input taxid: The tax ID to search for in the Receita Federal database.; input taxid has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"consulta receita federal\",\"role\":\"operation\",\"value\":\"Operation consulta receita federal: Fetch data from the Receita Federal using a given tax ID\"},{\"name\":\"maxage\",\"role\":\"input\",\"value\":\"Input maxage: The maximum age of the data to be fetched. Defaults to 30.; input maxage has declared type \\\"int, optional\\\"\"},{\"name\":\"taxid\",\"role\":\"input\",\"value\":\"Input taxid: The tax ID to search for in the Receita Federal database.; input taxid has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-025",
+      "arms": {
+        "prose": {
+          "text": "Operation todo add: Adds a new item to the to-do list for tracking and further processing; Input content: The text description of the to-do item.; input content has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"todo add\",\"role\":\"operation\",\"value\":\"Operation todo add: Adds a new item to the to-do list for tracking and further processing\"},{\"name\":\"content\",\"role\":\"input\",\"value\":\"Input content: The text description of the to-do item.; input content has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-026",
+      "arms": {
+        "prose": {
+          "text": "Operation Flights 1 SearchRoundtripFlights: Search for round-trip flights to a destination; The SearchRoundtripFlights intent is nontransactional; airlines is optional input and output result: Name of airline; airlines has exact categorical input and output domain [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]; departure date is required input and output result: Start date for the trip; departure date is noncategorical, with no enumerated domain and no declared primitive type; destination airport is output result: Airport at the ending city for the trip; destination airport is noncategorical, with no enumerated domain and no declared primitive type; destination city is required input and output result: Ending city for the trip; destination city is noncategorical, with no enumerated domain and no declared primitive type; inbound arrival time is output result: Arrival time for the return leg flight; inbound arrival time is noncategorical, with no enumerated domain and no declared primitive type; inbound departure time is output result: Departure time for the return leg flight; inbound departure time is noncategorical, with no enumerated domain and no declared primitive type; number stops is output result: Number of layovers in the flight; number stops has exact categorical output domain [\"0\",\"1\"]; origin airport is output result: Airport at the starting city for the trip; origin airport is noncategorical, with no enumerated domain and no declared primitive type; origin city is required input and output result: Starting city for the trip; origin city is noncategorical, with no enumerated domain and no declared primitive type; outbound arrival time is output result: Arrival time for the outbound leg flight; outbound arrival time is noncategorical, with no enumerated domain and no declared primitive type; outbound departure time is output result: Departure time for the outbound leg flight; outbound departure time is noncategorical, with no enumerated domain and no declared primitive type; passengers is optional input and output result: Number of passengers in the booking; passengers has exact categorical input and output domain [\"1\",\"2\",\"3\",\"4\"]; price is output result: Price of the booking per passenger; price is noncategorical, with no enumerated domain and no declared primitive type; refundable is optional input and output result: Whether the booking is refundable or not; refundable has exact categorical input and output domain [\"True\",\"False\"]; return date is required input and output result: Date of the return flight; return date is noncategorical, with no enumerated domain and no declared primitive type; seating class is optional input and output result: Seating class for the booking; seating class has exact categorical input and output domain [\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Flights 1 SearchRoundtripFlights\",\"role\":\"operation\",\"value\":\"Operation Flights 1 SearchRoundtripFlights: Search for round-trip flights to a destination\"},{\"name\":\"SearchRoundtripFlights transaction scope\",\"role\":\"scope\",\"value\":\"The SearchRoundtripFlights intent is nontransactional\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"airlines is optional input and output result: Name of airline; airlines has exact categorical input and output domain [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"departure date is required input and output result: Start date for the trip; departure date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"destination airport\",\"role\":\"output\",\"value\":\"destination airport is output result: Airport at the ending city for the trip; destination airport is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"destination city\",\"role\":\"input\",\"value\":\"destination city is required input and output result: Ending city for the trip; destination city is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"inbound arrival time\",\"role\":\"output\",\"value\":\"inbound arrival time is output result: Arrival time for the return leg flight; inbound arrival time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"inbound departure time\",\"role\":\"output\",\"value\":\"inbound departure time is output result: Departure time for the return leg flight; inbound departure time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"number stops\",\"role\":\"output\",\"value\":\"number stops is output result: Number of layovers in the flight; number stops has exact categorical output domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"origin airport\",\"role\":\"output\",\"value\":\"origin airport is output result: Airport at the starting city for the trip; origin airport is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"origin city\",\"role\":\"input\",\"value\":\"origin city is required input and output result: Starting city for the trip; origin city is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"outbound arrival time\",\"role\":\"output\",\"value\":\"outbound arrival time is output result: Arrival time for the outbound leg flight; outbound arrival time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"outbound departure time\",\"role\":\"output\",\"value\":\"outbound departure time is output result: Departure time for the outbound leg flight; outbound departure time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"passengers\",\"role\":\"input\",\"value\":\"passengers is optional input and output result: Number of passengers in the booking; passengers has exact categorical input and output domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\"]\"},{\"name\":\"price\",\"role\":\"output\",\"value\":\"price is output result: Price of the booking per passenger; price is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"refundable\",\"role\":\"input\",\"value\":\"refundable is optional input and output result: Whether the booking is refundable or not; refundable has exact categorical input and output domain [\\\"True\\\",\\\"False\\\"]\"},{\"name\":\"return date\",\"role\":\"input\",\"value\":\"return date is required input and output result: Date of the return flight; return date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"seating class is optional input and output result: Seating class for the booking; seating class has exact categorical input and output domain [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\",\\\"First Class\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-027",
+      "arms": {
+        "prose": {
+          "text": "Operation fixtures by series: Fetches fixtures and results for a given cricket series using the RapidAPI service; Input series id: The unique identifier for the cricket series.; input series id has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"fixtures by series\",\"role\":\"operation\",\"value\":\"Operation fixtures by series: Fetches fixtures and results for a given cricket series using the RapidAPI service\"},{\"name\":\"series id\",\"role\":\"input\",\"value\":\"Input series id: The unique identifier for the cricket series.; input series id has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-028",
+      "arms": {
+        "prose": {
+          "text": "Operation tournament list: Retrieves a list of all tennis tournaments to be played in a selected year, based on the specified category. It provides basic information about each tournament such as venue, surface, and winners; The tennis tournament category description stops at “Options include:” without options; the category domain is unknown and default \"atpgs\" is not an allowed-value list; Input category: The category of tournaments to retrieve. Options include:; input category has declared type \"str\"; Input year: The year for which to retrieve the list of tournaments.; input year has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"tournament list\",\"role\":\"operation\",\"value\":\"Operation tournament list: Retrieves a list of all tennis tournaments to be played in a selected year, based on the specified category. It provides basic information about each tournament such as venue, surface, and winners\"},{\"name\":\"Tournament category domain\",\"role\":\"scope\",\"value\":\"The tennis tournament category description stops at “Options include:” without options; the category domain is unknown and default \\\"atpgs\\\" is not an allowed-value list\"},{\"name\":\"category\",\"role\":\"input\",\"value\":\"Input category: The category of tournaments to retrieve. Options include:; input category has declared type \\\"str\\\"\"},{\"name\":\"year\",\"role\":\"input\",\"value\":\"Input year: The year for which to retrieve the list of tournaments.; input year has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-029",
+      "arms": {
+        "prose": {
+          "text": "Operation order status check: Check the current status of an order by providing the order ID and the name of the product ordered; Input order id: The unique identifier of the order.; input order id has declared type \"string\"; Input product: The name of the product that was ordered.; input product has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"order status check\",\"role\":\"operation\",\"value\":\"Operation order status check: Check the current status of an order by providing the order ID and the name of the product ordered\"},{\"name\":\"order id\",\"role\":\"input\",\"value\":\"Input order id: The unique identifier of the order.; input order id has declared type \\\"string\\\"\"},{\"name\":\"product\",\"role\":\"input\",\"value\":\"Input product: The name of the product that was ordered.; input product has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-030",
+      "arms": {
+        "prose": {
+          "text": "Operation get city from zipcode: Retrieves the city name for a given ZIP code using the Ziptastic API; Input zipcode: The ZIP code to look up.; input zipcode has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"get city from zipcode\",\"role\":\"operation\",\"value\":\"Operation get city from zipcode: Retrieves the city name for a given ZIP code using the Ziptastic API\"},{\"name\":\"zipcode\",\"role\":\"input\",\"value\":\"Input zipcode: The ZIP code to look up.; input zipcode has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-031",
+      "arms": {
+        "prose": {
+          "text": "Operation Events 1 FindEvents: Find events in a given city; The FindEvents intent is nontransactional; address of location is output result: Street address of event location; address of location is noncategorical, with no enumerated domain and no declared primitive type; category is required input and output result: Type of event; category has exact categorical input and output domain [\"Music\",\"Sports\"]; city of event is required input and output result: City where event is happening; city of event is noncategorical, with no enumerated domain and no declared primitive type; date is optional input and output result: Date of occurrence of event; date is noncategorical, with no enumerated domain and no declared primitive type; event location is output result: Name of event location; event location is noncategorical, with no enumerated domain and no declared primitive type; event name is output result: Name of event; event name is noncategorical, with no enumerated domain and no declared primitive type; subcategory is optional input and output result: Subcategory of event, either a music genre or sport name; subcategory is noncategorical, with no enumerated domain and no declared primitive type; time is output result: Time when the event is scheduled to start; time is noncategorical, with no enumerated domain and no declared primitive type."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Events 1 FindEvents\",\"role\":\"operation\",\"value\":\"Operation Events 1 FindEvents: Find events in a given city\"},{\"name\":\"FindEvents transaction scope\",\"role\":\"scope\",\"value\":\"The FindEvents intent is nontransactional\"},{\"name\":\"address of location\",\"role\":\"output\",\"value\":\"address of location is output result: Street address of event location; address of location is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"category\",\"role\":\"input\",\"value\":\"category is required input and output result: Type of event; category has exact categorical input and output domain [\\\"Music\\\",\\\"Sports\\\"]\"},{\"name\":\"city of event\",\"role\":\"input\",\"value\":\"city of event is required input and output result: City where event is happening; city of event is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"date\",\"role\":\"input\",\"value\":\"date is optional input and output result: Date of occurrence of event; date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"event location\",\"role\":\"output\",\"value\":\"event location is output result: Name of event location; event location is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"event name\",\"role\":\"output\",\"value\":\"event name is output result: Name of event; event name is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"subcategory\",\"role\":\"input\",\"value\":\"subcategory is optional input and output result: Subcategory of event, either a music genre or sport name; subcategory is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"time\",\"role\":\"output\",\"value\":\"time is output result: Time when the event is scheduled to start; time is noncategorical, with no enumerated domain and no declared primitive type\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-032",
+      "arms": {
+        "prose": {
+          "text": "Operation sum: Calculates the sum of two integers; Input a: The first integer to be added.; input a has declared type \"integer\"; Input b: The second integer to be added.; input b has declared type \"integer\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"sum\",\"role\":\"operation\",\"value\":\"Operation sum: Calculates the sum of two integers\"},{\"name\":\"a\",\"role\":\"input\",\"value\":\"Input a: The first integer to be added.; input a has declared type \\\"integer\\\"\"},{\"name\":\"b\",\"role\":\"input\",\"value\":\"Input b: The second integer to be added.; input b has declared type \\\"integer\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-033",
+      "arms": {
+        "prose": {
+          "text": "Operation match boxscore: Fetches the live, detailed team and player statistics for a specified basketball match using the RapidAPI service; Input matchid: The ID of the basketball match for which the statistics are to be retrieved.; input matchid has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"match boxscore\",\"role\":\"operation\",\"value\":\"Operation match boxscore: Fetches the live, detailed team and player statistics for a specified basketball match using the RapidAPI service\"},{\"name\":\"matchid\",\"role\":\"input\",\"value\":\"Input matchid: The ID of the basketball match for which the statistics are to be retrieved.; input matchid has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-034",
+      "arms": {
+        "prose": {
+          "text": "Operation predict forest area: Predicts the change in forest area over a specified number of years; Input include humans: Whether to include the impact of human activities in the prediction. Defaults to False.; input include humans has declared type \"bool, optional\"; Input location: The geographic location for the prediction.; input location has declared type \"str\"; Input num years: The number of years into the future to make the prediction.; input num years has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"predict forest area\",\"role\":\"operation\",\"value\":\"Operation predict forest area: Predicts the change in forest area over a specified number of years\"},{\"name\":\"include humans\",\"role\":\"input\",\"value\":\"Input include humans: Whether to include the impact of human activities in the prediction. Defaults to False.; input include humans has declared type \\\"bool, optional\\\"\"},{\"name\":\"location\",\"role\":\"input\",\"value\":\"Input location: The geographic location for the prediction.; input location has declared type \\\"str\\\"\"},{\"name\":\"num years\",\"role\":\"input\",\"value\":\"Input num years: The number of years into the future to make the prediction.; input num years has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-035",
+      "arms": {
+        "prose": {
+          "text": "Operation local weather api: Fetches local weather data using the World Weather Online API; Weather output language and update-interval domains are unspecified; json and xml response formats and interval \"1\" for hourly updates are examples, not exhaustive domains; Input alerts: Whether to include weather alerts ('yes' or 'no'). Defaults to 'no'.; input alerts has declared type \"str, optional\"; Input aqi: Whether to include Air Quality Index data ('yes' or 'no'). Defaults to 'yes'.; input aqi has declared type \"str, optional\"; Input format: Response format (e.g., 'json' or 'xml'). Defaults to None.; input format has declared type \"str, optional\"; Input lang: Language for the output. Defaults to 'en'.; input lang has declared type \"str, optional\"; Input num of days: Number of days for the weather forecast. Defaults to 3.; input num of days has declared type \"int, optional\"; Input q: Location query (city name, town name, or geographic coordinates).; input q has declared type \"str\"; Input tp: Time interval between weather updates (e.g., '1' for hourly updates). Defaults to None.; input tp has declared type \"str, optional\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"local weather api\",\"role\":\"operation\",\"value\":\"Operation local weather api: Fetches local weather data using the World Weather Online API\"},{\"name\":\"Weather output domains\",\"role\":\"scope\",\"value\":\"Weather output language and update-interval domains are unspecified; json and xml response formats and interval \\\"1\\\" for hourly updates are examples, not exhaustive domains\"},{\"name\":\"alerts\",\"role\":\"input\",\"value\":\"Input alerts: Whether to include weather alerts ('yes' or 'no'). Defaults to 'no'.; input alerts has declared type \\\"str, optional\\\"\"},{\"name\":\"aqi\",\"role\":\"input\",\"value\":\"Input aqi: Whether to include Air Quality Index data ('yes' or 'no'). Defaults to 'yes'.; input aqi has declared type \\\"str, optional\\\"\"},{\"name\":\"format\",\"role\":\"input\",\"value\":\"Input format: Response format (e.g., 'json' or 'xml'). Defaults to None.; input format has declared type \\\"str, optional\\\"\"},{\"name\":\"lang\",\"role\":\"input\",\"value\":\"Input lang: Language for the output. Defaults to 'en'.; input lang has declared type \\\"str, optional\\\"\"},{\"name\":\"num of days\",\"role\":\"input\",\"value\":\"Input num of days: Number of days for the weather forecast. Defaults to 3.; input num of days has declared type \\\"int, optional\\\"\"},{\"name\":\"q\",\"role\":\"input\",\"value\":\"Input q: Location query (city name, town name, or geographic coordinates).; input q has declared type \\\"str\\\"\"},{\"name\":\"tp\",\"role\":\"input\",\"value\":\"Input tp: Time interval between weather updates (e.g., '1' for hourly updates). Defaults to None.; input tp has declared type \\\"str, optional\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-036",
+      "arms": {
+        "prose": {
+          "text": "Operation v1 qrcode: Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters; Input bg color: Background color of the QR code. Must be a 6-digit hex color (e.g., 00ff00 for green). Defaults to None (white).; input bg color has declared type \"str, optional\"; Input data: Data to encode in the QR code.; input data has declared type \"str\"; Input fg color: Foreground color of the QR code. Must be a 6-digit hex color (e.g., 00ff00 for green). Defaults to None (black).; input fg color has declared type \"str, optional\"; Input format: Image format to return. Must be one of the following: png, jpg, jpeg, eps, svg.; input format has declared type \"str\"; Input size: Size of the QR code image to generate. The output will be a square image with (size x size) dimensions. Defaults to None.; input size has declared type \"int, optional\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"v1 qrcode\",\"role\":\"operation\",\"value\":\"Operation v1 qrcode: Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters\"},{\"name\":\"bg color\",\"role\":\"input\",\"value\":\"Input bg color: Background color of the QR code. Must be a 6-digit hex color (e.g., 00ff00 for green). Defaults to None (white).; input bg color has declared type \\\"str, optional\\\"\"},{\"name\":\"data\",\"role\":\"input\",\"value\":\"Input data: Data to encode in the QR code.; input data has declared type \\\"str\\\"\"},{\"name\":\"fg color\",\"role\":\"input\",\"value\":\"Input fg color: Foreground color of the QR code. Must be a 6-digit hex color (e.g., 00ff00 for green). Defaults to None (black).; input fg color has declared type \\\"str, optional\\\"\"},{\"name\":\"format\",\"role\":\"input\",\"value\":\"Input format: Image format to return. Must be one of the following: png, jpg, jpeg, eps, svg.; input format has declared type \\\"str\\\"\"},{\"name\":\"size\",\"role\":\"input\",\"value\":\"Input size: Size of the QR code image to generate. The output will be a square image with (size x size) dimensions. Defaults to None.; input size has declared type \\\"int, optional\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-037",
+      "arms": {
+        "prose": {
+          "text": "Operation Buses 1 BuyBusTicket: Buy tickets for a bus journey; The BuyBusTicket intent is transactional; fare is output result: Fare per ticket for journey; fare is noncategorical, with no enumerated domain and no declared primitive type; from location is required input and output result: City where bus is leaving from; from location is noncategorical, with no enumerated domain and no declared primitive type; from station is output result: Station where bus is leaving from; from station is noncategorical, with no enumerated domain and no declared primitive type; leaving date is required input and output result: Date of bus leaving for journey; leaving date is noncategorical, with no enumerated domain and no declared primitive type; leaving time is required input and output result: Time of bus leaving for journey; leaving time is noncategorical, with no enumerated domain and no declared primitive type; to location is required input and output result: City where bus is going to; to location is noncategorical, with no enumerated domain and no declared primitive type; to station is output result: Station where bus is going to; to station is noncategorical, with no enumerated domain and no declared primitive type; transfers is output result: Number of transfers in journey; transfers has exact categorical output domain [\"0\",\"1\"]; travelers is required input and output result: Number of travelers for journey; travelers has exact categorical input and output domain [\"1\",\"2\",\"3\",\"4\",\"5\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Buses 1 BuyBusTicket\",\"role\":\"operation\",\"value\":\"Operation Buses 1 BuyBusTicket: Buy tickets for a bus journey\"},{\"name\":\"BuyBusTicket transaction scope\",\"role\":\"scope\",\"value\":\"The BuyBusTicket intent is transactional\"},{\"name\":\"fare\",\"role\":\"output\",\"value\":\"fare is output result: Fare per ticket for journey; fare is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"from location\",\"role\":\"input\",\"value\":\"from location is required input and output result: City where bus is leaving from; from location is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"from station\",\"role\":\"output\",\"value\":\"from station is output result: Station where bus is leaving from; from station is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"leaving date\",\"role\":\"input\",\"value\":\"leaving date is required input and output result: Date of bus leaving for journey; leaving date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"leaving time\",\"role\":\"input\",\"value\":\"leaving time is required input and output result: Time of bus leaving for journey; leaving time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"to location\",\"role\":\"input\",\"value\":\"to location is required input and output result: City where bus is going to; to location is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"to station\",\"role\":\"output\",\"value\":\"to station is output result: Station where bus is going to; to station is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"transfers\",\"role\":\"output\",\"value\":\"transfers is output result: Number of transfers in journey; transfers has exact categorical output domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"travelers\",\"role\":\"input\",\"value\":\"travelers is required input and output result: Number of travelers for journey; travelers has exact categorical input and output domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\",\\\"5\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-038",
+      "arms": {
+        "prose": {
+          "text": "Operation Flights 4 SearchOnewayFlight: Search for one-way flights from an origin to a destination on a specific date, with options for seating class and preferred airlines; Input airlines: Preferred airline for the flight. Use 'dontcare' for no preference.; input airlines has declared type \"string\"; input airlines has exact allowed enum [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\",\"South African Airways\",\"LOT Polish Airlines\",\"LATAM Brasil\",\"dontcare\"]; Input departure date: The start date of the trip in the format of 'YYYY-MM-DD'.; input departure date has declared type \"string\"; Input destination airport: The IATA code or the name of the airport or city to arrive at.; input destination airport has declared type \"string\"; Input number of tickets: The number of flight tickets required for the trip.; input number of tickets has declared type \"integer\"; Input origin airport: The IATA code or the name of the airport or city to depart from.; input origin airport has declared type \"string\"; Input seating class: The cabin seat class for the flight.; input seating class has declared type \"string\"; input seating class has exact allowed enum [\"Economy\",\"Premium Economy\",\"Business\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Flights 4 SearchOnewayFlight\",\"role\":\"operation\",\"value\":\"Operation Flights 4 SearchOnewayFlight: Search for one-way flights from an origin to a destination on a specific date, with options for seating class and preferred airlines\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"Input airlines: Preferred airline for the flight. Use 'dontcare' for no preference.; input airlines has declared type \\\"string\\\"; input airlines has exact allowed enum [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\",\\\"South African Airways\\\",\\\"LOT Polish Airlines\\\",\\\"LATAM Brasil\\\",\\\"dontcare\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"Input departure date: The start date of the trip in the format of 'YYYY-MM-DD'.; input departure date has declared type \\\"string\\\"\"},{\"name\":\"destination airport\",\"role\":\"input\",\"value\":\"Input destination airport: The IATA code or the name of the airport or city to arrive at.; input destination airport has declared type \\\"string\\\"\"},{\"name\":\"number of tickets\",\"role\":\"input\",\"value\":\"Input number of tickets: The number of flight tickets required for the trip.; input number of tickets has declared type \\\"integer\\\"\"},{\"name\":\"origin airport\",\"role\":\"input\",\"value\":\"Input origin airport: The IATA code or the name of the airport or city to depart from.; input origin airport has declared type \\\"string\\\"\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"Input seating class: The cabin seat class for the flight.; input seating class has declared type \\\"string\\\"; input seating class has exact allowed enum [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-039",
+      "arms": {
+        "prose": {
+          "text": "Operation get ip zipcode: Retrieves the ZIP code of a given IP address using the ip-api.com API; Input ip: The IP address to locate.; input ip has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"get ip zipcode\",\"role\":\"operation\",\"value\":\"Operation get ip zipcode: Retrieves the ZIP code of a given IP address using the ip-api.com API\"},{\"name\":\"ip\",\"role\":\"input\",\"value\":\"Input ip: The IP address to locate.; input ip has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-040",
+      "arms": {
+        "prose": {
+          "text": "Operation getspecialcompetitionview: Fetches the special competition view data from the RapidAPI service; Input host: The host to include in the request headers. Default is 'www.mozzartbet.com.co'.; input host has declared type \"str\"; Input referer: The referer URL to include in the request headers. Default is 'https://www.mozzartbet.com.co/es'.; input referer has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"getspecialcompetitionview\",\"role\":\"operation\",\"value\":\"Operation getspecialcompetitionview: Fetches the special competition view data from the RapidAPI service\"},{\"name\":\"host\",\"role\":\"input\",\"value\":\"Input host: The host to include in the request headers. Default is 'www.mozzartbet.com.co'.; input host has declared type \\\"str\\\"\"},{\"name\":\"referer\",\"role\":\"input\",\"value\":\"Input referer: The referer URL to include in the request headers. Default is 'https://www.mozzartbet.com.co/es'.; input referer has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-041",
+      "arms": {
+        "prose": {
+          "text": "Operation get product details: Retrieve detailed information about a specific product, including color and size availability; Input color: The color variation of the product. Example values: 'Red', 'Blue', 'Green'.; input color has declared type \"string\"; Input product id: The unique identifier of the product for which details are to be retrieved.; input product id has declared type \"string\"; Input size: The size variation of the product. Common sizes include 'S', 'M', 'L', 'XL'.; input size has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"get product details\",\"role\":\"operation\",\"value\":\"Operation get product details: Retrieve detailed information about a specific product, including color and size availability\"},{\"name\":\"color\",\"role\":\"input\",\"value\":\"Input color: The color variation of the product. Example values: 'Red', 'Blue', 'Green'.; input color has declared type \\\"string\\\"\"},{\"name\":\"product id\",\"role\":\"input\",\"value\":\"Input product id: The unique identifier of the product for which details are to be retrieved.; input product id has declared type \\\"string\\\"\"},{\"name\":\"size\",\"role\":\"input\",\"value\":\"Input size: The size variation of the product. Common sizes include 'S', 'M', 'L', 'XL'.; input size has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-042",
+      "arms": {
+        "prose": {
+          "text": "Operation Banks 1 CheckBalance: Check the amount of money in a user's bank account; The CheckBalance intent is nontransactional; account type is required input and output result: The account type of the user; account type has exact categorical input and output domain [\"checking\",\"savings\"]; balance is output result: The amount of money held in a bank account at a given time; balance is noncategorical, with no enumerated domain and no declared primitive type."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Banks 1 CheckBalance\",\"role\":\"operation\",\"value\":\"Operation Banks 1 CheckBalance: Check the amount of money in a user's bank account\"},{\"name\":\"CheckBalance transaction scope\",\"role\":\"scope\",\"value\":\"The CheckBalance intent is nontransactional\"},{\"name\":\"account type\",\"role\":\"input\",\"value\":\"account type is required input and output result: The account type of the user; account type has exact categorical input and output domain [\\\"checking\\\",\\\"savings\\\"]\"},{\"name\":\"balance\",\"role\":\"output\",\"value\":\"balance is output result: The amount of money held in a bank account at a given time; balance is noncategorical, with no enumerated domain and no declared primitive type\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-043",
+      "arms": {
+        "prose": {
+          "text": "Operation stickers trending: Fetches trending stickers or creators from the Mojitok sticker store API; Input include: Specifies whether to include 'STICKER_PACK' or 'CREATOR' information in the response. Defaults to 'STICKER_PACK'.; input include has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"stickers trending\",\"role\":\"operation\",\"value\":\"Operation stickers trending: Fetches trending stickers or creators from the Mojitok sticker store API\"},{\"name\":\"include\",\"role\":\"input\",\"value\":\"Input include: Specifies whether to include 'STICKER_PACK' or 'CREATOR' information in the response. Defaults to 'STICKER_PACK'.; input include has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-044",
+      "arms": {
+        "prose": {
+          "text": "Operation sum: Calculate the sum of two numeric values; Input a: The first operand in the summation; a floating-point number.; input a has declared type \"float\"; Input b: The second operand in the summation; a floating-point number.; input b has declared type \"float\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"sum\",\"role\":\"operation\",\"value\":\"Operation sum: Calculate the sum of two numeric values\"},{\"name\":\"a\",\"role\":\"input\",\"value\":\"Input a: The first operand in the summation; a floating-point number.; input a has declared type \\\"float\\\"\"},{\"name\":\"b\",\"role\":\"input\",\"value\":\"Input b: The second operand in the summation; a floating-point number.; input b has declared type \\\"float\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-045",
+      "arms": {
+        "prose": {
+          "text": "Operation product search: Search for products in the inventory based on specified criteria such as category, color, and size; Product color and size defaults are \"any\", outside their declared enums; \"any\" is not added to either allowed input domain, and the default-versus-domain conflict remains unresolved; Input category: The category of the product to filter the search. For example, 'electronics', 'clothing', 'books', etc.; input category has declared type \"string\"; input category has exact allowed enum [\"electronics\",\"clothing\",\"books\",\"home appliances\",\"toys\"]; Input color: The color of the product to filter the search. Common values might include 'red', 'blue', 'green', etc.; input color has declared type \"string\"; input color has exact allowed enum [\"red\",\"blue\",\"green\",\"black\",\"white\",\"yellow\"]; Input size: The size of the product to filter the search, typically used for clothing or shoes. For example, 'small', 'medium', 'large', 'XL'.; input size has declared type \"string\"; input size has exact allowed enum [\"small\",\"medium\",\"large\",\"XL\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"product search\",\"role\":\"operation\",\"value\":\"Operation product search: Search for products in the inventory based on specified criteria such as category, color, and size\"},{\"name\":\"Product filter default conflict\",\"role\":\"scope\",\"value\":\"Product color and size defaults are \\\"any\\\", outside their declared enums; \\\"any\\\" is not added to either allowed input domain, and the default-versus-domain conflict remains unresolved\"},{\"name\":\"category\",\"role\":\"input\",\"value\":\"Input category: The category of the product to filter the search. For example, 'electronics', 'clothing', 'books', etc.; input category has declared type \\\"string\\\"; input category has exact allowed enum [\\\"electronics\\\",\\\"clothing\\\",\\\"books\\\",\\\"home appliances\\\",\\\"toys\\\"]\"},{\"name\":\"color\",\"role\":\"input\",\"value\":\"Input color: The color of the product to filter the search. Common values might include 'red', 'blue', 'green', etc.; input color has declared type \\\"string\\\"; input color has exact allowed enum [\\\"red\\\",\\\"blue\\\",\\\"green\\\",\\\"black\\\",\\\"white\\\",\\\"yellow\\\"]\"},{\"name\":\"size\",\"role\":\"input\",\"value\":\"Input size: The size of the product to filter the search, typically used for clothing or shoes. For example, 'small', 'medium', 'large', 'XL'.; input size has declared type \\\"string\\\"; input size has exact allowed enum [\\\"small\\\",\\\"medium\\\",\\\"large\\\",\\\"XL\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-046",
+      "arms": {
+        "prose": {
+          "text": "Operation Events 1 BuyEventTickets: Buy tickets for an event; The BuyEventTickets intent is transactional; address of location is output result: Street address of event location; address of location is noncategorical, with no enumerated domain and no declared primitive type; city of event is required input and output result: City where event is happening; city of event is noncategorical, with no enumerated domain and no declared primitive type; date is required input and output result: Date of occurrence of event; date is noncategorical, with no enumerated domain and no declared primitive type; event location is output result: Name of event location; event location is noncategorical, with no enumerated domain and no declared primitive type; event name is required input and output result: Name of event; event name is noncategorical, with no enumerated domain and no declared primitive type; number of seats is required input and output result: Number of seats to find event tickets for; number of seats has exact categorical input and output domain [\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\"]; time is output result: Time when the event is scheduled to start; time is noncategorical, with no enumerated domain and no declared primitive type."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Events 1 BuyEventTickets\",\"role\":\"operation\",\"value\":\"Operation Events 1 BuyEventTickets: Buy tickets for an event\"},{\"name\":\"BuyEventTickets transaction scope\",\"role\":\"scope\",\"value\":\"The BuyEventTickets intent is transactional\"},{\"name\":\"address of location\",\"role\":\"output\",\"value\":\"address of location is output result: Street address of event location; address of location is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"city of event\",\"role\":\"input\",\"value\":\"city of event is required input and output result: City where event is happening; city of event is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"date\",\"role\":\"input\",\"value\":\"date is required input and output result: Date of occurrence of event; date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"event location\",\"role\":\"output\",\"value\":\"event location is output result: Name of event location; event location is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"event name\",\"role\":\"input\",\"value\":\"event name is required input and output result: Name of event; event name is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"number of seats\",\"role\":\"input\",\"value\":\"number of seats is required input and output result: Number of seats to find event tickets for; number of seats has exact categorical input and output domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\",\\\"5\\\",\\\"6\\\",\\\"7\\\",\\\"8\\\",\\\"9\\\"]\"},{\"name\":\"time\",\"role\":\"output\",\"value\":\"time is output result: Time when the event is scheduled to start; time is noncategorical, with no enumerated domain and no declared primitive type\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-047",
+      "arms": {
+        "prose": {
+          "text": "Operation youtube.get video rating: Retrieves the rating of a YouTube video based on its title and publisher; Input publisher: The name of the publisher of the video.; input publisher has declared type \"string\"; Input title: The title of the video whose rating is being requested.; input title has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"youtube.get video rating\",\"role\":\"operation\",\"value\":\"Operation youtube.get video rating: Retrieves the rating of a YouTube video based on its title and publisher\"},{\"name\":\"publisher\",\"role\":\"input\",\"value\":\"Input publisher: The name of the publisher of the video.; input publisher has declared type \\\"string\\\"\"},{\"name\":\"title\",\"role\":\"input\",\"value\":\"Input title: The title of the video whose rating is being requested.; input title has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-048",
+      "arms": {
+        "prose": {
+          "text": "Operation Flights 1 ReserveOnewayFlight: Reserve a one-way flight; The ReserveOnewayFlight intent is transactional; airlines is required input and output result: Name of airline; airlines has exact categorical input and output domain [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]; departure date is required input and output result: Start date for the trip; departure date is noncategorical, with no enumerated domain and no declared primitive type; destination airport is output result: Airport at the ending city for the trip; destination airport is noncategorical, with no enumerated domain and no declared primitive type; destination city is required input and output result: Ending city for the trip; destination city is noncategorical, with no enumerated domain and no declared primitive type; number stops is output result: Number of layovers in the flight; number stops has exact categorical output domain [\"0\",\"1\"]; origin airport is output result: Airport at the starting city for the trip; origin airport is noncategorical, with no enumerated domain and no declared primitive type; origin city is required input and output result: Starting city for the trip; origin city is noncategorical, with no enumerated domain and no declared primitive type; outbound arrival time is output result: Arrival time for the outbound leg flight; outbound arrival time is noncategorical, with no enumerated domain and no declared primitive type; outbound departure time is output result: Departure time for the outbound leg flight; outbound departure time is noncategorical, with no enumerated domain and no declared primitive type; passengers is optional input and output result: Number of passengers in the booking; passengers has exact categorical input and output domain [\"1\",\"2\",\"3\",\"4\"]; price is output result: Price of the booking per passenger; price is noncategorical, with no enumerated domain and no declared primitive type; refundable is optional input and output result: Whether the booking is refundable or not; refundable has exact categorical input and output domain [\"True\",\"False\"]; seating class is optional input and output result: Seating class for the booking; seating class has exact categorical input and output domain [\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Flights 1 ReserveOnewayFlight\",\"role\":\"operation\",\"value\":\"Operation Flights 1 ReserveOnewayFlight: Reserve a one-way flight\"},{\"name\":\"ReserveOnewayFlight transaction scope\",\"role\":\"scope\",\"value\":\"The ReserveOnewayFlight intent is transactional\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"airlines is required input and output result: Name of airline; airlines has exact categorical input and output domain [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"departure date is required input and output result: Start date for the trip; departure date is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"destination airport\",\"role\":\"output\",\"value\":\"destination airport is output result: Airport at the ending city for the trip; destination airport is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"destination city\",\"role\":\"input\",\"value\":\"destination city is required input and output result: Ending city for the trip; destination city is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"number stops\",\"role\":\"output\",\"value\":\"number stops is output result: Number of layovers in the flight; number stops has exact categorical output domain [\\\"0\\\",\\\"1\\\"]\"},{\"name\":\"origin airport\",\"role\":\"output\",\"value\":\"origin airport is output result: Airport at the starting city for the trip; origin airport is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"origin city\",\"role\":\"input\",\"value\":\"origin city is required input and output result: Starting city for the trip; origin city is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"outbound arrival time\",\"role\":\"output\",\"value\":\"outbound arrival time is output result: Arrival time for the outbound leg flight; outbound arrival time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"outbound departure time\",\"role\":\"output\",\"value\":\"outbound departure time is output result: Departure time for the outbound leg flight; outbound departure time is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"passengers\",\"role\":\"input\",\"value\":\"passengers is optional input and output result: Number of passengers in the booking; passengers has exact categorical input and output domain [\\\"1\\\",\\\"2\\\",\\\"3\\\",\\\"4\\\"]\"},{\"name\":\"price\",\"role\":\"output\",\"value\":\"price is output result: Price of the booking per passenger; price is noncategorical, with no enumerated domain and no declared primitive type\"},{\"name\":\"refundable\",\"role\":\"input\",\"value\":\"refundable is optional input and output result: Whether the booking is refundable or not; refundable has exact categorical input and output domain [\\\"True\\\",\\\"False\\\"]\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"seating class is optional input and output result: Seating class for the booking; seating class has exact categorical input and output domain [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\",\\\"First Class\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-049",
+      "arms": {
+        "prose": {
+          "text": "Operation Flights 4 SearchRoundtripFlights: Search for roundtrip flights based on origin, destination, dates, seating class, and other preferences; Flight departure and return dates remain selectable; descriptions default departure to today and return to seven days from today, while both schema defaults are null, so default execution semantics are unresolved; Input airlines: Preferred airline for the flight. If no preference, 'dontcare' can be specified.; input airlines has declared type \"string\"; input airlines has exact allowed enum [\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\",\"South African Airways\",\"LOT Polish Airlines\",\"LATAM Brasil\",\"dontcare\"]; Input departure date: The departure date for the trip in the format 'YYYY-MM-DD'. If no date is specified, the default is to search for flights departing today.; input departure date has declared type \"string\"; Input destination airport: The IATA airport code or name of the city to arrive at, such as 'LAX' for Los Angeles International Airport.; input destination airport has declared type \"string\"; Input number of tickets: The number of flight tickets required for the trip.; input number of tickets has declared type \"integer\"; Input origin airport: The IATA airport code or name of the city to depart from, such as 'JFK' for John F. Kennedy International Airport.; input origin airport has declared type \"string\"; Input return date: The return date for the trip in the format 'YYYY-MM-DD'. If no date is specified, the default is to search for flights returning seven days from today.; input return date has declared type \"string\"; Input seating class: The class of the cabin seat for the flight.; input seating class has declared type \"string\"; input seating class has exact allowed enum [\"Economy\",\"Premium Economy\",\"Business\"]."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Flights 4 SearchRoundtripFlights\",\"role\":\"operation\",\"value\":\"Operation Flights 4 SearchRoundtripFlights: Search for roundtrip flights based on origin, destination, dates, seating class, and other preferences\"},{\"name\":\"Flight date default conflict\",\"role\":\"scope\",\"value\":\"Flight departure and return dates remain selectable; descriptions default departure to today and return to seven days from today, while both schema defaults are null, so default execution semantics are unresolved\"},{\"name\":\"airlines\",\"role\":\"input\",\"value\":\"Input airlines: Preferred airline for the flight. If no preference, 'dontcare' can be specified.; input airlines has declared type \\\"string\\\"; input airlines has exact allowed enum [\\\"United Airlines\\\",\\\"American Airlines\\\",\\\"Delta Airlines\\\",\\\"Southwest Airlines\\\",\\\"Alaska Airlines\\\",\\\"British Airways\\\",\\\"Air Canada\\\",\\\"Air France\\\",\\\"South African Airways\\\",\\\"LOT Polish Airlines\\\",\\\"LATAM Brasil\\\",\\\"dontcare\\\"]\"},{\"name\":\"departure date\",\"role\":\"input\",\"value\":\"Input departure date: The departure date for the trip in the format 'YYYY-MM-DD'. If no date is specified, the default is to search for flights departing today.; input departure date has declared type \\\"string\\\"\"},{\"name\":\"destination airport\",\"role\":\"input\",\"value\":\"Input destination airport: The IATA airport code or name of the city to arrive at, such as 'LAX' for Los Angeles International Airport.; input destination airport has declared type \\\"string\\\"\"},{\"name\":\"number of tickets\",\"role\":\"input\",\"value\":\"Input number of tickets: The number of flight tickets required for the trip.; input number of tickets has declared type \\\"integer\\\"\"},{\"name\":\"origin airport\",\"role\":\"input\",\"value\":\"Input origin airport: The IATA airport code or name of the city to depart from, such as 'JFK' for John F. Kennedy International Airport.; input origin airport has declared type \\\"string\\\"\"},{\"name\":\"return date\",\"role\":\"input\",\"value\":\"Input return date: The return date for the trip in the format 'YYYY-MM-DD'. If no date is specified, the default is to search for flights returning seven days from today.; input return date has declared type \\\"string\\\"\"},{\"name\":\"seating class\",\"role\":\"input\",\"value\":\"Input seating class: The class of the cabin seat for the flight.; input seating class has declared type \\\"string\\\"; input seating class has exact allowed enum [\\\"Economy\\\",\\\"Premium Economy\\\",\\\"Business\\\"]\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-050",
+      "arms": {
+        "prose": {
+          "text": "Operation get ip information: Fetches information about a given IP address using the Toolbench API; Input lang: The language of the response. Default is 'en'.; input lang has declared type \"str, optional\"; Input query: The IP address to query information about.; input query has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"get ip information\",\"role\":\"operation\",\"value\":\"Operation get ip information: Fetches information about a given IP address using the Toolbench API\"},{\"name\":\"lang\",\"role\":\"input\",\"value\":\"Input lang: The language of the response. Default is 'en'.; input lang has declared type \\\"str, optional\\\"\"},{\"name\":\"query\",\"role\":\"input\",\"value\":\"Input query: The IP address to query information about.; input query has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-051",
+      "arms": {
+        "prose": {
+          "text": "Operation Hotels 2 BookHouse: Book the selected house for given dates and the specified number of adults; Input check in date: The start date for the reservation, in the format 'YYYY-MM-DD'.; input check in date has declared type \"string\"; Input check out date: The end date for the reservation, in the format 'YYYY-MM-DD'.; input check out date has declared type \"string\"; Input number of adults: The number of adults included in the reservation.; input number of adults has declared type \"integer\"; Input where to: The location of the house in the format of 'City, State', such as 'Berkeley, CA' or 'New York, NY'.; input where to has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"Hotels 2 BookHouse\",\"role\":\"operation\",\"value\":\"Operation Hotels 2 BookHouse: Book the selected house for given dates and the specified number of adults\"},{\"name\":\"check in date\",\"role\":\"input\",\"value\":\"Input check in date: The start date for the reservation, in the format 'YYYY-MM-DD'.; input check in date has declared type \\\"string\\\"\"},{\"name\":\"check out date\",\"role\":\"input\",\"value\":\"Input check out date: The end date for the reservation, in the format 'YYYY-MM-DD'.; input check out date has declared type \\\"string\\\"\"},{\"name\":\"number of adults\",\"role\":\"input\",\"value\":\"Input number of adults: The number of adults included in the reservation.; input number of adults has declared type \\\"integer\\\"\"},{\"name\":\"where to\",\"role\":\"input\",\"value\":\"Input where to: The location of the house in the format of 'City, State', such as 'Berkeley, CA' or 'New York, NY'.; input where to has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-052",
+      "arms": {
+        "prose": {
+          "text": "Operation multiply: Multiplies two integers and returns the product; Input a: The first integer to be multiplied.; input a has declared type \"integer\"; Input b: The second integer to be multiplied.; input b has declared type \"integer\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"multiply\",\"role\":\"operation\",\"value\":\"Operation multiply: Multiplies two integers and returns the product\"},{\"name\":\"a\",\"role\":\"input\",\"value\":\"Input a: The first integer to be multiplied.; input a has declared type \\\"integer\\\"\"},{\"name\":\"b\",\"role\":\"input\",\"value\":\"Input b: The second integer to be multiplied.; input b has declared type \\\"integer\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-053",
+      "arms": {
+        "prose": {
+          "text": "Operation teams list: Fetches a list of cricket teams based on the specified type from the Cricbuzz API; Input type: The type of teams to list. Valid options are `international`, `league`, `domestic`, or `women`.; input type has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"teams list\",\"role\":\"operation\",\"value\":\"Operation teams list: Fetches a list of cricket teams based on the specified type from the Cricbuzz API\"},{\"name\":\"type\",\"role\":\"input\",\"value\":\"Input type: The type of teams to list. Valid options are `international`, `league`, `domestic`, or `women`.; input type has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-054",
+      "arms": {
+        "prose": {
+          "text": "Operation get product details: Retrieve detailed information about a specific product, including color and size availability; Input color: The color variant of the product, if specific color details are required.; input color has declared type \"string\"; Input product id: The unique identifier of the product for which details are to be retrieved.; input product id has declared type \"string\"; Input size: The size of the product for which details are needed. Specify 'all sizes' if all size details are required.; input size has declared type \"string\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"get product details\",\"role\":\"operation\",\"value\":\"Operation get product details: Retrieve detailed information about a specific product, including color and size availability\"},{\"name\":\"color\",\"role\":\"input\",\"value\":\"Input color: The color variant of the product, if specific color details are required.; input color has declared type \\\"string\\\"\"},{\"name\":\"product id\",\"role\":\"input\",\"value\":\"Input product id: The unique identifier of the product for which details are to be retrieved.; input product id has declared type \\\"string\\\"\"},{\"name\":\"size\",\"role\":\"input\",\"value\":\"Input size: The size of the product for which details are needed. Specify 'all sizes' if all size details are required.; input size has declared type \\\"string\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-055",
+      "arms": {
+        "prose": {
+          "text": "Operation get host list version hosts get: Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made; Input date from: Start date for filtering elements (format: YYYY-MM-DD). Defaults to None.; input date from has declared type \"str, optional\"; Input date to: End date for filtering elements (format: YYYY-MM-DD). Defaults to None.; input date to has declared type \"str, optional\"; Input page: Page number to retrieve. Defaults to 1.; input page has declared type \"int, optional\"; Input q: Filter for partial host name. Defaults to None.; input q has declared type \"str, optional\"; Input size: Number of elements per page. Defaults to 50.; input size has declared type \"int, optional\"; Input version: Engine version used to run the analysis (v0 or v1).; input version has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"get host list version hosts get\",\"role\":\"operation\",\"value\":\"Operation get host list version hosts get: Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made\"},{\"name\":\"date from\",\"role\":\"input\",\"value\":\"Input date from: Start date for filtering elements (format: YYYY-MM-DD). Defaults to None.; input date from has declared type \\\"str, optional\\\"\"},{\"name\":\"date to\",\"role\":\"input\",\"value\":\"Input date to: End date for filtering elements (format: YYYY-MM-DD). Defaults to None.; input date to has declared type \\\"str, optional\\\"\"},{\"name\":\"page\",\"role\":\"input\",\"value\":\"Input page: Page number to retrieve. Defaults to 1.; input page has declared type \\\"int, optional\\\"\"},{\"name\":\"q\",\"role\":\"input\",\"value\":\"Input q: Filter for partial host name. Defaults to None.; input q has declared type \\\"str, optional\\\"\"},{\"name\":\"size\",\"role\":\"input\",\"value\":\"Input size: Number of elements per page. Defaults to 50.; input size has declared type \\\"int, optional\\\"\"},{\"name\":\"version\",\"role\":\"input\",\"value\":\"Input version: Engine version used to run the analysis (v0 or v1).; input version has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-056",
+      "arms": {
+        "prose": {
+          "text": "Operation actors list born today: Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform; Input day: The day of birth of the actors.; input day has declared type \"int\"; Input month: The month of birth of the actors.; input month has declared type \"int\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"actors list born today\",\"role\":\"operation\",\"value\":\"Operation actors list born today: Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform\"},{\"name\":\"day\",\"role\":\"input\",\"value\":\"Input day: The day of birth of the actors.; input day has declared type \\\"int\\\"\"},{\"name\":\"month\",\"role\":\"input\",\"value\":\"Input month: The month of birth of the actors.; input month has declared type \\\"int\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-057",
+      "arms": {
+        "prose": {
+          "text": "Operation get ip location: Retrieves the latitude and longitude coordinates of a given IP address using the ip-api.com API; Input ip: The IP address to locate.; input ip has declared type \"str\"."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"get ip location\",\"role\":\"operation\",\"value\":\"Operation get ip location: Retrieves the latitude and longitude coordinates of a given IP address using the ip-api.com API\"},{\"name\":\"ip\",\"role\":\"input\",\"value\":\"Input ip: The IP address to locate.; input ip has declared type \\\"str\\\"\"}]"
+        }
+      }
+    },
+    {
+      "id": "contract-058",
+      "arms": {
+        "prose": {
+          "text": "Operation inventory management: Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability; Inventory wording mentions stock updates, while the color and size inputs describe checking updates and quantity describes querying availability; whether stock mutation is available is unresolved and no mutation capability is inferred; Input color: Specific color to check for stock updates. Example values could be 'Red', 'Blue', or 'Green'.; input color has declared type \"string\"; Input product id: Unique identifier of the product.; input product id has declared type \"string\"; Input quantity: Quantity of the product for bulk availability checks. Indicates how many items are being queried.; input quantity has declared type \"integer\"; Input sizes: List of sizes to check for stock updates, such as ['S', 'M', 'L'].; input sizes has declared type \"array\"; input sizes declares items {\"type\":\"string\"}."
+        },
+        "named_facts": {
+          "text": "[{\"name\":\"inventory management\",\"role\":\"operation\",\"value\":\"Operation inventory management: Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability\"},{\"name\":\"Inventory stock updates ambiguity\",\"role\":\"scope\",\"value\":\"Inventory wording mentions stock updates, while the color and size inputs describe checking updates and quantity describes querying availability; whether stock mutation is available is unresolved and no mutation capability is inferred\"},{\"name\":\"color\",\"role\":\"input\",\"value\":\"Input color: Specific color to check for stock updates. Example values could be 'Red', 'Blue', or 'Green'.; input color has declared type \\\"string\\\"\"},{\"name\":\"product id\",\"role\":\"input\",\"value\":\"Input product id: Unique identifier of the product.; input product id has declared type \\\"string\\\"\"},{\"name\":\"quantity\",\"role\":\"input\",\"value\":\"Input quantity: Quantity of the product for bulk availability checks. Indicates how many items are being queried.; input quantity has declared type \\\"integer\\\"\"},{\"name\":\"sizes\",\"role\":\"input\",\"value\":\"Input sizes: List of sizes to check for stock updates, such as ['S', 'M', 'L'].; input sizes has declared type \\\"array\\\"; input sizes declares items {\\\"type\\\":\\\"string\\\"}\"}]"
+        }
+      }
+    }
+  ]
+}

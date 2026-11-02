@@ -1,0 +1,52 @@
+{
+  "version": "independent-implementation-review-v1",
+  "status": "approved_for_source_only_curation",
+  "reviewed_at_utc": "2026-11-02T05:01:22.451437+00:00",
+  "protocol_sha256": "d4e345db2edbf71a4db5ea67bfd5a7701297385afb7587f8c2d92c36f2b4cd04",
+  "code_sha256": "289b3b0d055e52d31650b2db16cf23df2621fadc4b42f30911584b317ce3d919",
+  "proposal_review_sha256": "316d71dd2b28c955d45d0a0da733b8a49b6a779bc546c6ee666ce12d37c24fc6",
+  "bindings_verified": [
+    {
+      "path": "research/representation-comparison-v1/researcher-proposal.json",
+      "sha256": "ed5e225fcb9960b28aeafbc8cfe383932813481c91e614969dbf155e4831a80b",
+      "matches": true
+    },
+    {
+      "path": "research/representation-comparison-v1/proposal-review.json",
+      "sha256": "316d71dd2b28c955d45d0a0da733b8a49b6a779bc546c6ee666ce12d37c24fc6",
+      "matches": true
+    },
+    {
+      "path": "research/representation-comparison-v1/independent-criteria.json",
+      "sha256": "a4f4038b77f38bd695d4955b405d9fe6de5b4745b7949006f717c169cf5a37dd",
+      "matches": true
+    },
+    {
+      "path": "src/yus/representation_comparison.py",
+      "sha256": "289b3b0d055e52d31650b2db16cf23df2621fadc4b42f30911584b317ce3d919",
+      "matches": true
+    },
+    {
+      "path": "research/compact-contract-v1/source-packet.json",
+      "sha256": "493c90b3ee45fc8ada4007749c8cbe31ed7e878891a98bb1063e6f17c5222dc2",
+      "matches": true
+    }
+  ],
+  "access_boundary": "Reviewed protocol and representation_comparison.py only after sealed criteria/proposal review; no ledger/candidates/query/occurrence/label/trace/outcome content accessed. No inference or training.",
+  "conclusion": "Bound code and protocol implement B1-B7 sufficiently to begin source-only curation. B1 semantic self-containment, source-derived naming, fixed ordering, unknown qualification and exact source entailment remain mandatory independent audit tasks, not properties proven by mechanical leaf validation.",
+  "checks": {
+    "B1": "Protocol requires names/roles add no meaning beyond exact self-contained values. Independent prose-with-hidden-keys audit still required, including dual input/output roles.",
+    "B2": "Renderer directly reuses values without trim or paraphrase, fixed semicolon-space/final-period prose and minified name,role,value JSON. Ordering/naming/roles are frozen in protocol before curation.",
+    "B3": "Full unwrapped serializations, exact Unicode JSON policy, both arms add actual special tokens; no external dictionary permitted.",
+    "B4": "Protocol pins real MiniLM revision/uncased WordPiece, primary documentation references and file/version capture. Code repeat encodes complete input with truncation=False and add_special_tokens=True, counts all IDs and digests IDs and text. No textual decode equality assumed.",
+    "B5": "Validator requires full population/fingerprint, leaves including empty containers, exact typed values, fact references and field audit. qualification() independently joins explicit semantic statuses per arm, rejecting unresolved.",
+    "B6": "menu_coverage keeps unmatched members as ineligible, detects duplicate members and counts full menus. Real frozen membership totals still require independent later validation; function does not itself establish 81/110/36.",
+    "B7": "Protocol expressly limits claim to fixed packaging-only serializers; source curator forbidden token-length feedback and inference."
+  },
+  "audit_reservations": [
+    "Mechanical validation cannot prove self-contained meaning, adequate field disposition, complete clause extraction or semantic source entailment. Review every leaf/subclaim and both renderings independently.",
+    "Mechanical validation does not prove facts obey frozen field/clause ordering or readable-name policy; audit these before accepting ledger.",
+    "Tokenizer file hashes, installed versions and normalization configuration must be captured at execution and bound to produced counts before results are accepted."
+  ],
+  "authorized_next_step": "One fresh all58/221 source-only ledger under bound protocol and B1-B7, without token-length feedback. Then request independent all-field semantic audit before any correction or menu accounting."
+}

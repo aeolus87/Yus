@@ -1,0 +1,1315 @@
+{
+  "status": "verified_measurement_only_no_model_qualification",
+  "verified_at_utc": "2026-11-02T05:14:21.589464+00:00",
+  "bindings": {
+    "research/representation-comparison-v1/semantic-seal.json": "121b97268c471ecd480c6c213b512236bd55aeb46c53f5fc368e463c75eee071",
+    "research/representation-comparison-v1/measure.py": "5ca5a0d064b481d112161afc10a4fa229b18fc71c76702472a892b00543852eb",
+    "research/representation-comparison-v1/comparison.json": "6e5fb27763309d5f873e4b602b54a1c8cc92522542cc22acf5931dd9c430b519",
+    "research/representation-comparison-v1/qualification.json": "fad99fe6f902f0d53ff80a452344097c69d6260e768f8c47149e6f90bd453d2a",
+    "research/representation-comparison-v1/rendered-measured.json": "b171e59f8187b543deda53f7ed4b215524c2b9c6a033187a221e926ce8ea008c",
+    "research/representation-comparison-v1/tokenizer-metadata.json": "63ba499e3e2185f9409730a417f34a2fcc159ecfb9be80ba53f162e3da2c91a1",
+    "research/representation-comparison-v1/readiness-sidecar-account.json": "bd0b9a5452d9d6345899b8e8e35ebbdc63e27f4e44144d76f0cc4e6fd200d2e1",
+    "research/representation-comparison-v1/membership-projection.json": "04ea398acb1994b3d2ba4bee3314c187fdaa43e18f41458112a96bd8e06e2de2",
+    "research/representation-comparison-v1/ledger-02.json": "69c74ce9fefa621b5f557fdf344056d24dc4fddc6ec5e88e03a737c4c83e8dc4",
+    "research/representation-comparison-v1/rendered-unmeasured-02.json": "1fd86f82901924ebc409dbf4cbae6a71585230a2938563a74dff8536193c6686",
+    "research/representation-comparison-v1/finalsemantic-review-02.json": "9d347725595e98b87b7d76e179f9efaa5167f66105ef00e8456b17c49ed9bb05",
+    "research/representation-comparison-v1/protocol.json": "d4e345db2edbf71a4db5ea67bfd5a7701297385afb7587f8c2d92c36f2b4cd04",
+    "research/representation-comparison-v1/independent-criteria.json": "a4f4038b77f38bd695d4955b405d9fe6de5b4745b7949006f717c169cf5a37dd",
+    "research/compact-contract-v1/occurrences.json": "0dc3774a2a6d29ce059a15da9c1c11661d23cc49c8e3768b373cd95e55c15850",
+    "src/yus/representation_comparison.py": "289b3b0d055e52d31650b2db16cf23df2621fadc4b42f30911584b317ce3d919"
+  },
+  "method": "Independent replay from exact immutable shared ledger values, not re-execution of measure.py. Loaded only local pinned tokenizer; no encoder/model weights, inference, training or queries/labels. Membership raw object used solely for whitelisted ID/reason projection; no request, label, trace or outcome values inspected. No prior artifacts edited.",
+  "seal_preserved": true,
+  "tokenizer_assets_packages_normalizer_verified": true,
+  "exact_serializations_and_token_ids_reproduced": 116,
+  "readiness_accounts_reproduced": 58,
+  "readiness_leaf_count": 889,
+  "population_verified": {
+    "contracts": 58,
+    "fields": 221,
+    "independent_critical_facts": 269,
+    "source_leaves": 1919,
+    "ledger_facts": 273,
+    "native_matched_occurrences": 81,
+    "all_options": 110,
+    "unmatched_options": 29,
+    "all_menus": 36
+  },
+  "arms": {
+    "prose": {
+      "qualified_contracts": 33,
+      "semantic_pass": 56,
+      "semantic_fail": 1,
+      "semantic_unresolved": 1,
+      "maximum_full_tokens": 424,
+      "unknown_tokens_total": 0,
+      "coverage": {
+        "matched_occurrences": 81,
+        "all_options": 110,
+        "all_menus": 36,
+        "qualified_occurrences": 40,
+        "unmatched_options": 29,
+        "fully_qualified_menus": [
+          "case-05",
+          "case-08",
+          "case-21",
+          "case-23",
+          "case-25",
+          "case-31"
+        ]
+      }
+    },
+    "named_facts": {
+      "qualified_contracts": 6,
+      "semantic_pass": 56,
+      "semantic_fail": 1,
+      "semantic_unresolved": 1,
+      "maximum_full_tokens": 960,
+      "unknown_tokens_total": 0,
+      "coverage": {
+        "matched_occurrences": 81,
+        "all_options": 110,
+        "all_menus": 36,
+        "qualified_occurrences": 6,
+        "unmatched_options": 29,
+        "fully_qualified_menus": [
+          "case-21",
+          "case-23"
+        ]
+      }
+    }
+  },
+  "paired_counts": {
+    "both_qualify": 6,
+    "prose_only": 27,
+    "named_facts_only": 0,
+    "neither_qualifies": 25
+  },
+  "excluded_semantics": {
+    "contract-049": "fail: three default leaf mappings incorrectly point to date-conflict fact",
+    "contract-058": "unresolved: stock-update mutation scope ambiguous"
+  },
+  "normalization_limit": "All actual [UNK] counts are reproduced. Zero [UNK] does not imply lossless literal encoding: Bert uncasing/normalization can collapse case and other distinctions. Semantic preservation is a text-level audit, not proof of embedding comprehension or discrimination.",
+  "long_sequence_warning": "Full no-truncation tokenizer sequences can exceed model advertised maximum. They remain counted overflows; no encoder forward pass was executed, so no encoder sequence-limit handling or performance is claimed.",
+  "recommendation": "This exact minified name/role/value JSON is not a viable general <=48-token replacement:6/58 qualified,2/36 full menus. Prose supports only33/58 contracts and6/36 full menus. Keep both offline. Do not repeat a micro-cohort on the same six eligible menus as if it extends coverage or independence. A separately authorized new research design is needed before model testing; no accuracy/speed or runtime conclusion follows.",
+  "contracts": [
+    {
+      "id": "contract-001",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 11,
+          "token_ids_sha256": "a85c67cd036a05fe51ade3d8a0df85acd9d3c78477b45e8675c31723c63e7039",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 43,
+          "token_ids_sha256": "2b740cbacd67ea9a9745705a6e7c9d84f999f6d3c542c5a8d32952472f981304",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "contract-002",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 27,
+          "token_ids_sha256": "f68340846b1c10d4b219779e7da1913bb38810dac997fe559aba76927cdef34e",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 89,
+          "token_ids_sha256": "26af1baad3a17baa378b45e613431fcbb342bf7ad3c4c63206ce7504b54fdfaf",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-003",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 379,
+          "token_ids_sha256": "7e5852790c29aca0929dd25d46839982f4e2add709a09116c458851007c0d748",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 762,
+          "token_ids_sha256": "305d641d5d68dc38c8974e8134ae7e94e393279bc50504a8ad18ce5c3cb028aa",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-004",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 52,
+          "token_ids_sha256": "b08394083a1dff242728199d69d0d430701ee7448f623af3a828e85021b92bfc",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 146,
+          "token_ids_sha256": "7bcc91daa06222df38ebf227d2557361738699321e0d9e4e1590a62b8eca03f6",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-005",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 29,
+          "token_ids_sha256": "04a273d706b7954cb06053a8d74fa32e6897eca9478126a51a79dc24306def77",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 101,
+          "token_ids_sha256": "2b244e205c9302dbf7296986b693c0cd821ee6a649abe118fb24da426c1618e0",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-006",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 94,
+          "token_ids_sha256": "4e8728dc687948d540499d08f5340b1dd551df58726f6a69c0f309abbf5e06c0",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 230,
+          "token_ids_sha256": "412588f604c3b2b6af1bb25fea1cb6be32ec35443896a022e3f6848bb3bfa48e",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-007",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 47,
+          "token_ids_sha256": "7596e5560288a4736f6fdac5277c2724435f8dceb671ae2cf45fd23ad51eff21",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 145,
+          "token_ids_sha256": "a6aff24637baf56b85bcf7f2f605e470fddfb58e03734d20bdb44ee96e8c3067",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-008",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 367,
+          "token_ids_sha256": "0848f7d813e02bf115d94e538f5150700881fd8011f45d7db039f15a91143aa5",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 824,
+          "token_ids_sha256": "b818aad94f95be0436eda32014e81ea4a97e76c0f7c9efa67a4248fb485e7fb4",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-009",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 103,
+          "token_ids_sha256": "e2e0b49bb92e8cee23eab76e03d772ea3c3f9301082d4f55c2645ecfa9357044",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 379,
+          "token_ids_sha256": "129b78a3e352298deed60f0cdb1449720ba68a0152a683aa5d68eb89d74f80bf",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-010",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 21,
+          "token_ids_sha256": "3fce6e0f4de71dcac990a182c2bee9cda283c023c1a20effbc51ab7032583220",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 85,
+          "token_ids_sha256": "29700d96a52f1212233c2e12f8c2638caffd6f6f5e047cb3e593f812f85f191f",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-011",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 20,
+          "token_ids_sha256": "f20c745a9b5201db03c253004ea1e85f15ffda1c0ba4d80c638126ba50b5cb57",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 83,
+          "token_ids_sha256": "4fe7ac9cfc99c55734719d170112cf0e9b4a3651acee37f398524e47c0a798f2",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-012",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 45,
+          "token_ids_sha256": "f8d931fd094ed4f9e97b61b65192269593e242ee1c7ff8d44c18ecf30eed81aa",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 155,
+          "token_ids_sha256": "171dc130479a4fab39b1949bab9cb4c487ca58954b215c55241886246da8f981",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-013",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 12,
+          "token_ids_sha256": "87ccd458c2ed62006b72801be35d55318006bf599a987cb8ceb642e50b114be3",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 45,
+          "token_ids_sha256": "77bf8d82fc309c7147b09b2af8e476a9a34ed3106f8b3b6322a1f09f6d1f555f",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "contract-014",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 424,
+          "token_ids_sha256": "ab093f4771e007bbc40db02dc7f02539b713051e2fadf15727383370cc858846",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 954,
+          "token_ids_sha256": "aa65a0ad6f2786ff87158f3c4dd45ad8e42c16a414532ea1c5b55d718869dc5a",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-015",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 21,
+          "token_ids_sha256": "0f082516d1f4d0b43916db9fb0289054e1ad3c6611a6be83a4c307ddfa9f2fe5",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 85,
+          "token_ids_sha256": "b0530e99ddff612634829b1144bfda8746176a666e853de5d9ffd4f85d6d3b3f",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-016",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 34,
+          "token_ids_sha256": "c74143a5460784f4314f7f03ecd01b99ea6ad42465446c1108278582b9c86746",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 133,
+          "token_ids_sha256": "1f8f80569f62cf2b5007ef686c5a5551cad5eca2d43c282771e32bb575a0ea4c",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-017",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 24,
+          "token_ids_sha256": "fee3b103cd4627d25c15e85a131d691e1686edb771e35739a582242e337eb492",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 113,
+          "token_ids_sha256": "30508e228c396f9c87c4f5b53e530ad6f181c7911ca6df3641a41cac131d161c",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-018",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 37,
+          "token_ids_sha256": "e3cf4d63070f1215ffe980df71382a3d9ee4bd864d5922201345784db3cd6eab",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 139,
+          "token_ids_sha256": "0e5c1eef67d5ddf8ef51a0b7f2dc6b87be8bc529bd734318a1fd6aa5ff9f5b5b",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-019",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 147,
+          "token_ids_sha256": "17895c9cbfdb6021c36edd0b55bccf7e1d95aca629f024af72a3e0fd18d63180",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 346,
+          "token_ids_sha256": "7c6fbf0127fbb46a71c0a9bb014197f8a8b074187cb20732c21223beb1f529e2",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-020",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 43,
+          "token_ids_sha256": "e5425c54e4ea85fd8060a73476459c698091d6b0efc2addc64be93d462463b01",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 173,
+          "token_ids_sha256": "489ba612423730a2ada7c914bd2852d681483dc2c58646053685873887c427fc",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-021",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 131,
+          "token_ids_sha256": "0109bd97ae462989573f740215385d7d4c1e0863f91e558045c2e4ae5f043bda",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 332,
+          "token_ids_sha256": "c6d7884f53c24e6c13db216db1172f180c4f716ba9e3773303b8f68233797a48",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-022",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 207,
+          "token_ids_sha256": "c467e27badce07e2886fb8c4d46f5e063607b617534f1fc66ed2f6b1403533e5",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 530,
+          "token_ids_sha256": "3b849ddbe6e78dfb2c0acfd0a5e3dcdc30b56ce1ccc4469ece533a64ca3a1a17",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-023",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 18,
+          "token_ids_sha256": "7a04e4548670dbabe869c8e02e2e706904bfe83f29a97f169aa70f1741fddc7f",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 57,
+          "token_ids_sha256": "1a87720b6c222e7fcc7fb1b614a233d37130bac43c972f4a9d1b04798599dc9b",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-024",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 29,
+          "token_ids_sha256": "a4fbc0c27903c5788cd237b0dd741a4baad779ddff3fb6d80ba6f5cc43dda800",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 96,
+          "token_ids_sha256": "ad97db600d3799a6957e10cef3561c4b3e926b2396fe9911e13cbb07c470f451",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-025",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 18,
+          "token_ids_sha256": "1e2fe08c3b069f996e4d7441f2974c158e4953b68f327e30893a6260c8a666ce",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 57,
+          "token_ids_sha256": "0d43a102c6f68d3cd8400401c2adbbcb850d68c6585ee05d40102e1811d983c0",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-026",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 424,
+          "token_ids_sha256": "1601ce2b307ae435077ca554d41b720fedf7157f93751eb1dedd6d1990596122",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 960,
+          "token_ids_sha256": "111bf818f54722fdec5793736a072a80f8446493ebd4777dba93e6d1ebe61069",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-027",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 26,
+          "token_ids_sha256": "5c2cdde0c4d3098f9bd70de3c01a225eda7d0023d52ead159e4c3b21d2a8629c",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 95,
+          "token_ids_sha256": "d42a808b8704f84050e015fcf15fe539845a4101cd9ceafb5e7d1ac2e74d119a",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-028",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 52,
+          "token_ids_sha256": "1a7ae0a64b51e05a582172ada7fa6899b961c26d91f08d0a64eabb914bead050",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 156,
+          "token_ids_sha256": "4b22a604dfed3231370db5cdc73a17325558dbb7c3ec516c3b7a754d98a2862b",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-029",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 18,
+          "token_ids_sha256": "7a04e4548670dbabe869c8e02e2e706904bfe83f29a97f169aa70f1741fddc7f",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 57,
+          "token_ids_sha256": "1a87720b6c222e7fcc7fb1b614a233d37130bac43c972f4a9d1b04798599dc9b",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-030",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 14,
+          "token_ids_sha256": "935494c6e2fc78b53d0abd3fb49e5b4456b3b8365716d1e76d0e7fe465bcefdf",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 49,
+          "token_ids_sha256": "5a5b39fdf471acf1aae334e2f251183dd4f0f40673f1e3b6767cb4d42833650e",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-031",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 177,
+          "token_ids_sha256": "e27bc1b9ba68ed78e3c76e694543e28948333e5fb7432aa8145b2fb3a3c7fffc",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 468,
+          "token_ids_sha256": "bb8660c110734eaebb3313d1ea2976c0064ba6963a974fd5af26963a85309dc5",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-032",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 11,
+          "token_ids_sha256": "a85c67cd036a05fe51ade3d8a0df85acd9d3c78477b45e8675c31723c63e7039",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 43,
+          "token_ids_sha256": "2b740cbacd67ea9a9745705a6e7c9d84f999f6d3c542c5a8d32952472f981304",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "contract-033",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 30,
+          "token_ids_sha256": "9d7b4fdb31e45aac0ed26a87893d3b57d4370e5402429e32e668765452c18622",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 103,
+          "token_ids_sha256": "3a08339da061fd0ec0301e28af87b5a4b231825b8709761534c60209cc964ee6",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-034",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 48,
+          "token_ids_sha256": "32f9effec249926c8519db87928500afeac014fde10ccff5de66b9c2d71a0361",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 183,
+          "token_ids_sha256": "e4365adc8c3f9bdb67833c5e1526c02d2813cd9fab58965c6a1af8adbc29c9ec",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-035",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 138,
+          "token_ids_sha256": "814e0f62ad23443b2e2d57e770f386abbb6323b3ac5e30953276c99d48ec64db",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 435,
+          "token_ids_sha256": "4a4393a5873c27b05224fbfd2e7a2b0256bc3cd67e70689aeeb716ab9eb7dc5d",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-036",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 118,
+          "token_ids_sha256": "a841095b4c4629e0cfc2db22f7522a51073ba5b33d8b3efc913792c6c32d046f",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 374,
+          "token_ids_sha256": "1636af129854f32960bdb81484a51e24cc94c75b0fe00313d63cbe014eaf7a76",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-037",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 207,
+          "token_ids_sha256": "75fe5ea55fca770c35e9cf3aa020a2c17d916404fb01d81f9408d5cbe0818a0b",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 527,
+          "token_ids_sha256": "3a97247898e141cb3fd65c22f41df052e4a5a4eeb9ada16eb6a22b6fb4a8b3e8",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-038",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 176,
+          "token_ids_sha256": "950875a011c6f0fc4568c4b99070e41c1ce20bbf61754e4ae686af6bee67c1d4",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 441,
+          "token_ids_sha256": "8957f8f79a59fb31fc4e5d1765484c40f0d149e3402a18333e757f69cb3cccc4",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-039",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 17,
+          "token_ids_sha256": "5e04520fc8bd3d885d2c8d8d889f63f38df5675bd6e2fa5d2cd52a01a423ad9d",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 55,
+          "token_ids_sha256": "9046f116d94999621e386d924da326eadedc2b980e294c7482a7998cac780609",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-040",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 12,
+          "token_ids_sha256": "302c2cf590940b5cab521f897c078fbf6d8c5b299d2be8e647e381504fc0a145",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 45,
+          "token_ids_sha256": "87ae4748c8462ae734b9acfa2e29ce9e058d1e92cd176c1cf034aa403082707d",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "contract-041",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 61,
+          "token_ids_sha256": "d1e6df902e56d99869f34b8409c753bbfce389dec38d81714b4594e5da467f54",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 157,
+          "token_ids_sha256": "de742f63400a65d3241f21ce7aee41521915092ffeee800664feeab5eed80906",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-042",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 88,
+          "token_ids_sha256": "23769d9b36c1c66d70a796492841546b7fc63476adc76ee95730813e17b7d3f8",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 234,
+          "token_ids_sha256": "135c736861daaa282ed4a8fb6cccf07816d562ceecfbc97dfebe3963ec2b29ee",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-043",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 37,
+          "token_ids_sha256": "96f4bf337871f3d4e2d4c00e7556e08371247490b8a93e726bdfd627423a048c",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 125,
+          "token_ids_sha256": "b035dc23e58df17cb9c3b2c1746d3fec02038e87a4b0482fa99074fe4349feee",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-044",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 13,
+          "token_ids_sha256": "b779c4092b7aad43fd54ae45d845453c3889df17720f00a7982fe6ff5f15990f",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 47,
+          "token_ids_sha256": "6ffc2b52b424549b49804f97dac3d712c682a950126bf65f4d495c45026dabec",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "contract-045",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 159,
+          "token_ids_sha256": "eb22bab3a9652f206803fdc75c77fdc29074d3a48f272b6091e54803fd4205fb",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 348,
+          "token_ids_sha256": "8289ab8e3b77db5d7bb5dc8aa5c1b36db7fc4c3d3953a4e2672ef7944d0a5b92",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-046",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 182,
+          "token_ids_sha256": "1d810c33850c6db365a0c0302bfa4bbc41c2ca71969cdd51cc0c16cedb948e40",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 459,
+          "token_ids_sha256": "6d4584fc36c8d67f48ae7bc17ac2d4998cd46a165caee94ceba151b498204a67",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-047",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 14,
+          "token_ids_sha256": "1fcdf86d2a71935baec480960a39cd344aefcd72f841bcc7d31bb31eed5fd5ed",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 49,
+          "token_ids_sha256": "63b0f116c4f1eea93d6b25c125cbe4e8e40e3128b72ae2f79d0bd77d23b89784",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-048",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 361,
+          "token_ids_sha256": "4485468cb0418b1e3a42fa2f6c97637f377c0083c69e7b321d1d953972e22e04",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 812,
+          "token_ids_sha256": "ccf5ca1cc50d5364229478f0050e423901a1de6a115fdb0d187d152236d82ff6",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-049",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 226,
+          "token_ids_sha256": "2aa9b799fbbaa4cacb64b0a0d3a323c053f2b9df6067e210d2744cfde25b9558",
+          "unknown_token_count": 0,
+          "semantic": "fail",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 550,
+          "token_ids_sha256": "dc67995f72aca3239d1aed5c97bdff954aaf0305e5d0b14cc09c90380ce81eae",
+          "unknown_token_count": 0,
+          "semantic": "fail",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-050",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 26,
+          "token_ids_sha256": "9411e7ae4596265f1e54441278587c7c6bd8737f5476c1d8cada27df26ba4696",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 89,
+          "token_ids_sha256": "0f7fc46edd1cfecc31dcd67a407eb032e99aac417ed5a333a675f01f08b1f063",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-051",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 66,
+          "token_ids_sha256": "70acb6c1b2a6587cefaf7593e44007a902506e54e083e7c36d7fce7115c4fb31",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 241,
+          "token_ids_sha256": "fe23b47c3c875fcb9630fb6011ff173b89f3b5076227067d9970356a19295345",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-052",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 12,
+          "token_ids_sha256": "87ccd458c2ed62006b72801be35d55318006bf599a987cb8ceb642e50b114be3",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 45,
+          "token_ids_sha256": "77bf8d82fc309c7147b09b2af8e476a9a34ed3106f8b3b6322a1f09f6d1f555f",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        }
+      }
+    },
+    {
+      "id": "contract-053",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 39,
+          "token_ids_sha256": "59856b394eeb0647ba7358f17d133d07bb697df8908189a285d9fd7ae702dd2e",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 137,
+          "token_ids_sha256": "6a59f3684f036c2f1dd489869e42cd22906dab9e1b4fb303943d5cc94eea12b9",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-054",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 45,
+          "token_ids_sha256": "7bac03a8b0029611fbfbd0a443c55430098f04ecca0ea7cbd9c0c898c8cb942d",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 148,
+          "token_ids_sha256": "7c3a56b6c4c235127391bba7e63d83175683d239e6cf5de72c2880dae1e2f608",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-055",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 109,
+          "token_ids_sha256": "2e074718c85090ddd25e1c17b4035569442029447b0a1d573ba9778f84911a6f",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 379,
+          "token_ids_sha256": "85ab62d488fb61a0d2b09a641817bc8ed056c9db20fc1162486480aea79de3fe",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-056",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 36,
+          "token_ids_sha256": "c9b55c1b677beb3d3531a35e99123690ae8bd72194f52036cec6b9c34011b06a",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 137,
+          "token_ids_sha256": "5b8d13bf040da735da51e2f3f8c217805fd32596b28243d0c1516459a2f985d6",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-057",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 18,
+          "token_ids_sha256": "2348118a431bd41f8080987f407d87916f08b07fed437b01835080725df4e4ad",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": true
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 57,
+          "token_ids_sha256": "66d87231af0f9095468380009459938ded7541eeca81de9a16dc59d77223119a",
+          "unknown_token_count": 0,
+          "semantic": "pass",
+          "qualified": false
+        }
+      }
+    },
+    {
+      "id": "contract-058",
+      "arms": {
+        "prose": {
+          "verified": true,
+          "tokens_with_special": 127,
+          "token_ids_sha256": "3052f1084a4ae53fa48f9e5ed0a561d355dcde104820de418490cb863594235c",
+          "unknown_token_count": 0,
+          "semantic": "unresolved",
+          "qualified": false
+        },
+        "named_facts": {
+          "verified": true,
+          "tokens_with_special": 299,
+          "token_ids_sha256": "f4939c210faeaa0bd47204d3534e53003a5b37696c2cf852dc160c0a8c322a3a",
+          "unknown_token_count": 0,
+          "semantic": "unresolved",
+          "qualified": false
+        }
+      }
+    }
+  ]
+}

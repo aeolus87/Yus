@@ -1,0 +1,102 @@
+{
+  "status": "protocol_revision_required_before_measurement",
+  "review_kind": "source_only_curation_protocol_review_not_full_semantic_audit",
+  "inputs": {
+    "research/representation-comparison-v1/ledger-01.json": "5a5be8c4bec440f19aca4b652bd6d07d7e2ebdf934dfd83c827c6e1381196700",
+    "research/compact-contract-v1/source-packet.json": "493c90b3ee45fc8ada4007749c8cbe31ed7e878891a98bb1063e6f17c5222dc2",
+    "research/representation-comparison-v1/researcher-proposal.json": "ed5e225fcb9960b28aeafbc8cfe383932813481c91e614969dbf155e4831a80b"
+  },
+  "boundary": "Only ledger-01, source packet and researcher proposal inspected for this review. No tokenizer, lengths, maps, queries, scores, model outputs or rendered artifact inspected. No existing artifact edited.",
+  "assessment": "The shared ledger and source accounting enable a valid serialization comparison, but ledger-01 is substantially a verbose schema restatement. It is not an adequate realization of the proposed concise semantic sentence versus named capability fact study. The defect is visible from duplicated source meanings before any measurement, independent of numerical coverage.",
+  "passes": [
+    "Single ledger supplies the same value-bearing content to both arms; this enables packaging-only comparison if renderers enforce equivalence.",
+    "Source fingerprints, evidence refs, field and scope accounting are explicit.",
+    "Literal domains, input/output roles and uncertainty are generally made visible; full correctness remains the independent semantic verifier task."
+  ],
+  "findings": [
+    {
+      "id": "CP01",
+      "severity": "blocking_protocol",
+      "rule": "Extract each material capability or restriction exactly once; deduplicate provably equivalent statements while preserving all anchors. Proposal specifically cites integer restriction already in operation and identical operands.",
+      "example": {
+        "contract": "contract-001",
+        "facts": [
+          "f001",
+          "f002",
+          "f003"
+        ],
+        "observed": "Operation says addition of two integers. Each operand clause repeats integer in its description and again in declared type integer.",
+        "source_entails_compact_example": "Add two integer inputs and return their sum.",
+        "qualification": "Illustrative semantic rewrite only, not a replacement artifact or measured candidate. All original operation and operand/type refs must map to the retained operation/input facts."
+      },
+      "implication": "This is avoidable semantic duplication, not unavoidable domain complexity. Contract-032 and contract-052 repeat the same pattern; contract-044 repeats floating-point in description and float type. Do not remove the integer distinction in contract-013 where operation says only numeric values."
+    },
+    {
+      "id": "CP02",
+      "severity": "material_protocol",
+      "rule": "Use concise source-backed semantic facts and readable semantic names rather than restating wire identifiers.",
+      "example": {
+        "contract": "contract-055",
+        "fact": "f001",
+        "observed": "Operation get host list version hosts get precedes an already self-contained source description."
+      },
+      "implication": "Expanded wire names repeat operation meaning and may include path/version artifacts without routing value. Names may remain source-derived, but should be short readable semantic subjects; values need operation meaning, not full native identity."
+    },
+    {
+      "id": "CP03",
+      "severity": "material_protocol",
+      "rule": "Call-readiness-only binding may remain sidecar after specific justification; do not represent every source leaf as a capability merely because it exists.",
+      "examples": [
+        "contract-040 renders request header host and referer including default URLs.",
+        "contract-057 repeats IP target binding already explicit in operation as a full input description and declared string type."
+      ],
+      "implication": "Reconsider these fields individually against the routing/readiness distinction. Do not automatically omit all identifiers or types: numeric ID restrictions and alternative target formats can be material. This review does not decide disputed full semantic dispositions."
+    },
+    {
+      "id": "CP04",
+      "severity": "material_protocol",
+      "rule": "Preserve meaning, unknowns, domains and output roles without repeated equivalent narration.",
+      "example": {
+        "contract": "contract-008",
+        "observed": "Every noncategorical slot repeats with no enumerated domain and no declared primitive type; each input/output role is repeated again before exact categorical domain."
+      },
+      "implication": "Unknowns and roles must remain visible, but can be expressed once for an explicitly bound group of affected slots, with each field audit linked to the common scope fact. Do not convert unknown domain to unrestricted, remove input/output distinctions, or promote result-only fields to filters."
+    },
+    {
+      "id": "CP05",
+      "severity": "material_protocol",
+      "rule": "Retain examples only when they add semantics; defaults are not automatically routing facts.",
+      "examples": [
+        "contract-006 repeats illustrative category values immediately before a complete enum that includes them.",
+        "contract-049 repeats dynamic date defaults within fields and again in the explicit conflict fact."
+      ],
+      "implication": "Merge overlapping explanation without deleting the enum, dynamic default conflict, format alternatives, selectable behavior or other distinct meaning."
+    }
+  ],
+  "population_observation": {
+    "contracts": 58,
+    "function_contracts_with_declared_type_boilerplate": 48,
+    "sgd_contracts_with_repeated_unknown_boilerplate": 10,
+    "interpretation": "Pattern occurrence counts only; no token or character measurements. These phrases are not inherently wrong in each case. The problem is mechanical repetition without semantic consolidation."
+  },
+  "recommended_disposition": {
+    "action": "Hold measurement of ledger-01 as the compact-study candidate. Preserve it with its seal and review. Use the single allowed source-only correction round for actual semantic consolidation across every contract, including independent verifier factual defects.",
+    "scope": "Apply one general rule to all 58, without selecting contracts based on any coverage, length or model result. Refactor the common ledger only, never paraphrase each arm separately.",
+    "correction_rule": [
+      "Replace copied descriptions plus declared-type appendices with concise self-contained relation-bearing facts.",
+      "Map every material source claim to a retained fact. Merge truly equivalent meanings, keeping all provenance refs.",
+      "A group fact may cover several explicitly listed operands/slots only if type/domain/role semantics remain unambiguous and every field audit links to it.",
+      "Keep exact complete enums, units, integer/real distinctions, restrictions, enablement conditions and unknown/conflict meanings, regardless of eventual overflow.",
+      "Explain every readiness-only decision specifically. Preserve old/new fact correspondence for merged facts and original sealed ledger.",
+      "Perform independent all-field semantic audit of the corrected ledger and equality review of both renderings before any token accounting.",
+      "No second correction cycle to rescue numerical coverage. Remaining semantic disputes remain unresolved."
+    ],
+    "fallback": "If no correction is made, describe the result strictly as a packaging comparison of a verbose source-restatement ledger. It cannot support a claim about the best feasible compact sentence representation or a semantic compression failure."
+  },
+  "limits": [
+    "No claim that any compact form will meet the existing token limit.",
+    "No guarantee named facts reduce tokens; extra keys/labels are packaging overhead.",
+    "No full semantic preservation verdict; the independent verifier owns that audit.",
+    "Source-only protocol correction is justified by premeasurement rule violations, not expected numerical benefit."
+  ]
+}

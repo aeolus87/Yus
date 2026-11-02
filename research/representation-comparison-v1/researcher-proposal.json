@@ -1,0 +1,200 @@
+{
+  "version": "representation-comparison-v1-researcher-proposal",
+  "status": "proposal_for_independent_verifier_consultation_before_all_contract_curation",
+  "date": "2026-11-02",
+  "access_boundary": {
+    "read_only_inputs": [
+      "rule.json",
+      "source-packet.json",
+      "independent-inventory.json",
+      "next-step-decision.json"
+    ],
+    "excluded": "requests, occurrences, labels, comparison-pairs, traces, model outputs and candidate renderings; no inference or training",
+    "source_bindings": {
+      "rule.json": "f26241a15ccecf9574748ddfbfbd88e483bff14977f155d69204e1320c4c546f",
+      "source-packet.json": "493c90b3ee45fc8ada4007749c8cbe31ed7e878891a98bb1063e6f17c5222dc2",
+      "independent-inventory.json": "90a83ee0201c9d50f7be0bf286310cecbd7107201cf1c40e3da71374fbd2d208",
+      "next-step-decision.json": "9ff5dc2b3579aca9299fa8ef2332dc9cc70f5db0d65c7acb7c1f25a961c8e2ff"
+    }
+  },
+  "recommendation": "Freeze one source-only semantic ledger, then derive concise sentences and named capability facts from exactly the same ledger. Compare serialization, not differing semantic inventories. Historical prose remains historical only. Named facts are an auditable hypothesis, not an established improvement.",
+  "basis": [
+    {
+      "source": "https://json-schema.org/draft/2020-12/json-schema-validation",
+      "sections": [
+        "6.1.1",
+        "6.1.2",
+        "6.2",
+        "6.5.3",
+        "9.2",
+        "9.5"
+      ],
+      "finding": "Type, enum and numeric bounds constrain accepted values; default and examples are annotations. Presence requirement and allowed value domain are distinct.",
+      "implication": "Preserve numeric integer/real distinctions, literal enum values and bounds. Never promote defaults/examples to exhaustive domains; do not infer requiredness when native dialect/scope is incomplete."
+    },
+    {
+      "source": "https://github.com/google-research-datasets/dstc8-schema-guided-dialogue",
+      "sections": [
+        "Schema representation"
+      ],
+      "finding": "Categorical possible_values exhaust the slot domain; noncategorical possible_values may be empty or samples. Intents distinguish required, optional and result slots; optional defaults are overridable.",
+      "implication": "Bind every slot to this intent scope and input/output role. Result-only slots do not establish filters. A default does not remove selectable capability."
+    },
+    {
+      "source": "https://github.com/openai/tiktoken",
+      "sections": [
+        "What is BPE anyway?"
+      ],
+      "finding": "BPE losslessly maps serialized text to tokens and segments subwords.",
+      "implication": "Lossless tokenization says nothing about semantic completeness of the text. Named keys, enums, delimiters and repeated structure have a measurable cost; concise characters do not imply fewer tokens."
+    },
+    {
+      "source": "https://spec.openapis.org/oas/v3.1.0",
+      "sections": [
+        "Schema Object",
+        "Data Types"
+      ],
+      "finding": "OpenAPI 3.1 uses JSON Schema vocabularies for schema objects.",
+      "implication": "Use dialect-aware extraction; this heterogeneous packet is not automatically valid OpenAPI/JSON Schema. Preserve original native values and unknowns."
+    }
+  ],
+  "scope": {
+    "contracts": 58,
+    "scoped_fields": 221,
+    "fixed_denominators": [
+      58,
+      81,
+      110,
+      36
+    ],
+    "unit": "one static representation per exact source fingerprint; no query-dependent projection",
+    "bounded_work": "one all-contract curation, one independent audit, one source-only correction round; retain both old and corrected manifests; no coverage-driven shortening"
+  },
+  "semantic_ledger_rule": [
+    "Inventory operation/object/result and every scoped field recursively, including nested items, domain keywords, description clauses, scope metadata, conditions, units, temporal granularity, pagination, sort semantics, selectable outputs and default-off modes.",
+    "Extract each material capability or restriction exactly once into a source-backed fact with semantic name, role and full relation-bearing value. A bare field name is insufficient.",
+    "Names must be readable source-derived concepts, not arbitrary learned codes or identifiers that need an external dictionary. Retain relationships such as minimum rating versus sorting by rating, return versus outbound times, and origin versus destination.",
+    "Deduplicate only provably equivalent statements within the contract, retaining every source anchor. An integer restriction already stated in the operation need not be repeated per identical operand, but each operand must link to that restriction.",
+    "Literal allowed values remain exact, typed and complete. Keep inclusive/exclusive range ends, case, units, conditional enablement and uncertainty. Preserve examples as examples if they add semantics; never turn them into restrictions.",
+    "Call readiness may remain in the native sidecar only after explicit justification that it adds no routing distinction. Exact wire names/default values/requiredness cannot conceal capabilities or domain restrictions. Unspecified is unknown, not optional.",
+    "Conflicting descriptions and schema assertions are preserved as disputed facts. Unknown domain is not unrestricted domain. No unsupported execution/mutation capability may be inferred."
+  ],
+  "concrete_output_schema": {
+    "packet_sha256": "hex",
+    "contracts": [
+      {
+        "id": "contract-NNN",
+        "source_fingerprint": "hex",
+        "scope_status": "clear|unresolved",
+        "scope_reason": "source-only explanation",
+        "facts": [
+          {
+            "fact_id": "f001",
+            "name": "source-derived semantic subject",
+            "role": "operation|input|output|restriction|condition|scope",
+            "value": "complete relation-bearing concise clause; literal domains embedded when applicable",
+            "source_refs": [
+              "operation or scope or field_id plus JSON pointer"
+            ],
+            "quotes": [
+              "literal source evidence"
+            ],
+            "unknown_or_conflict": null
+          }
+        ],
+        "field_audit": [
+          {
+            "field_id": "every scoped field exactly once",
+            "source_pointer": "native field pointer",
+            "subclaims": [
+              {
+                "pointer": "nested keyword or description clause pointer",
+                "meaning": "source meaning",
+                "disposition": "fact|readiness_only|unresolved",
+                "fact_ids": [
+                  "f001"
+                ],
+                "reason": "specific justification"
+              }
+            ]
+          }
+        ],
+        "scope_audit": [
+          {
+            "pointer": "operation/scope metadata pointer",
+            "fact_ids": [
+              "f001"
+            ],
+            "disposition": "fact|readiness_only|unresolved",
+            "reason": "explicit"
+          }
+        ],
+        "renderings": {
+          "prose": "deterministic ordered values separated by semicolon and space, final period",
+          "named_facts": "deterministic minified JSON array of objects with name,role,value in that fixed key order; exactly same ordered fact values"
+        },
+        "tokenization": {
+          "tokenizer_identity": "existing pinned experiment tokenizer name/revision/hash",
+          "prose": {
+            "serialized_sha256": "hex",
+            "tokens": null,
+            "overflow": null
+          },
+          "named_facts": {
+            "serialized_sha256": "hex",
+            "tokens": null,
+            "overflow": null
+          }
+        },
+        "qualification": {
+          "semantic": "pending|pass|fail|unresolved",
+          "prose_under_48": null,
+          "named_facts_under_48": null
+        }
+      }
+    ]
+  },
+  "fixed_rendering_protocol": [
+    "Sort contracts by existing contract ID. Facts: operation first, then source field ID order and source clause order; stable sequential IDs. Freeze names/roles/value vocabulary and renderer before all-contract curation.",
+    "Packaging-only invariant: every semantic subject, role and relation conveyed by name/role keys must already be explicit in its shared value. Named-fact name/role labels are redundant signposting. If they add meaning absent from prose values, fail renderer equivalence and correct the common ledger before sealing.",
+    "Prose consists of complete ledger values including necessary subjects and relationships. Named facts serialize the same facts as [{\"name\":...,\"role\":...,\"value\":...}]. Do not replace readable meanings by wire names or hide enums in an unencoded sidecar.",
+    "Count the exact full UTF-8 serialized encoder input including keys, punctuation, quotes, escapes, separators, any wrapper or special tokens actually used. Pin tokenizer and adapter; never truncate, sample or estimate from characters. Verify token decode round-trip where supported.",
+    "The 48-token limit remains unchanged. Report all exact token counts, overflow and both-arm/joint qualification. Do not delete facts or invent short aliases to qualify. Schema-valid structure alone is not semantic qualification.",
+    "Full-menu qualification requires every member qualified; report fixed 58 contracts, 81 native occurrences, 110 mapped occurrences and 36 menus with unknown and ineligible counts, without reading prohibited membership artifacts during curation. A separate authorized accounting stage must bind aggregate membership after semantic freeze."
+  ],
+  "independent_audit_protocol": [
+    "Auditor starts from source packet and rule, before viewing candidate renderings. Independently inventory all 58 operations, 221 fields, nested schema keywords and applicable intent scope.",
+    "Compare ledger bidirectionally: each material source claim maps to a fact or justified readiness disposition; every rendered claim is entailed by cited source. Check omissions and unsupported generalizations separately.",
+    "Check exact enum set equality and typed literal equality, numeric bounds/units/conditions, optional enablement, input versus output role, source scope, conflicts, and examples/defaults versus restrictions. Quote anchoring and field count alone are insufficient.",
+    "Audit both renderings independently against the same approved ledger. Check pronoun/subject loss, conjunction scope, disjunctions, negation, conditions, quantifiers and relation direction. No query/model access.",
+    "Record per-contract/per-claim pass, unsupported, omitted, ambiguity, readiness misclassification and renderer mismatch with evidence. Reviewer disagreements remain unresolved rather than decided by performance.",
+    "Seal hashes before one factual correction round. Corrections may repair omissions, inventions or accounting, never solely token overflow. Reaudit changed claims and retain all first-pass records. No model work until verifier acceptance."
+  ],
+  "source_specific_risks": {
+    "contract-003": "Long literal language/topic domains and experimental country/topic caveats will likely overflow both renderings; ISO codes must not replace explicit finite lists by an unsupported generic label.",
+    "sgd_intents": "Fields may be both input and output. Result-only airline/stop/time facts cannot be recast as input controls; categorical domains must remain literal. Scope is intent membership, not sibling service slots.",
+    "contract-021": "Description supports sorting by rating while field supports minimum-rating filtering; neither relation subsumes the other.",
+    "contract-045": "Default any conflicts with enum membership; do not add any to enum.",
+    "contract-058": "Stock updates versus checking/querying is ambiguous; do not claim mutation.",
+    "other_inventory_unknowns": [
+      "contract-004 key absent",
+      "contract-012 response format domain missing",
+      "contract-028 options list incomplete",
+      "contract-035 examples not exhaustive",
+      "contract-049 dynamic/default conflict"
+    ]
+  },
+  "limitations": [
+    "No primary source establishes named facts outperform prose for this task. Benefits are auditability and explicit relations; token savings and model comprehension are empirical unknowns.",
+    "This is a routing projection, not a lossless execution contract. Native source is preserved separately but cannot rescue missing routing information that the encoder never receives.",
+    "Finite token limits cannot guarantee preservation of arbitrarily long explicit domains; honest overflow is an expected result, not an extraction defect.",
+    "Changing to a structured SDK representation still needs a separately frozen query-understanding/evaluation design. No model selection, policy activation, threshold tuning or budget relaxation is authorized here."
+  ],
+  "consultation_questions_for_verifier": [
+    "Does the common-ledger design fairly isolate representation?",
+    "Are input/output roles and all nested restrictions sufficiently auditable?",
+    "Do exact serialization and overflow rules prevent hidden information or selective qualification?",
+    "Accept rule before any all-contract curation, or identify source-only factual defects."
+  ],
+  "measurable_question": "For an independently complete shared semantic ledger, how does named-fact packaging change exact serialized token counts and unchanged 48-token contract/full-menu qualification compared with concise sentence packaging? This stage makes no model-quality claim."
+}
