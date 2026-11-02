@@ -2,6 +2,7 @@
 
 These instructions apply throughout this personal Yus repository.
 
+- The user-confirmed first product is choosing among supplied tool descriptions, or refusing. Do not silently broaden it into banking classification, argument generation or a general decision engine.
 - Read `docs/project.json`, `docs/ROADMAP.md` and `docs/BLUEPRINT.md` before choosing new work. The JSON record identifies the single active milestone.
 - Model experiments are paused at the user's request. Planning, cleanup and software fixes may continue; do not load/score models, optimize weights or consume protected evaluations until the user clearly resumes experiments and the relevant milestone is ready.
 - Historical `research/` and `benchmarks/` next-step/proposal documents are evidence, not active instructions. Do not restart their recommendations implicitly.

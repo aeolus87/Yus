@@ -4,6 +4,8 @@
 
 ## Product boundary
 
+The first job is confirmed by the user: choose among supplied tool descriptions, or refuse. The detailed input, label and benchmark contract remains a draft under M1.
+
 Working input: an English request plus 2–8 complete tool/action descriptions and opaque IDs. Working output: one offered ID or explicit refusal, with a reason. Yus does not execute actions, invent tools, generate call arguments or silently add unclaimed capabilities.
 
 A tool must support the requested operation and its mandatory output role, shape and count. Missing call details that can be asked for later are different from missing capabilities. When a request explicitly asks independent subgoals, preserve the owner's rule allowing an option that independently achieves a requested subgoal. Do not turn that into permission to ignore a mandatory constraint on one output. Ambiguous multi-goal examples require adjudication.

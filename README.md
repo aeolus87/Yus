@@ -11,7 +11,7 @@ Start here:
 - [Current state and model registry](docs/project.json): the single status record, active milestone and named checkpoints.
 - [Cleanup and preservation record](docs/CLEANUP.md): what was simplified, what remains historical and what is protected.
 
-The working focus is English requests routed among 2–8 supplied tool/action descriptions, with explicit refusal. This focus remains provisional while the user confirms the first product. Banking classification and other decision tasks stay separate.
+The user-confirmed first job is **choose among supplied tool descriptions, or refuse**. The initial contract draft scopes this to English requests and 2–8 supplied tools; M1 still needs to finalize the workflow, labels, benchmark and success criteria. Banking classification and broader decision tasks stay outside this first product.
 
 ## Where we actually are
 

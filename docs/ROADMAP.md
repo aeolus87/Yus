@@ -4,7 +4,7 @@
 
 ## Direction
 
-The working first product takes an English request and 2–8 supplied tool/action descriptions and returns an offered ID or refuses. This is provisional pending the user's focus preference. It must not drift into a fixed banking classifier, argument-generating agent, chatbot or another general benchmark without an explicit scope decision.
+The user confirmed the first product: choose among supplied tool descriptions, or refuse. The initial input draft is an English request and 2–8 supplied tools, returning an offered ID or explicit refusal. M1 must still finalize this detailed contract and benchmark. Fixed banking classification, argument generation, chat and broader decision tasks are outside this first product.
 
 The goal still includes usefulness, reliability, size and speed. We will measure all four. We will qualify the task and quality evidence before compressing or adding mechanisms. No experiment can promise universal absence of tradeoffs.
 
