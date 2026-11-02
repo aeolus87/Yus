@@ -1,0 +1,80 @@
+{
+  "name": "Frozen-picker refusal reliability v1",
+  "date": "2026-11-02",
+  "scope": "One fixed exploratory candidate, no encoder training or promotion; development repeatedly inspected; reserved evaluation and protected confirmation not scored.",
+  "hypothesis": "An explicitly trained selected-action validity score can distinguish invalid winners better than raw similarity, without changing which action wins.",
+  "prior_failure": "769-parameter root-equality pair probe missed both refusal improvement targets. This changes the label to selected-winner applicability, but closely related features and small training size leave high failure risk.",
+  "encoder": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "source": "Original pinned weights, float32, eval, MPS, no prefixes, no gradient updates",
+    "picker": "Existing decide_from_scores original cosine argmax, canonical-text tie order; margin<=1e-7 always refuses. No trained checkpoint features."
+  },
+  "features": {
+    "main": "abs(query-winner)[384], query*winner[384], top cosine[1], top-runner-up gap[1]",
+    "count": 770,
+    "label": "winner ID belongs to the full valid_option_ids; unsupported requests and incorrect winners are negative",
+    "fit": "StandardScaler fitted only to each fit partition, LogisticRegression L2 C=.01, lbfgs, l1_ratio=0, tol=1e-8,max_iter=2000, intercept=True, class_weight=None. Equal request weights. No search, feature selection, or retry.",
+    "export": "Fold train mean/scale into float64 weights+bias;771 coefficients,6168 numeric bytes. No added encoder forwards. Exact save/reload, <=1e-9 folding error. Nonconvergence/nonfinite stops."
+  },
+  "training": {
+    "cases": 141,
+    "groups": 7,
+    "validation": "Seven leave-one-lineage-group-out fits, scaling inside fit groups; OOF descriptive only, no model selection or hard gate. Per-group AUC null for one-class folds. Pooled OOF threshold results not deployable because fold head calibration varies. One final fit on all141."
+  },
+  "controls": {
+    "raw_cosine": "Untrained original top cosine; SAME joint calibration feasibility rule as main candidate.",
+    "score_fusion": "One2feature(topcos,gap)logistic fit sameC/scaler/labels; explanatory control only, cannot replace failed main candidate. No control-based recipe change."
+  },
+  "calibration": {
+    "cases": 99,
+    "supported": 72,
+    "none": 27,
+    "gates": {
+      "forced_min": 0.9,
+      "correct_supported_acceptance_min": 0.85,
+      "unsupported_acceptance_max": 0.05,
+      "wrong_supported_acceptance_max": 0.05
+    },
+    "integer_budgets": {
+      "correct_accepted_min": 62,
+      "wrong_supported_accepted_max": 3,
+      "unsupported_accepted_max": 1
+    },
+    "threshold": "Enumerate all distinct finite decision logits plus nextafter(max,+inf) reject-all endpoint. Accept score>=cut with original tie veto. Never split equal scores. Select lowest feasible threshold, maximizing coverage. No feasible threshold => reject candidate and STOP before any new development encoding/scoring.",
+    "diagnostic": "Report best correct coverage subject to both error caps even if useful floor fails; never deploy that diagnostic endpoint."
+  },
+  "development": {
+    "cases": 80,
+    "when": "Only if the one main candidate has a feasible calibration cutoff. No cutoff adjustment.",
+    "integer_budgets": {
+      "correct_accepted_min": 52,
+      "wrong_supported_accepted_max": 3,
+      "unsupported_accepted_max": 0
+    },
+    "label": "Exploratory, not independent confirmation. Preserve original raw argmax58/61, no claim against prefixed59."
+  },
+  "stops": [
+    "No feasible main calibration threshold: preserve rejected run; do not test explanatory control as fallback.",
+    "Development quality failure: stop, no evaluation.",
+    "If quality passes, status remains blocked pending separate fresh-process full-handler latency/RSS/serialized-size verification and independent review; no reserved evaluation in this runner."
+  ],
+  "limits": [
+    "141 requests vs770features is a high-dimensional small-data risk; C=.01 is a fixed engineering choice, not paper-proven optimal.",
+    "AI-provisional labels, convenience source construction, unknown upstream paraphrase lineage and few independent groups limit generalization.",
+    "Zero/19 no-match errors is not a population5%risk guarantee (one-sided95% binomial upper bound about14.6% even under IID); lineage dependence weakens IID interpretation.",
+    "Calibration uses labels for supervised threshold selection; no conformal/finite-sample risk guarantee claimed."
+  ],
+  "provenance": "Source corpus is parsed solely to extract training lineage metadata; reserved evaluation rows never enter feature generation, fitting, threshold calibration or scoring. Historical cal/dev raw scores used only to verify identical original picker within1e-6.",
+  "input_sha256": {
+    "benchmarks/challenges/applicability-v2-reviewed-corpus.json": "487ddc9f3c7c7da1693852241d702e98e199a125222fbc9d6439d8050525c164",
+    "research/applicability-v2/qualification.json": "ef7c448fd0d55c3e5f56af51ac9891230c5f2808898b40ff11ffcdd11c8ab6b5",
+    "benchmarks/runs/pipeline-v2/applicability-bce-01/train.job.json": "a728b5ade7a5f74add9bb96287231e499490b0ea5d7f42827fff57d30128e3d0",
+    "benchmarks/runs/pipeline-v2/applicability-bce-01/calibration-baseline.job.json": "8b815346a96ccb0d735db1f551e2f33b34988643d386f44c359d664c176c2ff1",
+    "benchmarks/runs/pipeline-v2/applicability-bce-01/development-baseline.job.json": "75778ea4631b332e42a45f66c98517b2063418ed9755bd05e398e14efeb1c0e2"
+  },
+  "references": [
+    "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html",
+    "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.LeaveOneGroupOut.html",
+    "research/applicability-v2-investigation/reliability-research-review.json"
+  ]
+}

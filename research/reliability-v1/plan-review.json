@@ -1,0 +1,27 @@
+{
+  "status": "approved_for_one_bounded_experiment",
+  "plan_sha256": "915a3c6efdc64ac94e857d19eff8f087f0ddcbca96317b7b1e280cdcf189a3cd",
+  "code_sha256": "29b19f84261dc6e192160d0352adf691b4e64acff55885acce79091d8f0c8afb",
+  "checks": {
+    "fixed_original_raw_encoder_and_full_valid_set_winner_target": true,
+    "770_feature_recipe_and_training_only_standardization_fixed": true,
+    "leave_one_lineage_group_out_scaling_and_fit_isolation": true,
+    "oof_descriptive_not_selection": true,
+    "whole_score_ties_and_original_picker_tie_veto_preserved": true,
+    "joint_calibration_gates_and_deterministic_lowest_feasible_cut": true,
+    "infeasible_main_calibration_stops_before_development": true,
+    "controls_explanatory_not_fallback": true,
+    "plan_code_and_source_assets_bound_before_encoding": true,
+    "no_evaluation_entrypoint_and_no_automatic_promotion": true,
+    "six_cache_disabled_unit_tests_passed": true
+  },
+  "caveats": [
+    "Approval is for one exploratory fixed-recipe experiment, not evidence of efficacy or population risk control. Development is already inspected; label authority remains provisional.",
+    "Calibration is supervised threshold selection over 99 requests. Exact empirical caps do not imply population caps, especially with lineage dependence.",
+    "Pooled out-of-group logit thresholds are descriptive because fold scores need not share calibration; they must not select settings.",
+    "If quality passes, remain blocked until separate frozen full-handler resource checks and independent result review; do not score reserved evaluation here.",
+    "Original cosine and two-feature explanatory calibration results cannot rescue a failed main candidate. No new C, scaling, feature, threshold-policy or candidate search.",
+    "Runtime head features must eventually reproduce this float64 feature/score path and original tie veto; serialized head must include folded coefficients. Current approval does not certify an SDK integration."
+  ],
+  "scope": "Source/protocol review and six portable unit tests only. No encoder loading, fitting on actual cases, calibration/development scoring, reserved or protected access performed."
+}

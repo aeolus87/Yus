@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-02",
+  "status": "Scientific preflight recommendation; no fits/scores/evaluation/protected access",
+  "scope": "Reviewed next-step.json and closed PAIR_PROBE_V1 report; only this research review written.",
+  "recommended_candidate": {
+    "encoder": "Pinned ORIGINAL raw MiniLM, eval mode, identical normalization/pooling and batched action preparation; no prefixes or encoder updates.",
+    "ranker": "Existing cosine argmax and original deterministic text tie order remain unchanged. A margin<=1e-7 remains a hard abstention veto, regardless of head score.",
+    "features": "phi=[abs(u−v_selected)384, u*v_selected384, originaltopcos1, topminusrunnerupcos1], dimension770. Actual winner selected against COMPLETE supplied menu before constructing features. No candidate-selection changes, option IDs, root labels or raw text fed to head.",
+    "target": "One case target1 iff the fixed forced winning ID belongs to valid_option_ids; otherwise0. Includes supported wrong winners and all-none as negatives, any selected valid alternative as positive. Keep all141cases; ties still veto at inference and counts are disclosed.",
+    "preprocessing": "StandardScaler(with_mean=True,with_std=True) fitted ONLY on fitting rows; constants use standard library handling. In OOF each scaler is refitted on that fold TRAIN ONLY. No global scaling before folds.",
+    "estimator": {
+      "type": "L2 LogisticRegression",
+      "C": 0.01,
+      "solver": "lbfgs",
+      "tol": 1e-08,
+      "max_iter": 2000,
+      "fit_intercept": true,
+      "class_weight": null,
+      "sample_weight": null,
+      "selection": "One fixed fit on all141after prescribed diagnostics; noC/loss/feature/seed selection. ConvergenceWarning,nonfiniteoutput orsingle-classfit means numerical stop, not fallback."
+    },
+    "precision_and_export": "Choose one precision path before execution. Recommend fit and serving-head computation float64, preserving fitted decision_function; encoder remainsfloat32. Fold scaler into coefficients: w_raw=w/scale, b_raw=b−sum(w*mean/scale). Persist training scaler for audit but count raw771float64servingparameters=6168numericbytes. If float32export is chosen instead, freeze that choice and require source-bound decision/threshold equivalence before opening later splits; no post-resultdtype rescue.",
+    "limits": "C.01 is a deliberately strong engineering regularizer, not demonstrated optimal by a paper. Rank is preserved, acceptance quality is not guaranteed."
+  },
+  "sample_size_assessment": {
+    "cases": 141,
+    "features": 770,
+    "conclusion": "Feature count far exceeds number of independent cases; repeated actions/lineages further reduce effective sample size. Regularization makes the fit well-defined but does not manufacture identifiability or generalization. The product-coordinate sum equals topcos, so features are correlated/redundant; scaledL2 remains a fixed modeling choice. High training accuracy is weak evidence.",
+    "prior_negative": "Closed root-equality pairprobe used768features+C1/no scaling, improvedAUC but failed rejection-improvement gates, with severe label reversals. Newtarget/scaling/regularization differ, but this is NOT an untested head family or grounds for high confidence."
+  },
+  "simpler_control": {
+    "recommendation": "Include ONE prespecified two-feature(topcos,gap)logistic explanatory control using identicalC.01/scaler/labels/calibration. Rawcos remains the operational baseline.",
+    "purpose": "Distinguishes learned score fusion from additionalsemantic-coordinate information; otherwise a770feature gain could be attributed to gap alone.",
+    "not_allowed": "Control is not a fallback candidate and must not replace mainhead after observing results. Noextrahead menu.",
+    "necessity": "Necessary for claiming the high-dimensional semantic features add value; not logically necessary for a narrow end-to-end comparison against rawcos. Strongly recommended because it is negligible offlinecost and the earlierpairprobe required a confoundcontrol."
+  },
+  "lineage_oof": {
+    "design": "Seven leave-one-lineage-group-out diagnostic fits, fixedrecipe and immutablegroups; report held predictions/counts pergroup, uniqueactions/groupsizes and targetbalance. Do not choosehyperparameters fromthese outcomes. Guard eachfoldtrain hasbothclasses; report AUROCundefined foroneclassheldgroups.",
+    "recommendation": "DESCRIPTIVE OOF, not pooledthreshold hardgate.",
+    "reason": "Each OOF model hasdifferenttrainingdata/scaler/intercept,possiblydifferentclassprior and scorecalibration. A single threshold on pooledheldscores can reflectcross-modeloffsets rather than qualityof the one finaldeployedhead. It is an informative stressmeasurement but not independent calibrationof that finalhead.",
+    "conservative_stop_option": "A prospectivelydeclared OOF feasibility gate could be used as an engineering veto, but a failure would only reject that surrogate, not prove finalhead infeasible. Prefer finalhead independentcalibration as decisive hardstop."
+  },
+  "calibration": {
+    "data": "Existing independent calibration partition ONLY, after finalheadfit and source/model seals; no labels used for scalers/regularizer/headtraining.",
+    "same_rule_for_baselines": "Apply identical empirical joint-risk/coverage threshold policy to rawcos, twofeaturecontrol and fixedcandidate. Keep older95%retentionprofile historical, not the comparison rule.",
+    "finite_states": "Accept score>=cut AND existingtie-veto passes. Enumerate distinctcalibrationscore acceptance states plus rejectall; never split equalscores. Define the lowestcut satisfying constraints, which maximizes acceptedusefulcount under monotonicuppererrorconstraints. Freeze exactfloatingpoint/orderstatisticandtiehandling.",
+    "constraints": "noneaccepted<=floor(.05*N_none); wrongsupportedaccepted<=floor(.05*N_supported); usefulcorrectaccepted>=ceil(.85*N_supported). Denominators are all cases of declaredtypes, not just acceptedcases. Wrongwinners cannot be accepted merely because anotheroptionwould bevalid.",
+    "small_counts": "With27calibrationnone,cap1; with19developmentnone,cap0. Rejectall satisfies errorcaps but FAILS usefulfloor. No feasible point withusefulfloor means stopbeforedevelopment/reservedevaluation, not thresholdretuning.",
+    "interpretation": "Empiricalcalibrationfeasibility is not a distribution-free risk guarantee. Selectingonecut on calibration is allowed only as the single prospectively fixedobjective, not a score/modelsearch."
+  },
+  "gates_and_boundaries": [
+    "Never change forcedchoice predictions; verify exactwinner/scorepolicy identity on permittedpreflightfixtures.",
+    "Freeze rawsource/features/labels/groups/scaler/head/thresholdrules/resources beforefit; seal finalhead then calibrationprofile before lateroutcomes.",
+    "Development is repeatedly inspected, hence exploratorydiagnostic. If eligiblecalibration passes, score it once underfrozenrule and require originalquality/resourceconstraints; failurekeepsreservedresearch/evaluationclosed.",
+    "Use batchedpreparationalreadypresentinruntime; count head/cache/transfer/serialization/runtimeoverhead and fullhandlercold/first/cached/changedoptions. No model-method speedclaim from fixingserialworkerpreparation.",
+    "Retain originaldefault/profile; no moreCvalues, featurevariants, MLP, learnedencoder, prefixchange, anchoredfallback orprotectedconfirmationaccess.",
+    "No semanticheadinterpretationfromcoefficients alone; successdoesnotestablish arbitrary-task generality or competitor superiority."
+  ],
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html",
+      "kind": "Official implementation documentation",
+      "claim": "Regularized logistic classifier;C controlsinverse regularizationstrength,lbfgs and classweight options. No claim these settings are optimal for141cases."
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.StandardScaler.html",
+      "kind": "Official implementation documentation",
+      "claim": "Center/scale from fittedtrainingstatistics; differentfeaturevariances affect regularizedobjectives. Scalers mustnot be fittedonhelddata."
+    }
+  ],
+  "read_bindings": {
+    "research/applicability-v2-investigation/next-step.json": "62a21b05bbd77a0a274ecfd826af2a65203641a8266517def297e4efb037df9f",
+    "benchmarks/PAIR_PROBE_V1.md": "be38645a067a3e15e2b0e74228b005ac8a7a8531612ae82915f916c9bff65aea"
+  }
+}
