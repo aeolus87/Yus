@@ -1,0 +1,48 @@
+{
+  "mode": "calibration_cost",
+  "fixture": {
+    "request": "Escape a search term for a query component, using plus signs for its spaces.",
+    "base": [
+      {
+        "id": "action-789adc2150",
+        "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+      },
+      {
+        "id": "action-1de231bcf8",
+        "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+      }
+    ],
+    "alternate": [
+      {
+        "id": "action-f195567093",
+        "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+      },
+      {
+        "id": "action-54a6f758d2",
+        "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+      }
+    ],
+    "source_case_ids": [
+      "request-0501-a1",
+      "request-0601-a1"
+    ],
+    "selection": "Lexicographically first calibration case and first other calibration menu; selected before scores; two-option timing only."
+  },
+  "profile": {
+    "threshold": 0.7589457317982206,
+    "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+    "calibration_sha256": "66d513d9c8ff9e96e4696ec96a512c5346a5d587918977726231cba47804ca1b",
+    "interface": "whole-prose-256-v1",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "request_limit": 128,
+    "option_limit": 256,
+    "character_limit": 2048,
+    "schema_version": 2
+  },
+  "repetitions": 30,
+  "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+  "device": "mps",
+  "launch_ns": 361191075659583,
+  "calibration_result_path": "benchmarks/runs/fresh256-long-only-v1/fresh256-phase1-01/calibration.json"
+}

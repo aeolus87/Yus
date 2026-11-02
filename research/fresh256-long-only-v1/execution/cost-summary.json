@@ -1,0 +1,82 @@
+{
+  "timings_ms": {
+    "first_empty_cache": {
+      "n": 30,
+      "p50": 10.665542,
+      "p95": 12.773583,
+      "max": 13.014834
+    },
+    "cached": {
+      "n": 30,
+      "p50": 5.121667,
+      "p95": 6.733333,
+      "max": 8.976292
+    },
+    "one_changed": {
+      "n": 30,
+      "p50": 10.500167,
+      "p95": 18.506125,
+      "max": 18.758167
+    },
+    "all_changed": {
+      "n": 30,
+      "p50": 18.17575,
+      "p95": 21.915666,
+      "max": 25.9235
+    }
+  },
+  "fresh_model_ready_first_request_ms": {
+    "n": 3,
+    "p50": 127.925583,
+    "p95": 138.653834,
+    "max": 138.653834
+  },
+  "fresh_launch_to_first_response_ms": {
+    "n": 3,
+    "p50": 2249.889375,
+    "p95": 2356.976792,
+    "max": 2356.976792
+  },
+  "cold_trials": [
+    {
+      "model_ready_ms": 1575.705125,
+      "first_request_after_load_ms": 107.06875,
+      "launch_to_first_response_ms": 2100.736625,
+      "launch_to_exit_ms": 2547.2239579539746,
+      "peak_process_rss_bytes": 537853952
+    },
+    {
+      "model_ready_ms": 1794.570125,
+      "first_request_after_load_ms": 127.925583,
+      "launch_to_first_response_ms": 2356.976792,
+      "launch_to_exit_ms": 2948.063958028797,
+      "peak_process_rss_bytes": 469467136
+    },
+    {
+      "model_ready_ms": 1684.196542,
+      "first_request_after_load_ms": 138.653834,
+      "launch_to_first_response_ms": 2249.889375,
+      "launch_to_exit_ms": 2843.289958022069,
+      "peak_process_rss_bytes": 469090304
+    }
+  ],
+  "fresh_diagnostic_first_request_ms": 110.03825,
+  "observed_peak_process_rss_bytes": 608698368,
+  "checkpoint_bytes": 90868376,
+  "checkpoint_plus_profile_bytes": 90868840,
+  "parameter_tensor_bytes": 90852864,
+  "calibrated_policy_scalars": 1,
+  "cost_gates": {
+    "cached20ms": true,
+    "fresh_first100ms": false,
+    "empty_first100ms": true,
+    "one_changed100ms": true,
+    "all_changed100ms": true,
+    "cold30s": true,
+    "weights100MB": true,
+    "parameter100MB": true,
+    "rss1GB": true,
+    "phase_wall3600s": true
+  },
+  "scope": "Two-option fixed calibration fixtures on this machine. Warm OS/filesystem cache; fresh processes. No4/8-option,pressure/eviction or device-peak qualification."
+}

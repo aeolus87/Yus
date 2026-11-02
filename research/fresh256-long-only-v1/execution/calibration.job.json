@@ -1,0 +1,300 @@
+{
+  "mode": "score",
+  "cases": [
+    {
+      "id": "request-0501-a1",
+      "menu_id": "menu-a5bec395a0",
+      "family": "go",
+      "request": "Escape a search term for a query component, using plus signs for its spaces.",
+      "options": [
+        {
+          "id": "action-789adc2150",
+          "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "valid_option_ids": [
+        "action-789adc2150"
+      ]
+    },
+    {
+      "id": "request-0502-a1",
+      "menu_id": "menu-a5bec395a0",
+      "family": "go",
+      "request": "Escape this entire path while keeping its slash separators literal.",
+      "options": [
+        {
+          "id": "action-789adc2150",
+          "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0503-a1",
+      "menu_id": "menu-a5bec395a0",
+      "family": "go",
+      "request": "Escape a single path segment, keeping its literal plus and at-sign characters.",
+      "options": [
+        {
+          "id": "action-789adc2150",
+          "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "valid_option_ids": [
+        "action-1de231bcf8"
+      ]
+    },
+    {
+      "id": "request-0504-a1",
+      "menu_id": "menu-a5bec395a0",
+      "family": "go",
+      "request": "Decode this percent-encoded query component back to its original string.",
+      "options": [
+        {
+          "id": "action-789adc2150",
+          "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0505-a1",
+      "menu_id": "menu-a5bec395a0",
+      "family": "go",
+      "request": "Escape this string containing only letters, digits, hyphens and underscores; leave those characters unchanged.",
+      "options": [
+        {
+          "id": "action-789adc2150",
+          "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "valid_option_ids": [
+        "action-1de231bcf8",
+        "action-789adc2150"
+      ]
+    },
+    {
+      "id": "request-0506-a1",
+      "menu_id": "menu-a5bec395a0",
+      "family": "go",
+      "request": "Escape a query term with plus signs for spaces but leave ampersands unescaped too.",
+      "options": [
+        {
+          "id": "action-789adc2150",
+          "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0507-a1",
+      "menu_id": "menu-a5bec395a0",
+      "family": "go",
+      "request": "Encode a slash inside one path segment and use uppercase hexadecimal in the percent escape.",
+      "options": [
+        {
+          "id": "action-789adc2150",
+          "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "valid_option_ids": [
+        "action-1de231bcf8",
+        "action-789adc2150"
+      ]
+    },
+    {
+      "id": "request-0508-a1",
+      "menu_id": "menu-a5bec395a0",
+      "family": "go",
+      "request": "Escape a path segment with spaces percent-encoded, using lowercase hexadecimal letters in escapes.",
+      "options": [
+        {
+          "id": "action-789adc2150",
+          "text": "Takes a string and returns its escaped string for safe placement in a URL query component. Spaces become +; every other byte outside ASCII letters, digits, hyphen, underscore, period and tilde is percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        },
+        {
+          "id": "action-1de231bcf8",
+          "text": "Takes a string and returns its escaped string for safe placement in a single URL path segment. ASCII letters, digits, hyphen, underscore, period, tilde, dollar sign, ampersand, plus, colon, equals and at-sign remain unescaped; other bytes, including slash, semicolon, comma, question mark and spaces, are percent-encoded. Percent encoding uses uppercase hexadecimal byte values."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0601-a1",
+      "menu_id": "menu-b1dffb18b6",
+      "family": "python",
+      "request": "Generate all ordered pairs from my three distinct items, without reusing an input position.",
+      "options": [
+        {
+          "id": "action-f195567093",
+          "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "valid_option_ids": [
+        "action-f195567093"
+      ]
+    },
+    {
+      "id": "request-0602-a1",
+      "menu_id": "menu-b1dffb18b6",
+      "family": "python",
+      "request": "Generate pairs with replacement so a single input position can appear twice in one pair.",
+      "options": [
+        {
+          "id": "action-f195567093",
+          "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0603-a1",
+      "menu_id": "menu-b1dffb18b6",
+      "family": "python",
+      "request": "Generate two-item subsequences of my list, preserving their order in that list.",
+      "options": [
+        {
+          "id": "action-f195567093",
+          "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "valid_option_ids": [
+        "action-54a6f758d2"
+      ]
+    },
+    {
+      "id": "request-0604-a1",
+      "menu_id": "menu-b1dffb18b6",
+      "family": "python",
+      "request": "Produce the results as a materialized list rather than an iterator.",
+      "options": [
+        {
+          "id": "action-f195567093",
+          "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0605-a1",
+      "menu_id": "menu-b1dffb18b6",
+      "family": "python",
+      "request": "Generate full-length rearrangements of my items, with the length argument omitted.",
+      "options": [
+        {
+          "id": "action-f195567093",
+          "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "valid_option_ids": [
+        "action-f195567093"
+      ]
+    },
+    {
+      "id": "request-0606-a1",
+      "menu_id": "menu-b1dffb18b6",
+      "family": "python",
+      "request": "Treat repeated values as identical and eliminate duplicate result tuples caused by duplicate inputs.",
+      "options": [
+        {
+          "id": "action-f195567093",
+          "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0607-a1",
+      "menu_id": "menu-b1dffb18b6",
+      "family": "python",
+      "request": "For three input items and a requested tuple length of four, return an empty iterator of results.",
+      "options": [
+        {
+          "id": "action-f195567093",
+          "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "valid_option_ids": [
+        "action-54a6f758d2",
+        "action-f195567093"
+      ]
+    },
+    {
+      "id": "request-0608-a1",
+      "menu_id": "menu-b1dffb18b6",
+      "family": "python",
+      "request": "Generate ordered pairs and include the original zero-based positions alongside each tuple.",
+      "options": [
+        {
+          "id": "action-f195567093",
+          "text": "Takes an iterable and optional r, returning an iterator of successive r-length permutation tuples; omitted r or None means the input length n. The input is consumed into a tuple before results are produced. Tuples use distinct input positions, not distinct values, and are lexicographically ordered by input order; sorted input yields sorted tuples, and unique input values do not repeat within a tuple. For 0 <= r <= n the result count is n!/(n-r)!, and r > n yields no permutations. A non-None r must be a Python integer representable as Py_ssize_t; other types raise TypeError, a negative r raises ValueError, and conversion or allocation failures propagate."
+        },
+        {
+          "id": "action-54a6f758d2",
+          "text": "Takes an iterable and required nonnegative Py_ssize_t r and returns an iterator of r-length subsequence tuples. The input is consumed into a tuple before results are produced. Tuples preserve input-position subsequence order and are emitted lexicographically by input order; sorted input yields sorted tuples. Input elements are unique by position rather than value, so unique input values do not repeat within a combination. For n input elements and 0 <= r <= n, the count is n!/(r!(n-r)!); r > n yields no combinations. Input-conversion and allocation failures propagate."
+        }
+      ],
+      "valid_option_ids": []
+    }
+  ],
+  "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+  "device": "mps",
+  "launch_ns": 361179947206625,
+  "calibration_result_path": null
+}

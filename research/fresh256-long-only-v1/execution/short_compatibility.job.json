@@ -1,0 +1,165 @@
+{
+  "mode": "compatibility",
+  "cases": [
+    {
+      "id": "request-0401-a1",
+      "menu_id": "menu-57a0ad10f6",
+      "family": "python",
+      "request": "Flatten one lazily supplied stream of batches by finishing each batch before moving on.",
+      "options": [
+        {
+          "id": "action-f1fc3ba343",
+          "text": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "text": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "valid_option_ids": [
+        "action-f1fc3ba343"
+      ]
+    },
+    {
+      "id": "request-0402-a1",
+      "menu_id": "menu-57a0ad10f6",
+      "family": "python",
+      "request": "Merge these streams by alternating one item from each stream in round-robin order.",
+      "options": [
+        {
+          "id": "action-f1fc3ba343",
+          "text": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "text": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0403-a1",
+      "menu_id": "menu-57a0ad10f6",
+      "family": "python",
+      "request": "Join several separately supplied iterable arguments into one sequential iterator.",
+      "options": [
+        {
+          "id": "action-f1fc3ba343",
+          "text": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "text": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "valid_option_ids": [
+        "action-89905e273b"
+      ]
+    },
+    {
+      "id": "request-0404-a1",
+      "menu_id": "menu-57a0ad10f6",
+      "family": "python",
+      "request": "Join these iterables and return a fully materialized list instead of an iterator.",
+      "options": [
+        {
+          "id": "action-f1fc3ba343",
+          "text": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "text": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0405-a1",
+      "menu_id": "menu-57a0ad10f6",
+      "family": "python",
+      "request": "Take a single iterable containing batches and yield the items inside each batch, not the batches themselves.",
+      "options": [
+        {
+          "id": "action-f1fc3ba343",
+          "text": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "text": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "valid_option_ids": [
+        "action-f1fc3ba343"
+      ]
+    },
+    {
+      "id": "request-0406-a1",
+      "menu_id": "menu-57a0ad10f6",
+      "family": "python",
+      "request": "Concatenate my iterable inputs while removing repeated values from the output.",
+      "options": [
+        {
+          "id": "action-f1fc3ba343",
+          "text": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "text": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "valid_option_ids": []
+    },
+    {
+      "id": "request-0407-a1",
+      "menu_id": "menu-57a0ad10f6",
+      "family": "python",
+      "request": "Accept two positional lists and yield all of the first list before any of the second.",
+      "options": [
+        {
+          "id": "action-f1fc3ba343",
+          "text": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "text": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "valid_option_ids": [
+        "action-89905e273b"
+      ]
+    },
+    {
+      "id": "request-0408-a1",
+      "menu_id": "menu-57a0ad10f6",
+      "family": "python",
+      "request": "Combine these already sorted streams into globally sorted order, interleaving as needed.",
+      "options": [
+        {
+          "id": "action-f1fc3ba343",
+          "text": "Takes one positional iterable of iterables, evaluated lazily, and returns an iterator yielding each inner iterable\u2019s elements until exhausted before moving to the next."
+        },
+        {
+          "id": "action-89905e273b",
+          "text": "Takes any number of positional iterable inputs and returns an iterator yielding each input\u2019s elements in sequence, exhausting one before proceeding to the next. Keyword arguments are not accepted by the native constructor."
+        }
+      ],
+      "valid_option_ids": []
+    }
+  ],
+  "profile": {
+    "threshold": 0.7589457317982206,
+    "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+    "calibration_sha256": "66d513d9c8ff9e96e4696ec96a512c5346a5d587918977726231cba47804ca1b",
+    "interface": "whole-prose-256-v1",
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "request_limit": 128,
+    "option_limit": 256,
+    "character_limit": 2048,
+    "schema_version": 2
+  },
+  "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+  "device": "mps",
+  "launch_ns": 361188182041041,
+  "calibration_result_path": "benchmarks/runs/fresh256-long-only-v1/fresh256-phase1-01/calibration.json"
+}

@@ -1,0 +1,755 @@
+{
+  "status": "candidate_rejected",
+  "experiment_kind": "fresh256_phase1",
+  "reason": "Development or measured calibration-cost targets missed; heldout unopened.",
+  "scope": "Exploratory post-source long-only pilot. Development8supported/8known-none from oneRubyfamily. Independent AI targets are provisional. First-use cost diagnostics use only calibrationmenus. No heldout score or runtime activation.",
+  "stages": [
+    {
+      "stage": "calibration",
+      "status": "passed",
+      "seconds": 5.279782124969643
+    },
+    {
+      "stage": "development",
+      "status": "passed",
+      "seconds": 2.7794044160400517
+    },
+    {
+      "stage": "short_compatibility",
+      "status": "passed",
+      "seconds": 2.811278457986191
+    },
+    {
+      "stage": "calibration_cost",
+      "status": "passed",
+      "seconds": 4.885052750003524
+    },
+    {
+      "stage": "cold_1",
+      "status": "passed",
+      "seconds": 2.5472239579539746
+    },
+    {
+      "stage": "cold_2",
+      "status": "passed",
+      "seconds": 2.948063958028797
+    },
+    {
+      "stage": "cold_3",
+      "status": "passed",
+      "seconds": 2.843289958022069
+    }
+  ],
+  "profile_threshold": 0.7589457317982206,
+  "calibration": {
+    "counts": {
+      "supported": 8,
+      "known_none": 8,
+      "forced_correct": 6,
+      "correct_accepted": 0,
+      "wrong_supported_accepted": 0,
+      "supported_refused": 8,
+      "known_none_accepted": 0,
+      "known_none_refused": 8,
+      "ties": 0,
+      "errors": 0
+    },
+    "rows": [
+      {
+        "id": "request-0501-a1",
+        "menu_id": "menu-a5bec395a0",
+        "family": "go",
+        "valid_option_ids": [
+          "action-789adc2150"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-789adc2150",
+        "scores": {
+          "action-789adc2150": 0.5915127619885704,
+          "action-1de231bcf8": 0.36774016944802584
+        },
+        "top_score": 0.5915127619885704,
+        "margin": 0.22377259254054455,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0502-a1",
+        "menu_id": "menu-a5bec395a0",
+        "family": "go",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-1de231bcf8",
+        "scores": {
+          "action-789adc2150": 0.3488789750416217,
+          "action-1de231bcf8": 0.5099768545990236
+        },
+        "top_score": 0.5099768545990236,
+        "margin": 0.16109787955740196,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0503-a1",
+        "menu_id": "menu-a5bec395a0",
+        "family": "go",
+        "valid_option_ids": [
+          "action-1de231bcf8"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-1de231bcf8",
+        "scores": {
+          "action-789adc2150": 0.341049266227498,
+          "action-1de231bcf8": 0.5177869951946747
+        },
+        "top_score": 0.5177869951946747,
+        "margin": 0.17673772896717677,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0504-a1",
+        "menu_id": "menu-a5bec395a0",
+        "family": "go",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-789adc2150",
+        "scores": {
+          "action-789adc2150": 0.7589457317982204,
+          "action-1de231bcf8": 0.5848982634233183
+        },
+        "top_score": 0.7589457317982204,
+        "margin": 0.17404746837490215,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0505-a1",
+        "menu_id": "menu-a5bec395a0",
+        "family": "go",
+        "valid_option_ids": [
+          "action-1de231bcf8",
+          "action-789adc2150"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-1de231bcf8",
+        "scores": {
+          "action-789adc2150": 0.4273494580258004,
+          "action-1de231bcf8": 0.45346914483525447
+        },
+        "top_score": 0.45346914483525447,
+        "margin": 0.02611968680945409,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0506-a1",
+        "menu_id": "menu-a5bec395a0",
+        "family": "go",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-789adc2150",
+        "scores": {
+          "action-789adc2150": 0.5623671450392407,
+          "action-1de231bcf8": 0.41743897443765343
+        },
+        "top_score": 0.5623671450392407,
+        "margin": 0.14492817060158725,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0507-a1",
+        "menu_id": "menu-a5bec395a0",
+        "family": "go",
+        "valid_option_ids": [
+          "action-1de231bcf8",
+          "action-789adc2150"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-1de231bcf8",
+        "scores": {
+          "action-789adc2150": 0.537953001368066,
+          "action-1de231bcf8": 0.6648010073928304
+        },
+        "top_score": 0.6648010073928304,
+        "margin": 0.12684800602476443,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0508-a1",
+        "menu_id": "menu-a5bec395a0",
+        "family": "go",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-1de231bcf8",
+        "scores": {
+          "action-789adc2150": 0.6117768535982092,
+          "action-1de231bcf8": 0.7154372914484918
+        },
+        "top_score": 0.7154372914484918,
+        "margin": 0.10366043785028256,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0601-a1",
+        "menu_id": "menu-b1dffb18b6",
+        "family": "python",
+        "valid_option_ids": [
+          "action-f195567093"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-54a6f758d2",
+        "scores": {
+          "action-f195567093": 0.3023899817762086,
+          "action-54a6f758d2": 0.34438023388184624
+        },
+        "top_score": 0.34438023388184624,
+        "margin": 0.041990252105637615,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0602-a1",
+        "menu_id": "menu-b1dffb18b6",
+        "family": "python",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-54a6f758d2",
+        "scores": {
+          "action-f195567093": 0.3314722755853605,
+          "action-54a6f758d2": 0.35767849706550847
+        },
+        "top_score": 0.35767849706550847,
+        "margin": 0.02620622148014795,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0603-a1",
+        "menu_id": "menu-b1dffb18b6",
+        "family": "python",
+        "valid_option_ids": [
+          "action-54a6f758d2"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-54a6f758d2",
+        "scores": {
+          "action-f195567093": 0.204988387553961,
+          "action-54a6f758d2": 0.32057103852057495
+        },
+        "top_score": 0.32057103852057495,
+        "margin": 0.11558265096661394,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0604-a1",
+        "menu_id": "menu-b1dffb18b6",
+        "family": "python",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-54a6f758d2",
+        "scores": {
+          "action-f195567093": 0.3173856728879511,
+          "action-54a6f758d2": 0.3204567677251489
+        },
+        "top_score": 0.3204567677251489,
+        "margin": 0.0030710948371978075,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0605-a1",
+        "menu_id": "menu-b1dffb18b6",
+        "family": "python",
+        "valid_option_ids": [
+          "action-f195567093"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-54a6f758d2",
+        "scores": {
+          "action-f195567093": 0.34919082416351904,
+          "action-54a6f758d2": 0.35352109260682757
+        },
+        "top_score": 0.35352109260682757,
+        "margin": 0.004330268443308527,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0606-a1",
+        "menu_id": "menu-b1dffb18b6",
+        "family": "python",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-54a6f758d2",
+        "scores": {
+          "action-f195567093": 0.311822065089899,
+          "action-54a6f758d2": 0.34475291473763925
+        },
+        "top_score": 0.34475291473763925,
+        "margin": 0.032930849647740235,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0607-a1",
+        "menu_id": "menu-b1dffb18b6",
+        "family": "python",
+        "valid_option_ids": [
+          "action-54a6f758d2",
+          "action-f195567093"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-54a6f758d2",
+        "scores": {
+          "action-f195567093": 0.3839236094248794,
+          "action-54a6f758d2": 0.391101334707278
+        },
+        "top_score": 0.391101334707278,
+        "margin": 0.007177725282398573,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0608-a1",
+        "menu_id": "menu-b1dffb18b6",
+        "family": "python",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-f195567093",
+        "scores": {
+          "action-f195567093": 0.4343285928881239,
+          "action-54a6f758d2": 0.4188633871347088
+        },
+        "top_score": 0.4343285928881239,
+        "margin": 0.015465205753415145,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      }
+    ]
+  },
+  "development": {
+    "counts": {
+      "supported": 8,
+      "known_none": 8,
+      "forced_correct": 5,
+      "correct_accepted": 0,
+      "wrong_supported_accepted": 0,
+      "supported_refused": 8,
+      "known_none_accepted": 0,
+      "known_none_refused": 8,
+      "ties": 0,
+      "errors": 0
+    },
+    "rows": [
+      {
+        "id": "request-0301-a1",
+        "menu_id": "menu-482110adff",
+        "family": "ruby",
+        "valid_option_ids": [
+          "action-a7e41bf052"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a7e41bf052",
+        "scores": {
+          "action-a7e41bf052": 0.45670945278110836,
+          "action-84d081710a": 0.44954811389839405
+        },
+        "top_score": 0.45670945278110836,
+        "margin": 0.007161338882714308,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0302-a1",
+        "menu_id": "menu-482110adff",
+        "family": "ruby",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a7e41bf052",
+        "scores": {
+          "action-a7e41bf052": 0.3395149375651614,
+          "action-84d081710a": 0.33445998810444066
+        },
+        "top_score": 0.3395149375651614,
+        "margin": 0.005054949460720715,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0303-a1",
+        "menu_id": "menu-482110adff",
+        "family": "ruby",
+        "valid_option_ids": [
+          "action-84d081710a"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a7e41bf052",
+        "scores": {
+          "action-a7e41bf052": 0.4686821137988586,
+          "action-84d081710a": 0.45500191021270214
+        },
+        "top_score": 0.4686821137988586,
+        "margin": 0.013680203586156459,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0304-a1",
+        "menu_id": "menu-482110adff",
+        "family": "ruby",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-84d081710a",
+        "scores": {
+          "action-a7e41bf052": 0.2961752575388146,
+          "action-84d081710a": 0.30607568597011514
+        },
+        "top_score": 0.30607568597011514,
+        "margin": 0.009900428431300567,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0305-a1",
+        "menu_id": "menu-482110adff",
+        "family": "ruby",
+        "valid_option_ids": [
+          "action-84d081710a",
+          "action-a7e41bf052"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-84d081710a",
+        "scores": {
+          "action-a7e41bf052": 0.5495410093907063,
+          "action-84d081710a": 0.560026304729061
+        },
+        "top_score": 0.560026304729061,
+        "margin": 0.010485295338354739,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0306-a1",
+        "menu_id": "menu-482110adff",
+        "family": "ruby",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-84d081710a",
+        "scores": {
+          "action-a7e41bf052": 0.367668558745107,
+          "action-84d081710a": 0.38065169145814404
+        },
+        "top_score": 0.38065169145814404,
+        "margin": 0.012983132713037027,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0307-a1",
+        "menu_id": "menu-482110adff",
+        "family": "ruby",
+        "valid_option_ids": [
+          "action-a7e41bf052"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a7e41bf052",
+        "scores": {
+          "action-a7e41bf052": 0.4749904202453751,
+          "action-84d081710a": 0.46512042921187297
+        },
+        "top_score": 0.4749904202453751,
+        "margin": 0.009869991033502112,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0308-a1",
+        "menu_id": "menu-482110adff",
+        "family": "ruby",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a7e41bf052",
+        "scores": {
+          "action-a7e41bf052": 0.5269900988644063,
+          "action-84d081710a": 0.5161350291674247
+        },
+        "top_score": 0.5269900988644063,
+        "margin": 0.010855069696981579,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0701-a1",
+        "menu_id": "menu-07d05b733a",
+        "family": "ruby",
+        "valid_option_ids": [
+          "action-0ee0fe91ea",
+          "action-a8bf6c3020"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a8bf6c3020",
+        "scores": {
+          "action-a8bf6c3020": 0.6182390195066353,
+          "action-0ee0fe91ea": 0.3709040564610169
+        },
+        "top_score": 0.6182390195066353,
+        "margin": 0.24733496304561842,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0702-a1",
+        "menu_id": "menu-07d05b733a",
+        "family": "ruby",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a8bf6c3020",
+        "scores": {
+          "action-a8bf6c3020": 0.5352056196646261,
+          "action-0ee0fe91ea": 0.4775547919439347
+        },
+        "top_score": 0.5352056196646261,
+        "margin": 0.05765082772069141,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0703-a1",
+        "menu_id": "menu-07d05b733a",
+        "family": "ruby",
+        "valid_option_ids": [
+          "action-0ee0fe91ea"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a8bf6c3020",
+        "scores": {
+          "action-a8bf6c3020": 0.5251839155675555,
+          "action-0ee0fe91ea": 0.49055214725236984
+        },
+        "top_score": 0.5251839155675555,
+        "margin": 0.03463176831518566,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0704-a1",
+        "menu_id": "menu-07d05b733a",
+        "family": "ruby",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a8bf6c3020",
+        "scores": {
+          "action-a8bf6c3020": 0.28643476159965997,
+          "action-0ee0fe91ea": 0.25966087796426063
+        },
+        "top_score": 0.28643476159965997,
+        "margin": 0.026773883635399343,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0705-a1",
+        "menu_id": "menu-07d05b733a",
+        "family": "ruby",
+        "valid_option_ids": [
+          "action-0ee0fe91ea"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a8bf6c3020",
+        "scores": {
+          "action-a8bf6c3020": 0.26834720681001906,
+          "action-0ee0fe91ea": 0.2502231148944774
+        },
+        "top_score": 0.26834720681001906,
+        "margin": 0.01812409191554165,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0706-a1",
+        "menu_id": "menu-07d05b733a",
+        "family": "ruby",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a8bf6c3020",
+        "scores": {
+          "action-a8bf6c3020": 0.5566581692704856,
+          "action-0ee0fe91ea": 0.395351652697305
+        },
+        "top_score": 0.5566581692704856,
+        "margin": 0.16130651657318062,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0707-a1",
+        "menu_id": "menu-07d05b733a",
+        "family": "ruby",
+        "valid_option_ids": [
+          "action-0ee0fe91ea"
+        ],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-0ee0fe91ea",
+        "scores": {
+          "action-a8bf6c3020": 0.4958974584270441,
+          "action-0ee0fe91ea": 0.6102912371300051
+        },
+        "top_score": 0.6102912371300051,
+        "margin": 0.11439377870296102,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      },
+      {
+        "id": "request-0708-a1",
+        "menu_id": "menu-07d05b733a",
+        "family": "ruby",
+        "valid_option_ids": [],
+        "choice_id": null,
+        "reason": "below_profile_threshold",
+        "forced_choice_id": "action-a8bf6c3020",
+        "scores": {
+          "action-a8bf6c3020": 0.4364895044071686,
+          "action-0ee0fe91ea": 0.3851305074275781
+        },
+        "top_score": 0.4364895044071686,
+        "margin": 0.05135899697959051,
+        "profile_scope": "Exploratory fresh long-only pilot; provisional AI-reviewed targets; no runtime promotion",
+        "score_status": "Raw cosine similarities, not calibrated confidence or probabilities"
+      }
+    ]
+  },
+  "development_gates": {
+    "forced": false,
+    "useful": false,
+    "wrong_supported": true,
+    "known_none": true,
+    "errors": true,
+    "exact_counts": true
+  },
+  "short_compatibility_passed": true,
+  "cost_summary": {
+    "timings_ms": {
+      "first_empty_cache": {
+        "n": 30,
+        "p50": 10.665542,
+        "p95": 12.773583,
+        "max": 13.014834
+      },
+      "cached": {
+        "n": 30,
+        "p50": 5.121667,
+        "p95": 6.733333,
+        "max": 8.976292
+      },
+      "one_changed": {
+        "n": 30,
+        "p50": 10.500167,
+        "p95": 18.506125,
+        "max": 18.758167
+      },
+      "all_changed": {
+        "n": 30,
+        "p50": 18.17575,
+        "p95": 21.915666,
+        "max": 25.9235
+      }
+    },
+    "fresh_model_ready_first_request_ms": {
+      "n": 3,
+      "p50": 127.925583,
+      "p95": 138.653834,
+      "max": 138.653834
+    },
+    "fresh_launch_to_first_response_ms": {
+      "n": 3,
+      "p50": 2249.889375,
+      "p95": 2356.976792,
+      "max": 2356.976792
+    },
+    "cold_trials": [
+      {
+        "model_ready_ms": 1575.705125,
+        "first_request_after_load_ms": 107.06875,
+        "launch_to_first_response_ms": 2100.736625,
+        "launch_to_exit_ms": 2547.2239579539746,
+        "peak_process_rss_bytes": 537853952
+      },
+      {
+        "model_ready_ms": 1794.570125,
+        "first_request_after_load_ms": 127.925583,
+        "launch_to_first_response_ms": 2356.976792,
+        "launch_to_exit_ms": 2948.063958028797,
+        "peak_process_rss_bytes": 469467136
+      },
+      {
+        "model_ready_ms": 1684.196542,
+        "first_request_after_load_ms": 138.653834,
+        "launch_to_first_response_ms": 2249.889375,
+        "launch_to_exit_ms": 2843.289958022069,
+        "peak_process_rss_bytes": 469090304
+      }
+    ],
+    "fresh_diagnostic_first_request_ms": 110.03825,
+    "observed_peak_process_rss_bytes": 608698368,
+    "checkpoint_bytes": 90868376,
+    "checkpoint_plus_profile_bytes": 90868840,
+    "parameter_tensor_bytes": 90852864,
+    "calibrated_policy_scalars": 1,
+    "cost_gates": {
+      "cached20ms": true,
+      "fresh_first100ms": false,
+      "empty_first100ms": true,
+      "one_changed100ms": true,
+      "all_changed100ms": true,
+      "cold30s": true,
+      "weights100MB": true,
+      "parameter100MB": true,
+      "rss1GB": true,
+      "phase_wall3600s": true
+    },
+    "scope": "Two-option fixed calibration fixtures on this machine. Warm OS/filesystem cache; fresh processes. No4/8-option,pressure/eviction or device-peak qualification."
+  },
+  "heldout_opened": false,
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "model_trained": false,
+  "model_promoted": false,
+  "runtime_changed": false,
+  "wall_seconds": 24.677380207984243
+}

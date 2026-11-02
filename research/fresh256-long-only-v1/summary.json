@@ -1,0 +1,134 @@
+{
+  "status": "rejected_after_one_approved_phase1_run",
+  "development": {
+    "supported": 8,
+    "known_none": 8,
+    "forced_correct": 5,
+    "correct_accepted": 0,
+    "wrong_supported_accepted": 0,
+    "supported_refused": 8,
+    "known_none_accepted": 0,
+    "known_none_refused": 8,
+    "ties": 0,
+    "errors": 0
+  },
+  "overall_correct_action_or_refusal": {
+    "correct": 8,
+    "total": 16
+  },
+  "forced_supported_accuracy": {
+    "correct": 5,
+    "total": 8,
+    "percent": 62.5
+  },
+  "useful_accepted": {
+    "correct": 0,
+    "supported_total": 8
+  },
+  "scope": "OneRubydevelopmentfamily,two2-optionmenus,provisionalindependentAItargets;notpopulationaccuracy.",
+  "calibration": {
+    "supported": 8,
+    "known_none": 8,
+    "forced_correct": 6,
+    "correct_accepted": 0,
+    "wrong_supported_accepted": 0,
+    "supported_refused": 8,
+    "known_none_accepted": 0,
+    "known_none_refused": 8,
+    "ties": 0,
+    "errors": 0
+  },
+  "fixed_threshold": 0.7589457317982206,
+  "cost_summary": {
+    "timings_ms": {
+      "first_empty_cache": {
+        "n": 30,
+        "p50": 10.665542,
+        "p95": 12.773583,
+        "max": 13.014834
+      },
+      "cached": {
+        "n": 30,
+        "p50": 5.121667,
+        "p95": 6.733333,
+        "max": 8.976292
+      },
+      "one_changed": {
+        "n": 30,
+        "p50": 10.500167,
+        "p95": 18.506125,
+        "max": 18.758167
+      },
+      "all_changed": {
+        "n": 30,
+        "p50": 18.17575,
+        "p95": 21.915666,
+        "max": 25.9235
+      }
+    },
+    "fresh_model_ready_first_request_ms": {
+      "n": 3,
+      "p50": 127.925583,
+      "p95": 138.653834,
+      "max": 138.653834
+    },
+    "fresh_launch_to_first_response_ms": {
+      "n": 3,
+      "p50": 2249.889375,
+      "p95": 2356.976792,
+      "max": 2356.976792
+    },
+    "cold_trials": [
+      {
+        "model_ready_ms": 1575.705125,
+        "first_request_after_load_ms": 107.06875,
+        "launch_to_first_response_ms": 2100.736625,
+        "launch_to_exit_ms": 2547.2239579539746,
+        "peak_process_rss_bytes": 537853952
+      },
+      {
+        "model_ready_ms": 1794.570125,
+        "first_request_after_load_ms": 127.925583,
+        "launch_to_first_response_ms": 2356.976792,
+        "launch_to_exit_ms": 2948.063958028797,
+        "peak_process_rss_bytes": 469467136
+      },
+      {
+        "model_ready_ms": 1684.196542,
+        "first_request_after_load_ms": 138.653834,
+        "launch_to_first_response_ms": 2249.889375,
+        "launch_to_exit_ms": 2843.289958022069,
+        "peak_process_rss_bytes": 469090304
+      }
+    ],
+    "fresh_diagnostic_first_request_ms": 110.03825,
+    "observed_peak_process_rss_bytes": 608698368,
+    "checkpoint_bytes": 90868376,
+    "checkpoint_plus_profile_bytes": 90868840,
+    "parameter_tensor_bytes": 90852864,
+    "calibrated_policy_scalars": 1,
+    "cost_gates": {
+      "cached20ms": true,
+      "fresh_first100ms": false,
+      "empty_first100ms": true,
+      "one_changed100ms": true,
+      "all_changed100ms": true,
+      "cold30s": true,
+      "weights100MB": true,
+      "parameter100MB": true,
+      "rss1GB": true,
+      "phase_wall3600s": true
+    },
+    "scope": "Two-option fixed calibration fixtures on this machine. Warm OS/filesystem cache; fresh processes. No4/8-option,pressure/eviction or device-peak qualification."
+  },
+  "heldout_scored": false,
+  "model_trained": false,
+  "runtime_promoted": false,
+  "retry_or_threshold_retuning": false,
+  "bindings": {
+    "benchmarks/runs/fresh256-long-only-v1/fresh256-phase1-01/report.json": "bb8df915de2e5541b16c266ee2ae48770ccb9420ce29fbe6ff0bb3eec716674b",
+    "research/fresh256-long-only-v1/execution-verification.json": "f599f552c628357cff5b2b0335e99e60d2502bed494c0bf17cfb99b65a6c0135",
+    "research/fresh256-long-only-v1/model-execution-review.json": "73c356ce08b12ae0b3474fd16e52beb8705728baaf4d4f24c38f51489334c21d",
+    "research/fresh256-long-only-v1/phase1-plan.json": "0b1561ab7953b9db594faf87619251714c61a46bca29c960af0c2255bfd93987"
+  }
+}

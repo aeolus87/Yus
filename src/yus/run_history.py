@@ -91,6 +91,30 @@ def standard_run(directory,repo):
             if number(value) is not None:metrics.append({'label':'Audit: '+key.replace('_',' '),'value':value,'unit':'count'})
         code_hash=files.get(str(repo/'src/yus/requirement_pilot.py')) or files.get(str(repo/'src/yus/training_label_audit.py'))
     trace_rows=[]
+    if (report or {}).get('experiment_kind')=='fresh256_source_collection':
+        result=safe(report.get('reason'))
+    if (report or {}).get('experiment_kind')=='fresh256_phase1':
+        result=safe(report.get('reason'))
+        quality=report.get('development',{}).get('counts',{})
+        labels={'supported':'Supported requests','known_none':'Unsupported requests','forced_correct':'Correct choice when forced to answer','correct_accepted':'Useful answers accepted','supported_refused':'Valid requests refused','wrong_supported_accepted':'Wrong answers accepted','known_none_refused':'Unsupported requests refused','known_none_accepted':'Unsupported requests accepted'}
+        for key,label in labels.items():
+            value=quality.get(key)
+            if number(value) is not None:metrics.append({'label':'Development: '+label,'value':value,'unit':'count'})
+        costs=report.get('cost_summary',{})
+        if all(number(quality.get(k)) is not None for k in ['supported','known_none','forced_correct','correct_accepted','supported_refused','known_none_refused']):
+            result=f"{'Rejected' if status=='candidate_rejected' else 'Phase-one result'}: {quality['forced_correct']}/{quality['supported']} correct forced choices; {quality['correct_accepted']}/{quality['supported']} useful answers. Valid requests refused: {quality['supported_refused']}/{quality['supported']}; unsupported requests refused: {quality['known_none_refused']}/{quality['known_none']}."
+        for key,label in [('fresh_model_ready_first_request_ms','Fresh first request after model loading'),('fresh_launch_to_first_response_ms','Process launch to first response')]:
+            value=costs.get(key,{}).get('p95')
+            if number(value) is not None:metrics.append({'label':'Timing: '+label+' p95','value':value,'unit':'ms'})
+        for key,label in [('first_empty_cache','Warm model, new menu'),('cached','Cached menu'),('one_changed','One changed action'),('all_changed','All changed actions')]:
+            value=costs.get('timings_ms',{}).get(key,{}).get('p95')
+            if number(value) is not None:metrics.append({'label':'Timing: '+label+' p95','value':value,'unit':'ms'})
+        for key,label in [('checkpoint_plus_profile_bytes','Checkpoint plus profile'),('observed_peak_process_rss_bytes','Observed peak process memory')]:
+            value=costs.get(key)
+            if number(value) is not None:metrics.append({'label':label,'value':value/1e6,'unit':'MB'})
+        dev_gates=report.get('development_gates',{})
+        checks={'development_quality_passed':bool(dev_gates) and all(v is True for v in dev_gates.values()),'short_compatibility_passed':report.get('short_compatibility_passed') is True,'fresh_first_use_passed':costs.get('cost_gates',{}).get('fresh_first100ms') is True}
+        code_hash=files.get(str(repo/'src/yus/fresh256_pilot.py'))
     if (report or {}).get('experiment_kind')=='long_tool_input_accounting':
         result=safe(report.get('reason'))
         for budget in ['48','128','256']:

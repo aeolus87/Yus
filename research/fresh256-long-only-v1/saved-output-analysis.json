@@ -1,0 +1,27 @@
+{
+  "status": "read_only_saved_output_analysis_no_rerun",
+  "calibration_score_ranges": {
+    "supported_min": 0.32057103852057495,
+    "supported_max": 0.6648010073928304,
+    "known_none_min": 0.3204567677251489,
+    "known_none_max": 0.7589457317982204
+  },
+  "development_score_ranges": {
+    "supported_min": 0.26834720681001906,
+    "supported_max": 0.6182390195066353,
+    "known_none_min": 0.28643476159965997,
+    "known_none_max": 0.5566581692704856
+  },
+  "observed_miss_categories": [
+    "arrayelementversusintegerindex",
+    "singleelementversusarray",
+    "fixedsizesampleversusfullshuffle"
+  ],
+  "highest_calibration_known_none": {
+    "id": "request-0504-a1",
+    "request": "Decode this percent-encoded query component back to its original string.",
+    "raw_top_cosine": 0.7589457317982204
+  },
+  "interpretation": "Threeforcedrankingmissespredaterefusal. Highestcalibrationknown-nonecosineexceedsEVERYsupportedcalibrationtopscore,sofixednone-excludingthresholdrefusesallsupportedcalibrationanddevelopmentrequests. Thisisnotfixedbyhavingenoughinputtokens. Noalternativecutoffsearched orselected.",
+  "first_use": "Freshmodel-readyfirst107\u2013139ms versuswarmedemptycachep9512.8ms;startupandfirst-forwardcostisvisible,cached6.7msdoesnotqualifyfirst100ms. No causalprofiling oroptimization was performed."
+}

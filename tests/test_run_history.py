@@ -178,3 +178,17 @@ def test_long_tool_input_counts_are_availability_without_private_source_or_model
     assert detail['metrics'][-1]=={'label':'256-token limit: Complete menus','value':21,'unit':'count'}
     assert 'secret source' not in json.dumps(detail)
     assert all('accuracy' not in m['label'].lower() for m in detail['metrics'])
+
+def test_fresh256_actual_results_publish_quality_and_first_use_without_requests(tmp_path):
+    history,directory=fixture(tmp_path,'candidate_rejected')
+    report=json.loads((directory/'report.json').read_text())
+    report.update(experiment_kind='fresh256_phase1',reason='Failed development',
+        development={'counts':{'supported':8,'known_none':8,'forced_correct':5,'correct_accepted':0,'supported_refused':8,'known_none_refused':8},'rows':[{'request':'private target'}]},
+        development_gates={'forced':False,'useful':False},short_compatibility_passed=True,
+        cost_summary={'fresh_model_ready_first_request_ms':{'p95':138.6},'fresh_launch_to_first_response_ms':{'p95':2357},'timings_ms':{'cached':{'p95':6.7}},'cost_gates':{'fresh_first100ms':False}})
+    save(directory/'report.json',report);history.sync(force=True)
+    detail=history.detail(history.list()['runs'][0]['id'])
+    assert detail['checks']['development_quality_passed'] is False
+    assert detail['checks']['fresh_first_use_passed'] is False
+    assert any(m['label']=='Timing: Fresh first request after model loading p95' and m['value']==138.6 for m in detail['metrics'])
+    assert 'private target' not in json.dumps(detail)

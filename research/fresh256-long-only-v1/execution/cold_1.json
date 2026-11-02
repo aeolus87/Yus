@@ -1,0 +1,81 @@
+{
+  "mode": "cold",
+  "model": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "device": "mps:0",
+    "parameters": 22713216,
+    "parameter_bytes": 90852864,
+    "preprocessing": "whole-prose-256-v1",
+    "max_request_tokens": 128,
+    "max_option_tokens": 256,
+    "research_interface": "whole-prose-256-v1",
+    "embedding_preprocessing": "raw-text-v1",
+    "option_limit": 256,
+    "request_limit": 128,
+    "character_limit": 2048,
+    "capacity": 256,
+    "cache_entries": 0,
+    "cache_hits": 0,
+    "cache_misses": 0,
+    "profile": {
+      "threshold": 0.7589457317982206,
+      "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+      "calibration_sha256": "66d513d9c8ff9e96e4696ec96a512c5346a5d587918977726231cba47804ca1b",
+      "interface": "whole-prose-256-v1",
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "request_limit": 128,
+      "option_limit": 256,
+      "character_limit": 2048,
+      "schema_version": 2
+    }
+  },
+  "load_ms": 1575.705125,
+  "model_trained": false,
+  "first_decision_ms": 107.06875,
+  "launch_to_first_response_ms": 2100.736625,
+  "first_response_bytes": 434,
+  "cache_counters": {
+    "hits": 0,
+    "misses": 2,
+    "retained_entries": 2
+  },
+  "peak_process_rss_bytes": 537853952,
+  "device_memory_end_snapshot": {
+    "tensor_bytes": 91165184,
+    "driver_bytes": 1099661312,
+    "note": "End snapshot, not a measured device peak; overlaps RSS."
+  },
+  "model_after": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "device": "mps:0",
+    "parameters": 22713216,
+    "parameter_bytes": 90852864,
+    "preprocessing": "whole-prose-256-v1",
+    "max_request_tokens": 128,
+    "max_option_tokens": 256,
+    "research_interface": "whole-prose-256-v1",
+    "embedding_preprocessing": "raw-text-v1",
+    "option_limit": 256,
+    "request_limit": 128,
+    "character_limit": 2048,
+    "capacity": 256,
+    "cache_entries": 2,
+    "cache_hits": 0,
+    "cache_misses": 2,
+    "profile": {
+      "threshold": 0.7589457317982206,
+      "protocol_sha256": "4daa36877db48aea3ae722e149a94cb953a2873b82f7be82c534530a5782b594",
+      "calibration_sha256": "66d513d9c8ff9e96e4696ec96a512c5346a5d587918977726231cba47804ca1b",
+      "interface": "whole-prose-256-v1",
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "request_limit": 128,
+      "option_limit": 256,
+      "character_limit": 2048,
+      "schema_version": 2
+    }
+  }
+}

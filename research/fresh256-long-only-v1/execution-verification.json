@@ -1,0 +1,219 @@
+{
+  "status": "verified_phase1_rejected_saved_output_replay_no_rerun",
+  "run": "benchmarks/runs/fresh256-long-only-v1/fresh256-phase1-01",
+  "report_sha256": "bb8df915de2e5541b16c266ee2ae48770ccb9420ce29fbe6ff0bb3eec716674b",
+  "execution_approval_sha256": "73c356ce08b12ae0b3474fd16e52beb8705728baaf4d4f24c38f51489334c21d",
+  "plan_sha256": "0b1561ab7953b9db594faf87619251714c61a46bca29c960af0c2255bfd93987",
+  "jobs_verified": [
+    "calibration",
+    "development",
+    "short_compatibility",
+    "calibration_cost",
+    "cold_1",
+    "cold_2",
+    "cold_3"
+  ],
+  "job_count": 7,
+  "calibration_threshold": 0.7589457317982206,
+  "calibration_none_max": 0.7589457317982204,
+  "calibration_counts": {
+    "supported": 8,
+    "known_none": 8,
+    "forced_correct": 6,
+    "correct_accepted": 0,
+    "wrong_supported_accepted": 0,
+    "supported_refused": 8,
+    "known_none_accepted": 0,
+    "known_none_refused": 8,
+    "ties": 0,
+    "errors": 0
+  },
+  "development_counts": {
+    "supported": 8,
+    "known_none": 8,
+    "forced_correct": 5,
+    "correct_accepted": 0,
+    "wrong_supported_accepted": 0,
+    "supported_refused": 8,
+    "known_none_accepted": 0,
+    "known_none_refused": 8,
+    "ties": 0,
+    "errors": 0
+  },
+  "development_case_replay": [
+    {
+      "id": "request-0301-a1",
+      "forced_correct": true,
+      "refused": true,
+      "margin": 0.007161338882714308,
+      "top_score": 0.45670945278110836
+    },
+    {
+      "id": "request-0302-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.005054949460720715,
+      "top_score": 0.3395149375651614
+    },
+    {
+      "id": "request-0303-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.013680203586156459,
+      "top_score": 0.4686821137988586
+    },
+    {
+      "id": "request-0304-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.009900428431300567,
+      "top_score": 0.30607568597011514
+    },
+    {
+      "id": "request-0305-a1",
+      "forced_correct": true,
+      "refused": true,
+      "margin": 0.010485295338354739,
+      "top_score": 0.560026304729061
+    },
+    {
+      "id": "request-0306-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.012983132713037027,
+      "top_score": 0.38065169145814404
+    },
+    {
+      "id": "request-0307-a1",
+      "forced_correct": true,
+      "refused": true,
+      "margin": 0.009869991033502112,
+      "top_score": 0.4749904202453751
+    },
+    {
+      "id": "request-0308-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.010855069696981579,
+      "top_score": 0.5269900988644063
+    },
+    {
+      "id": "request-0701-a1",
+      "forced_correct": true,
+      "refused": true,
+      "margin": 0.24733496304561842,
+      "top_score": 0.6182390195066353
+    },
+    {
+      "id": "request-0702-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.05765082772069141,
+      "top_score": 0.5352056196646261
+    },
+    {
+      "id": "request-0703-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.03463176831518566,
+      "top_score": 0.5251839155675555
+    },
+    {
+      "id": "request-0704-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.026773883635399343,
+      "top_score": 0.28643476159965997
+    },
+    {
+      "id": "request-0705-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.01812409191554165,
+      "top_score": 0.26834720681001906
+    },
+    {
+      "id": "request-0706-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.16130651657318062,
+      "top_score": 0.5566581692704856
+    },
+    {
+      "id": "request-0707-a1",
+      "forced_correct": true,
+      "refused": true,
+      "margin": 0.11439377870296102,
+      "top_score": 0.6102912371300051
+    },
+    {
+      "id": "request-0708-a1",
+      "forced_correct": false,
+      "refused": true,
+      "margin": 0.05135899697959051,
+      "top_score": 0.4364895044071686
+    }
+  ],
+  "compatibility": "8/8savedchecks pass<=1e-5 andidenticaldecisions",
+  "timing_quantiles_verified": {
+    "first_empty_cache": {
+      "n": 30,
+      "p50": 10.665542,
+      "p95": 12.773583,
+      "max": 13.014834
+    },
+    "cached": {
+      "n": 30,
+      "p50": 5.121667,
+      "p95": 6.733333,
+      "max": 8.976292
+    },
+    "one_changed": {
+      "n": 30,
+      "p50": 10.500167,
+      "p95": 18.506125,
+      "max": 18.758167
+    },
+    "all_changed": {
+      "n": 30,
+      "p50": 18.17575,
+      "p95": 21.915666,
+      "max": 25.9235
+    }
+  },
+  "cold_first_handler_ms": [
+    107.06875,
+    127.925583,
+    138.653834
+  ],
+  "cold_launch_to_first_response_ms": [
+    2100.736625,
+    2356.976792,
+    2249.889375
+  ],
+  "cost_gates": {
+    "cached20ms": true,
+    "fresh_first100ms": false,
+    "empty_first100ms": true,
+    "one_changed100ms": true,
+    "all_changed100ms": true,
+    "cold30s": true,
+    "weights100MB": true,
+    "parameter100MB": true,
+    "rss1GB": true,
+    "phase_wall3600s": true
+  },
+  "observed_peak_worker_rss_bytes": 608698368,
+  "checkpoint_plus_profile_bytes": 90868840,
+  "assertions": [
+    "All7jobs exactapprovedcase/fixture scope andfreshprofile/calibrationhash;onecalibrationcutoffexactnextaftermax8none,notoldthreshold.",
+    "Allscorevaluesfinite andcompleteoptioncoverage;independentstdlibties/rank/validset/refusalreplaymatchesreportedcounts.",
+    "All30trialquantiles and3coldquantiles independentlyrecomputed nearest-rank;firstrequestcoldhandler beforewarmups inreviewedworker,launchclock includesimport/load/firstJSON.",
+    "Allapprovedcode,modelassets andtargetfiles stillhashmatch;weightsunchanged. Noencoder/tokenizer/model rerun.",
+    "Nojobcontainsheldoutcases;reviewedphase1parent/workerhave no heldoutJSONdecode/scoringpath,onlyfilehashreads. Heldoutabsence establishedbycode+exactjobs,not by observinginternalexecutiontrace.",
+    "Failedforced/usefuldevelopmentgates andfreshfirst100ms gate correctlyreject;allotherreportedcostgates true."
+  ],
+  "interpretation": "Top1rankingmisses3of8supporteddevelopmentrequests evenbeforecutoff. Freshcalibrationthreshold thenrefusesall8supported plusall8known-none:zeroacceptedwrong is vacuouswhenallrefused. Thisissemanticranking+usefulcoveragefailure,not justinputbudget. Freshmodelreadyfirsthandler107\u2013139ms misses100ms requirementdespite6.73mscachedp95;launch-tofirst2.10\u20132.36s must remainseparate.",
+  "limits": "ProvisionalAI-reviewed,post-sourcepilot,developmentoneRubyfamily;noheldoutaccuracy,productionclaimorfull4/8/eviction/devicepeakqualification. RSSismaxobservedworkerhighwater,not combinedparent+devicepeak.",
+  "bounded_next_investigation": "Read-only classify3rankingmisses andsupported/none scoreoverlap againstalreadyfrozenliteralcontracts;separatecalibration/refusaltransferfromrankinglimitations. Inspectsavedcoldload/firsthandler components forstartupoverhead. Noautomaticretest,thresholdretuning,heldoutopening ornewarchitecture justifiedbythisverification;anynewexperimentneedsnewprospectiveseal."
+}
