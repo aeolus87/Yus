@@ -1,0 +1,713 @@
+{
+  "packet_sha256": "ed27e35881d55aeaa9decadd7e7dd0385a60d9688722566f26da5a7ba17d284b",
+  "reviewer": "isolated-reference-a",
+  "reviews": [
+    {
+      "id": "diagnostic-01",
+      "case_sha256": "c4fda6daf91d4351e5333f230ea5e8c2d085a62723a2a782bd7ca40b8c68f2e4",
+      "intent_status": "clear",
+      "intent_reason": "Asks for the current time in a named timezone.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "o1",
+          "operation": "Retrieve current time",
+          "request_evidence": [
+            "what time is it"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "r1",
+              "text": "Use America/Los_Angeles",
+              "request_evidence": [
+                "timezone 'America/Los_Angeles'"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "option-1",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Calculates the sum of two integers"
+                ],
+                "reason": "Arithmetic addition is a different operation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "First integer addend (integer)"
+                  ],
+                  "reason": "No timezone support is established."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "option-2",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Calculates the product of two numeric values"
+                ],
+                "reason": "Multiplication is a different operation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "First integer multiplicand (integer)"
+                  ],
+                  "reason": "No timezone support is established."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-02",
+      "case_sha256": "a108a1bb42b77fbd45be4e4b25475868a2556d319fe6066ca157ddab0d04a38d",
+      "intent_status": "clear",
+      "intent_reason": "Asks whether a publisher has a video with all named tags.",
+      "missing_argument_values": [
+        "Video title, if required by the offered existence check"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "o1",
+          "operation": "Verify existence of a YouTube video",
+          "request_evidence": [
+            "Verify if 'TravelHistory' published a YouTube video"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "r1",
+              "text": "Publisher is TravelHistory",
+              "request_evidence": [
+                "'TravelHistory'"
+              ]
+            },
+            {
+              "requirement_id": "r2",
+              "text": "Tags include all three named tags",
+              "request_evidence": [
+                "tags including 'Taj Mahal', 'India', and 'architecture'"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "option-1",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Retrieves the rating of a YouTube video"
+                ],
+                "reason": "A rating lookup is a different operation from existence verification."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "supported",
+                  "evidence": [
+                    "Video publisher"
+                  ],
+                  "reason": "Publisher is an explicit selection input."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "based on its title and publisher"
+                  ],
+                  "reason": "Tag criteria are not established."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "option-2",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Verify the existence of YouTube videos"
+                ],
+                "reason": "Explicit existence verification."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "supported",
+                  "evidence": [
+                    "Publisher channel or individual"
+                  ],
+                  "reason": "Publisher selection supports the named channel."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "supported",
+                  "evidence": [
+                    "associated tags; Publisher channel or individual; Video hashtags as a list of strings"
+                  ],
+                  "reason": "Tags are explicit existence criteria and can be supplied as the requested list."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-03",
+      "case_sha256": "3abf81e1b64dda90ec597d341b94c2bf91544a87cf84e1252c609723d146f847",
+      "intent_status": "clear",
+      "intent_reason": "Requests profile links on three named platforms.",
+      "missing_argument_values": [],
+      "outcomes": [
+        {
+          "outcome_id": "o1",
+          "operation": "Find social profile links",
+          "request_evidence": [
+            "Find social links for 'Fashion Blogger Jane'"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "r1",
+              "text": "For Fashion Blogger Jane",
+              "request_evidence": [
+                "'Fashion Blogger Jane'"
+              ]
+            },
+            {
+              "requirement_id": "r2",
+              "text": "On Instagram, Pinterest, and YouTube",
+              "request_evidence": [
+                "on Instagram, Pinterest, and YouTube"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "option-1",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Search for social profile links"
+                ],
+                "reason": "Explicit social profile link search."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "supported",
+                  "evidence": [
+                    "based on a given query or keywords"
+                  ],
+                  "reason": "The named person can be the query."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Choose social networks with a comma-delimited list"
+                  ],
+                  "reason": "Network selection is supported, but the available networks are not named; coverage of all three requested platforms is unestablished."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "option-2",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetch data from the Receita Federal using a given tax ID"
+                ],
+                "reason": "Tax registry data is a different object and operation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Receita Federal tax ID"
+                  ],
+                  "reason": "Person-name social search is not established."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetch data from the Receita Federal"
+                  ],
+                  "reason": "No requested social platform is established."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-04",
+      "case_sha256": "faf895ad360c94a5589aeb6d70f09130a52aa8a7c90c58eedc5f9bb359b1b23d",
+      "intent_status": "needs_clarification",
+      "intent_reason": "All WTA matches may mean all tournaments in the year or all matches within an unstated tournament. Do not treat a single tournament as the entire tour.",
+      "missing_argument_values": [
+        "Tournament identity if a single tournament is intended; scope clarification for all WTA matches"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "o1",
+          "operation": "Retrieve WTA matches",
+          "request_evidence": [
+            "Retrieve all WTA matches in 2021."
+          ],
+          "requirements": [
+            {
+              "requirement_id": "r1",
+              "text": "All WTA matches",
+              "request_evidence": [
+                "all WTA matches"
+              ]
+            },
+            {
+              "requirement_id": "r2",
+              "text": "Year 2021",
+              "request_evidence": [
+                "in 2021"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "option-1",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "last matches played by a football manager"
+                ],
+                "reason": "Football manager matches differ from WTA tennis matches."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "last matches played by a football manager"
+                  ],
+                  "reason": "Recent manager matches are a different restricted collection."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "paginated by the given page number"
+                  ],
+                  "reason": "No year filtering is established."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "option-2",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "fixtures and results for a given cricket series"
+                ],
+                "reason": "Cricket series results differ from WTA matches."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "for a given cricket series"
+                  ],
+                  "reason": "A cricket series is a different collection from all WTA matches."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Cricket-series ID (integer)"
+                  ],
+                  "reason": "No year criterion is established."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "option-3",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "media information for a specific baseball team"
+                ],
+                "reason": "Baseball media differs from WTA matches."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "incompatible",
+                  "evidence": [
+                    "media information for a specific baseball team"
+                  ],
+                  "reason": "This collection is team media rather than all WTA matches."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Baseball-team ID (integer)"
+                  ],
+                  "reason": "No year criterion is established."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "option-4",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Retrieves all the matches played in a selected WTA tournament"
+                ],
+                "reason": "Explicitly retrieves WTA matches."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "all the matches played in a selected WTA tournament"
+                  ],
+                  "reason": "All matches within one tournament is established; tour-wide completeness is not. Scope requires clarification."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "supported",
+                  "evidence": [
+                    "for a given year"
+                  ],
+                  "reason": "Year selection supports 2021 after any tournament clarification."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-05",
+      "case_sha256": "ab980b6629e61ec5b78c6003724925d9d85863a82212afe5ee469e69c4d067c5",
+      "intent_status": "clear",
+      "intent_reason": "Requests both time and offset, each in JSON at the same location.",
+      "missing_argument_values": [
+        "Location, expressed as city, coordinates, or IP address"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "o1",
+          "operation": "Retrieve current local time",
+          "request_evidence": [
+            "current local time"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "r1",
+              "text": "At specified location",
+              "request_evidence": [
+                "at the specified location"
+              ]
+            },
+            {
+              "requirement_id": "r2",
+              "text": "JSON output",
+              "request_evidence": [
+                "in JSON format"
+              ]
+            }
+          ]
+        },
+        {
+          "outcome_id": "o2",
+          "operation": "Retrieve current UTC offset",
+          "request_evidence": [
+            "UTC offset"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "r1",
+              "text": "At specified location",
+              "request_evidence": [
+                "at the specified location"
+              ]
+            },
+            {
+              "requirement_id": "r2",
+              "text": "JSON output",
+              "request_evidence": [
+                "in JSON format"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "option-1",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches the weather forecast"
+                ],
+                "reason": "Weather forecasting differs from current time retrieval."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "supported",
+                  "evidence": [
+                    "for a given location"
+                  ],
+                  "reason": "Location selection is explicit."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches the weather forecast"
+                  ],
+                  "reason": "No output format is established."
+                }
+              ]
+            },
+            {
+              "outcome_id": "o2",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Fetches the weather forecast"
+                ],
+                "reason": "Weather forecasting differs from UTC offset retrieval."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "supported",
+                  "evidence": [
+                    "for a given location"
+                  ],
+                  "reason": "Location selection is explicit."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Fetches the weather forecast"
+                  ],
+                  "reason": "No output format is established."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "option-2",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Retrieves the current local time"
+                ],
+                "reason": "Current local time is explicit."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "supported",
+                  "evidence": [
+                    "Location by city name, coordinates, or IP address"
+                  ],
+                  "reason": "Location selection is explicit."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Choose response format"
+                  ],
+                  "reason": "Selectable format does not establish JSON as an available format."
+                }
+              ]
+            },
+            {
+              "outcome_id": "o2",
+              "operation": {
+                "status": "supported",
+                "evidence": [
+                  "Retrieves the current local time and UTC offset hour and minute"
+                ],
+                "reason": "Current UTC offset is explicit."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "supported",
+                  "evidence": [
+                    "Location by city name, coordinates, or IP address"
+                  ],
+                  "reason": "Location selection is explicit."
+                },
+                {
+                  "requirement_id": "r2",
+                  "status": "undocumented",
+                  "evidence": [
+                    "Choose response format"
+                  ],
+                  "reason": "Selectable format does not establish JSON as an available format."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "diagnostic-06",
+      "case_sha256": "bd32985f655aa0039c923d4a1132f24d4931c9e4391b62c02e604fcc1da002d0",
+      "intent_status": "clear",
+      "intent_reason": "Requests the remaining balance after subtracting a donation from 100 dollars.",
+      "missing_argument_values": [
+        "Donation amount"
+      ],
+      "outcomes": [
+        {
+          "outcome_id": "o1",
+          "operation": "Calculate balance after subtracting donation",
+          "request_evidence": [
+            "If I have 100$ and made a donation, how much do I have now?"
+          ],
+          "requirements": [
+            {
+              "requirement_id": "r1",
+              "text": "Starting balance is 100 dollars",
+              "request_evidence": [
+                "have 100$"
+              ]
+            }
+          ]
+        }
+      ],
+      "judgments": [
+        {
+          "option_id": "option-1",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Multiplies two integers and returns the product"
+                ],
+                "reason": "Multiplication is different from subtracting a donation."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "First integer multiplicand (integer)"
+                  ],
+                  "reason": "An integer operand does not establish a starting monetary balance for subtraction."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "option_id": "option-2",
+          "outcomes": [
+            {
+              "outcome_id": "o1",
+              "operation": {
+                "status": "incompatible",
+                "evidence": [
+                  "Performs the addition of two integers"
+                ],
+                "reason": "Addition is different from the requested subtraction; no negative-amount adapter is declared."
+              },
+              "requirements": [
+                {
+                  "requirement_id": "r1",
+                  "status": "undocumented",
+                  "evidence": [
+                    "First integer addend (integer)"
+                  ],
+                  "reason": "An integer addend does not establish the starting monetary balance for subtraction."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

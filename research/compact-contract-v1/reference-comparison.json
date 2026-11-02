@@ -1,0 +1,183 @@
+{
+  "status": "sealed_references_peer_review_pending",
+  "rows": [
+    {
+      "id": "diagnostic-01",
+      "a": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": true
+      },
+      "provisionally_eligible": true,
+      "reason": "Complete agreeing documentary reference; semantic peer review pending"
+    },
+    {
+      "id": "diagnostic-02",
+      "a": {
+        "case_status": "supported",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "supported"
+        },
+        "documented_supported_ids": [
+          "option-2"
+        ],
+        "missing_argument_values": [
+          "Video title, if required by the offered existence check"
+        ],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "supported",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "supported"
+        },
+        "documented_supported_ids": [
+          "option-2"
+        ],
+        "missing_argument_values": [
+          "Exact video title"
+        ],
+        "complete_description_set_determined": true
+      },
+      "provisionally_eligible": true,
+      "reason": "Complete agreeing documentary reference; semantic peer review pending"
+    },
+    {
+      "id": "diagnostic-03",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "option-1": "undocumented",
+          "option-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "option-1": "undocumented",
+          "option-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [],
+        "complete_description_set_determined": false
+      },
+      "provisionally_eligible": false,
+      "reason": "Undocumented, unclear intention or disagreement; cannot be rescued into scoring cohort"
+    },
+    {
+      "id": "diagnostic-04",
+      "a": {
+        "case_status": "needs_clarification",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "incompatible",
+          "option-3": "incompatible",
+          "option-4": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Tournament identity if a single tournament is intended; scope clarification for all WTA matches"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "needs_clarification",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "incompatible",
+          "option-3": "incompatible",
+          "option-4": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Tournament identity if a selected tournament was intended"
+        ],
+        "complete_description_set_determined": false
+      },
+      "provisionally_eligible": false,
+      "reason": "Undocumented, unclear intention or disagreement; cannot be rescued into scoring cohort"
+    },
+    {
+      "id": "diagnostic-05",
+      "a": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Location, expressed as city, coordinates, or IP address"
+        ],
+        "complete_description_set_determined": false
+      },
+      "b": {
+        "case_status": "undocumented",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "undocumented"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Location (city name, coordinates, or IP address)"
+        ],
+        "complete_description_set_determined": false
+      },
+      "provisionally_eligible": false,
+      "reason": "Undocumented, unclear intention or disagreement; cannot be rescued into scoring cohort"
+    },
+    {
+      "id": "diagnostic-06",
+      "a": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Donation amount"
+        ],
+        "complete_description_set_determined": true
+      },
+      "b": {
+        "case_status": "incompatible",
+        "option_statuses": {
+          "option-1": "incompatible",
+          "option-2": "incompatible"
+        },
+        "documented_supported_ids": [],
+        "missing_argument_values": [
+          "Donation amount"
+        ],
+        "complete_description_set_determined": true
+      },
+      "provisionally_eligible": true,
+      "reason": "Complete agreeing documentary reference; semantic peer review pending"
+    }
+  ],
+  "provisionally_eligible": 3,
+  "all_label_menus": 6,
+  "seal_sha256": "9ed0544dceff9f37998de1ac661f00b90644421c5228f15bd2386290c9b1fa7b",
+  "legacy_labels_modified": false
+}

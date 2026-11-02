@@ -1,0 +1,39 @@
+{
+  "sealed_utc": "2026-11-02T02:27:12.349365+00:00",
+  "eligible_references": [
+    {
+      "id": "diagnostic-01",
+      "valid_option_ids": []
+    },
+    {
+      "id": "diagnostic-02",
+      "valid_option_ids": [
+        "option-2"
+      ]
+    },
+    {
+      "id": "diagnostic-06",
+      "valid_option_ids": []
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "diagnostic-03",
+      "reason": "Networkselection exists but no allowednetworkset establishes allInstagram/Pinterest/YouTube. Do not invent admissiblevalues from generic comma-delimitedinput."
+    },
+    {
+      "id": "diagnostic-04",
+      "reason": "Both retain tourwide versus selectedtournament scopeuncertainty and refuse to infer tournamentiteration. Even if readerprefers literalalltour interpretation, frozenno-rescue rule excludes."
+    },
+    {
+      "id": "diagnostic-05",
+      "reason": "Genericchooseformat does not explicitly establishJSON; language/formatcalleradapter absent. Aseparates timeandUTCoffset,Bcombines, but both attachJSONtoboth and aggregateuncertainty unaffected."
+    }
+  ],
+  "all_label_candidates": 6,
+  "all_parent_training_cases": 36,
+  "reference_peer_sha256": "e87fad89619f460747217826fd6abed8fc920b7af05eb862e8ffbe456657c859",
+  "reference_seal_sha256": "9ed0544dceff9f37998de1ac661f00b90644421c5228f15bd2386290c9b1fa7b",
+  "new_reference_not_legacy_gold": true,
+  "no_model_outputs_seen": true
+}

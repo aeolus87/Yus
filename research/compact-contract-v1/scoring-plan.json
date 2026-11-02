@@ -1,0 +1,85 @@
+{
+  "name": "One original-frozen-encoder paired input trace",
+  "interpretation": "Retrospective input-sensitivity traces on three selected TRAIN cases with one supported enriched-contract reference and two no-action-supported references. New qualified enriched reference held fixed across both input versions; old arm has less information by design. Not old-policy accuracy, model ranking, refusal calibration, fresh-source reliability or a test of the three strong omission witnesses (none survive this cohort).",
+  "cohort": [
+    {
+      "id": "diagnostic-01",
+      "valid_option_ids": []
+    },
+    {
+      "id": "diagnostic-02",
+      "valid_option_ids": [
+        "option-2"
+      ]
+    },
+    {
+      "id": "diagnostic-06",
+      "valid_option_ids": []
+    }
+  ],
+  "all_source_cases": 36,
+  "source_qualified_menus": 6,
+  "scored_cases": 3,
+  "supported_cases": 1,
+  "excluded_references": [
+    {
+      "id": "diagnostic-03",
+      "reason": "Networkselection exists but no allowednetworkset establishes allInstagram/Pinterest/YouTube. Do not invent admissiblevalues from generic comma-delimitedinput."
+    },
+    {
+      "id": "diagnostic-04",
+      "reason": "Both retain tourwide versus selectedtournament scopeuncertainty and refuse to infer tournamentiteration. Even if readerprefers literalalltour interpretation, frozenno-rescue rule excludes."
+    },
+    {
+      "id": "diagnostic-05",
+      "reason": "Genericchooseformat does not explicitly establishJSON; language/formatcalleradapter absent. Aseparates timeandUTCoffset,Bcombines, but both attachJSONtoboth and aggregateuncertainty unaffected."
+    }
+  ],
+  "model": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "parameters": 22713216,
+    "inputs": "Raw unprefixed original pinned model, eval+no_grad, no candidate weights/head, localfilesonly,MPSfloat32",
+    "training": false
+  },
+  "order": [
+    "old",
+    "enriched",
+    "enriched",
+    "old"
+  ],
+  "repetitions": "One fresh subprocess per arm/order, five warm cached observations per case. Fixed original worker full validation/first/cached/empty-cache-changed handler. Tiny cohort timings are observations, not resource qualification.",
+  "comparators": "Exactlysame requests, complete optionIDs/order and targetset; only option text changes. Allqualifiedfixedtextsincluded, no perqueryalteration orpostoutputselection.",
+  "outcomes": "Per-case strict top-reference hit only for supported reference, with tie abstention. None-reference topcosines/margins raw only. No thresholds/probabilities/acceptance/promotion/accuracyrate. Repeat-arm scoreerror<=1e-6 andsame decisions required; failwithoutretune/retryifnot.",
+  "gates": [
+    "Exact independent approval matching this plan+inferencecode before first encoderforward",
+    "Everypriorbinding,label/reference/phaseAseal stillmatches",
+    "Atleastoneindependentlyendorsedsupportedreference; otherwise no meaningfulpositive trace and no modellaunch",
+    "Originalweightassets and relevantcode/packages sealedbeforeandaftereachworker",
+    "No calibration/development/evaluation/protected scoring or default changes"
+  ],
+  "input_sha256": {
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/plan.json": "3316c985189160365f999fcd2816ee69cc3f92758b4ab2d7f6ae9f2526d8cc20",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/rule.json": "f26241a15ccecf9574748ddfbfbd88e483bff14977f155d69204e1320c4c546f",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/source-packet.json": "493c90b3ee45fc8ada4007749c8cbe31ed7e878891a98bb1063e6f17c5222dc2",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/curation-01.json": "0f43801b91cd3b5a9010120ba0499e0eda7e05d6d58b31f6953abf6255e1ca12",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/curation-seal-01.json": "e2ff005a24e8d93f2f6f166cd0656ef4dec22e8891a350546807cfb9692df1e7",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/rendered-01.json": "7e9aa5c122ec6132e58394c8872b275360acda7ac566d0c49b62a3ea98cf6bab",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/independent-inventory.json": "90a83ee0201c9d50f7be0bf286310cecbd7107201cf1c40e3da71374fbd2d208",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/review-01.json": "21abca27c2be1f367d385525e49ce68eac6473a3aff77e8c939fac5da5421b97",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/qualification.json": "485e8114527dd7e91f69b602d7dfaa3eb68a9090db04c343f874ad300b7a37c0",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/phase-A-seal.json": "8dda7f8a5adf4e907212ed66caac9059eb92672b79a76dc309ca1d433780c0c2",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/phase-A-verification.json": "54e155e0e58eb42699987115a23d2e73b6d3119a5ab07df091f440d9f676c93d",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/phase-B-plan.json": "2b3423ef5ad01a912ec81a6ad9ade07057e92f59d53623e48aac14141e76c269",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/phase-B-label-review.json": "512154242fcc4ac0b8ecce8cededd193ad945b6bf8e5b78a2bc5b8deb778fb4a",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/label-packet.json": "ed27e35881d55aeaa9decadd7e7dd0385a60d9688722566f26da5a7ba17d284b",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/label-rubric.json": "255dfdb2f52b9527c07bacffab683f4f05684aed937481a4b34f2c63ec9c2c60",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/comparison-pairs.json": "2a1acd5ae6a3e5a042f2621d6310bb246b48cb10b6c8cc274570bb2d30b6c8e0",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/reference-a.json": "8ec808d507166ab51d8b55aa7bd12700c049bf3d9160a68b2f46d08de9556fbb",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/reference-b.json": "6c077f865b24d3f0892ea5238f85c1080a880a3ead2f4207db8577119e98b840",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/reference-seal.json": "9ed0544dceff9f37998de1ac661f00b90644421c5228f15bd2386290c9b1fa7b",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/reference-comparison.json": "1baa3577d907948994e1087b3b33655e8f9b02713ddaf3f07ccb5319127412c6",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/reference-peer-review.json": "e87fad89619f460747217826fd6abed8fc920b7af05eb862e8ffbe456657c859",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/label-freeze.json": "e9d7d14956e8f44911c0a9e387ca5233dd3c5e8f16ef1cd7ca7186b6adec5b28"
+  }
+}
