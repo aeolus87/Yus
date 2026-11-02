@@ -1,0 +1,694 @@
+[
+  {
+    "id": "case-01",
+    "request": "Can you help get me a bus to Anaheim next friday?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Buy tickets for a bus journey"
+      },
+      {
+        "id": "action-2",
+        "text": "Find a bus journey for a given pair of cities"
+      }
+    ],
+    "case_sha256": "00d2e48d36d3b5615140109cd0ea98a9deafaa577eda53482cec20873ed2c766"
+  },
+  {
+    "id": "case-02",
+    "request": "Can you get the fan rating of the event identified by ID 98765?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Retrieves manga details using the MangaVerse API."
+      },
+      {
+        "id": "action-2",
+        "text": "Fetches the full match list with periods and final scores for a given tournament."
+      },
+      {
+        "id": "action-3",
+        "text": "Fetches the live, detailed team and player statistics for a specified basketball match using the RapidAPI service."
+      },
+      {
+        "id": "action-4",
+        "text": "Calculates the probability of rolling a specific value on a die consecutively for a given number of rolls."
+      }
+    ],
+    "case_sha256": "837b008d019dd0b437518ec1aeedf458c218fe00fe06ff87969563f610338324"
+  },
+  {
+    "id": "case-03",
+    "request": "Can you check if the white iPhone 12 is still available?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Search for products in the inventory based on specified criteria such as category, color, and size."
+      },
+      {
+        "id": "action-2",
+        "text": "Check the current status of an order by providing the order's unique identifier and the product name."
+      },
+      {
+        "id": "action-3",
+        "text": "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+      },
+      {
+        "id": "action-4",
+        "text": "Retrieve detailed information about a specific product, including color and size availability."
+      }
+    ],
+    "case_sha256": "a6994391d0ae1355ee8ff099e6e206812725a12fa6abf186458ffd84044445aa"
+  },
+  {
+    "id": "case-04",
+    "request": "Can you transfer three hundred and seventy bucks?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Check the amount of money in a user's bank account"
+      },
+      {
+        "id": "action-2",
+        "text": "Transfer money from one bank account to another user's account"
+      }
+    ],
+    "case_sha256": "c07d331aa4a037724ab002153e484d257b912d80db6a087beab57cf2144fd122"
+  },
+  {
+    "id": "case-05",
+    "request": "What is the current local time and UTC offset at the specified location in JSON format?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Fetches the weather forecast for a given location over a specified number of days."
+      },
+      {
+        "id": "action-2",
+        "text": "Retrieves the current local time and UTC offset hour and minute for a specified location."
+      }
+    ],
+    "case_sha256": "a1046a618006c41801c48f0f9f8baa2364aa151743ad55fbe1b9722a16280129"
+  },
+  {
+    "id": "case-06",
+    "request": "I would like to make a transfer.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Transfer money from one bank account to another user's account"
+      },
+      {
+        "id": "action-2",
+        "text": "Check the amount of money in a user's bank account"
+      }
+    ],
+    "case_sha256": "9bc33aee839ae3be0174e80c2ebb7a7370b89d28a7b7ec8400e8b06c7fbde0d8"
+  },
+  {
+    "id": "case-07",
+    "request": "Predict the change in forest area in the Congo Basin, including human activities.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Fetches the recent 50 news articles by category using the specified RapidAPI key."
+      },
+      {
+        "id": "action-2",
+        "text": "Predicts the change in forest area over a specified number of years."
+      },
+      {
+        "id": "action-3",
+        "text": "Fetches the list of Instagram highlights for a given user ID using the Toolbench API."
+      },
+      {
+        "id": "action-4",
+        "text": "Fetches data for a specified Pokemon using its name from the Pokemon Unite API."
+      }
+    ],
+    "case_sha256": "16a46d9aad1894fd86d533a119ac6a265904a6af607ea1f35d8a63588e84c40c"
+  },
+  {
+    "id": "case-08",
+    "request": "Retrieve all WTA matches in 2021.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Gets the list of the last matches played by a football manager, paginated by the given page number."
+      },
+      {
+        "id": "action-2",
+        "text": "Retrieves all the matches played in a selected WTA tournament for a given year."
+      },
+      {
+        "id": "action-3",
+        "text": "Fetches media information for a specific baseball team using the given team ID."
+      },
+      {
+        "id": "action-4",
+        "text": "Fetches fixtures and results for a given cricket series using the RapidAPI service."
+      }
+    ],
+    "case_sha256": "f2efa2ce0eb25b115967734f5f21bbcb5b2defd95f673aaed76065ec9653eb4a"
+  },
+  {
+    "id": "case-09",
+    "request": "Fetch the event statistics for the MMA event. What is the correct function and parameter to use?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Fetches a list of cricket teams based on the specified type from the Cricbuzz API."
+      },
+      {
+        "id": "action-2",
+        "text": "Retrieves a list of all tennis tournaments to be played in a selected year, based on the specified category. It provides basic information about each tournament such as venue, surface, and winners."
+      },
+      {
+        "id": "action-3",
+        "text": "Fetch statistics for a specific MMA event using the given event ID."
+      },
+      {
+        "id": "action-4",
+        "text": "Fetches the special competition view data from the RapidAPI service."
+      }
+    ],
+    "case_sha256": "5339e22bc58cfd514814f214b5a5f1d0ec15885a827905db4b8dc6d028a125ac"
+  },
+  {
+    "id": "case-10",
+    "request": "Fetch trending sticker packs from the Mojitok sticker store.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Fetches trending stickers or creators from the Mojitok sticker store API."
+      },
+      {
+        "id": "action-2",
+        "text": "Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters."
+      }
+    ],
+    "case_sha256": "e3080d4624440bdc93ba7039f0808ed8cd881674f2700a873896c0383a43b522"
+  },
+  {
+    "id": "case-11",
+    "request": "With my vacation coming up, it's time to start planning for that and getting a round-trip flight booked. With your help, it will be a breeze and much appreciated.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Reserve a round-trip flight"
+      },
+      {
+        "id": "action-2",
+        "text": "Search for one-way flights to a destination"
+      },
+      {
+        "id": "action-3",
+        "text": "Reserve a one-way flight"
+      },
+      {
+        "id": "action-4",
+        "text": "Search for round-trip flights to a destination"
+      }
+    ],
+    "case_sha256": "a91806c928ed79f399140ececced2b7c9bab3e2d96bc00513e51e5948eb8cf97"
+  },
+  {
+    "id": "case-12",
+    "request": "I noticed that the maroon \"V-neck sweate\"s were out of stock last week. Check if they have been restocked, specifically in sizes M and L?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Retrieve detailed information about a specific product, including color and size availability."
+      },
+      {
+        "id": "action-2",
+        "text": "Check the current status of an order by providing the order's unique identifier and the product name."
+      },
+      {
+        "id": "action-3",
+        "text": "Search for products in the inventory based on specified criteria such as category, color, and size."
+      }
+    ],
+    "case_sha256": "8bac2a231ba68badea1e17d52cf1b5d525c9864bdf997534799e0896f69f8b05"
+  },
+  {
+    "id": "case-13",
+    "request": "Simulate a database query on a 'inventory' table to find all items that are out of stock and have been reviewed more than 10 times.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Fetches the details of an NHL team based on the provided team ID, with optional query parameters to expand the response and specify the season."
+      },
+      {
+        "id": "action-2",
+        "text": "Retrieves a list of educational institutions attended by Adriel, including the degrees obtained and the fields of study. If no username is provided, the function fetches Adriel's own education history."
+      },
+      {
+        "id": "action-3",
+        "text": "Fetches historical exchange rates for a given date."
+      },
+      {
+        "id": "action-4",
+        "text": "Retrieves the city name for a given ZIP code using the Ziptastic API."
+      }
+    ],
+    "case_sha256": "9be5722cb54958dcbceac182446c5d59be2e554028bf4b67d230f814b1891409"
+  },
+  {
+    "id": "case-14",
+    "request": "Would you help me to transfer something to my savings account?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Check the amount of money in a user's bank account"
+      },
+      {
+        "id": "action-2",
+        "text": "Transfer money from one bank account to another user's account"
+      }
+    ],
+    "case_sha256": "0626921f5af6783174b39ea2e5dafa2f29139584591f329369eb992e015fe6ac"
+  },
+  {
+    "id": "case-15",
+    "request": "Can you find me some round trip flights - bear in mind that I want to fly out on the 5th and return next Friday.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Reserve a round-trip flight"
+      },
+      {
+        "id": "action-2",
+        "text": "Reserve a one-way flight"
+      },
+      {
+        "id": "action-3",
+        "text": "Search for one-way flights to a destination"
+      },
+      {
+        "id": "action-4",
+        "text": "Search for round-trip flights to a destination"
+      }
+    ],
+    "case_sha256": "9141363a2146b94d1d3194959b1b3c7827a38f5d662b723f2261523ecbd56ae6"
+  },
+  {
+    "id": "case-16",
+    "request": "I need to know the city associated with the given ZIP code.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Calculates the recommended daily calorie intake and macronutrient distribution based on personal characteristics and goals."
+      },
+      {
+        "id": "action-2",
+        "text": "Retrieves the city name for a given ZIP code using the Ziptastic API."
+      },
+      {
+        "id": "action-3",
+        "text": "Retrieves the latitude and longitude coordinates of a given IP address using the ip-api.com API."
+      },
+      {
+        "id": "action-4",
+        "text": "Predicts the change in forest area over a specified number of years."
+      }
+    ],
+    "case_sha256": "624bd4a96d7ee79e5bc616816dce1d68072148fb22f8e9caad4125c8eefe269d"
+  },
+  {
+    "id": "case-17",
+    "request": "Can you provide the air quality index and hourly weather updates today?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Fetch the current weather data for a given location based on longitude and latitude."
+      },
+      {
+        "id": "action-2",
+        "text": "Fetches local weather data using the World Weather Online API."
+      }
+    ],
+    "case_sha256": "d426737ce06838c3907ecc55d0c2778338294339b42adde2d1350ce3bb390ba4"
+  },
+  {
+    "id": "case-18",
+    "request": "I'm planning to visit Paris, and I'd like to find attractions that are suitable for children and have no entry fee.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Search for available houses at a specified location, optionally filtering by amenities such as laundry service and by the number of adults. Results can be sorted by rating."
+      },
+      {
+        "id": "action-2",
+        "text": "Search for roundtrip flights based on origin, destination, dates, seating class, and other preferences."
+      },
+      {
+        "id": "action-3",
+        "text": "Book the selected house for given dates and the specified number of adults."
+      },
+      {
+        "id": "action-4",
+        "text": "Search for one-way flights from an origin to a destination on a specific date, with options for seating class and preferred airlines."
+      }
+    ],
+    "case_sha256": "0ce20263b590bd568f30d736d960eb4f2c9469081a4839482e12c95185c7f378"
+  },
+  {
+    "id": "case-19",
+    "request": "Can you create a todo for shopping at 9 pm?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Deletes a todo item from the list based on the specified content."
+      },
+      {
+        "id": "action-2",
+        "text": "Adds a new item to the to-do list with the specified content."
+      },
+      {
+        "id": "action-3",
+        "text": "Adds a new item to the to-do list for tracking and further processing."
+      }
+    ],
+    "case_sha256": "e3b2f69522a806fd2a3ef5935551d96e391432b7021b3d82e693ed9aee6fce8c"
+  },
+  {
+    "id": "case-20",
+    "request": "status of my order? my order ID is #123, and the product I ordered is a pair of sneakers.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Check the current status of an order by providing the order ID and the name of the product ordered."
+      },
+      {
+        "id": "action-2",
+        "text": "Search for products by applying filters such as category, color, and size. Returns a list of products that match the criteria."
+      },
+      {
+        "id": "action-3",
+        "text": "Retrieve detailed information about a specific product, including color and size availability."
+      },
+      {
+        "id": "action-4",
+        "text": "Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability."
+      }
+    ],
+    "case_sha256": "733e9ad0e2edda3f3782ddb5654bb854fed2c32737ede30415cd68ed059eeb9a"
+  },
+  {
+    "id": "case-21",
+    "request": "what time is it for the timezone 'America/Los_Angeles'?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Calculates the sum of two integers."
+      },
+      {
+        "id": "action-2",
+        "text": "Calculates the product of two numeric values."
+      }
+    ],
+    "case_sha256": "e297dbee88b7ed406e6e42a9faf5d1e871b9b394ca974d97c24d129f43d54eab"
+  },
+  {
+    "id": "case-22",
+    "request": "I want to know the ZIP code of my friend's house.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Fetches weather information from the API Ninjas Weather API endpoint."
+      },
+      {
+        "id": "action-2",
+        "text": "Perform a Google search and retrieve the search results using the specified parameters."
+      },
+      {
+        "id": "action-3",
+        "text": "Retrieves the misinformation score for a given Twitter account using the Mescal API."
+      },
+      {
+        "id": "action-4",
+        "text": "Retrieves the ZIP code of a given IP address using the ip-api.com API."
+      }
+    ],
+    "case_sha256": "b5b5aa793f14a912d6e8f1f9d105dad7d2ba618bde91fc58079e49db88c11cb7"
+  },
+  {
+    "id": "case-23",
+    "request": "If I have 100$ and made a donation, how much do I have now?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Performs the addition of two integers and returns the result."
+      },
+      {
+        "id": "action-2",
+        "text": "Multiplies two integers and returns the product."
+      }
+    ],
+    "case_sha256": "e765c45bc87a657b4eea43d90e90ee81ad5649452ae89ba9d233b24f6eeeaaf9"
+  },
+  {
+    "id": "case-24",
+    "request": "I am looking for tickets to an event.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Buy tickets for an event"
+      },
+      {
+        "id": "action-2",
+        "text": "Find events in a given city"
+      }
+    ],
+    "case_sha256": "2ea66eb90f9f36b090088444ed8bb7336c10866d12cfe317f684812f78bcde9c"
+  },
+  {
+    "id": "case-25",
+    "request": "Verify if 'TravelHistory' published a YouTube video with tags including 'Taj Mahal', 'India', and 'architecture'?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Retrieves the rating of a YouTube video based on its title and publisher."
+      },
+      {
+        "id": "action-2",
+        "text": "Verify the existence of YouTube videos based on their title, publisher, and associated tags."
+      }
+    ],
+    "case_sha256": "f2ddce537a3ac0773f8cb886d68210dc415ea86dbd39866665febc6eb0eb692b"
+  },
+  {
+    "id": "case-26",
+    "request": "List actors born on the 1st of various years.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information."
+      },
+      {
+        "id": "action-2",
+        "text": "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform."
+      }
+    ],
+    "case_sha256": "cd1051f1670cabad4609ca3ca0ebd095b576af7a5fecc3d5ae1b8203b295c31f"
+  },
+  {
+    "id": "case-27",
+    "request": "I'd like to get tickets to an event happening on the 1st of March.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Find events in a given city"
+      },
+      {
+        "id": "action-2",
+        "text": "Buy tickets for an event"
+      }
+    ],
+    "case_sha256": "8320f023939f998fe3d57a26342fb68ff521306aeae757bce1a4266979fc16ee"
+  },
+  {
+    "id": "case-28",
+    "request": "Can you provide information about the IP in Spanish?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Find cultural events, including concerts and plays, happening in a specified city on a given date."
+      },
+      {
+        "id": "action-2",
+        "text": "Fetches values from a specified data subset within a dataset using the ODAM RapidAPI."
+      },
+      {
+        "id": "action-3",
+        "text": "Fetches a list of all cats sorted in ascending order by a specified attribute."
+      },
+      {
+        "id": "action-4",
+        "text": "Fetches information about a given IP address using the Toolbench API."
+      }
+    ],
+    "case_sha256": "b5a681a6c2b832700bec35dc44782967e96e7d0bb57b254beae088ead00617f8"
+  },
+  {
+    "id": "case-29",
+    "request": "Could you tell me what I get if I add to 3.0?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Calculates the product of two numeric values."
+      },
+      {
+        "id": "action-2",
+        "text": "Calculates the sum of two integers."
+      },
+      {
+        "id": "action-3",
+        "text": "Calculate the sum of two numeric values."
+      },
+      {
+        "id": "action-4",
+        "text": "Performs addition of two integers and returns the result."
+      }
+    ],
+    "case_sha256": "70526e5aa94c7f7919123e629ea1bd38ddecb616d807125e348fcb5f6baf5b74"
+  },
+  {
+    "id": "case-30",
+    "request": "I want to transfer funds.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Transfer money from one bank account to another user's account"
+      },
+      {
+        "id": "action-2",
+        "text": "Check the amount of money in a user's bank account"
+      }
+    ],
+    "case_sha256": "937c0bc135cd38e9391435bfe2e995bdbe8c01ac00ad4d48d3ca390711ed0618"
+  },
+  {
+    "id": "case-31",
+    "request": "Find social links for 'Fashion Blogger Jane' on Instagram, Pinterest, and YouTube.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Search for social profile links based on a given query or keywords."
+      },
+      {
+        "id": "action-2",
+        "text": "Fetch data from the Receita Federal using a given tax ID."
+      }
+    ],
+    "case_sha256": "549663cf122fef454c74f89db4915627b1bdb4a5d3a9899f01ccab6b5d7010c3"
+  },
+  {
+    "id": "case-32",
+    "request": "Retrieve information about the product renowned for its durability.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Retrieve information about a specific pornstar based on the given criteria."
+      },
+      {
+        "id": "action-2",
+        "text": "Fetches a product's information from the API using the given product ID."
+      },
+      {
+        "id": "action-3",
+        "text": "Performs a text search on the web using the Google Search JSON API and returns search results in JSON format."
+      },
+      {
+        "id": "action-4",
+        "text": "Fetch the flag image URL for a given area ID using the Soccerway API."
+      }
+    ],
+    "case_sha256": "06984d4a219ae7c17c2f2c463ba50031663422f491b480f830a06ade620cc73c"
+  },
+  {
+    "id": "case-33",
+    "request": "Get the list of hosts that ran an EcoIndex analysis, filtered by the date range from '2022-01-01' to '2022-12-31', and sorted by the number of requests made. Limit the results to 100 per page, and return the second page of results.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Checks if the given username is available on various platforms using the Toolbench RapidAPI."
+      },
+      {
+        "id": "action-2",
+        "text": "Fetch data about cross-chain bridges using the Bridges API from DeFi Watch."
+      },
+      {
+        "id": "action-3",
+        "text": "Determines whether the given geographical coordinates (latitude and longitude) fall within the range specified by an address code."
+      },
+      {
+        "id": "action-4",
+        "text": "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made."
+      }
+    ],
+    "case_sha256": "ed3acfdaaba55e2fd17d032227ba707dc4f95ea1527f1fccb2c0abcb84b22706"
+  },
+  {
+    "id": "case-34",
+    "request": "I recently received my order, which included a pair of pants in size UK 34. However, I noticed there's a discrepancy of ±5cm compared to the size 34 pants I purchased previously from your store. Could you check if the size measurements have changed for this product or if there was an error? Id for it was 282828",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Check the current status of an order by providing the order's unique identifier and the product name."
+      },
+      {
+        "id": "action-2",
+        "text": "Retrieve detailed information about a specific product, including color and size availability."
+      },
+      {
+        "id": "action-3",
+        "text": "Search for products in the inventory based on specified criteria such as category, color, and size."
+      },
+      {
+        "id": "action-4",
+        "text": "Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+      }
+    ],
+    "case_sha256": "37213b7a4db081733d26f7ea3d1dc4da4904639af08d6d90a69a5bec5e8c42fa"
+  },
+  {
+    "id": "case-35",
+    "request": "Fetch the company data for the LinkedIn profile of Microsoft using the default RapidAPI key.",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Converts a DNA sequence into an mRNA sequence using the specified API."
+      },
+      {
+        "id": "action-2",
+        "text": "Fetches a list of all the organizations from which information is collected."
+      },
+      {
+        "id": "action-3",
+        "text": "Fetches shipping information from the AliExpress Unofficial API for a given shipping ID and optional parameters such as count, locale, country, and currency."
+      },
+      {
+        "id": "action-4",
+        "text": "Fetches past Azure events from the specified page using the given RapidAPI key."
+      }
+    ],
+    "case_sha256": "c3afcb9c648f437a69efe0886f26e0631bbbc13a61598295475fc51d4b3e96d0"
+  },
+  {
+    "id": "case-36",
+    "request": "Could you please make a transfer to my checking account?",
+    "options": [
+      {
+        "id": "action-1",
+        "text": "Transfer money from one bank account to another user's account"
+      },
+      {
+        "id": "action-2",
+        "text": "Check the amount of money in a user's bank account"
+      }
+    ],
+    "case_sha256": "43f43300655dbe7f17b3c559673e6fc60710840b6167c768908d354f08287d32"
+  }
+]

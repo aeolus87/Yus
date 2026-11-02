@@ -1,0 +1,35 @@
+{
+  "name": "Existing-training requirement-to-evidence pilot v1",
+  "date": "2026-11-02",
+  "scope": "36unchangedTRAINcases: all18flagged plus18deterministic structural controls. No new model scores, training, data collection, policy activation or revised gold labels.",
+  "purpose": "Determine whether requested conditions are stable and observable in the runtime-visible input before choosing another method or constructing a new benchmark.",
+  "selection": "See selection.json; source/menu-size/hash matching only, without model scores or valid sets. Selection is deliberately diagnostic, not a random prevalence estimate.",
+  "review_design": "Two fresh isolated agents, request+fullmenu only. Independent requirement extraction and per-option/per-outcome operation/condition evidence. Seal both complete reviews before joining or exposing native schemas.",
+  "semantic_peer_review": "An independent verifier checks extraction completeness, whether outcomes are genuinely independent, evidence relevance, incompatibility versus documentation gaps, and every disagreement. Preserve uncertainty; no forced majority gold.",
+  "hidden_source_phase": "After visible reviews seal, inspect pinned native tool descriptions/schemas for selected training units only to check hidden capability claims. Keep native evidence separate from what the model could see. A hidden schema feature never silently becomes runtime-visible evidence.",
+  "outputs": [
+    "Sealed independent visible reviews",
+    "Per-option evidence-state agreement and case-level full-set determinacy, plus known supported action availability",
+    "Peer-review disagreements and requirement extraction issues",
+    "Native-input sufficiency comparison with explicit unknowns",
+    "Next-step decision and persistent audit history"
+  ],
+  "predeclared_decision_rules": [
+    "Stop before model fitting if required conditions remain unstable or not observable; record whether clearer descriptions, explicit uncertainty or a narrower target is needed.",
+    "Agreement is descriptive and AI-provisional, not sufficient qualification; assess explanations and information availability.",
+    "No method selection from hypothetical quality, no size/latency claims, no fresh benchmark claim from this TRAINpilot.",
+    "If target/input evidence is sufficiently clear, freeze a bounded fresh-source collection and reservations before any model fit. Do not use this pilot as heldout performance evidence."
+  ],
+  "known_semantic_limit": "One known supported action can coexist with an undocumented alternative. Report known-supported availability separately from whether the COMPLETE valid-action set is determined.",
+  "bindings": {
+    "research/requirement-pilot-v1/blind-packet.json": "0ff3461dfce2f62242c56ce0bafbb17fb5014ceba24b35cd502c167440481cb8",
+    "research/requirement-pilot-v1/join-map.json": "f0dc284c325ae4d51f380157d792e9ae6750637dfab6c9547d5e457eaa989b8a",
+    "research/requirement-pilot-v1/selection.json": "12ac258ad34603cc189285e572b06c31482e308139cb97873ed01a62de27ea19",
+    "research/requirement-pilot-v1/rubric.json": "304413b9eedeb6c6508c5c1a72626c03fc275f8c29b1b92cd03d550e94d2e6b3",
+    "src/yus/requirement_pilot.py": "41138c77c33df262373bb9fe93b259672370a9db2af60cd5c2c54220d4f0cca6",
+    "benchmarks/challenges/applicability-v2-reviewed-corpus.json": "487ddc9f3c7c7da1693852241d702e98e199a125222fbc9d6439d8050525c164",
+    "research/training-audit-v1/label-audit.json": "de4c13b1d3e9b5621e8b188269a5b195bf15d5064ada2a1f4fcf49cf0e934042"
+  },
+  "protected_confirmation_opened": false,
+  "research_evaluation_scored": false
+}
