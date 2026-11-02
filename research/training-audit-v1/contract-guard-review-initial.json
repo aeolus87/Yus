@@ -1,0 +1,22 @@
+{
+  "status": "approved_as_inactive_structural_annotation_guard",
+  "code_sha256": "99c3363efc663e3591f64d1ee711650bc8a6d8d85cffc6aedb401f403da4f9ad",
+  "tests_sha256": "8a023d3e677057104887ece8eea6944703ff992ba575c424e6a6d80cbb090faf",
+  "checks": {
+    "five_focused_tests_independently_pass": true,
+    "complete_option_outcome_constraint_matrix_required": true,
+    "positive_and_contradiction_quotes_bound_to_specific_option": true,
+    "unknown_without_definitive_invalidity_not_none_label": true,
+    "alternative_intent_clarification_suppresses_candidate_gold": true,
+    "inactive_and_semantic_review_required_explicit": true
+  },
+  "limits": [
+    "Quote presence is not entailment: arbitrary irrelevant substrings can satisfy quote anchoring, including currently whitespace-only quotes. Semantic review remains mandatory.",
+    "Requirement extraction is annotator supplied; omitted request qualifiers or splitting one constrained outcome into unconstrained pseudo-outcomes are not detected.",
+    "Case binding is ID only. Corpus/packet version and request/menu byte hashes must be bound externally before any future activation.",
+    "not_claimed means unsupported by the supplied description under draft policy, not proof the executable API lacks capability.",
+    "The guard correctly allows an action explicitly satisfying one independently requested outcome despite another unknown outcome; review must ensure outcomes are genuinely independently requested.",
+    "This approval does not activate v2, relabel any existing corpus, certify semantics or qualify a model."
+  ],
+  "recommendation": "Keep inactive; use to structure future evidence records alongside an explicit qualifier/external-adaptation policy and independent semantic review. Reject whitespace-only evidence quotes as a minor robustness improvement before activation."
+}

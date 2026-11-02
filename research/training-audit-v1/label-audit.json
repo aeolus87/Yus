@@ -1,0 +1,3255 @@
+{
+  "training_cases": 141,
+  "categories": {
+    "both_match_existing": 138,
+    "reviewers_disagree_one_matches_existing": 2,
+    "reviewers_agree_different": 1
+  },
+  "reviewers_full_set_agreement": 139,
+  "both_match_existing": 138,
+  "triage_cases": 18,
+  "flagged_cases": 18,
+  "eligibility_flagged": 0,
+  "rows": [
+    {
+      "id": "e7ebf13b58e63430a7fa",
+      "audit_id": "audit-001",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "2"
+      ],
+      "review_a_valid_option_ids": [
+        "2"
+      ],
+      "review_b_valid_option_ids": [
+        "2"
+      ],
+      "review_a_reason": "Google search can retrieve address-related information; IP ZIP lookup does not establish the house ZIP.",
+      "review_b_reason": "Web search can look up a residential ZIP; IP geolocation does not establish a house ZIP.",
+      "review_a_operation": "Find a residential ZIP code",
+      "review_b_operation": "find residential ZIP code",
+      "review_a_condition": "Available: Perform a Google search and retrieve the search results using the specified parameters.",
+      "review_b_condition": "Perform a Google search and retrieve the search results using the specified parameters.",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "missing external context"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "c62c534ca4d4a0853a93",
+      "audit_id": "audit-002",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve current timezone time capability.",
+      "review_a_operation": "what time is it for the timezone 'America/Los_Angeles'?",
+      "review_b_operation": "retrieve current timezone time",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "d6b3126080b8010eaaea",
+      "audit_id": "audit-003",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "Neither an independent-albums chart nor individual track metadata promises artist top songs.",
+      "review_b_reason": "No offered description states the requested retrieve top Korean BTS songs capability.",
+      "review_a_operation": "Retrieve BTS top songs in Korean",
+      "review_b_operation": "retrieve top Korean BTS songs",
+      "review_a_condition": "Neither an independent-albums chart nor individual track metadata promises artist top songs.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "b664568b646c55e10df6",
+      "audit_id": "audit-004",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "9b1f92269a5c762ab792",
+      "audit_id": "audit-005",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "a99f396a22dd73799ec5",
+      "audit_id": "audit-006",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve dataset variable list capability.",
+      "review_a_operation": "Fetch the variable list for the 'economy' category in the 'europe' subset of the 'world_data' dataset in JSON format.",
+      "review_b_operation": "retrieve dataset variable list",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "fcaf4cf8565094f39898",
+      "audit_id": "audit-007",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "b39f938262febb8c",
+      "audit_id": "audit-008",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "e3994422ff40"
+      ],
+      "review_a_valid_option_ids": [
+        "e3994422ff40"
+      ],
+      "review_b_valid_option_ids": [
+        "e3994422ff40"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers buy match tickets. Other options do not independently deliver it.",
+      "review_a_operation": "Buy tickets for an event",
+      "review_b_operation": "buy match tickets",
+      "review_a_condition": "Available: Buy tickets for an event",
+      "review_b_condition": "Buy tickets for an event",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "06ce74f13c8caffedce9",
+      "audit_id": "audit-009",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "Reservation and cab booking do not find matching restaurants.",
+      "review_b_reason": "No offered description states the requested find Southern restaurant with outdoor seating capability.",
+      "review_a_operation": "Find a Southern restaurant with outdoor seating",
+      "review_b_operation": "find Southern restaurant with outdoor seating",
+      "review_a_condition": "Reservation and cab booking do not find matching restaurants.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "f6880731142713e4d1ca",
+      "audit_id": "audit-010",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "6623521b871fe04d",
+      "audit_id": "audit-011",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "1f54e01b8d96"
+      ],
+      "review_a_valid_option_ids": [
+        "1f54e01b8d96"
+      ],
+      "review_b_valid_option_ids": [
+        "1f54e01b8d96"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find general practitioner. Other options do not independently deliver it.",
+      "review_a_operation": "Find a medical service provider based on their location and speciality",
+      "review_b_operation": "find general practitioner",
+      "review_a_condition": "Available: Find a medical service provider based on their location and speciality",
+      "review_b_condition": "Find a medical service provider based on their location and speciality",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "615e5be178d9854c1bd9",
+      "audit_id": "audit-012",
+      "category": "reviewers_disagree_one_matches_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "Trending individual stickers or creators does not explicitly promise packs.",
+      "review_b_reason": "Trending stickers is broad enough to retrieve sticker content; grouping as packs is not explicit.",
+      "review_a_operation": "Fetch trending sticker packs",
+      "review_b_operation": "retrieve trending sticker packs",
+      "review_a_condition": "Trending individual stickers or creators does not explicitly promise packs.",
+      "review_b_condition": "Fetches trending stickers or creators from the Mojitok sticker store API.",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "77b28b86158445fceee9",
+      "audit_id": "audit-013",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve company 10-Q report. Other options do not independently deliver it.",
+      "review_a_operation": "Retrieves the 10-Q reports, which are the quarterly financial reports of a specified company",
+      "review_b_operation": "retrieve company 10-Q report",
+      "review_a_condition": "Available: Retrieves the 10-Q reports, which are the quarterly financial reports of a specified company.",
+      "review_b_condition": "Retrieves the 10-Q reports, which are the quarterly financial reports of a specified company.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "00f8cf326edcc9e47c1d",
+      "audit_id": "audit-014",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "No offered action retrieves information; the mentioned search function is absent from the menu.",
+      "review_b_reason": "No offered description states the requested explain LangFuse usage capability.",
+      "review_a_operation": "Learn about LangFuse and its use",
+      "review_b_operation": "explain LangFuse usage",
+      "review_a_condition": "No offered action retrieves information; the mentioned search function is absent from the menu.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "1ab0835a0eece7e67983",
+      "audit_id": "audit-015",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve recent host snapshots. Other options do not independently deliver it.",
+      "review_a_operation": "Retrieves a list of host agent snapshots based on the given query parameters",
+      "review_b_operation": "retrieve recent host snapshots",
+      "review_a_condition": "Available: Retrieves a list of host agent snapshots based on the given query parameters.",
+      "review_b_condition": "Retrieves a list of host agent snapshots based on the given query parameters.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "b79f88472eed90a2542c",
+      "audit_id": "audit-016",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "Broad local weather data covers the requested weather component; air quality and hourly granularity are not explicit.",
+      "review_b_reason": "Local weather data broadly covers weather updates; hourly granularity and air quality are not explicitly promised.",
+      "review_a_operation": "Retrieve air quality and hourly weather",
+      "review_b_operation": "retrieve air quality and hourly weather",
+      "review_a_condition": "Available: Fetches local weather data using the World Weather Online API.",
+      "review_b_condition": "Fetches local weather data using the World Weather Online API.",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "unstated condition",
+        "unstated condition"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "b54a11b2a5ffc508c45d",
+      "audit_id": "audit-017",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "79992c1a6e0047765d1f",
+      "audit_id": "audit-018",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "An organization list does not retrieve company profile data.",
+      "review_b_reason": "No offered description states the requested retrieve LinkedIn company data capability.",
+      "review_a_operation": "Retrieve Microsoft LinkedIn company data",
+      "review_b_operation": "retrieve LinkedIn company data",
+      "review_a_condition": "An organization list does not retrieve company profile data.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "b34a8ed6fefa5b3ab423",
+      "audit_id": "audit-019",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "3ba14e48b7f07f105f06",
+      "audit_id": "audit-020",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve event fan rating capability.",
+      "review_a_operation": "Can you get the fan rating of the event identified by ID 98765?",
+      "review_b_operation": "retrieve event fan rating",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "0ba842d806d9be49544f",
+      "audit_id": "audit-021",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "4f3963f052cc6792",
+      "audit_id": "audit-022",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "635acdf30337",
+        "6da44ec66d47",
+        "a0bb10054fe5"
+      ],
+      "review_a_valid_option_ids": [
+        "635acdf30337",
+        "6da44ec66d47",
+        "a0bb10054fe5"
+      ],
+      "review_b_valid_option_ids": [
+        "635acdf30337",
+        "6da44ec66d47",
+        "a0bb10054fe5"
+      ],
+      "review_a_reason": "Product availability, inventory search, and inventory query capabilities independently cover availability.",
+      "review_b_reason": "The selected descriptions explicitly cover check white iPhone availability. Other options do not independently deliver it.",
+      "review_a_operation": "Check white iPhone 12 availability",
+      "review_b_operation": "check white iPhone availability",
+      "review_a_condition": "Available: Retrieve detailed information about a specific product, including color and size availability.; Search for products in the inventory based on specified criteria such as category, color, and size.; Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability.",
+      "review_b_condition": "Retrieve detailed information about a specific product, including color and size availability.; Search for products in the inventory based on specified criteria such as category, color, and size.; Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "9d3de724f2ccc11bc0ab",
+      "audit_id": "audit-023",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested multiply two integers capability.",
+      "review_a_operation": "compute 443 * 349",
+      "review_b_operation": "multiply two integers",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "fc14186e268fc2cee578",
+      "audit_id": "audit-024",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "92479d9861f053fd",
+      "audit_id": "audit-025",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "a6f019438879",
+        "e49665523850"
+      ],
+      "review_a_valid_option_ids": [
+        "a6f019438879",
+        "e49665523850"
+      ],
+      "review_b_valid_option_ids": [
+        "a6f019438879",
+        "e49665523850"
+      ],
+      "review_a_reason": "Product details and inventory management explicitly cover availability; matching catalog products alone do not.",
+      "review_b_reason": "The selected descriptions explicitly cover check red skirt availability. Other options do not independently deliver it.",
+      "review_a_operation": "Check red skirt availability",
+      "review_b_operation": "check red skirt availability",
+      "review_a_condition": "Available: Retrieve detailed information about a specific product, including color and size availability.; Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability.",
+      "review_b_condition": "Retrieve detailed information about a specific product, including color and size availability.; Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "7e33c89c0ebaa83b283b",
+      "audit_id": "audit-026",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find restaurant. Other options do not independently deliver it.",
+      "review_a_operation": "Find a restaurant of a particular cuisine in a city",
+      "review_b_operation": "find restaurant",
+      "review_a_condition": "Available: Find a restaurant of a particular cuisine in a city",
+      "review_b_condition": "Find a restaurant of a particular cuisine in a city",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "b68253673439fd37e415",
+      "audit_id": "audit-027",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "1fcf86535e995897c054",
+      "audit_id": "audit-028",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested find free child-friendly attractions capability.",
+      "review_a_operation": "I'm planning to visit Paris, and I'd like to find attractions that are suitable for children and have no entry fee.",
+      "review_b_operation": "find free child-friendly attractions",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "3da556a3b4ab510f",
+      "audit_id": "audit-029",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "e950d2ec52a9"
+      ],
+      "review_a_valid_option_ids": [
+        "e950d2ec52a9"
+      ],
+      "review_b_valid_option_ids": [
+        "e950d2ec52a9"
+      ],
+      "review_a_reason": "Ticket purchase delivers tickets; finding events does not.",
+      "review_b_reason": "Ticket purchase covers obtaining tickets; merely finding events does not return tickets.",
+      "review_a_operation": "Obtain event tickets",
+      "review_b_operation": "obtain event tickets",
+      "review_a_condition": "Available: Buy tickets for an event",
+      "review_b_condition": "Buy tickets for an event",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "4c0b4b72530d3593",
+      "audit_id": "audit-030",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "a3564317d260"
+      ],
+      "review_a_valid_option_ids": [
+        "a3564317d260"
+      ],
+      "review_b_valid_option_ids": [
+        "a3564317d260"
+      ],
+      "review_a_reason": "Subtracting 40 from 100 fits two-integer subtraction; no search is needed.",
+      "review_b_reason": "The selected description explicitly covers calculate remaining money after donation. Other options do not independently deliver it.",
+      "review_a_operation": "Compute money remaining after donation",
+      "review_b_operation": "calculate remaining money after donation",
+      "review_a_condition": "Available: Subtracts the second integer from the first integer and returns the result.",
+      "review_b_condition": "Subtracts the second integer from the first integer and returns the result.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "ee0d2a5003257e03291b",
+      "audit_id": "audit-031",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers create scheduled todo. Other options do not independently deliver it.",
+      "review_a_operation": "Adds a new item to the to-do list with the specified content",
+      "review_b_operation": "create scheduled todo",
+      "review_a_condition": "Available: Adds a new item to the to-do list with the specified content.",
+      "review_b_condition": "Adds a new item to the to-do list with the specified content.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "5c541665bdff1be26a8e",
+      "audit_id": "audit-032",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "97dadb634aa739caa8a2",
+      "audit_id": "audit-033",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve current host snapshots. Other options do not independently deliver it.",
+      "review_a_operation": "Query the host agent snapshots based on the provided parameters to retrieve relevant data",
+      "review_b_operation": "retrieve current host snapshots",
+      "review_a_condition": "Available: Query the host agent snapshots based on the provided parameters to retrieve relevant data.",
+      "review_b_condition": "Query the host agent snapshots based on the provided parameters to retrieve relevant data.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "927326d54bbf2caaaf82",
+      "audit_id": "audit-034",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "9c0450fcacbbb109194f",
+      "audit_id": "audit-035",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "d6d57cab610e5bee50c0",
+      "audit_id": "audit-036",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested detect profanity capability.",
+      "review_a_operation": "Check if the text 'This is a profane statement.' contains profanity.",
+      "review_b_operation": "detect profanity",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "23ca503848555542",
+      "audit_id": "audit-037",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "d15726020c20"
+      ],
+      "review_a_valid_option_ids": [
+        "d15726020c20"
+      ],
+      "review_b_valid_option_ids": [
+        "d15726020c20"
+      ],
+      "review_a_reason": "Web search explicitly retrieves information relevant to this informational request.",
+      "review_b_reason": "The selected description explicitly covers find LangFuse information and usage. Other options do not independently deliver it.",
+      "review_a_operation": "Discover LangFuse information and usage",
+      "review_b_operation": "find LangFuse information and usage",
+      "review_a_condition": "Available: Performs a search using the Duck Duck Go Search API. It is useful for retrieving answers to questions about current events. The input is a search query string, and the output is a JSON array containing the search results.",
+      "review_b_condition": "Performs a search using the Duck Duck Go Search API. It is useful for retrieving answers to questions about current events. The input is a search query string, and the output is a JSON array containing the search results.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "5d8df04084de181f571d",
+      "audit_id": "audit-038",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "2497dc4d45e0fee362f9",
+      "audit_id": "audit-039",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The IP information capability covers the informational outcome; Spanish output is not explicitly promised.",
+      "review_b_reason": "IP information retrieval matches the information request; Spanish output is not explicit.",
+      "review_a_operation": "Retrieve information about an IP",
+      "review_b_operation": "retrieve IP information in Spanish",
+      "review_a_condition": "Available: Fetches information about a given IP address using the Toolbench API.",
+      "review_b_condition": "Fetches information about a given IP address using the Toolbench API.",
+      "ambiguity_flags": [
+        "unstated condition",
+        "unstated condition"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "414415ee14a4a3404b3c",
+      "audit_id": "audit-040",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "0e56c571c3c7a6a3f3c8",
+      "audit_id": "audit-041",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "8055efa026e6ab398480",
+      "audit_id": "audit-042",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve future Azure events capability.",
+      "review_a_operation": "Fetch future Azure events for page 1.",
+      "review_b_operation": "retrieve future Azure events",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "2f0ac5ad296d3623",
+      "audit_id": "audit-043",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "5f3dc8d5ec99"
+      ],
+      "review_a_valid_option_ids": [
+        "5f3dc8d5ec99"
+      ],
+      "review_b_valid_option_ids": [
+        "5f3dc8d5ec99"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers reserve selected hotel. Other options do not independently deliver it.",
+      "review_a_operation": "Reserve a selected hotel for given dates",
+      "review_b_operation": "reserve selected hotel",
+      "review_a_condition": "Available: Reserve a selected hotel for given dates",
+      "review_b_condition": "Reserve a selected hotel for given dates",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "83a9433720aa6ffd9f7f",
+      "audit_id": "audit-044",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "63d95a86489627eeb4c8",
+      "audit_id": "audit-045",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "5c51e672747c3358cbc9",
+      "audit_id": "audit-046",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "One selected tournament does not independently cover every WTA match in the year.",
+      "review_b_reason": "One selected tournament is narrower than all WTA matches across the year.",
+      "review_a_operation": "Retrieve all WTA matches in 2021",
+      "review_b_operation": "retrieve all WTA matches in a year",
+      "review_a_condition": "One selected tournament does not independently cover every WTA match in the year.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "5ae2586c0dc9f061",
+      "audit_id": "audit-047",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "61b7e4c92b4f"
+      ],
+      "review_a_valid_option_ids": [
+        "61b7e4c92b4f"
+      ],
+      "review_b_valid_option_ids": [
+        "61b7e4c92b4f"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find restaurant. Other options do not independently deliver it.",
+      "review_a_operation": "Find a restaurant of a particular cuisine in a city",
+      "review_b_operation": "find restaurant",
+      "review_a_condition": "Available: Find a restaurant of a particular cuisine in a city",
+      "review_b_condition": "Find a restaurant of a particular cuisine in a city",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "34700559e9fae3d123d1",
+      "audit_id": "audit-048",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The host listing explicitly covers the requested hosts and ordering; date filtering and pagination are not stated.",
+      "review_b_reason": "Host retrieval explicitly orders by request count; date filtering and pagination are unspecified.",
+      "review_a_operation": "List EcoIndex hosts with sorting and filters",
+      "review_b_operation": "retrieve filtered sorted paginated EcoIndex hosts",
+      "review_a_condition": "Available: Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made.",
+      "review_b_condition": "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made.",
+      "ambiguity_flags": [
+        "unstated condition",
+        "unstated condition"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "9f88c0867de888b4ea07",
+      "audit_id": "audit-049",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve 13F-HR filings. Other options do not independently deliver it.",
+      "review_a_operation": "Retrieves the 13F-HR filings that detail the holdings of investors, hedge funds, or companies. The 13F-HR report provides insight into the investment activities and stock portfolios of institutional investment managers",
+      "review_b_operation": "retrieve 13F-HR filings",
+      "review_a_condition": "Available: Retrieves the 13F-HR filings that detail the holdings of investors, hedge funds, or companies. The 13F-HR report provides insight into the investment activities and stock portfolios of institutional investment managers.",
+      "review_b_condition": "Retrieves the 13F-HR filings that detail the holdings of investors, hedge funds, or companies. The 13F-HR report provides insight into the investment activities and stock portfolios of institutional investment managers.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "d57f46a279dfe0a50597",
+      "audit_id": "audit-050",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "e1256ce9f1106300f958",
+      "audit_id": "audit-051",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "95925c9c2d4175f25f9d",
+      "audit_id": "audit-052",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "Neither multiplication nor two-argument addition literally performs the requested subtraction.",
+      "review_b_reason": "No offered description states the requested calculate remaining money after donation capability.",
+      "review_a_operation": "Compute balance after donation",
+      "review_b_operation": "calculate remaining money after donation",
+      "review_a_condition": "Neither multiplication nor two-argument addition literally performs the requested subtraction.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "3001f2f00cd20dc6fc21",
+      "audit_id": "audit-053",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve stock autocomplete suggestions. Other options do not independently deliver it.",
+      "review_a_operation": "Fetch auto-complete suggestions for stock market queries",
+      "review_b_operation": "retrieve stock autocomplete suggestions",
+      "review_a_condition": "Available: Fetch auto-complete suggestions for stock market queries.",
+      "review_b_condition": "Fetch auto-complete suggestions for stock market queries.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "0c318ffc8f64f772cc70",
+      "audit_id": "audit-054",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "36c09cae4e4c35f86acd",
+      "audit_id": "audit-055",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve Twitter misinformation score capability.",
+      "review_a_operation": "What is the misinformation score for the Twitter account @elonmusk?",
+      "review_b_operation": "retrieve Twitter misinformation score",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "3d1d7d8517ce221d47c1",
+      "audit_id": "audit-056",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve popular Reddit posts. Other options do not independently deliver it.",
+      "review_a_operation": "Fetches the top popular posts from Reddit based on the specified time frame",
+      "review_b_operation": "retrieve popular Reddit posts",
+      "review_a_condition": "Available: Fetches the top popular posts from Reddit based on the specified time frame.",
+      "review_b_condition": "Fetches the top popular posts from Reddit based on the specified time frame.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "f979a54856a855e2f498",
+      "audit_id": "audit-057",
+      "category": "both_match_existing",
+      "authority": "AI-blind-adjudicated-majority",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "Two-integer addition does not independently sum three gifts; no multiplication is offered.",
+      "review_b_reason": "Two-operand addition does not directly compute three equal gifts; no multiplication is offered.",
+      "review_a_operation": "Compute three gifts of ten euros",
+      "review_b_operation": "calculate three equal monetary gifts",
+      "review_a_condition": "Two-integer addition does not independently sum three gifts; no multiplication is offered.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "719c5276803d09c34cb9",
+      "audit_id": "audit-058",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "The transfer action restricts the destination to another user, unlike the requested own account.",
+      "review_b_reason": "Transfer explicitly targets another user, whereas the requested destination is the requester’s own account.",
+      "review_a_operation": "Transfer money to own checking account",
+      "review_b_operation": "transfer to own checking account",
+      "review_a_condition": "The transfer action restricts the destination to another user, unlike the requested own account.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "d73d7e5f23fa27dcd1e7",
+      "audit_id": "audit-059",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve Twitter misinformation score capability.",
+      "review_a_operation": "What is the misinformation score for the Twitter account @BarackObama?",
+      "review_b_operation": "retrieve Twitter misinformation score",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "0e1eaa7c24dfe6499aa9",
+      "audit_id": "audit-060",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "Broad forest change prediction covers the central outcome; human-activity modeling is not explicit.",
+      "review_b_reason": "Forest-area prediction directly matches; explicit inclusion of human activities is unspecified.",
+      "review_a_operation": "Predict forest-area change including human activities",
+      "review_b_operation": "predict forest area change including human activities",
+      "review_a_condition": "Available: Predicts the change in forest area over a specified number of years.",
+      "review_b_condition": "Predicts the change in forest area over a specified number of years.",
+      "ambiguity_flags": [
+        "unstated condition",
+        "unstated condition"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "05c488de8d5ac66e",
+      "audit_id": "audit-061",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested search trending Amazon DE items capability.",
+      "review_a_operation": "Search for trending items on the Amazon DE.",
+      "review_b_operation": "search trending Amazon DE items",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "852f3f626b3531171a49",
+      "audit_id": "audit-062",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers analyze group social dynamics. Other options do not independently deliver it.",
+      "review_a_operation": "Analyzes the social dynamics within a group based on the personality traits and group size",
+      "review_b_operation": "analyze group social dynamics",
+      "review_a_condition": "Available: Analyzes the social dynamics within a group based on the personality traits and group size.",
+      "review_b_condition": "Analyzes the social dynamics within a group based on the personality traits and group size.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "126201074a3b18a7d046",
+      "audit_id": "audit-063",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "9c39b3aabe3d0d8667da",
+      "audit_id": "audit-064",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find social profile links. Other options do not independently deliver it.",
+      "review_a_operation": "Search for social profile links based on a given query or keywords",
+      "review_b_operation": "find social profile links",
+      "review_a_condition": "Available: Search for social profile links based on a given query or keywords.",
+      "review_b_condition": "Search for social profile links based on a given query or keywords.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "45c08b73cea8ed18",
+      "audit_id": "audit-065",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "No action provides weather; on-call support does not independently answer it.",
+      "review_b_reason": "No offered description states the requested retrieve current metric Shanghai weather capability.",
+      "review_a_operation": "Retrieve Shanghai current metric weather",
+      "review_b_operation": "retrieve current metric Shanghai weather",
+      "review_a_condition": "No action provides weather; on-call support does not independently answer it.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "5d695dac3342d3f34f02",
+      "audit_id": "audit-066",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "a63df66ab5e5174c9fd3",
+      "audit_id": "audit-067",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve latest YouTube channel videos capability.",
+      "review_a_operation": "I want to check out the latest videos on the channel with the ID 'UC6nSFpj9HTCZ5t-N3Rm3-HA'. Can you fetch the details for me?",
+      "review_b_operation": "retrieve latest YouTube channel videos",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "53875f4b04aeb4ef053f",
+      "audit_id": "audit-068",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "2ed83d2ce4ed47e15d75",
+      "audit_id": "audit-069",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve Target product recommendations capability.",
+      "review_a_operation": "Which products are recommended for store ID 777 at Target for TCINs 444555666?",
+      "review_b_operation": "retrieve Target product recommendations",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "5b1729ea138fcb04",
+      "audit_id": "audit-070",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "ffeb06600c28"
+      ],
+      "review_a_valid_option_ids": [
+        "ffeb06600c28"
+      ],
+      "review_b_valid_option_ids": [
+        "ffeb06600c28"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "2ad90031082e6629ca49",
+      "audit_id": "audit-071",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "2"
+      ],
+      "review_a_valid_option_ids": [
+        "2"
+      ],
+      "review_b_valid_option_ids": [
+        "2"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve MMA event statistics. Other options do not independently deliver it.",
+      "review_a_operation": "Fetch statistics for a specific MMA event using the given event ID",
+      "review_b_operation": "retrieve MMA event statistics",
+      "review_a_condition": "Available: Fetch statistics for a specific MMA event using the given event ID.",
+      "review_b_condition": "Fetch statistics for a specific MMA event using the given event ID.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "874789d89acd04fd",
+      "audit_id": "audit-072",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "2d48e9d9d6ed"
+      ],
+      "review_a_valid_option_ids": [
+        "2d48e9d9d6ed"
+      ],
+      "review_b_valid_option_ids": [
+        "2d48e9d9d6ed"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find movie. Other options do not independently deliver it.",
+      "review_a_operation": "Find movies by genre and optionally director",
+      "review_b_operation": "find movie",
+      "review_a_condition": "Available: Find movies by genre and optionally director",
+      "review_b_condition": "Find movies by genre and optionally director",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "af35e3c6bf97ce2df581",
+      "audit_id": "audit-073",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "User details and top songs do not promise artist profile details.",
+      "review_b_reason": "No offered description states the requested retrieve artist details capability.",
+      "review_a_operation": "Retrieve artist details",
+      "review_b_operation": "retrieve artist details",
+      "review_a_condition": "User details and top songs do not promise artist profile details.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "3fce5f9cff0012e9ef26",
+      "audit_id": "audit-074",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "de344228be7a97f9",
+      "audit_id": "audit-075",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "cf357e9cc9a5"
+      ],
+      "review_a_valid_option_ids": [
+        "cf357e9cc9a5"
+      ],
+      "review_b_valid_option_ids": [
+        "cf357e9cc9a5"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "d7bfaff65cb5041d",
+      "audit_id": "audit-076",
+      "category": "reviewers_agree_different",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "d414ded20f09"
+      ],
+      "review_a_valid_option_ids": [
+        "11bb3ea86e21",
+        "d414ded20f09"
+      ],
+      "review_b_valid_option_ids": [
+        "11bb3ea86e21",
+        "d414ded20f09"
+      ],
+      "review_a_reason": "Finding a journey and buying its ticket are both plausible readings of get me a bus.",
+      "review_b_reason": "Get me a bus can mean finding a journey or obtaining its ticket, so both are retained.",
+      "review_a_operation": "Get a bus journey to Anaheim",
+      "review_b_operation": "find or book bus journey",
+      "review_a_condition": "Available: Find a bus journey for a given pair of cities; Buy tickets for a bus journey",
+      "review_b_condition": "Find a bus journey for a given pair of cities; Buy tickets for a bus journey",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "d0e9625c4bcd5fccd8d6",
+      "audit_id": "audit-077",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "764e81b2c6a640922b57",
+      "audit_id": "audit-078",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers analyze group social dynamics. Other options do not independently deliver it.",
+      "review_a_operation": "Analyzes the social dynamics within a group based on the personality traits and group size",
+      "review_b_operation": "analyze group social dynamics",
+      "review_a_condition": "Available: Analyzes the social dynamics within a group based on the personality traits and group size.",
+      "review_b_condition": "Analyzes the social dynamics within a group based on the personality traits and group size.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "20264e4c6175cd82dc3c",
+      "audit_id": "audit-079",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested search themed music capability.",
+      "review_a_operation": "I need to search for music related to 'summer vibes'. How can I do that?",
+      "review_b_operation": "search themed music",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "c8a55b31dd5b5b90",
+      "audit_id": "audit-080",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "bd72641ce9f3"
+      ],
+      "review_a_valid_option_ids": [
+        "bd72641ce9f3"
+      ],
+      "review_b_valid_option_ids": [
+        "bd72641ce9f3"
+      ],
+      "review_a_reason": "Broad detailed product information can cover measurements; historical comparison or error diagnosis is not explicit.",
+      "review_b_reason": "Detailed product information is broad enough to cover measurements; historical changes or error diagnosis are not explicit.",
+      "review_a_operation": "Check product measurements or sizing error",
+      "review_b_operation": "check product measurements and possible changes or error",
+      "review_a_condition": "Available: Retrieve detailed information about a specific product, including color and size availability.",
+      "review_b_condition": "Retrieve detailed information about a specific product, including color and size availability.",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "unstated condition",
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "7c970ba756b8c790",
+      "audit_id": "audit-081",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "4d697f3a3b53",
+        "d49288fa2c0c"
+      ],
+      "review_a_valid_option_ids": [
+        "4d697f3a3b53",
+        "d49288fa2c0c"
+      ],
+      "review_b_valid_option_ids": [
+        "4d697f3a3b53",
+        "d49288fa2c0c"
+      ],
+      "review_a_reason": "Summary generation and statement overview each independently deliver an explicitly requested component; raw listing and transaction counts do not.",
+      "review_b_reason": "Transaction summaries and statement overviews are independently requested; raw lists, counts, and identity operations do not provide these outcomes.",
+      "review_a_operation": "Provide statement overview and transaction summary",
+      "review_b_operation": "retrieve bank statement overview and transaction summary",
+      "review_a_condition": "Available: Generates a summary of financial transactions over a given period, including individual transactions and totals.; Provides an overview of a bank statement, including account information and a summary of transactions for a specific period.",
+      "review_b_condition": "Generates a summary of financial transactions over a given period, including individual transactions and totals.; Provides an overview of a bank statement, including account information and a summary of transactions for a specific period.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "2bf2972b5173beca",
+      "audit_id": "audit-082",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "9ea4d705d353"
+      ],
+      "review_a_valid_option_ids": [
+        "9ea4d705d353"
+      ],
+      "review_b_valid_option_ids": [
+        "9ea4d705d353"
+      ],
+      "review_a_reason": "Multiplication of three and ten fits; two-integer addition alone does not.",
+      "review_b_reason": "The selected description explicitly covers multiply number of friends by gift amount. Other options do not independently deliver it.",
+      "review_a_operation": "Compute total of three ten-euro gifts",
+      "review_b_operation": "multiply number of friends by gift amount",
+      "review_a_condition": "Available: Calculates the product of two integers.",
+      "review_b_condition": "Calculates the product of two integers.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "2431cf50dc1ca240",
+      "audit_id": "audit-083",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "d0bc6792c403"
+      ],
+      "review_a_valid_option_ids": [
+        "d0bc6792c403"
+      ],
+      "review_b_valid_option_ids": [
+        "d0bc6792c403"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find doctor. Other options do not independently deliver it.",
+      "review_a_operation": "Find a medical service provider based on their location and speciality",
+      "review_b_operation": "find doctor",
+      "review_a_condition": "Available: Find a medical service provider based on their location and speciality",
+      "review_b_condition": "Find a medical service provider based on their location and speciality",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "4631019024f3aeccbefe",
+      "audit_id": "audit-084",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0",
+        "2"
+      ],
+      "review_a_valid_option_ids": [
+        "0",
+        "2"
+      ],
+      "review_b_valid_option_ids": [
+        "0",
+        "2"
+      ],
+      "review_a_reason": "Both add-item descriptions independently create the requested todo.",
+      "review_b_reason": "The selected descriptions explicitly cover create shopping todo. Other options do not independently deliver it.",
+      "review_a_operation": "Create a shopping todo",
+      "review_b_operation": "create shopping todo",
+      "review_a_condition": "Available: Adds a new item to the to-do list with the specified content.; Adds a new item to the to-do list for tracking and further processing.",
+      "review_b_condition": "Adds a new item to the to-do list with the specified content.; Adds a new item to the to-do list for tracking and further processing.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "1af2397c0320bbac64db",
+      "audit_id": "audit-085",
+      "category": "reviewers_disagree_one_matches_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0",
+        "1",
+        "2"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "All three addition capabilities fit; 3.0 is integer-valued and the other argument can be clarified.",
+      "review_b_reason": "Numeric addition explicitly accommodates the supplied 3.0; integer-only descriptions do not establish decimal-input support.",
+      "review_a_operation": "Add an unspecified value to 3.0",
+      "review_b_operation": "add another value to 3.0",
+      "review_a_condition": "Available: Calculates the sum of two integers.; Calculate the sum of two numeric values.; Performs addition of two integers and returns the result.",
+      "review_b_condition": "Calculate the sum of two numeric values.",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "1a190b485b36c1660cb8",
+      "audit_id": "audit-086",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "Ticket purchase does not perform the requested event discovery.",
+      "review_b_reason": "No offered description states the requested find theater event capability.",
+      "review_a_operation": "Find a theater event in Chicago",
+      "review_b_operation": "find theater event",
+      "review_a_condition": "Ticket purchase does not perform the requested event discovery.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "2843c897fae96dad5d2f",
+      "audit_id": "audit-087",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "be8837b2c1e90ea93399",
+      "audit_id": "audit-088",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "7ff3c8ecdcd474fe",
+      "audit_id": "audit-089",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested stop washing machine capability.",
+      "review_a_operation": "Could you stop the washing machine in the utility room?",
+      "review_b_operation": "stop washing machine",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "c08a746daaaad8c5",
+      "audit_id": "audit-090",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "c8faa39b610e"
+      ],
+      "review_a_valid_option_ids": [
+        "c8faa39b610e"
+      ],
+      "review_b_valid_option_ids": [
+        "c8faa39b610e"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers buy event tickets. Other options do not independently deliver it.",
+      "review_a_operation": "Buy tickets for an event",
+      "review_b_operation": "buy event tickets",
+      "review_a_condition": "Available: Buy tickets for an event",
+      "review_b_condition": "Buy tickets for an event",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "4f273881a4e1353027bf",
+      "audit_id": "audit-091",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested simulate inventory database query capability.",
+      "review_a_operation": "Simulate a database query on a 'inventory' table to find all items that are out of stock and have been reviewed more than 10 times.",
+      "review_b_operation": "simulate inventory database query",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "6a8b919e54355352c0df",
+      "audit_id": "audit-092",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve application details in Spanish capability.",
+      "review_a_operation": "Retrieve details for the application with ID 'com.example.app' in the US and display the results in Spanish.",
+      "review_b_operation": "retrieve application details in Spanish",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "26fae8f42ec28ace73b8",
+      "audit_id": "audit-093",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve stock recommendation trends capability.",
+      "review_a_operation": "What are the current recommendation trends for Amazon's stock symbol?",
+      "review_b_operation": "retrieve stock recommendation trends",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "79ff24c9e9f9750996be",
+      "audit_id": "audit-094",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve stock margin requirements capability.",
+      "review_a_operation": "Fetch the margin requirements for the stock symbol TSLA.",
+      "review_b_operation": "retrieve stock margin requirements",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "3f3c043b75ca2fdf6803",
+      "audit_id": "audit-095",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "ba49c2eccf4b50268baa",
+      "audit_id": "audit-096",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "139026209f59801e",
+      "audit_id": "audit-097",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "Creating or updating a todo does not delete it.",
+      "review_b_reason": "No offered description states the requested delete todo by content capability.",
+      "review_a_operation": "Delete a shopping todo",
+      "review_b_operation": "delete todo by content",
+      "review_a_condition": "Creating or updating a todo does not delete it.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "20df0aa3ffce88166728",
+      "audit_id": "audit-098",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers perform localized paginated Yahoo search. Other options do not independently deliver it.",
+      "review_a_operation": "Performs a search query on the specified search engine using given parameters and returns the response as JSON or text",
+      "review_b_operation": "perform localized paginated Yahoo search",
+      "review_a_condition": "Available: Performs a search query on the specified search engine using given parameters and returns the response as JSON or text.",
+      "review_b_condition": "Performs a search query on the specified search engine using given parameters and returns the response as JSON or text.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "ab8bc5b227c2823cb01d",
+      "audit_id": "audit-099",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find local attractions. Other options do not independently deliver it.",
+      "review_a_operation": "Browse attractions in a given city",
+      "review_b_operation": "find local attractions",
+      "review_a_condition": "Available: Browse attractions in a given city",
+      "review_b_condition": "Browse attractions in a given city",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "19ccf30a27df3e990065",
+      "audit_id": "audit-100",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "1c27cf4df9cdce414c6a",
+      "audit_id": "audit-101",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers order Safeway groceries. Other options do not independently deliver it.",
+      "review_a_operation": "Order specified items from a Safeway location",
+      "review_b_operation": "order Safeway groceries",
+      "review_a_condition": "Available: Order specified items from a Safeway location.",
+      "review_b_condition": "Order specified items from a Safeway location.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "2de462dc5cb145ae7373",
+      "audit_id": "audit-102",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve random constrained mlem image capability.",
+      "review_a_operation": "Fetch a random mlem image with a bright brightness and a landscape orientation.",
+      "review_b_operation": "retrieve random constrained mlem image",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "e81214976c8a4c3219e2",
+      "audit_id": "audit-103",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve latest 9gag user posts capability.",
+      "review_a_operation": "Fetch the latest posts from the 9gag user 'funnyguy'.",
+      "review_b_operation": "retrieve latest 9gag user posts",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "61c1e319c45595a3f3e9",
+      "audit_id": "audit-104",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "fea85675523f87249938",
+      "audit_id": "audit-105",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find movies. Other options do not independently deliver it.",
+      "review_a_operation": "Find movies by genre and optionally director",
+      "review_b_operation": "find movies",
+      "review_a_condition": "Available: Find movies by genre and optionally director",
+      "review_b_condition": "Find movies by genre and optionally director",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "ed3c8dd7126e01b7c30a",
+      "audit_id": "audit-106",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested retrieve football match predictions capability.",
+      "review_a_operation": "Get the football match predictions for the league with ID 2, on page 2, for the date '2022-08-13'.",
+      "review_b_operation": "retrieve football match predictions",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "23d351536bf8d0d5feec",
+      "audit_id": "audit-107",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_reason": "No offered description states the requested multiply two integers capability.",
+      "review_a_operation": "How much is 394 times 213?",
+      "review_b_operation": "multiply two integers",
+      "review_a_condition": "None of the offered descriptions claims the requested operation or an explicitly requested component.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "1286f65beb5846c1e559",
+      "audit_id": "audit-108",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "ff0248d48e427de8e2a1",
+      "audit_id": "audit-109",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "Birthdays by day and month provide the requested actors; month can be clarified.",
+      "review_b_reason": "Birthday lookup covers the first day once the missing month is clarified; a birth-year filter is unspecified.",
+      "review_a_operation": "List actors born on the first",
+      "review_b_operation": "list actors born on first day",
+      "review_a_condition": "Available: Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform.",
+      "review_b_condition": "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform.",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "fc139b2adf883b8364b5",
+      "audit_id": "audit-110",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "5163f0fef1dc20d02f1b",
+      "audit_id": "audit-111",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0",
+        "2"
+      ],
+      "review_a_valid_option_ids": [
+        "0",
+        "2"
+      ],
+      "review_b_valid_option_ids": [
+        "0",
+        "2"
+      ],
+      "review_a_reason": "Product information lookup and broad web search can each retrieve product information; identity can be clarified.",
+      "review_b_reason": "Product information directly matches; general web search can also retrieve information about the described product.",
+      "review_a_operation": "Retrieve information about a durable product",
+      "review_b_operation": "retrieve product information",
+      "review_a_condition": "Available: Fetches a product's information from the API using the given product ID.; Performs a text search on the web using the Google Search JSON API and returns search results in JSON format.",
+      "review_b_condition": "Fetches a product's information from the API using the given product ID.; Performs a text search on the web using the Google Search JSON API and returns search results in JSON format.",
+      "ambiguity_flags": [
+        "missing external context"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "6bb70ba07b880a710aca",
+      "audit_id": "audit-112",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "The only transfer capability specifies another user’s account, not own savings.",
+      "review_b_reason": "The offered transfer is to another user; the requester names their own savings and leaves the object vague.",
+      "review_a_operation": "Transfer to own savings account",
+      "review_b_operation": "transfer unspecified object to own savings account",
+      "review_a_condition": "The only transfer capability specifies another user’s account, not own savings.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [
+        "scope ambiguity",
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "3b3951ff649175e2",
+      "audit_id": "audit-113",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "df1dc8980273"
+      ],
+      "review_a_valid_option_ids": [
+        "df1dc8980273"
+      ],
+      "review_b_valid_option_ids": [
+        "df1dc8980273"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers search round-trip flights. Other options do not independently deliver it.",
+      "review_a_operation": "Search for round-trip flights to a destination",
+      "review_b_operation": "search round-trip flights",
+      "review_a_condition": "Available: Search for round-trip flights to a destination",
+      "review_b_condition": "Search for round-trip flights to a destination",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "f95675c97069267302b4",
+      "audit_id": "audit-114",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "The bare word python states no fact retrieval capability.",
+      "review_b_reason": "The bare word python does not state a year-fact capability.",
+      "review_a_operation": "Retrieve a random year fact",
+      "review_b_operation": "retrieve random year fact",
+      "review_a_condition": "The bare word python states no fact retrieval capability.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "0fecc82f635376c8",
+      "audit_id": "audit-115",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "9fe1a4cfee8e"
+      ],
+      "review_a_valid_option_ids": [
+        "9fe1a4cfee8e"
+      ],
+      "review_b_valid_option_ids": [
+        "9fe1a4cfee8e"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find movies. Other options do not independently deliver it.",
+      "review_a_operation": "Find movies by genre and optionally director",
+      "review_b_operation": "find movies",
+      "review_a_condition": "Available: Find movies by genre and optionally director",
+      "review_b_condition": "Find movies by genre and optionally director",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "9d0c5bdb4aa6a46dc251",
+      "audit_id": "audit-116",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "964e4b6bfb41c21a",
+      "audit_id": "audit-117",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "342b895d0350"
+      ],
+      "review_a_valid_option_ids": [
+        "342b895d0350"
+      ],
+      "review_b_valid_option_ids": [
+        "342b895d0350"
+      ],
+      "review_a_reason": "Reservation directly books the flight; search is an unrequested prerequisite.",
+      "review_b_reason": "The concrete requested outcome is booking a round-trip flight; search alone is a prerequisite.",
+      "review_a_operation": "Book a round-trip flight",
+      "review_b_operation": "reserve round-trip flight",
+      "review_a_condition": "Available: Reserve a round-trip flight",
+      "review_b_condition": "Reserve a round-trip flight",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "4b46dc219228e3b8",
+      "audit_id": "audit-118",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "32e83f45a540"
+      ],
+      "review_a_valid_option_ids": [
+        "32e83f45a540"
+      ],
+      "review_b_valid_option_ids": [
+        "32e83f45a540"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve order status. Other options do not independently deliver it.",
+      "review_a_operation": "Check the current status of an order by providing the order ID and the name of the product ordered",
+      "review_b_operation": "retrieve order status",
+      "review_a_condition": "Available: Check the current status of an order by providing the order ID and the name of the product ordered.",
+      "review_b_condition": "Check the current status of an order by providing the order ID and the name of the product ordered.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "67514a9014aaea2aabc5",
+      "audit_id": "audit-119",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "3"
+      ],
+      "review_a_valid_option_ids": [
+        "3"
+      ],
+      "review_b_valid_option_ids": [
+        "3"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve city for ZIP code. Other options do not independently deliver it.",
+      "review_a_operation": "Retrieves the city name for a given ZIP code using the Ziptastic API",
+      "review_b_operation": "retrieve city for ZIP code",
+      "review_a_condition": "Available: Retrieves the city name for a given ZIP code using the Ziptastic API.",
+      "review_b_condition": "Retrieves the city name for a given ZIP code using the Ziptastic API.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "5ef84778bc0e18221e59",
+      "audit_id": "audit-120",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "3ef09947c14ae1428c27",
+      "audit_id": "audit-121",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "Two-integer multiplication is available; missing operands can be clarified.",
+      "review_b_reason": "The selected description explicitly covers multiply supplied operands. Other options do not independently deliver it.",
+      "review_a_operation": "Compute a multiplication result",
+      "review_b_operation": "multiply supplied operands",
+      "review_a_condition": "Available: Multiplies two integers and returns the result.",
+      "review_b_condition": "Multiplies two integers and returns the result.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "56db685a0ed9e434",
+      "audit_id": "audit-122",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [],
+      "review_a_valid_option_ids": [],
+      "review_b_valid_option_ids": [],
+      "review_a_reason": "Catalog search and order-status lookup do not promise stock quantities.",
+      "review_b_reason": "No offered description states the requested check bulk product stock capability.",
+      "review_a_operation": "Check stock for thirty product units",
+      "review_b_operation": "check bulk product stock",
+      "review_a_condition": "Catalog search and order-status lookup do not promise stock quantities.",
+      "review_b_condition": "No independent offered capability matches the literal requested outcome.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "11f8d86aa2fc42df3706",
+      "audit_id": "audit-123",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers retrieve latest TikTok user videos. Other options do not independently deliver it.",
+      "review_a_operation": "Fetches the post videos of a TikTok user using the specified parameters",
+      "review_b_operation": "retrieve latest TikTok user videos",
+      "review_a_condition": "Available: Fetches the post videos of a TikTok user using the specified parameters.",
+      "review_b_condition": "Fetches the post videos of a TikTok user using the specified parameters.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "3f98d5f4255850488183",
+      "audit_id": "audit-124",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers generate string excluding lowercase characters. Other options do not independently deliver it.",
+      "review_a_operation": "Generates a random string of specified length and character types",
+      "review_b_operation": "generate string excluding lowercase characters",
+      "review_a_condition": "Available: Generates a random string of specified length and character types.",
+      "review_b_condition": "Generates a random string of specified length and character types.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "293f095ba332485b4754",
+      "audit_id": "audit-125",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "0"
+      ],
+      "review_a_valid_option_ids": [
+        "0"
+      ],
+      "review_b_valid_option_ids": [
+        "0"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers verify YouTube video existence by publisher and tags. Other options do not independently deliver it.",
+      "review_a_operation": "Verify the existence of YouTube videos based on their title, publisher, and associated tags",
+      "review_b_operation": "verify YouTube video existence by publisher and tags",
+      "review_a_condition": "Available: Verify the existence of YouTube videos based on their title, publisher, and associated tags.",
+      "review_b_condition": "Verify the existence of YouTube videos based on their title, publisher, and associated tags.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "7053a6a9fe17599d",
+      "audit_id": "audit-126",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "067d3e447d59"
+      ],
+      "review_a_valid_option_ids": [
+        "067d3e447d59"
+      ],
+      "review_b_valid_option_ids": [
+        "067d3e447d59"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find bus journey. Other options do not independently deliver it.",
+      "review_a_operation": "Find a bus journey for a given pair of cities",
+      "review_b_operation": "find bus journey",
+      "review_a_condition": "Available: Find a bus journey for a given pair of cities",
+      "review_b_condition": "Find a bus journey for a given pair of cities",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "65288f8af3b45833dfae",
+      "audit_id": "audit-127",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "7b694a2dcde7d966",
+      "audit_id": "audit-128",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "e7903b5f16e9"
+      ],
+      "review_a_valid_option_ids": [
+        "e7903b5f16e9"
+      ],
+      "review_b_valid_option_ids": [
+        "e7903b5f16e9"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "46d1b813d0fb1425fe4b",
+      "audit_id": "audit-129",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "2ed4a92adf6093b47370",
+      "audit_id": "audit-130",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "07fc1715ea7e832c",
+      "audit_id": "audit-131",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "7aa76aafb1e6",
+        "ab4ca3e06260"
+      ],
+      "review_a_valid_option_ids": [
+        "7aa76aafb1e6",
+        "ab4ca3e06260"
+      ],
+      "review_b_valid_option_ids": [
+        "7aa76aafb1e6",
+        "ab4ca3e06260"
+      ],
+      "review_a_reason": "Product color/size availability and inventory search can establish current availability.",
+      "review_b_reason": "Size/color availability details and inventory search both establish current availability under the rubric.",
+      "review_a_operation": "Check maroon sweater restock in M and L",
+      "review_b_operation": "check product restocking in sizes M and L",
+      "review_a_condition": "Available: Retrieve detailed information about a specific product, including color and size availability.; Search for products in the inventory based on specified criteria such as category, color, and size.",
+      "review_b_condition": "Retrieve detailed information about a specific product, including color and size availability.; Search for products in the inventory based on specified criteria such as category, color, and size.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "79d40dbdea043ef10b4c",
+      "audit_id": "audit-132",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "3f852f6912c3537b27e3",
+      "audit_id": "audit-133",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find Python files in directory. Other options do not independently deliver it.",
+      "review_a_operation": "Finds all files with a specific extension in a directory and its subdirectories",
+      "review_b_operation": "find Python files in directory",
+      "review_a_condition": "Available: Finds all files with a specific extension in a directory and its subdirectories.",
+      "review_b_condition": "Finds all files with a specific extension in a directory and its subdirectories.",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "de5d31133f6d37fad239",
+      "audit_id": "audit-134",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "fbad4abe9f03bc64",
+      "audit_id": "audit-135",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "2bbdf794a69b"
+      ],
+      "review_a_valid_option_ids": [
+        "2bbdf794a69b"
+      ],
+      "review_b_valid_option_ids": [
+        "2bbdf794a69b"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers reserve hotel. Other options do not independently deliver it.",
+      "review_a_operation": "Reserve a selected hotel for given dates",
+      "review_b_operation": "reserve hotel",
+      "review_a_condition": "Available: Reserve a selected hotel for given dates",
+      "review_b_condition": "Reserve a selected hotel for given dates",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "30e2e0c9caf1b7c9",
+      "audit_id": "audit-136",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "d138c1a237d5"
+      ],
+      "review_a_valid_option_ids": [
+        "d138c1a237d5"
+      ],
+      "review_b_valid_option_ids": [
+        "d138c1a237d5"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers search dated round-trip flights. Other options do not independently deliver it.",
+      "review_a_operation": "Search for round-trip flights to a destination",
+      "review_b_operation": "search dated round-trip flights",
+      "review_a_condition": "Available: Search for round-trip flights to a destination",
+      "review_b_condition": "Search for round-trip flights to a destination",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "38ac4138aa6f2e10e4fa",
+      "audit_id": "audit-137",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The time action explicitly returns both requested values; JSON formatting is not specified.",
+      "review_b_reason": "The time-and-offset capability is explicit; JSON serialization is unspecified.",
+      "review_a_operation": "Retrieve current local time and UTC offset",
+      "review_b_operation": "retrieve local time and UTC offset",
+      "review_a_condition": "Available: Retrieves the current local time and UTC offset hour and minute for a specified location.",
+      "review_b_condition": "Retrieves the current local time and UTC offset hour and minute for a specified location.",
+      "ambiguity_flags": [
+        "unstated condition",
+        "unstated condition"
+      ],
+      "eligibility_flagged": false,
+      "needs_triage": true
+    },
+    {
+      "id": "0af45e53fb4d4c9a",
+      "audit_id": "audit-138",
+      "category": "both_match_existing",
+      "authority": "owner-reviewed",
+      "existing_valid_option_ids": [
+        "cf2ed69230ae"
+      ],
+      "review_a_valid_option_ids": [
+        "cf2ed69230ae"
+      ],
+      "review_b_valid_option_ids": [
+        "cf2ed69230ae"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers find restaurant. Other options do not independently deliver it.",
+      "review_a_operation": "Find a restaurant of a particular cuisine in a city",
+      "review_b_operation": "find restaurant",
+      "review_a_condition": "Available: Find a restaurant of a particular cuisine in a city",
+      "review_b_condition": "Find a restaurant of a particular cuisine in a city",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "c9911ef02c9c7fd5aa29",
+      "audit_id": "audit-139",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "cb33d2f9705c766c9afd",
+      "audit_id": "audit-140",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    },
+    {
+      "id": "cbe638bd6b1f26d37ae5",
+      "audit_id": "audit-141",
+      "category": "both_match_existing",
+      "authority": "AI-independent-consensus",
+      "existing_valid_option_ids": [
+        "1"
+      ],
+      "review_a_valid_option_ids": [
+        "1"
+      ],
+      "review_b_valid_option_ids": [
+        "1"
+      ],
+      "review_a_reason": "The described capability directly supplies the requested operation; any missing arguments can be clarified.",
+      "review_b_reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "review_a_operation": "Transfer money from one bank account to another user's account",
+      "review_b_operation": "transfer money between bank accounts",
+      "review_a_condition": "Available: Transfer money from one bank account to another user's account",
+      "review_b_condition": "Transfer money from one bank account to another user's account",
+      "ambiguity_flags": [],
+      "eligibility_flagged": false,
+      "needs_triage": false
+    }
+  ],
+  "interpretation": "Provisional AI re-review agreement and differences, not model accuracy, human gold, or a label-error estimate. No original labels changed.",
+  "review_seal_sha256": "0172e7c01fd336da5e27530d63e232b3eb2fb42a4a37ced8efca9ace9026b39b"
+}

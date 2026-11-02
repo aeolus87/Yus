@@ -1,0 +1,24 @@
+{
+  "status": "approved_as_inactive_structural_annotation_guard",
+  "code_sha256": "708ef974526c2673a139459f68540783c7ff5ef2703fcf9074972e4b4ee7ae4d",
+  "tests_sha256": "b2ca4e43a399625afb1f3106e33ab8a2a08966a0a39d38cad97157e1fa25e875",
+  "checks": {
+    "complete_option_outcome_constraint_matrix_required": true,
+    "positive_and_contradiction_quotes_bound_to_specific_option": true,
+    "unknown_without_definitive_invalidity_not_none_label": true,
+    "alternative_intent_clarification_suppresses_candidate_gold": true,
+    "inactive_and_semantic_review_required_explicit": true,
+    "seven_focused_tests_independently_pass": true,
+    "exact_visible_case_and_ordered_menu_binding_required": true,
+    "whitespace_only_evidence_rejected": true
+  },
+  "limits": [
+    "Quote presence is not entailment: arbitrary irrelevant substrings can satisfy quote anchoring. Semantic review remains mandatory.",
+    "Requirement extraction is annotator supplied; omitted request qualifiers or splitting one constrained outcome into unconstrained pseudo-outcomes are not detected.",
+    "not_claimed means unsupported by the supplied description under draft policy, not proof the executable API lacks capability.",
+    "The guard correctly allows an action explicitly satisfying one independently requested outcome despite another unknown outcome; review must ensure outcomes are genuinely independently requested.",
+    "This approval does not activate v2, relabel any existing corpus, certify semantics or qualify a model."
+  ],
+  "recommendation": "Keep inactive; use to structure future evidence records alongside explicit qualifier/external-adaptation policy and independent semantic review. Exact visible-case hashes prevent reuse across changed request/menu, not semantic annotation errors.",
+  "initial_review_sha256": "48f9721156bc0d401c44e8af9342c9f6b8cc351832159ef98e136d0216d6e0c3"
+}

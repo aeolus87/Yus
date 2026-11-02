@@ -1,0 +1,52 @@
+{
+  "status": "blocked",
+  "experiment_kind": "training_target_audit",
+  "reason": "Audit complete. Required conditions need a stable labeling contract before another model run.",
+  "scope": "Training-only target audit, not model accuracy. Global native aliases were used solely to reconstruct original grouping.",
+  "stages": [
+    {
+      "stage": "label_audit",
+      "status": "passed",
+      "seconds": 0.0014248749939724803
+    },
+    {
+      "stage": "lineage_audit",
+      "status": "passed",
+      "seconds": 0.024678750021848828
+    },
+    {
+      "stage": "coverage_audit",
+      "status": "passed",
+      "seconds": 0.0002957920078188181
+    },
+    {
+      "stage": "contract_guard",
+      "status": "passed",
+      "seconds": 0.30407120898598805
+    },
+    {
+      "stage": "target_contract",
+      "status": "blocked",
+      "seconds": 9.712495375424623e-05
+    }
+  ],
+  "checks": {
+    "blind_join_verified": true,
+    "lineage_reconstruction_verified": true,
+    "existing_labels_unchanged": true,
+    "annotation_guard_tests_passed": true,
+    "new_target_qualified_for_training": false
+  },
+  "audit_summary": {
+    "training_cases": 141,
+    "reviewers_agree": 139,
+    "both_match_existing": 138,
+    "ambiguity_flagged": 18,
+    "unique_menus": 78,
+    "unique_descriptions": 211
+  },
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "model_promoted": false,
+  "time_basis_note": "Stage times verify saved audit artifacts and execute guard tests; they do not measure original reviewer work or source reconstruction."
+}

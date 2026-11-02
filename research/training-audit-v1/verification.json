@@ -1,0 +1,40 @@
+{
+  "status": "verified_semantic_join_and_packet_only",
+  "counts": {
+    "training_cases": 141,
+    "categories": {
+      "both_match_existing": 138,
+      "reviewers_disagree_one_matches_existing": 2,
+      "reviewers_agree_different": 1
+    },
+    "reviewers_agree": 139,
+    "triage_cases": 18,
+    "flagged_cases": 18,
+    "ineligible": 0
+  },
+  "checks": {
+    "all_pinned_input_hashes_match": true,
+    "packet_exact141_training_bijection_and_menu_preservation": true,
+    "packet_excludes_gold_source_and_lineage_fields": true,
+    "review_hashes_and_complete_coverage_match_seal": true,
+    "independent_full_set_join_and_categories_reproduced": true,
+    "corpus_hash_unchanged": true
+  },
+  "bound_files_sha256": {
+    "research/training-audit-v1/plan.json": "0fcf82032cb98f8742b7fe03bbc13f06a0d41bb22ec434d0de7aa2bdee096255",
+    "research/training-audit-v1/rubric.json": "53942022de4839be92e88d3dfb2fb0b6bd1947d7df10ad62f4a7d873d38f9822",
+    "research/training-audit-v1/blind-packet.json": "18ec161b3c8d68d6a17118f086f637a7cf1cc30b3298850abd1e4b9f0c14b33b",
+    "research/training-audit-v1/private-join-map.json": "cfe80c379835e2ca89575ac7b34f012ca964338f29f515f27a6fe92887c53e9d",
+    "research/training-audit-v1/blind-review-a.json": "e92516b166388d303d5a5f1faedfb16fef25abc4b3571c15f336e745f0ebc5e7",
+    "research/training-audit-v1/blind-review-b.json": "ac3fb150afa256bed9d61e71d1317174334fdcab4cb7cea3e7eb174c72ec8576",
+    "research/training-audit-v1/reviews-seal.json": "0172e7c01fd336da5e27530d63e232b3eb2fb42a4a37ced8efca9ace9026b39b",
+    "research/training-audit-v1/label-audit.json": "de4c13b1d3e9b5621e8b188269a5b195bf15d5064ada2a1f4fcf49cf0e934042",
+    "research/training-audit-v1/triage.json": "e88e2717edb15ace04ec42c2c3e7093f6d52f30d5f738c863d76dd8f3469d1e4"
+  },
+  "limits": [
+    "Seal demonstrates preserved review bytes, not security isolation or independently proven wall-clock order; fresh-context provenance is process attestation.",
+    "No independent lineage graph reconstruction in this file; structural agent review pending and must not be conflated with packet/join verification.",
+    "The source corpus is immutable and all owner labels retained. No model scoring, protected data access or semantic corrections."
+  ],
+  "next_decision": "Owner contract clarification for mandatory qualifiers and alternative intentions before another training recipe; retain rejected outcomes."
+}

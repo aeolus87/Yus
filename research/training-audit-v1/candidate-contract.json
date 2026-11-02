@@ -1,0 +1,66 @@
+{
+  "policy_id": "literal-capability-v2-draft",
+  "status": "inactive_candidate_clarification",
+  "authority": "Research draft extending owner literal-description-v1; does not override existing labels or owner decisions.",
+  "purpose": "Make operation, required conditions and ambiguous intent explicit before labeling a successor reliability corpus.",
+  "rule": "An action can match an independently requested outcome only when its stated operation and every mandatory qualifier of that outcome are supported by its visible contract. Missing argument values can be clarified later, but absent capability cannot be supplied by imagination.",
+  "rules": [
+    {
+      "id": "independent_outcomes",
+      "rule": "Separate actual independently requested outcomes, not properties or modifiers of one outcome. For air-quality index AND hourly weather, hourly is a required condition of the weather outcome. Plain weather does not establish hourly updates.",
+      "limit": "Reviewers must check outcome extraction; the structural guard cannot detect invented splitting or omitted user conditions."
+    },
+    {
+      "id": "qualifier_evidence",
+      "rule": "Record each requested filter, granularity, output condition or model factor. Every option/outcome judgment explicitly marks each condition explicit, not_claimed, contradicted or unknown, with anchored quotes and reasons. Do not erase a condition because the core operation matches.",
+      "limit": "not_claimed means absent from visible description, not proof that the underlying real API lacks the feature."
+    },
+    {
+      "id": "missing_arguments",
+      "rule": "Missing date, amount, place or item identity is askable later if the described operation supports it. Asking an argument value is distinct from inventing a capability or selecting an unrequested prerequisite."
+    },
+    {
+      "id": "caller_adapters",
+      "rule": "Language/serialization changes count only if a separately documented caller adapter is part of the declared evaluated system. Default is no adapter. Future adapter-present and adapter-absent tasks must be separate, never mixed implicitly."
+    },
+    {
+      "id": "alternative_intents",
+      "rule": "If plausible interpretations require different action sets, mark needs_clarification. Do not union mutually exclusive interpretations as complete gold, and do not silently treat uncertainty as no match."
+    },
+    {
+      "id": "generic_information_access",
+      "rule": "Generic search versus delivery of a specific requested result remains an explicit scope decision. Exclude generic-search ambiguity from a first strict pilot rather than fabricate an agreement-based gold rule; retain it in the gap register."
+    },
+    {
+      "id": "broad_description",
+      "rule": "A broad promise is not automatically a narrow promise. Review whether the specific required condition is established; if not determinable, use unknown and do not qualify the row as a complete valid set."
+    },
+    {
+      "id": "owner_authority",
+      "rule": "Existing owner-reviewed labels, including the bus example, remain unchanged. Any successor target has a new version and separate evidence; never retroactively reinterpret old benchmark scores."
+    }
+  ],
+  "mechanism": {
+    "module": "src/yus/capability_contract.py",
+    "policy_active": false,
+    "status": "Unit-tested inactive annotation-record guard",
+    "checks": [
+      "Exact case/request/menu hash binding",
+      "Every offered action and independently requested outcome judged",
+      "Every declared qualifier accounted for",
+      "Literal evidence anchored to the relevant action description",
+      "Unknown and unclear intention prevented from becoming complete gold"
+    ],
+    "does_not_prove": [
+      "Complete/faithful extraction of requirements from the user request",
+      "Semantic entailment of quoted descriptions",
+      "Human correctness, API execution, population reliability or model improvement"
+    ]
+  },
+  "activation_requirements": [
+    "Two independent reviews under this exact clarified policy, including requirement extraction and capability evidence.",
+    "Explicit disposition of remaining scope decisions; unknown annotations stay unresolved.",
+    "New source-aware split/reservation plan frozen before semantic outcomes/model scores.",
+    "Separate resource and model reliability evaluation; no automatic promotion."
+  ]
+}

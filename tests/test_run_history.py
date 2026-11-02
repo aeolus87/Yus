@@ -122,3 +122,15 @@ def test_refusal_run_shows_failed_calibration_as_diagnostic_only(tmp_path):
     assert detail['checks']['calibration_reliability_passed'] is False
     assert detail['metrics'][0]['label'].startswith('Calibration diagnostic only:')
     assert 'scores' not in json.dumps(detail)
+
+def test_training_audit_counts_are_distinct_from_model_accuracy(tmp_path):
+    history,directory=fixture(tmp_path,'blocked')
+    report=json.loads((directory/'report.json').read_text())
+    report.update(experiment_kind='training_target_audit',reason='Target contract needs clarification',
+                  audit_summary={'training_cases':141,'reviewers_agree':139,'ambiguity_flagged':18},
+                  checks={'new_target_qualified_for_training':False})
+    save(directory/'report.json',report);history.sync(force=True)
+    detail=history.detail(history.list()['runs'][0]['id'])
+    assert detail['outcome']=='Target contract needs clarification'
+    assert detail['metrics'][1]=={'label':'Audit: reviewers agree','value':139,'unit':'count'}
+    assert detail['checks']['new_target_qualified_for_training'] is False

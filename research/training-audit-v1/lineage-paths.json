@@ -1,0 +1,5451 @@
+[
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:1_00000",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:1_00001",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:restaurants1findrestaurants",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:1_00001",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:1_00084",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:restaurants1findrestaurants",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:1_00084",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:20_00000",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_310-132-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:movies",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_875-183-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:media",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:20_00000",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:20_00001",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_310-132-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:movies",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_875-183-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:media",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:20_00001",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:20_00036",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_310-132-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:movies",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_875-183-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:media",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:20_00036",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:40_00099",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_277-128-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:ridesharing2getride",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_396-139-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:events3buyeventtickets",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_485-147-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:hotels",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:40_00099",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:40_00100",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_277-128-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:ridesharing2getride",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_396-139-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:events3buyeventtickets",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_485-147-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:hotels",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:40_00100",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:60_00000",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:rentalcars3getcarsavailable",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_265-127-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:flights",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:60_00000",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:60_00001",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:rentalcars3getcarsavailable",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_265-127-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:flights",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:60_00001",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:60_00002",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:rentalcars3getcarsavailable",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_265-127-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:flights",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:60_00002",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:60_00099",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_277-128-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:ridesharing2getride",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_396-139-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:events",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:60_00099",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:60_00100",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_277-128-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:ridesharing2getride",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_396-139-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:events",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:60_00100",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:60_00101",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_277-128-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:ridesharing2getride",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_396-139-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:events",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:60_00101",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:80_00000",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_440-144-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:services",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:80_00000",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:80_00001",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_440-144-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:services",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:80_00001",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:80_00057",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:rentalcars3getcarsavailable",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_434-142-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:buses",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:80_00057",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:80_00059",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:rentalcars3getcarsavailable",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_434-142-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:buses",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "sgd:80_00059",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "sgd:90_00006",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_277-128-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:ridesharing2getride",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_675-163-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:travel1findattractions",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:90_00006",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:10249",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11531",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:countrydetails",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:12053",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:imagetotextocr",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10249",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:10353",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10560",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:imagesearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:14188",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:video",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11433",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getfutureevents",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:752",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getinfobycity",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10353",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:1044",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11742",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:randomcryptobyid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13339",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getipinformation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1044",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:10928",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11144",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getfieldandfieldinviteid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10393",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:email",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13756",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:2b4a57d53169cc2c27faedf7e8e1657410c51c56101e9cccec272bcba2441f53",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:5465",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:analyzesocialgroupdynamics",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10169",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getipzipcode",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10928",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:10931",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11144",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getfieldandfieldinviteid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10393",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:email",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13756",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:2b4a57d53169cc2c27faedf7e8e1657410c51c56101e9cccec272bcba2441f53",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:5465",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:analyzesocialgroupdynamics",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10023",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:predictforestarea",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10931",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:11288",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:12514",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:sentence",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:14329",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:consultareceitafederal",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11288",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:11893",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13051",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "description:sha256:11a4a60b518bf24989d481468076e5d5982884626aed9faeb35b8576fcd223e1",
+        "role": "description_alias"
+      },
+      {
+        "node": "when2call-sft:11893",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:12295",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:01a4550f705cb3fedb56d94525334ae43dc8e14b15818b83d28fcc430de7175e",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:6579",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:realtimeweatherapi",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13195",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:get5day3hourforecastdata",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:2209",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:currentweatherdataofalocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:12295",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:13348",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_5-3-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:generatepassword",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:12067",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:findfiles",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13348",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:13383",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10394",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:timeseries",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:12805",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:coinsgetfullsizechart",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:8548",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:marketautocomplete",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13383",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:13632",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13632",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:13873",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11697",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:phonenumber",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:4199",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:stickerstrending",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13873",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:14186",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11757",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:tanggalagu",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:4273",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:independentalbums",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:14186",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:14415",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1720",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:competitionsscorers",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3816",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:results",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10878",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:managerlastmatches",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:14415",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:1492",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11144",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getfieldandfieldinviteid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10393",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:email",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13756",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:2b4a57d53169cc2c27faedf7e8e1657410c51c56101e9cccec272bcba2441f53",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:5465",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:analyzesocialgroupdynamics",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11305",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcityfromzipcode",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1492",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:1780",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11144",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getfieldandfieldinviteid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10393",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:email",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13756",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:2b4a57d53169cc2c27faedf7e8e1657410c51c56101e9cccec272bcba2441f53",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:5465",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:analyzesocialgroupdynamics",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10517",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:projectinvestmentgrowth",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1780",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:1894",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11144",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getfieldandfieldinviteid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10393",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:email",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13756",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:2b4a57d53169cc2c27faedf7e8e1657410c51c56101e9cccec272bcba2441f53",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:5465",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:analyzesocialgroupdynamics",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1894",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:1954",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11543",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getvideourls",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1954",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:2408",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:14491",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:actorslistborntoday",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:2408",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:4256",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11144",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getfieldandfieldinviteid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10393",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:email",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13756",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:2b4a57d53169cc2c27faedf7e8e1657410c51c56101e9cccec272bcba2441f53",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:5465",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:analyzesocialgroupdynamics",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:4256",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:4349",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13760",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:newslatestpage",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:12237",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:extract",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:4349",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:4574",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:2335",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:loginuser",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13899",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:exclusivenesscallerid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:4574",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:4686",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:4686",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:4806",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10394",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:timeseries",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:4852",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcompanyhistoricaldata",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:4806",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:5681",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:8552",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:latestrates",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1326",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:quotegetmarginrequirements",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11025",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:generatewallet",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:5681",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:5719",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1226",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getrandomjokebycategory",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:5719",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:6238",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:14328",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:teamslist",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:8066",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:matchschedules",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:8285",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:matchboxscore",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:6238",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:6266",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11144",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getfieldandfieldinviteid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10393",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:email",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13756",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:2b4a57d53169cc2c27faedf7e8e1657410c51c56101e9cccec272bcba2441f53",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:5465",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:analyzesocialgroupdynamics",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10023",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:predictforestarea",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:6266",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:6487",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:14713",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:schedule",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:5347",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:nhlpicks",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:6797",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:teamlastevents",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:6487",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:6682",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_5-3-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:generatepassword",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10056",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:qrcodeimagecopy",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11062",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:qrcode",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11668",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getproduct",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:6682",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:7008",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:01a4550f705cb3fedb56d94525334ae43dc8e14b15818b83d28fcc430de7175e",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:6579",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:realtimeweatherapi",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1650",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:weatherreport",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:8109",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:timezoneapi",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7008",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:7093",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:1146",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:searchnews",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:12745",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getpastevents",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7093",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:7156",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_5-3-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:generatepassword",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10598",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:generaterandomstring",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7156",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:742",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "request:sha256:01a4550f705cb3fedb56d94525334ae43dc8e14b15818b83d28fcc430de7175e",
+        "role": "request_alias"
+      },
+      {
+        "node": "when2call-sft:6579",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:realtimeweatherapi",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13195",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "sgd-domain:get",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call-sft:742",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:7565",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:11543",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:reelsdownloader",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7565",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:7733",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:13186",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getorderbyid",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10259",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:gethostlistversionhostsget",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7733",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:883",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:14110",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:viewsongcopy",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3856",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:userdetails",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:883",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:9677",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:9677",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call-sft:9851",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:14328",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:teamslist",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:9851",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_282-128-5",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_282-128-5",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_458-145-9",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_277-128-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:ridesharing2getride",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_675-163-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:travel1findattractions",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_458-145-9",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_48-18-3",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10692",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:searchbykeyword",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7826",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:productsearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_48-18-3",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_5-3-0",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_5-3-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_51-21-0",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10692",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:searchbykeyword",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7826",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:productsearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_51-21-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_52-21-1",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10692",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:searchbykeyword",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7826",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:productsearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_52-21-1",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_53-22-0",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10692",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:searchbykeyword",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7826",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:productsearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_53-22-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_55-22-2",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10692",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:searchbykeyword",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7826",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:productsearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_55-22-2",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_57-22-4",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_379-136-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:messaging1sharelocation",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_908-187-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:getcurrentweather",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_960-205-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:websearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3202",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:search",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:10692",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:searchbykeyword",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:7826",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:productsearch",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_57-22-4",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:19763d538e8f7503cf0a",
+    "root_training_unit": "sgd:1_00000",
+    "target_training_unit": "when2call:live_multiple_608-159-1",
+    "path": [
+      {
+        "node": "sgd:1_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "sgd-domain:restaurants",
+        "role": "sgd-domain_alias"
+      },
+      {
+        "node": "when2call:live_multiple_277-128-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:ridesharing2getride",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_396-139-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "api:events3buyeventtickets",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_608-159-1",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00000",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00001",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00001",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00002",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00002",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00005",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00005",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00008",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00008",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00009",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00009",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00011",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00011",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00013",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00013",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00014",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00014",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00017",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00017",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00018",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00018",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00019",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00019",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00021",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00021",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00022",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00022",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00023",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00023",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00024",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00024",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00026",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00026",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00027",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00027",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00029",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00029",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00031",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00031",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00033",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00033",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00034",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00034",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00040",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00040",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00042",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00042",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00043",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00043",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00044",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00044",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00045",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00045",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00047",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00047",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00056",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00056",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00058",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00058",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00060",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00060",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00063",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00063",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00064",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00064",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00065",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00065",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00066",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00066",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00072",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00072",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00073",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00073",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00074",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00074",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00076",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00076",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00078",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00078",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00079",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00079",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00080",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00080",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00081",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00081",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00088",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00088",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00089",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00089",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00091",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00091",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00092",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00092",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:ace392e851e77e4c264b",
+    "root_training_unit": "sgd:40_00000",
+    "target_training_unit": "sgd:40_00095",
+    "path": [
+      {
+        "node": "sgd:40_00000",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:banks1checkbalance",
+        "role": "api_alias"
+      },
+      {
+        "node": "sgd:40_00095",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_124-47-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_125-47-1",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_125-47-1",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_193-87-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_28-8-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "description:sha256:8fb146e0b72edf50312fb305ffa6b6c1db87e7aef16c893faad87dea9ed292b3",
+        "role": "description_alias"
+      },
+      {
+        "node": "when2call:live_multiple_193-87-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_194-87-1",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_28-8-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "description:sha256:8fb146e0b72edf50312fb305ffa6b6c1db87e7aef16c893faad87dea9ed292b3",
+        "role": "description_alias"
+      },
+      {
+        "node": "when2call:live_multiple_194-87-1",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_195-87-2",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_28-8-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "description:sha256:8fb146e0b72edf50312fb305ffa6b6c1db87e7aef16c893faad87dea9ed292b3",
+        "role": "description_alias"
+      },
+      {
+        "node": "when2call:live_multiple_195-87-2",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_27-7-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_27-7-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_29-9-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_29-9-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_30-10-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_30-10-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_31-10-1",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_31-10-1",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_multiple_32-10-2",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_32-10-2",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_simple_47-20-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:multiply",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_simple_47-20-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:4e4f20694ebb86a4237c",
+    "root_training_unit": "when2call:live_multiple_124-47-0",
+    "target_training_unit": "when2call:live_simple_68-32-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_124-47-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:add",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_28-8-0",
+        "role": "off_packet_native_connector"
+      },
+      {
+        "node": "description:sha256:8fb146e0b72edf50312fb305ffa6b6c1db87e7aef16c893faad87dea9ed292b3",
+        "role": "description_alias"
+      },
+      {
+        "node": "when2call:live_multiple_193-87-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:sum",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_simple_68-32-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": true,
+    "contains_off_packet_native_connector": true
+  },
+  {
+    "group": "bundle:46d1b4b7b7848facb009",
+    "root_training_unit": "when2call:live_multiple_1005-234-0",
+    "target_training_unit": "when2call:live_multiple_1005-234-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_1005-234-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "bundle:46d1b4b7b7848facb009",
+    "root_training_unit": "when2call:live_multiple_1005-234-0",
+    "target_training_unit": "when2call:live_multiple_1028-256-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_1005-234-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:hostagentapihostagentapisearchhostagents",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_1028-256-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "bundle:46d1b4b7b7848facb009",
+    "root_training_unit": "when2call:live_multiple_187-82-0",
+    "target_training_unit": "when2call:live_multiple_187-82-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_187-82-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "bundle:46d1b4b7b7848facb009",
+    "root_training_unit": "when2call:live_multiple_187-82-0",
+    "target_training_unit": "when2call:live_multiple_188-82-1",
+    "path": [
+      {
+        "node": "when2call:live_multiple_187-82-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:holdingsget13fhr",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_188-82-1",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "bundle:46d1b4b7b7848facb009",
+    "root_training_unit": "when2call-sft:1218",
+    "target_training_unit": "when2call-sft:1218",
+    "path": [
+      {
+        "node": "when2call-sft:1218",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "bundle:46d1b4b7b7848facb009",
+    "root_training_unit": "when2call-sft:1218",
+    "target_training_unit": "when2call-sft:3635",
+    "path": [
+      {
+        "node": "when2call-sft:1218",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:toppopularposts",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:3635",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "bundle:46d1b4b7b7848facb009",
+    "root_training_unit": "when2call-sft:1218",
+    "target_training_unit": "when2call-sft:9507",
+    "path": [
+      {
+        "node": "when2call-sft:1218",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:toppopularposts",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call-sft:9507",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "bundle:46d1b4b7b7848facb009",
+    "root_training_unit": "when2call:live_multiple_909-188-0",
+    "target_training_unit": "when2call:live_multiple_909-188-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_909-188-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:58a67aaad77111176767",
+    "root_training_unit": "when2call:live_multiple_36-12-0",
+    "target_training_unit": "when2call:live_multiple_36-12-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_36-12-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:58a67aaad77111176767",
+    "root_training_unit": "when2call:live_multiple_36-12-0",
+    "target_training_unit": "when2call:live_multiple_37-13-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_36-12-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:todoadd",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_multiple_37-13-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:58a67aaad77111176767",
+    "root_training_unit": "when2call:live_multiple_36-12-0",
+    "target_training_unit": "when2call:live_simple_53-24-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_36-12-0",
+        "role": "training_unit"
+      },
+      {
+        "node": "api:todoadd",
+        "role": "api_alias"
+      },
+      {
+        "node": "when2call:live_simple_53-24-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:1713fc890944ee6e178b",
+    "root_training_unit": "when2call:live_multiple_10-4-2",
+    "target_training_unit": "when2call:live_multiple_10-4-2",
+    "path": [
+      {
+        "node": "when2call:live_multiple_10-4-2",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  },
+  {
+    "group": "train:d2b7494f841fd2d20a12",
+    "root_training_unit": "when2call:live_multiple_44-17-0",
+    "target_training_unit": "when2call:live_multiple_44-17-0",
+    "path": [
+      {
+        "node": "when2call:live_multiple_44-17-0",
+        "role": "training_unit"
+      }
+    ],
+    "contains_nontraining_native_connector": false,
+    "contains_off_packet_native_connector": false
+  }
+]

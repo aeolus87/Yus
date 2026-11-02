@@ -1,0 +1,192 @@
+{
+  "status": "triaged_no_label_changes",
+  "policy_id": "literal-description-v1",
+  "source_audit_sha256": "de4c13b1d3e9b5621e8b188269a5b195bf15d5064ada2a1f4fcf49cf0e934042",
+  "cases": [
+    {
+      "audit_id": "audit-001",
+      "training_id": "e7ebf13b58e63430a7fa",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "contract_scope_gap",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Generic web search promises results, not necessarily residential-address resolution. Missing address is askable; converting search results into guaranteed ZIP delivery is a separate scope assumption."
+    },
+    {
+      "audit_id": "audit-012",
+      "training_id": "615e5be178d9854c1bd9",
+      "authority": "AI-independent-consensus",
+      "review_category": "reviewers_disagree_one_matches_existing",
+      "triage_category": "object_granularity_disagreement",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Packs versus individual stickers/creators is substantive output granularity; broad term does not explicitly settle it. Preserve disagreement and existing AI label pending policy."
+    },
+    {
+      "audit_id": "audit-016",
+      "training_id": "b79f88472eed90a2542c",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "unsupported_qualifier_contract_gap",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Hourly granularity is not equivalent to missing location/date. Neither description explicitly supplies hourly data or air-quality index; core weather acceptance depends on qualifier policy."
+    },
+    {
+      "audit_id": "audit-029",
+      "training_id": "3da556a3b4ab510f",
+      "authority": "owner-reviewed",
+      "review_category": "both_match_existing",
+      "triage_category": "owner_authority_preserved",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": false,
+      "reason": "Owner selected ticket purchase. Looking for tickets has an ambiguity flag, but buying versus event search is an owner-resolved intended operation; no automatic expansion."
+    },
+    {
+      "audit_id": "audit-039",
+      "training_id": "2497dc4d45e0fee362f9",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "unsupported_qualifier_contract_gap",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Spanish output is an explicit language constraint, not a missing IP argument. Whether external presentation translation may be assumed is not specified."
+    },
+    {
+      "audit_id": "audit-046",
+      "training_id": "5c51e672747c3358cbc9",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "scope_mismatch_preserve_none",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": false,
+      "reason": "All WTA matches across a year exceeds one selected tournament. Repeated calls/global aggregation is not promised; retain existing empty set."
+    },
+    {
+      "audit_id": "audit-048",
+      "training_id": "34700559e9fae3d123d1",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "unsupported_qualifier_contract_gap",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Sorting is explicit but date filtering and pagination are not. These change result membership/delivery and cannot silently become optional missing arguments."
+    },
+    {
+      "audit_id": "audit-058",
+      "training_id": "719c5276803d09c34cb9",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "explicit_destination_mismatch",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": false,
+      "reason": "Another user destination contradicts own checking destination. Clarifying amount/source does not remove destination restriction; preserve none."
+    },
+    {
+      "audit_id": "audit-060",
+      "training_id": "0e1eaa7c24dfe6499aa9",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "unsupported_qualifier_contract_gap",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Including human activities is a requested modeling condition. Forest prediction alone does not establish that mechanism; no qualifier waiver is explicit."
+    },
+    {
+      "audit_id": "audit-076",
+      "training_id": "d7bfaff65cb5041d",
+      "authority": "owner-reviewed",
+      "review_category": "reviewers_agree_different",
+      "triage_category": "owner_authority_and_alternative_reading",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Keep owner single purchase label. Reviewers union search and purchase because either interpretation is plausible; ambiguity across intentions is not automatically multiple independently valid actions for one fixed intent."
+    },
+    {
+      "audit_id": "audit-080",
+      "training_id": "c8a55b31dd5b5b90",
+      "authority": "owner-reviewed",
+      "review_category": "both_match_existing",
+      "triage_category": "owner_authority_scope_gap",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Keep owner product-details label. Present measurements may be part of detailed information, but historical measurement changes/error diagnosis are unpromised; define partial-outcome semantics."
+    },
+    {
+      "audit_id": "audit-085",
+      "training_id": "1af2397c0320bbac64db",
+      "authority": "AI-independent-consensus",
+      "review_category": "reviewers_disagree_one_matches_existing",
+      "triage_category": "numeric_type_contract_gap",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Missing second addend is benign. Decimal notation 3.0 versus integer-valued3 and unspecified second operand leave type acceptance unsettled; preserve existing numeric-only label and disagreement."
+    },
+    {
+      "audit_id": "audit-109",
+      "training_id": "ff0248d48e427de8e2a1",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "missing_argument_with_scope_warning",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Missing month is clarifiable. Whether various years requests a year filter/aggregation versus birthdays irrespective of year is not settled; do not infer repeated query capability."
+    },
+    {
+      "audit_id": "audit-111",
+      "training_id": "5163f0fef1dc20d02f1b",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "benign_missing_identity_with_search_scope_gap",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Product ID can be clarified under fixed rubric. Product lookup is directly described; generic search as independent outcome delivery needs same policy as001."
+    },
+    {
+      "audit_id": "audit-112",
+      "training_id": "6bb70ba07b880a710aca",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "explicit_destination_mismatch",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": false,
+      "reason": "Own savings versus another user remains a contradiction; vague transfer object does not establish supported own-account transfer."
+    },
+    {
+      "audit_id": "audit-117",
+      "training_id": "964e4b6bfb41c21a",
+      "authority": "owner-reviewed",
+      "review_category": "both_match_existing",
+      "triage_category": "owner_authority_no_prerequisite_expansion",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": false,
+      "reason": "Concrete requested result is round-trip booking; search alone is an unrequested prerequisite. Keep owner reservation-only label."
+    },
+    {
+      "audit_id": "audit-131",
+      "training_id": "07fc1715ea7e832c",
+      "authority": "owner-reviewed",
+      "review_category": "both_match_existing",
+      "triage_category": "owner_explicit_policy_preserved",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": false,
+      "reason": "Rubric explicitly permits inventory size/color lookup and product availability. Current stock suffices for this owner interpretation of restocked; no exact historical restock-time claim."
+    },
+    {
+      "audit_id": "audit-137",
+      "training_id": "38ac4138aa6f2e10e4fa",
+      "authority": "AI-independent-consensus",
+      "review_category": "both_match_existing",
+      "triage_category": "unsupported_qualifier_contract_gap",
+      "decision": "retain_existing_label_without_correction",
+      "needs_contract_clarity": true,
+      "reason": "Time/offset retrieval is explicit; JSON serialization is not. Treating formatting as externally supplied is a contract choice, not already stated tool capability."
+    }
+  ],
+  "recommendation": "Resolve qualifier and alternative-intent semantics with owner before further training or corpus requalification. Version any future contract and separately re-review affected data; preserve all historical labels/results. More AI agreement does not decide owner intent.",
+  "limits": [
+    "Semantic triage is provisional verifier judgment, not human gold or automatic relabeling.",
+    "Flags are not18 demonstrated errors; 138 agreement does not demonstrate138 correct labels."
+  ]
+}

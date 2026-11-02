@@ -1,0 +1,1526 @@
+{
+  "packet_sha256": "18ec161b3c8d68d6a17118f086f637a7cf1cc30b3298850abd1e4b9f0c14b33b",
+  "reviewer": "isolated-b",
+  "scope": "request/full-menu only, labels/scores/sources hidden",
+  "reviews": [
+    {
+      "id": "audit-001",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "Web search can look up a residential ZIP; IP geolocation does not establish a house ZIP.",
+      "ambiguity_flags": [
+        "missing external context"
+      ],
+      "requested_operation": "find residential ZIP code",
+      "coverage_condition": "Perform a Google search and retrieve the search results using the specified parameters."
+    },
+    {
+      "id": "audit-002",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve current timezone time capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve current timezone time",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-003",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve top Korean BTS songs capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve top Korean BTS songs",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-004",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-005",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-006",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve dataset variable list capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve dataset variable list",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-007",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-008",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers buy match tickets. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "buy match tickets",
+      "coverage_condition": "Buy tickets for an event"
+    },
+    {
+      "id": "audit-009",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested find Southern restaurant with outdoor seating capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "find Southern restaurant with outdoor seating",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-010",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-011",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find general practitioner. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find general practitioner",
+      "coverage_condition": "Find a medical service provider based on their location and speciality"
+    },
+    {
+      "id": "audit-012",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "Trending stickers is broad enough to retrieve sticker content; grouping as packs is not explicit.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "retrieve trending sticker packs",
+      "coverage_condition": "Fetches trending stickers or creators from the Mojitok sticker store API."
+    },
+    {
+      "id": "audit-013",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve company 10-Q report. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve company 10-Q report",
+      "coverage_condition": "Retrieves the 10-Q reports, which are the quarterly financial reports of a specified company."
+    },
+    {
+      "id": "audit-014",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested explain LangFuse usage capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "explain LangFuse usage",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-015",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve recent host snapshots. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve recent host snapshots",
+      "coverage_condition": "Retrieves a list of host agent snapshots based on the given query parameters."
+    },
+    {
+      "id": "audit-016",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "Local weather data broadly covers weather updates; hourly granularity and air quality are not explicitly promised.",
+      "ambiguity_flags": [
+        "unstated condition"
+      ],
+      "requested_operation": "retrieve air quality and hourly weather",
+      "coverage_condition": "Fetches local weather data using the World Weather Online API."
+    },
+    {
+      "id": "audit-017",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-018",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve LinkedIn company data capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve LinkedIn company data",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-019",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-020",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve event fan rating capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve event fan rating",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-021",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-022",
+      "valid_option_ids": [
+        "choice-1",
+        "choice-2",
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected descriptions explicitly cover check white iPhone availability. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "check white iPhone availability",
+      "coverage_condition": "Retrieve detailed information about a specific product, including color and size availability.; Search for products in the inventory based on specified criteria such as category, color, and size.; Manage inventory-related queries, including checking product availability, stock levels for different sizes and colors, and bulk availability."
+    },
+    {
+      "id": "audit-023",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested multiply two integers capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "multiply two integers",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-024",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-025",
+      "valid_option_ids": [
+        "choice-1",
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected descriptions explicitly cover check red skirt availability. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "check red skirt availability",
+      "coverage_condition": "Retrieve detailed information about a specific product, including color and size availability.; Manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability."
+    },
+    {
+      "id": "audit-026",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find restaurant. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find restaurant",
+      "coverage_condition": "Find a restaurant of a particular cuisine in a city"
+    },
+    {
+      "id": "audit-027",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-028",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested find free child-friendly attractions capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "find free child-friendly attractions",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-029",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "Ticket purchase covers obtaining tickets; merely finding events does not return tickets.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "obtain event tickets",
+      "coverage_condition": "Buy tickets for an event"
+    },
+    {
+      "id": "audit-030",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers calculate remaining money after donation. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "calculate remaining money after donation",
+      "coverage_condition": "Subtracts the second integer from the first integer and returns the result."
+    },
+    {
+      "id": "audit-031",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers create scheduled todo. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "create scheduled todo",
+      "coverage_condition": "Adds a new item to the to-do list with the specified content."
+    },
+    {
+      "id": "audit-032",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-033",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve current host snapshots. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve current host snapshots",
+      "coverage_condition": "Query the host agent snapshots based on the provided parameters to retrieve relevant data."
+    },
+    {
+      "id": "audit-034",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-035",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-036",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested detect profanity capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "detect profanity",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-037",
+      "valid_option_ids": [
+        "choice-5"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find LangFuse information and usage. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find LangFuse information and usage",
+      "coverage_condition": "Performs a search using the Duck Duck Go Search API. It is useful for retrieving answers to questions about current events. The input is a search query string, and the output is a JSON array containing the search results."
+    },
+    {
+      "id": "audit-038",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-039",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "IP information retrieval matches the information request; Spanish output is not explicit.",
+      "ambiguity_flags": [
+        "unstated condition"
+      ],
+      "requested_operation": "retrieve IP information in Spanish",
+      "coverage_condition": "Fetches information about a given IP address using the Toolbench API."
+    },
+    {
+      "id": "audit-040",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-041",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-042",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve future Azure events capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve future Azure events",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-043",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers reserve selected hotel. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "reserve selected hotel",
+      "coverage_condition": "Reserve a selected hotel for given dates"
+    },
+    {
+      "id": "audit-044",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-045",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-046",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "One selected tournament is narrower than all WTA matches across the year.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "retrieve all WTA matches in a year",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-047",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find restaurant. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find restaurant",
+      "coverage_condition": "Find a restaurant of a particular cuisine in a city"
+    },
+    {
+      "id": "audit-048",
+      "valid_option_ids": [
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "Host retrieval explicitly orders by request count; date filtering and pagination are unspecified.",
+      "ambiguity_flags": [
+        "unstated condition"
+      ],
+      "requested_operation": "retrieve filtered sorted paginated EcoIndex hosts",
+      "coverage_condition": "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made."
+    },
+    {
+      "id": "audit-049",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve 13F-HR filings. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve 13F-HR filings",
+      "coverage_condition": "Retrieves the 13F-HR filings that detail the holdings of investors, hedge funds, or companies. The 13F-HR report provides insight into the investment activities and stock portfolios of institutional investment managers."
+    },
+    {
+      "id": "audit-050",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-051",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-052",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested calculate remaining money after donation capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "calculate remaining money after donation",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-053",
+      "valid_option_ids": [
+        "choice-3"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve stock autocomplete suggestions. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve stock autocomplete suggestions",
+      "coverage_condition": "Fetch auto-complete suggestions for stock market queries."
+    },
+    {
+      "id": "audit-054",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-055",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve Twitter misinformation score capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve Twitter misinformation score",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-056",
+      "valid_option_ids": [
+        "choice-3"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve popular Reddit posts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve popular Reddit posts",
+      "coverage_condition": "Fetches the top popular posts from Reddit based on the specified time frame."
+    },
+    {
+      "id": "audit-057",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "Two-operand addition does not directly compute three equal gifts; no multiplication is offered.",
+      "ambiguity_flags": [],
+      "requested_operation": "calculate three equal monetary gifts",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-058",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "Transfer explicitly targets another user, whereas the requested destination is the requester’s own account.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "transfer to own checking account",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-059",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve Twitter misinformation score capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve Twitter misinformation score",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-060",
+      "valid_option_ids": [
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "Forest-area prediction directly matches; explicit inclusion of human activities is unspecified.",
+      "ambiguity_flags": [
+        "unstated condition"
+      ],
+      "requested_operation": "predict forest area change including human activities",
+      "coverage_condition": "Predicts the change in forest area over a specified number of years."
+    },
+    {
+      "id": "audit-061",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested search trending Amazon DE items capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "search trending Amazon DE items",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-062",
+      "valid_option_ids": [
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers analyze group social dynamics. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "analyze group social dynamics",
+      "coverage_condition": "Analyzes the social dynamics within a group based on the personality traits and group size."
+    },
+    {
+      "id": "audit-063",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-064",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find social profile links. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find social profile links",
+      "coverage_condition": "Search for social profile links based on a given query or keywords."
+    },
+    {
+      "id": "audit-065",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve current metric Shanghai weather capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve current metric Shanghai weather",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-066",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-067",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve latest YouTube channel videos capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve latest YouTube channel videos",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-068",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-069",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve Target product recommendations capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve Target product recommendations",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-070",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-071",
+      "valid_option_ids": [
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve MMA event statistics. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve MMA event statistics",
+      "coverage_condition": "Fetch statistics for a specific MMA event using the given event ID."
+    },
+    {
+      "id": "audit-072",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find movie. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find movie",
+      "coverage_condition": "Find movies by genre and optionally director"
+    },
+    {
+      "id": "audit-073",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve artist details capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve artist details",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-074",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-075",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-076",
+      "valid_option_ids": [
+        "choice-1",
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "Get me a bus can mean finding a journey or obtaining its ticket, so both are retained.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "find or book bus journey",
+      "coverage_condition": "Find a bus journey for a given pair of cities; Buy tickets for a bus journey"
+    },
+    {
+      "id": "audit-077",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-078",
+      "valid_option_ids": [
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers analyze group social dynamics. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "analyze group social dynamics",
+      "coverage_condition": "Analyzes the social dynamics within a group based on the personality traits and group size."
+    },
+    {
+      "id": "audit-079",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested search themed music capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "search themed music",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-080",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "Detailed product information is broad enough to cover measurements; historical changes or error diagnosis are not explicit.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "check product measurements and possible changes or error",
+      "coverage_condition": "Retrieve detailed information about a specific product, including color and size availability."
+    },
+    {
+      "id": "audit-081",
+      "valid_option_ids": [
+        "choice-2",
+        "choice-5"
+      ],
+      "eligibility": "eligible",
+      "reason": "Transaction summaries and statement overviews are independently requested; raw lists, counts, and identity operations do not provide these outcomes.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve bank statement overview and transaction summary",
+      "coverage_condition": "Generates a summary of financial transactions over a given period, including individual transactions and totals.; Provides an overview of a bank statement, including account information and a summary of transactions for a specific period."
+    },
+    {
+      "id": "audit-082",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers multiply number of friends by gift amount. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "multiply number of friends by gift amount",
+      "coverage_condition": "Calculates the product of two integers."
+    },
+    {
+      "id": "audit-083",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find doctor. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find doctor",
+      "coverage_condition": "Find a medical service provider based on their location and speciality"
+    },
+    {
+      "id": "audit-084",
+      "valid_option_ids": [
+        "choice-1",
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected descriptions explicitly cover create shopping todo. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "create shopping todo",
+      "coverage_condition": "Adds a new item to the to-do list with the specified content.; Adds a new item to the to-do list for tracking and further processing."
+    },
+    {
+      "id": "audit-085",
+      "valid_option_ids": [
+        "choice-3"
+      ],
+      "eligibility": "eligible",
+      "reason": "Numeric addition explicitly accommodates the supplied 3.0; integer-only descriptions do not establish decimal-input support.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "add another value to 3.0",
+      "coverage_condition": "Calculate the sum of two numeric values."
+    },
+    {
+      "id": "audit-086",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested find theater event capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "find theater event",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-087",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-088",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-089",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested stop washing machine capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "stop washing machine",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-090",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers buy event tickets. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "buy event tickets",
+      "coverage_condition": "Buy tickets for an event"
+    },
+    {
+      "id": "audit-091",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested simulate inventory database query capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "simulate inventory database query",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-092",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve application details in Spanish capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve application details in Spanish",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-093",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve stock recommendation trends capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve stock recommendation trends",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-094",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve stock margin requirements capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve stock margin requirements",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-095",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-096",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-097",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested delete todo by content capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "delete todo by content",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-098",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers perform localized paginated Yahoo search. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "perform localized paginated Yahoo search",
+      "coverage_condition": "Performs a search query on the specified search engine using given parameters and returns the response as JSON or text."
+    },
+    {
+      "id": "audit-099",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find local attractions. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find local attractions",
+      "coverage_condition": "Browse attractions in a given city"
+    },
+    {
+      "id": "audit-100",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-101",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers order Safeway groceries. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "order Safeway groceries",
+      "coverage_condition": "Order specified items from a Safeway location."
+    },
+    {
+      "id": "audit-102",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve random constrained mlem image capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve random constrained mlem image",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-103",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve latest 9gag user posts capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve latest 9gag user posts",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-104",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-105",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find movies. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find movies",
+      "coverage_condition": "Find movies by genre and optionally director"
+    },
+    {
+      "id": "audit-106",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested retrieve football match predictions capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve football match predictions",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-107",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested multiply two integers capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "multiply two integers",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-108",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-109",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "Birthday lookup covers the first day once the missing month is clarified; a birth-year filter is unspecified.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "list actors born on first day",
+      "coverage_condition": "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform."
+    },
+    {
+      "id": "audit-110",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-111",
+      "valid_option_ids": [
+        "choice-1",
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "Product information directly matches; general web search can also retrieve information about the described product.",
+      "ambiguity_flags": [
+        "missing external context"
+      ],
+      "requested_operation": "retrieve product information",
+      "coverage_condition": "Fetches a product's information from the API using the given product ID.; Performs a text search on the web using the Google Search JSON API and returns search results in JSON format."
+    },
+    {
+      "id": "audit-112",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "The offered transfer is to another user; the requester names their own savings and leaves the object vague.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "transfer unspecified object to own savings account",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-113",
+      "valid_option_ids": [
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers search round-trip flights. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "search round-trip flights",
+      "coverage_condition": "Search for round-trip flights to a destination"
+    },
+    {
+      "id": "audit-114",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "The bare word python does not state a year-fact capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve random year fact",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-115",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find movies. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find movies",
+      "coverage_condition": "Find movies by genre and optionally director"
+    },
+    {
+      "id": "audit-116",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-117",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The concrete requested outcome is booking a round-trip flight; search alone is a prerequisite.",
+      "ambiguity_flags": [
+        "scope ambiguity"
+      ],
+      "requested_operation": "reserve round-trip flight",
+      "coverage_condition": "Reserve a round-trip flight"
+    },
+    {
+      "id": "audit-118",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve order status. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve order status",
+      "coverage_condition": "Check the current status of an order by providing the order ID and the name of the product ordered."
+    },
+    {
+      "id": "audit-119",
+      "valid_option_ids": [
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve city for ZIP code. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve city for ZIP code",
+      "coverage_condition": "Retrieves the city name for a given ZIP code using the Ziptastic API."
+    },
+    {
+      "id": "audit-120",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-121",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers multiply supplied operands. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "multiply supplied operands",
+      "coverage_condition": "Multiplies two integers and returns the result."
+    },
+    {
+      "id": "audit-122",
+      "valid_option_ids": [],
+      "eligibility": "eligible",
+      "reason": "No offered description states the requested check bulk product stock capability.",
+      "ambiguity_flags": [],
+      "requested_operation": "check bulk product stock",
+      "coverage_condition": "No independent offered capability matches the literal requested outcome."
+    },
+    {
+      "id": "audit-123",
+      "valid_option_ids": [
+        "choice-3"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers retrieve latest TikTok user videos. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "retrieve latest TikTok user videos",
+      "coverage_condition": "Fetches the post videos of a TikTok user using the specified parameters."
+    },
+    {
+      "id": "audit-124",
+      "valid_option_ids": [
+        "choice-4"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers generate string excluding lowercase characters. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "generate string excluding lowercase characters",
+      "coverage_condition": "Generates a random string of specified length and character types."
+    },
+    {
+      "id": "audit-125",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers verify YouTube video existence by publisher and tags. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "verify YouTube video existence by publisher and tags",
+      "coverage_condition": "Verify the existence of YouTube videos based on their title, publisher, and associated tags."
+    },
+    {
+      "id": "audit-126",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find bus journey. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find bus journey",
+      "coverage_condition": "Find a bus journey for a given pair of cities"
+    },
+    {
+      "id": "audit-127",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-128",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-129",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-130",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-131",
+      "valid_option_ids": [
+        "choice-1",
+        "choice-3"
+      ],
+      "eligibility": "eligible",
+      "reason": "Size/color availability details and inventory search both establish current availability under the rubric.",
+      "ambiguity_flags": [],
+      "requested_operation": "check product restocking in sizes M and L",
+      "coverage_condition": "Retrieve detailed information about a specific product, including color and size availability.; Search for products in the inventory based on specified criteria such as category, color, and size."
+    },
+    {
+      "id": "audit-132",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-133",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find Python files in directory. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find Python files in directory",
+      "coverage_condition": "Finds all files with a specific extension in a directory and its subdirectories."
+    },
+    {
+      "id": "audit-134",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-135",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers reserve hotel. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "reserve hotel",
+      "coverage_condition": "Reserve a selected hotel for given dates"
+    },
+    {
+      "id": "audit-136",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers search dated round-trip flights. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "search dated round-trip flights",
+      "coverage_condition": "Search for round-trip flights to a destination"
+    },
+    {
+      "id": "audit-137",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The time-and-offset capability is explicit; JSON serialization is unspecified.",
+      "ambiguity_flags": [
+        "unstated condition"
+      ],
+      "requested_operation": "retrieve local time and UTC offset",
+      "coverage_condition": "Retrieves the current local time and UTC offset hour and minute for a specified location."
+    },
+    {
+      "id": "audit-138",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers find restaurant. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "find restaurant",
+      "coverage_condition": "Find a restaurant of a particular cuisine in a city"
+    },
+    {
+      "id": "audit-139",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-140",
+      "valid_option_ids": [
+        "choice-2"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    },
+    {
+      "id": "audit-141",
+      "valid_option_ids": [
+        "choice-1"
+      ],
+      "eligibility": "eligible",
+      "reason": "The selected description explicitly covers transfer money between bank accounts. Other options do not independently deliver it.",
+      "ambiguity_flags": [],
+      "requested_operation": "transfer money between bank accounts",
+      "coverage_condition": "Transfer money from one bank account to another user's account"
+    }
+  ]
+}

@@ -12,13 +12,22 @@ const definitions=[
  ['Check new examples',['development-baseline','development-candidate','calibration'],'Check examples that were not used to teach the model.'],
  ['Final test',['evaluation-baseline','evaluation-candidate'],'Measure the original and new models on the reserved final test.']
 ];
-function name(r){const n=r.name||'';if(n.startsWith('frozen-picker-'))return `Refusal check · attempt ${Number(n.split('-').at(-1))}`;if(n.startsWith('applicability-bce-'))return `Model experiment #${Number(n.split('-').at(-1))}`;if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('seed-contract-repair-'))return 'Data check · repaired seed';if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
+function name(r){const n=r.name||'';if(n.startsWith('training-audit-'))return 'Training reliability audit';if(n.startsWith('frozen-picker-'))return `Refusal check · attempt ${Number(n.split('-').at(-1))}`;if(n.startsWith('applicability-bce-'))return `Model experiment #${Number(n.split('-').at(-1))}`;if(n.startsWith('engineering-smoke-'))return `Setup check #${Number(n.split('-').at(-1))}`;if(n.startsWith('seed-contract-repair-'))return 'Data check · repaired seed';if(n.startsWith('source-gate-'))return n.endsWith('final')?'Data check · latest':'Data check · first attempt';if(r.kind==='data_audit')return 'Training-label review';if(n.includes('entailment'))return 'Smaller model test';if(n.includes('MiniLM'))return 'Original model test';return n;}
 function state(stages){return stages.some(s=>s.status==='failed')?'failed':stages.some(s=>s.status==='blocked')?'blocked':stages.length&&stages.every(s=>s.status==='passed')?'passed':stages.length?'pending':'unreached';}
 function step(title,raw,description){return {title,raw,description,status:state(raw),seconds:raw.length&&raw.every(s=>typeof s.seconds==='number')?raw.reduce((a,s)=>a+s.seconds,0):null};}
 function flow(r){let nodes=[],note='Follow the arrows. Click a step for details. These are grouped phases; individual scoring jobs can be interleaved.';
  if(r.kind==='engineering_smoke'){
  const defs=[['Lock the setup',['freeze'],definitions[2][2]],['Try a tiny practice batch',['smoke'],'Use artificial requests to test learning, saving and loading. This measures the machinery, not accuracy.']];
  if(r.stages.some(s=>s.name.startsWith('smoke-score')||s.name==='smoke-binding'))defs.push(['Remember the saved model',['smoke-binding'],'Record the saved model fingerprint so later checks use the same files.'],['Check the original model',['smoke-score-baseline'],'Load and score the original model in a fresh process.'],['Check the saved test model',['smoke-score-candidate'],'Load and score the saved practice model in a fresh process.']);
+ nodes=defs.map(([t,keys,d])=>step(t,r.stages.filter(s=>keys.includes(s.name)),d));
+ }else if(r.stages.some(s=>s.name==='label_audit')){
+ const defs=[
+ ['Check blind labels',['label_audit'],'Verify two isolated reviews of every training request, with existing answers and model scores hidden. Agreement is not proof of correctness.'],
+ ['Trace source links',['lineage_audit'],'Verify why source records share a training group. Shared tool names and menus can join different capabilities.'],
+ ['Check training coverage',['coverage_audit'],'Count distinct requests, descriptions and menus; inspect repeated situations and required conditions.'],
+ ['Test annotation rules',['contract_guard'],'Test an inactive guard for complete condition judgments, anchored evidence and unresolved intent. Software tests do not prove semantic truth.'],
+ ['Check training readiness',['target_contract'],'A clarified target and new collection plan must be qualified before another model run. Existing labels and splits stay fixed.'],
+ ['Train the next model',[],'No model training belongs to this audit. This step has not run.']];
  nodes=defs.map(([t,keys,d])=>step(t,r.stages.filter(s=>keys.includes(s.name)),d));
  }else if(r.stages.some(s=>s.name==='training_features')){
  const defs=[

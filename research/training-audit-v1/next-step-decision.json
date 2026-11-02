@@ -1,0 +1,28 @@
+{
+  "status": "audit_complete_target_clarification_required_before_training",
+  "decision": "Stabilize the capability/qualifier target before another learner or bulk collection. Keep the current model and all old labels/splits.",
+  "evidence": {
+    "blind_complete_set_agreement": "139/141; not human-gold accuracy",
+    "both_match_existing": "138/141; not a label-error estimate",
+    "flagged": 18,
+    "reviewer_set_disagreements": 2,
+    "shared_departure_from_existing": 1,
+    "qualifier_policy_examples": [
+      "audit-016",
+      "audit-039",
+      "audit-048",
+      "audit-060",
+      "audit-137"
+    ],
+    "group_interpretation_correction": "68-row group spans41 training-only components and many operations; 48-row group repeats one banking menu. 82%in2groups does not imply only2capabilities.",
+    "coverage": "141 unique requests/source units,78 exact unordered menus,211 exact descriptions."
+  },
+  "completed_fix": "Added inactive qualifier-evidence annotation guard and concrete clarified-contract/collection drafts. No existing labels or model outcomes changed.",
+  "not_done": [
+    "No new model training/scoring",
+    "No policy activation or automatic owner-label change",
+    "No newly collected corpus or qualified fresh benchmark",
+    "No accuracy/speed/population reliability improvement claim"
+  ],
+  "next_execution": "Review the draft contract on a bounded source-grounded pilot with independent provenance and reservations; qualify it before choosing and fitting an interaction-aware method."
+}

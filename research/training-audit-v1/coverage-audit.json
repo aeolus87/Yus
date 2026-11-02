@@ -1,0 +1,462 @@
+{
+  "scope": "Only existing141training examples and sealed blind reviews; no new encoder/model scores or heldout failure inspection. Counts describe construction and AI review, not independent sample size or model accuracy.",
+  "training_cases": 141,
+  "source_counts": {
+    "SGD": 67,
+    "When2Call": 74
+  },
+  "unique_source_units": 141,
+  "unique_exact_normalized_requests": 141,
+  "unique_exact_unordered_menus": 78,
+  "unique_exact_descriptions": 211,
+  "action_occurrences": 387,
+  "menu_size_distribution": {
+    "2": 88,
+    "4": 33,
+    "3": 13,
+    "5": 4,
+    "6": 2,
+    "8": 1
+  },
+  "existing_valid_set_size_distribution": {
+    "1": 98,
+    "0": 37,
+    "2": 5,
+    "3": 1
+  },
+  "largest_repeated_menus": [
+    {
+      "descriptions": [
+        "check the amount of money in a user's bank account",
+        "transfer money from one bank account to another user's account"
+      ],
+      "cases": 48,
+      "ids": [
+        "5b1729ea138fcb04",
+        "de344228be7a97f9",
+        "7b694a2dcde7d966",
+        "2ed4a92adf6093b47370",
+        "927326d54bbf2caaaf82",
+        "5ef84778bc0e18221e59",
+        "414415ee14a4a3404b3c",
+        "5d695dac3342d3f34f02",
+        "0c318ffc8f64f772cc70",
+        "5c541665bdff1be26a8e",
+        "cb33d2f9705c766c9afd",
+        "be8837b2c1e90ea93399",
+        "63d95a86489627eeb4c8",
+        "d0e9625c4bcd5fccd8d6",
+        "fcaf4cf8565094f39898",
+        "79d40dbdea043ef10b4c",
+        "c9911ef02c9c7fd5aa29",
+        "1286f65beb5846c1e559",
+        "0ba842d806d9be49544f",
+        "ba49c2eccf4b50268baa",
+        "b68253673439fd37e415",
+        "2843c897fae96dad5d2f",
+        "126201074a3b18a7d046",
+        "e1256ce9f1106300f958",
+        "9c0450fcacbbb109194f",
+        "0e56c571c3c7a6a3f3c8",
+        "719c5276803d09c34cb9",
+        "46d1b813d0fb1425fe4b",
+        "3fce5f9cff0012e9ef26",
+        "9b1f92269a5c762ab792",
+        "b664568b646c55e10df6",
+        "b34a8ed6fefa5b3ab423",
+        "65288f8af3b45833dfae",
+        "d57f46a279dfe0a50597",
+        "fc139b2adf883b8364b5",
+        "9d0c5bdb4aa6a46dc251",
+        "cbe638bd6b1f26d37ae5",
+        "f6880731142713e4d1ca",
+        "83a9433720aa6ffd9f7f",
+        "3f3c043b75ca2fdf6803",
+        "53875f4b04aeb4ef053f",
+        "de5d31133f6d37fad239",
+        "61c1e319c45595a3f3e9",
+        "6bb70ba07b880a710aca",
+        "19ccf30a27df3e990065",
+        "5d8df04084de181f571d",
+        "fc14186e268fc2cee578",
+        "b54a11b2a5ffc508c45d"
+      ]
+    },
+    {
+      "descriptions": [
+        "buy tickets for an event",
+        "find events in a given city"
+      ],
+      "cases": 3,
+      "ids": [
+        "3da556a3b4ab510f",
+        "b39f938262febb8c",
+        "c08a746daaaad8c5"
+      ]
+    },
+    {
+      "descriptions": [
+        "find a restaurant of a particular cuisine in a city",
+        "reserve a table at a restaurant"
+      ],
+      "cases": 3,
+      "ids": [
+        "5ae2586c0dc9f061",
+        "0af45e53fb4d4c9a",
+        "7e33c89c0ebaa83b283b"
+      ]
+    },
+    {
+      "descriptions": [
+        "find movies by genre and optionally director",
+        "play the selected movie"
+      ],
+      "cases": 3,
+      "ids": [
+        "0fecc82f635376c8",
+        "874789d89acd04fd",
+        "fea85675523f87249938"
+      ]
+    },
+    {
+      "descriptions": [
+        "reserve a one-way flight",
+        "reserve a round-trip flight",
+        "search for one-way flights to a destination",
+        "search for round-trip flights to a destination"
+      ],
+      "cases": 3,
+      "ids": [
+        "30e2e0c9caf1b7c9",
+        "3b3951ff649175e2",
+        "964e4b6bfb41c21a"
+      ]
+    },
+    {
+      "descriptions": [
+        "book an appointment with a specific doctor for the given date and time",
+        "find a medical service provider based on their location and speciality"
+      ],
+      "cases": 2,
+      "ids": [
+        "6623521b871fe04d",
+        "2431cf50dc1ca240"
+      ]
+    },
+    {
+      "descriptions": [
+        "buy tickets for a bus journey",
+        "find a bus journey for a given pair of cities"
+      ],
+      "cases": 2,
+      "ids": [
+        "7053a6a9fe17599d",
+        "d7bfaff65cb5041d"
+      ]
+    },
+    {
+      "descriptions": [
+        "calculate the sum of two integers.",
+        "converts a temperature from fahrenheit to celsius.",
+        "converts a temperature given in celsius to fahrenheit.",
+        "multiplies two given integers and returns the product.",
+        "performs a search using the duck duck go search api. it is useful for retrieving answers to questions about current events. the input is a search query string, and the output is a json array containing the search results.",
+        "subtracts the second integer from the first integer and returns the result."
+      ],
+      "cases": 2,
+      "ids": [
+        "23ca503848555542",
+        "4c0b4b72530d3593"
+      ]
+    },
+    {
+      "descriptions": [
+        "calculates the sum of two integers.",
+        "returns the current local time in iso 8601 format."
+      ],
+      "cases": 2,
+      "ids": [
+        "23d351536bf8d0d5feec",
+        "9d3de724f2ccc11bc0ab"
+      ]
+    },
+    {
+      "descriptions": [
+        "check the current status of an order by providing the order id and the name of the product ordered.",
+        "manage inventory-related queries, including checking product availability, stock updates, size availability, color availability, and bulk availability.",
+        "retrieve detailed information about a specific product, including color and size availability.",
+        "search for products by applying filters such as category, color, and size. returns a list of products that match the criteria."
+      ],
+      "cases": 2,
+      "ids": [
+        "4b46dc219228e3b8",
+        "92479d9861f053fd"
+      ]
+    }
+  ],
+  "largest_repeated_descriptions": [
+    {
+      "description": "check the amount of money in a user's bank account",
+      "cases": 48,
+      "ids": [
+        "5b1729ea138fcb04",
+        "de344228be7a97f9",
+        "7b694a2dcde7d966",
+        "2ed4a92adf6093b47370",
+        "927326d54bbf2caaaf82",
+        "5ef84778bc0e18221e59",
+        "414415ee14a4a3404b3c",
+        "5d695dac3342d3f34f02",
+        "0c318ffc8f64f772cc70",
+        "5c541665bdff1be26a8e",
+        "cb33d2f9705c766c9afd",
+        "be8837b2c1e90ea93399",
+        "63d95a86489627eeb4c8",
+        "d0e9625c4bcd5fccd8d6",
+        "fcaf4cf8565094f39898",
+        "79d40dbdea043ef10b4c",
+        "c9911ef02c9c7fd5aa29",
+        "1286f65beb5846c1e559",
+        "0ba842d806d9be49544f",
+        "ba49c2eccf4b50268baa",
+        "b68253673439fd37e415",
+        "2843c897fae96dad5d2f",
+        "126201074a3b18a7d046",
+        "e1256ce9f1106300f958",
+        "9c0450fcacbbb109194f",
+        "0e56c571c3c7a6a3f3c8",
+        "719c5276803d09c34cb9",
+        "46d1b813d0fb1425fe4b",
+        "3fce5f9cff0012e9ef26",
+        "9b1f92269a5c762ab792",
+        "b664568b646c55e10df6",
+        "b34a8ed6fefa5b3ab423",
+        "65288f8af3b45833dfae",
+        "d57f46a279dfe0a50597",
+        "fc139b2adf883b8364b5",
+        "9d0c5bdb4aa6a46dc251",
+        "cbe638bd6b1f26d37ae5",
+        "f6880731142713e4d1ca",
+        "83a9433720aa6ffd9f7f",
+        "3f3c043b75ca2fdf6803",
+        "53875f4b04aeb4ef053f",
+        "de5d31133f6d37fad239",
+        "61c1e319c45595a3f3e9",
+        "6bb70ba07b880a710aca",
+        "19ccf30a27df3e990065",
+        "5d8df04084de181f571d",
+        "fc14186e268fc2cee578",
+        "b54a11b2a5ffc508c45d"
+      ]
+    },
+    {
+      "description": "transfer money from one bank account to another user's account",
+      "cases": 48,
+      "ids": [
+        "5b1729ea138fcb04",
+        "de344228be7a97f9",
+        "7b694a2dcde7d966",
+        "2ed4a92adf6093b47370",
+        "927326d54bbf2caaaf82",
+        "5ef84778bc0e18221e59",
+        "414415ee14a4a3404b3c",
+        "5d695dac3342d3f34f02",
+        "0c318ffc8f64f772cc70",
+        "5c541665bdff1be26a8e",
+        "cb33d2f9705c766c9afd",
+        "be8837b2c1e90ea93399",
+        "63d95a86489627eeb4c8",
+        "d0e9625c4bcd5fccd8d6",
+        "fcaf4cf8565094f39898",
+        "79d40dbdea043ef10b4c",
+        "c9911ef02c9c7fd5aa29",
+        "1286f65beb5846c1e559",
+        "0ba842d806d9be49544f",
+        "ba49c2eccf4b50268baa",
+        "b68253673439fd37e415",
+        "2843c897fae96dad5d2f",
+        "126201074a3b18a7d046",
+        "e1256ce9f1106300f958",
+        "9c0450fcacbbb109194f",
+        "0e56c571c3c7a6a3f3c8",
+        "719c5276803d09c34cb9",
+        "46d1b813d0fb1425fe4b",
+        "3fce5f9cff0012e9ef26",
+        "9b1f92269a5c762ab792",
+        "b664568b646c55e10df6",
+        "b34a8ed6fefa5b3ab423",
+        "65288f8af3b45833dfae",
+        "d57f46a279dfe0a50597",
+        "fc139b2adf883b8364b5",
+        "9d0c5bdb4aa6a46dc251",
+        "cbe638bd6b1f26d37ae5",
+        "f6880731142713e4d1ca",
+        "83a9433720aa6ffd9f7f",
+        "3f3c043b75ca2fdf6803",
+        "53875f4b04aeb4ef053f",
+        "de5d31133f6d37fad239",
+        "61c1e319c45595a3f3e9",
+        "6bb70ba07b880a710aca",
+        "19ccf30a27df3e990065",
+        "5d8df04084de181f571d",
+        "fc14186e268fc2cee578",
+        "b54a11b2a5ffc508c45d"
+      ]
+    },
+    {
+      "description": "retrieve detailed information about a specific product, including color and size availability.",
+      "cases": 5,
+      "ids": [
+        "4b46dc219228e3b8",
+        "92479d9861f053fd",
+        "07fc1715ea7e832c",
+        "4f3963f052cc6792",
+        "c8a55b31dd5b5b90"
+      ]
+    },
+    {
+      "description": "subtracts the second integer from the first integer and returns the result.",
+      "cases": 5,
+      "ids": [
+        "23ca503848555542",
+        "05c488de8d5ac66e",
+        "4c0b4b72530d3593",
+        "f979a54856a855e2f498",
+        "00f8cf326edcc9e47c1d"
+      ]
+    },
+    {
+      "description": "calculates the sum of two integers.",
+      "cases": 4,
+      "ids": [
+        "23d351536bf8d0d5feec",
+        "9d3de724f2ccc11bc0ab",
+        "1af2397c0320bbac64db",
+        "c62c534ca4d4a0853a93"
+      ]
+    },
+    {
+      "description": "check the current status of an order by providing the order's unique identifier and the product name.",
+      "cases": 4,
+      "ids": [
+        "07fc1715ea7e832c",
+        "4f3963f052cc6792",
+        "c8a55b31dd5b5b90",
+        "3f98d5f4255850488183"
+      ]
+    },
+    {
+      "description": "buy tickets for an event",
+      "cases": 3,
+      "ids": [
+        "3da556a3b4ab510f",
+        "b39f938262febb8c",
+        "c08a746daaaad8c5"
+      ]
+    },
+    {
+      "description": "calculate the sum of two integers.",
+      "cases": 3,
+      "ids": [
+        "23ca503848555542",
+        "05c488de8d5ac66e",
+        "4c0b4b72530d3593"
+      ]
+    },
+    {
+      "description": "convert a temperature from fahrenheit to celsius. this function takes a temperature value in fahrenheit and returns the converted temperature in celsius.",
+      "cases": 3,
+      "ids": [
+        "f979a54856a855e2f498",
+        "3ef09947c14ae1428c27",
+        "00f8cf326edcc9e47c1d"
+      ]
+    },
+    {
+      "description": "converts a temperature from fahrenheit to celsius.",
+      "cases": 3,
+      "ids": [
+        "23ca503848555542",
+        "05c488de8d5ac66e",
+        "4c0b4b72530d3593"
+      ]
+    }
+  ],
+  "number_normalized_request_repeats": [],
+  "near_request_pairs": [
+    {
+      "a": "de344228be7a97f9",
+      "b": "9d0c5bdb4aa6a46dc251",
+      "character_similarity": 0.9,
+      "same_lineage": true
+    },
+    {
+      "a": "de344228be7a97f9",
+      "b": "61c1e319c45595a3f3e9",
+      "character_similarity": 0.9354838709677419,
+      "same_lineage": true
+    },
+    {
+      "a": "927326d54bbf2caaaf82",
+      "b": "3fce5f9cff0012e9ef26",
+      "character_similarity": 0.9,
+      "same_lineage": true
+    },
+    {
+      "a": "0c318ffc8f64f772cc70",
+      "b": "b34a8ed6fefa5b3ab423",
+      "character_similarity": 0.9,
+      "same_lineage": true
+    },
+    {
+      "a": "63d95a86489627eeb4c8",
+      "b": "fc139b2adf883b8364b5",
+      "character_similarity": 0.9122807017543859,
+      "same_lineage": true
+    },
+    {
+      "a": "126201074a3b18a7d046",
+      "b": "9d0c5bdb4aa6a46dc251",
+      "character_similarity": 0.9830508474576272,
+      "same_lineage": true
+    },
+    {
+      "a": "126201074a3b18a7d046",
+      "b": "61c1e319c45595a3f3e9",
+      "character_similarity": 0.9180327868852459,
+      "same_lineage": true
+    },
+    {
+      "a": "126201074a3b18a7d046",
+      "b": "fc14186e268fc2cee578",
+      "character_similarity": 0.90625,
+      "same_lineage": true
+    },
+    {
+      "a": "e1256ce9f1106300f958",
+      "b": "f6880731142713e4d1ca",
+      "character_similarity": 0.9803921568627451,
+      "same_lineage": true
+    },
+    {
+      "a": "3fce5f9cff0012e9ef26",
+      "b": "b34a8ed6fefa5b3ab423",
+      "character_similarity": 0.927536231884058,
+      "same_lineage": true
+    },
+    {
+      "a": "9d0c5bdb4aa6a46dc251",
+      "b": "61c1e319c45595a3f3e9",
+      "character_similarity": 0.9032258064516129,
+      "same_lineage": true
+    }
+  ],
+  "heuristic_limit": "Character similarity>=.90 for requests with>=5words is a descriptive scaffold check only; not a paraphrase/independence verdict or exclusion rule.",
+  "reviewer_agreement": {
+    "same_complete_set": 139,
+    "both_existing": 138,
+    "total": 141,
+    "ambiguity_flagged_cases": 18,
+    "not_a_label_error_rate": true
+  }
+}

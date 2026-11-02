@@ -1,0 +1,44 @@
+{
+  "status": "audit_complete_no_model_change",
+  "training_cases": 141,
+  "independent_ai_review_agreement": 139,
+  "both_match_existing_labels": 138,
+  "ambiguity_flagged_cases": 18,
+  "reviewer_disagreements": 2,
+  "shared_departure_from_existing_labels": 1,
+  "existing_labels_modified": false,
+  "group_interpretation_correction": {
+    "large_group_cases": 68,
+    "training_only_graph_components": 41,
+    "unique_menus": 55,
+    "unique_descriptions": 160,
+    "claim": "This is not one narrow capability; shared/off-packet source links join varied cases.",
+    "bank_group_cases": 48,
+    "bank_group_unique_menus": 1,
+    "bank_group_unique_descriptions": 2
+  },
+  "main_issue": "Core capability matches can silently ignore unclaimed required qualifiers; clarify target before another learner.",
+  "concrete_change": "Inactive annotation guard enforces exact case/menu binding, declared qualifier coverage, anchored literal evidence and explicit uncertainty. It cannot prove semantic truth or complete requirement extraction.",
+  "new_target_policy_active": false,
+  "new_corpus_collected": false,
+  "new_model_trained_or_scored": false,
+  "model_accuracy_gain_claimed": false,
+  "evaluation_scored": false,
+  "protected_confirmation_opened": false,
+  "software_tests": {
+    "python_passed": 174,
+    "dashboard_flow_passed": 9
+  },
+  "next_step": "Qualify a bounded source-grounded pilot under explicit requirements before selecting another model method.",
+  "evidence": [
+    "label-audit.json",
+    "triage.json",
+    "lineage-audit.json",
+    "verification.json",
+    "lineage-verification.json",
+    "contract-guard-review.json",
+    "final-assessment.json",
+    "candidate-contract.json",
+    "collection-specification.json"
+  ]
+}

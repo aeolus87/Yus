@@ -1,0 +1,1444 @@
+{
+  "status": "Exact pre-tokenizer grouping reconstruction passed",
+  "no_model_or_tokenizer": true,
+  "no_blind_review_access": true,
+  "no_heldout_label_or_error_analysis": true,
+  "scope": "Global native identifiers/alias links only; semantic/text provenance counts restricted to141TRAIN rows. Original grouping and splits unchanged.",
+  "training_cases": 141,
+  "training_groups": 7,
+  "group_sizes": [
+    68,
+    48,
+    12,
+    8,
+    3,
+    1,
+    1
+  ],
+  "all_original_components_and_training_group_ids_match": true,
+  "source_counts": {
+    "SGD": 67,
+    "When2Call": 74
+  },
+  "annotation_authority_counts": {
+    "owner-reviewed": 33,
+    "AI-independent-consensus": 107,
+    "AI-blind-adjudicated-majority": 1
+  },
+  "unique_training_source_units": 141,
+  "native_traceability_cases": 141,
+  "normalized_native_request_match_cases": 141,
+  "training_actions_augmented_or_transformed_cases": 21,
+  "unique_training_descriptions": 211,
+  "unique_training_orderless_menus": 78,
+  "global_graph": {
+    "native_units": 17700,
+    "nodes": 44208,
+    "edge_records": 131277,
+    "edge_kind_counts": {
+      "normalized_api_name": 49623,
+      "exact_normalized_description": 49623,
+      "api_name_service_prefix": 10496,
+      "native_first_user_service_domain": 1405,
+      "exact_normalized_request": 20057,
+      "historical_exposure_service_domain": 40,
+      "owner_seed_request": 33
+    }
+  },
+  "groups": [
+    {
+      "group": "train:19763d538e8f7503cf0a",
+      "training_cases": 68,
+      "unique_training_source_units": 68,
+      "native_component_roots": [
+        "api:about"
+      ],
+      "native_components": 1,
+      "is_bundle": false,
+      "direct_training_only_components": [
+        [
+          "sgd:1_00000",
+          "sgd:1_00001",
+          "sgd:1_00084",
+          "when2call:live_multiple_282-128-5"
+        ],
+        [
+          "sgd:20_00000",
+          "sgd:20_00001",
+          "sgd:20_00036"
+        ],
+        [
+          "sgd:40_00099",
+          "sgd:40_00100",
+          "sgd:60_00000",
+          "sgd:60_00001",
+          "sgd:60_00002",
+          "sgd:60_00099",
+          "sgd:60_00100",
+          "sgd:60_00101",
+          "sgd:90_00006",
+          "when2call:live_multiple_458-145-9",
+          "when2call:live_multiple_608-159-1"
+        ],
+        [
+          "sgd:80_00000",
+          "sgd:80_00001"
+        ],
+        [
+          "sgd:80_00057",
+          "sgd:80_00059"
+        ],
+        [
+          "when2call-sft:10249"
+        ],
+        [
+          "when2call-sft:10353"
+        ],
+        [
+          "when2call-sft:1044"
+        ],
+        [
+          "when2call-sft:10928"
+        ],
+        [
+          "when2call-sft:10931",
+          "when2call-sft:1492",
+          "when2call-sft:6266"
+        ],
+        [
+          "when2call-sft:11288"
+        ],
+        [
+          "when2call-sft:11893"
+        ],
+        [
+          "when2call-sft:12295"
+        ],
+        [
+          "when2call-sft:13348"
+        ],
+        [
+          "when2call-sft:13383"
+        ],
+        [
+          "when2call-sft:13632",
+          "when2call-sft:4686",
+          "when2call-sft:9677"
+        ],
+        [
+          "when2call-sft:13873"
+        ],
+        [
+          "when2call-sft:14186"
+        ],
+        [
+          "when2call-sft:14415"
+        ],
+        [
+          "when2call-sft:1780"
+        ],
+        [
+          "when2call-sft:1894",
+          "when2call-sft:4256"
+        ],
+        [
+          "when2call-sft:1954"
+        ],
+        [
+          "when2call-sft:2408"
+        ],
+        [
+          "when2call-sft:4349"
+        ],
+        [
+          "when2call-sft:4574"
+        ],
+        [
+          "when2call-sft:4806"
+        ],
+        [
+          "when2call-sft:5681"
+        ],
+        [
+          "when2call-sft:5719"
+        ],
+        [
+          "when2call-sft:6238"
+        ],
+        [
+          "when2call-sft:6487"
+        ],
+        [
+          "when2call-sft:6682"
+        ],
+        [
+          "when2call-sft:7008"
+        ],
+        [
+          "when2call-sft:7093"
+        ],
+        [
+          "when2call-sft:7156"
+        ],
+        [
+          "when2call-sft:742"
+        ],
+        [
+          "when2call-sft:7565"
+        ],
+        [
+          "when2call-sft:7733"
+        ],
+        [
+          "when2call-sft:883"
+        ],
+        [
+          "when2call-sft:9851"
+        ],
+        [
+          "when2call:live_multiple_48-18-3",
+          "when2call:live_multiple_51-21-0",
+          "when2call:live_multiple_52-21-1",
+          "when2call:live_multiple_53-22-0",
+          "when2call:live_multiple_55-22-2",
+          "when2call:live_multiple_57-22-4"
+        ],
+        [
+          "when2call:live_multiple_5-3-0"
+        ]
+      ],
+      "requires_nontraining_connectors_to_unify_training_units": true,
+      "source_counts": {
+        "SGD": 19,
+        "When2Call": 49
+      },
+      "native_sgd_services": {
+        "Restaurants_1": 3,
+        "Media_1": 3,
+        "Buses_1": 2,
+        "Flights_1": 3,
+        "Services_3": 2,
+        "Hotels_3": 2,
+        "Travel_1": 1,
+        "Events_1": 3
+      },
+      "unique_runtime_description_hashes": 160,
+      "unique_orderless_runtime_menus": 55,
+      "runtime_menu_occurrences": {
+        "ec32baea229b383df1ceef3b73755e6c359a303002d3125d139023fd9805a287": 2,
+        "ec7c5e1251821380253db43615276d2b6851c8ea40de379757fc7a17fe67e06e": 3,
+        "547816c4332f02bcde6b4af5897a3ecb6133ebbca88bc942397c0fdd445996e4": 3,
+        "e834206300998e0b97c53d9a78ca93e8ff673e36ce6acd01a127507e675695aa": 2,
+        "5d07fcc1e382ccb47f2c720d26839f714e3729ae56046c9ec52659dd8e3f7c02": 3,
+        "affdc4359147335acdd1a40a08a253d7455209c8c61b2fc3c32606c14fc1713b": 3,
+        "bd0652cc872c0328f2f4023ef802571b72b9e6f9d281a84a163fca0c24320842": 2,
+        "ec3b0d9eb9b7d60367ef1aa5e8e0d2c40166727493a80d40a8bd898944178885": 1,
+        "0c9d93f3f2a6467855de60002697c08b240a504d89c406be2ebda84c1b92854e": 1,
+        "7d08a587abf05e0196778a3f331f08a1a0645f8846e33d19ecfbd24fc599393f": 2,
+        "4c6aa401d027c0c104de39c956560a6e05416b9d13d1de1ae3f1f4d0b14e1f53": 1,
+        "3b9e7c43c20ce124b63c4a46a6560c43305791c283d899ede338db55556ad060": 2,
+        "36add2fbab42c7e10e5977448d7c028da76c417eb50cdbec5782456cefbcc2ba": 1,
+        "2d8491b30ef5db22dc4637fa8e71194908fd2cfe52435527114cf32fa9d8b989": 1,
+        "51b59a50f0bb2706526907886065249c1058b74b4209f3da95330f0dc9ee735d": 1,
+        "f53738730d95ddc5bae24c0319287134acae0558fa86eae3746e794bcf935781": 1,
+        "9fa4faf0609284a50238ee486090ab8783462ebccabcdcf5666a59a93ce92955": 1,
+        "aa195a02264515810931544c5a9b928a35538269098b4893706de572e8e75b74": 1,
+        "5e7c6d97a6ee11736b8d5f398bee6574bab15fc9e11da4dce2f5fe71fa1396aa": 1,
+        "c9a28049697bac34c0149e6b9a02eea42c84dce2096c1fc8e5f88d1b191ae5ba": 1,
+        "a1f92292b0d01d63c1636eb160377bccffdce310368cf79f9bb3b077cbe337c3": 1,
+        "a5417dfea3df4f0a0470d254fde3d1e53eecec2ca5349385d1443253b9c14f6a": 1,
+        "c7c1193a7a7ec67c8be15b554de1e32b3656469817169fd7e30877afa8be5247": 1,
+        "74930df570fd8652657eed690e4c887b8c9ca0f3789cff759c61bfc1d603c010": 1,
+        "9541dd2d254aa15d4393c6ca01170195ffccf74469a238d71a8327d74618f714": 1,
+        "f258550caf24505949c027369614b03b90b6ec9a77e8df8bd63caff6db5b01f5": 1,
+        "9993dc25492b10710f593f4ecf3538441a9979e29e964bfc5b4bf68d5c106dac": 1,
+        "54cbe76afd2b22dd19f35b79ae476c526c83f7aee85baadf3d5b8e38c33ad2e5": 1,
+        "bad32cc77f9eabaebf9e84231d290dd22a8a0026ef84620a8051af72e71eeed3": 1,
+        "d5ce795791ddbbed13399968137d11a3a3b8ae61df87851545a6c00c4215e166": 1,
+        "6214b477d3862ece1f89667aeadd57f246d87adc1094c9e452c5aecb12a5573c": 1,
+        "90ecf7f4e031a2fac5319e004af32c9d6c234a5df2a3bb4e27303f0a2049fc8d": 1,
+        "58b6e7b75605f89d5d0e41ddede4bf58b36b3a9bcfabe5c38b6d5c4c2f1528b5": 1,
+        "4bed7e5c0aa712dc7bf085702ac255ef2f7475ac1dc095886fba8f135be8fecd": 1,
+        "b633d0feb1529e31d2d511982e889f1ffda5e04bdf024a7dee3f6153a2a169ab": 1,
+        "27bfb1fc0484ed1f855a65118ce7099d6b413345791523d7484f18b11d9880f3": 1,
+        "755ed9688b10770c68917f9ada50972b8bc3957436a18c0d088cf850e2a7803c": 1,
+        "3715a79a7d9ef5da1b7921884402de13fc608738ae1c5b9cbfd2e69597de684e": 1,
+        "04b7edd89500905a821de753baa00a976ab8c838cd930064cc18974cb78a79a8": 1,
+        "7a236fd3ec497f326d2f8b01847316f520cc5eff8540495177045a79fe1ab4ca": 1,
+        "723a16d8e3fa60d5d816711ae13be1e5bbeb060b987f74f5298c38ddb431dc8f": 1,
+        "ae42d4bbb036ce2ed855522bf90fb3c90e90c6a39ff8fad92be3c5f84d8dab95": 1,
+        "ca9219d1a43278eaf704bae8642acf669c6deb6d5ea24d47c4fcf2aa112df2f6": 1,
+        "d56e8fb81a1fb83fe45bf79424e0eb068b0b7814beab6dcb8c3f8ee31abc7e16": 1,
+        "8264af6ac95f91762d3d50b8d3cb5bfb96ec1eca488a342d1d15dbd8b893e34a": 1,
+        "860798a706ca161ab0d0f121432d45fff60309ae0886c36db9fae1cdcb34daf9": 1,
+        "f4a90ff2046e076418d4a6830d03df0c27e6e034b73b872ad42e79c436279610": 1,
+        "e625636cf34058068d30fcec1b16113a558f83d0b0cc42e53542f0eba7016a81": 1,
+        "45659fbf109f1818799f24772c07db3492c51d8e194940731dbe922753303a13": 1,
+        "0e94134e7a51d198c7bf46a1d292a396a1284b85dbbbac7d794446ff8423840c": 1,
+        "6e30a25994d8993ca013da843b3a28c35df17de64dcc7a0bee2ba64a5b276cbc": 1,
+        "73693ed04eb5f9c72d1358df54d27bd13494f7969a21637b0e15779759e06a12": 1,
+        "791270901e27b8d17da51050d6bceca646351f5dd3c59440e571c4f30022652e": 1,
+        "668b8a2aa7490537b94ce05e4f922a7f07ead287e65a634981a747739300066c": 1,
+        "22e1665f9500bd8d465402bd2593556bd4ef346c8e114ae2919456854b05dfb2": 1
+      },
+      "shared_training_aliases": [
+        {
+          "alias": "api:inventorymanagement",
+          "kind": "api",
+          "training_units": 6,
+          "all_native_units": 14,
+          "api_original_spellings": [
+            "inventory_management"
+          ]
+        },
+        {
+          "alias": "api:orderstatuscheck",
+          "kind": "api",
+          "training_units": 6,
+          "all_native_units": 14,
+          "api_original_spellings": [
+            "order_status_check"
+          ]
+        },
+        {
+          "alias": "api:productsearch",
+          "kind": "api",
+          "training_units": 6,
+          "all_native_units": 26,
+          "api_original_spellings": [
+            "product_search"
+          ]
+        },
+        {
+          "alias": "api:getproductdetails",
+          "kind": "api",
+          "training_units": 5,
+          "all_native_units": 12,
+          "api_original_spellings": [
+            "get_product_details"
+          ]
+        },
+        {
+          "alias": "description:sha256:654a89b2c14f06c2d2add77ba0e0e93058d06fbab40977138747d56693162c59",
+          "kind": "description",
+          "training_units": 5,
+          "all_native_units": 10,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "sgd-domain:events",
+          "kind": "sgd-domain",
+          "training_units": 4,
+          "all_native_units": 365,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "sgd-domain:flights",
+          "kind": "sgd-domain",
+          "training_units": 4,
+          "all_native_units": 177,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "sgd-domain:hotels",
+          "kind": "sgd-domain",
+          "training_units": 4,
+          "all_native_units": 167,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "sgd-domain:restaurants",
+          "kind": "sgd-domain",
+          "training_units": 4,
+          "all_native_units": 213,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "api:events1buyeventtickets",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 71,
+          "api_original_spellings": [
+            "Events_1_BuyEventTickets"
+          ]
+        },
+        {
+          "alias": "api:events1findevents",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 71,
+          "api_original_spellings": [
+            "Events_1_FindEvents"
+          ]
+        },
+        {
+          "alias": "api:flights1reserveonewayflight",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 99,
+          "api_original_spellings": [
+            "Flights_1_ReserveOnewayFlight"
+          ]
+        },
+        {
+          "alias": "api:flights1reserveroundtripflights",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 99,
+          "api_original_spellings": [
+            "Flights_1_ReserveRoundtripFlights"
+          ]
+        },
+        {
+          "alias": "api:flights1searchonewayflight",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 99,
+          "api_original_spellings": [
+            "Flights_1_SearchOnewayFlight"
+          ]
+        },
+        {
+          "alias": "api:flights1searchroundtripflights",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 99,
+          "api_original_spellings": [
+            "Flights_1_SearchRoundtripFlights"
+          ]
+        },
+        {
+          "alias": "api:media1findmovies",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 127,
+          "api_original_spellings": [
+            "Media_1_FindMovies"
+          ]
+        },
+        {
+          "alias": "api:media1playmovie",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 127,
+          "api_original_spellings": [
+            "Media_1_PlayMovie"
+          ]
+        },
+        {
+          "alias": "api:restaurants1findrestaurants",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 128,
+          "api_original_spellings": [
+            "Restaurants_1_FindRestaurants"
+          ]
+        },
+        {
+          "alias": "api:restaurants1reserverestaurant",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 128,
+          "api_original_spellings": [
+            "Restaurants_1_ReserveRestaurant"
+          ]
+        },
+        {
+          "alias": "api:search",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 584,
+          "api_original_spellings": [
+            "search"
+          ]
+        },
+        {
+          "alias": "description:sha256:1a710a3c4ecf8617a22ebde1b2b8d64457fb2c066ea0c663ed7b347aed8c1b18",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 99,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:23fba7fd71ae2bce134f0ad9775a7f915847f20b21996c89fa26bc0b93d306c6",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 237,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:4bbe4461f67cdce27e489c0daa4baf4e47d7305d76d1a555327a369136043f89",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 99,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:4c2a89ee80ba0fa9920154c45ab161623ea4fbc1dc468c0ce78d42b2bf242e5d",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 99,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:70afac9399f55a5afdd66c2d82cdd9cbf33ba4142f443fed2047dc045e6b6eaf",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 8,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:71afd99de8a7b3c1eb0b7c2209227145fb785040cd72d415cd84cfbf1da182b3",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 127,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:8a2feb6c930da85ade1ba28cb607578ef87a0818dfe5d656ffec295e53e0ac15",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 71,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:a41ca6a027dacb70e6611a6628d11b1620218c6df716bca839539d6ecc949573",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 8,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:a8e981da451c292fc0ea686f1648d1ddf74caf82b9cd7fa0576ff4d5c86bc098",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 127,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:b89545b2582d8589054f878015aad9d5c9aeaad44920be4cd747a4953ea19963",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 99,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:c81cf74f444b7441600ab9890cd1b4ffc322b67287a71d0e1ef8551905c6a5ab",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 8,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:f50edc7c422a583ac1c563ac92d2b1fcc2f6fd8e74684413556b52c1ce4026d0",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 128,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:fb85ee3bf120c595e2bea7db66162872e4a6eddea30132fac17abb9885e1f090",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 128,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "sgd-domain:media",
+          "kind": "sgd-domain",
+          "training_units": 3,
+          "all_native_units": 212,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "api:analyzesocialgroupdynamics",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 156,
+          "api_original_spellings": [
+            "analyze_social_group_dynamics"
+          ]
+        },
+        {
+          "alias": "api:buses1buybusticket",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 71,
+          "api_original_spellings": [
+            "Buses_1_BuyBusTicket"
+          ]
+        },
+        {
+          "alias": "api:buses1findbus",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 71,
+          "api_original_spellings": [
+            "Buses_1_FindBus"
+          ]
+        },
+        {
+          "alias": "api:getcityfromzipcode",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 95,
+          "api_original_spellings": [
+            "get_city_from_zipcode"
+          ]
+        },
+        {
+          "alias": "api:hotels3reservehotel",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 29,
+          "api_original_spellings": [
+            "Hotels_3_ReserveHotel"
+          ]
+        },
+        {
+          "alias": "api:hotels3searchhotel",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 29,
+          "api_original_spellings": [
+            "Hotels_3_SearchHotel"
+          ]
+        },
+        {
+          "alias": "api:predictforestarea",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 185,
+          "api_original_spellings": [
+            "predict_forest_area"
+          ]
+        },
+        {
+          "alias": "api:services3bookappointment",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 143,
+          "api_original_spellings": [
+            "Services_3_BookAppointment"
+          ]
+        },
+        {
+          "alias": "api:services3findprovider",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 143,
+          "api_original_spellings": [
+            "Services_3_FindProvider"
+          ]
+        },
+        {
+          "alias": "api:travel1findattractions",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 204,
+          "api_original_spellings": [
+            "Travel_1_FindAttractions"
+          ]
+        },
+        {
+          "alias": "description:sha256:385fae03484ef29032fc802754cc9668ac9fd7b4d281ab632ac4a7575b63dd59",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:38e7bd267d24fe36867f238dfb6cd50377e76450e6de264a9ff9de5c293b1533",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:4ffae3960620052f874a6f8b10f81d40e92c87ccee215f2485957a85d2ed5f1e",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 29,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:52778beb3e91007ae6cedd9742101f33618059703fcc567aca287a3f30331179",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 143,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:70b9f50d56c664562c8db80a20fefb81be55a804182210648f252d7b2a06f470",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 71,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:8366139b22721a53d2d34a0dbde0a0258a35dd92c0c1a364e6a594946f60177b",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 71,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:84858a39478c2d3ab0291aee6a48698747b729028b14388d7c92c22cdaa7eb50",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 95,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:8e06369cef49dc3a51e93887a3e9ce23d85b73a4b53a2914a1bc942bc3b32418",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 185,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:a567da620e5562dd33683244f7ac38600c2fda0350f01141a56182fb1cab43ef",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:a6c490b368025407bdb3ced6666615d0cdb41162adbbf23f818d7c0cf6df53ef",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 156,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:a776946bb212c88e93a782604e60f79ac4cb39adbfbbcd3c9239bf7449f033b6",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 143,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:c1fe988013b2536cc19b23f4084264fb304a1821ff132d75a09ce8b92d48125b",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 29,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "sgd-domain:buses",
+          "kind": "sgd-domain",
+          "training_units": 2,
+          "all_native_units": 262,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "sgd-domain:services",
+          "kind": "sgd-domain",
+          "training_units": 2,
+          "all_native_units": 298,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "sgd-domain:travel",
+          "kind": "sgd-domain",
+          "training_units": 2,
+          "all_native_units": 204,
+          "api_original_spellings": []
+        }
+      ]
+    },
+    {
+      "group": "train:ace392e851e77e4c264b",
+      "training_cases": 48,
+      "unique_training_source_units": 48,
+      "native_component_roots": [
+        "api:banks1checkbalance"
+      ],
+      "native_components": 1,
+      "is_bundle": false,
+      "direct_training_only_components": [
+        [
+          "sgd:40_00000",
+          "sgd:40_00001",
+          "sgd:40_00002",
+          "sgd:40_00005",
+          "sgd:40_00008",
+          "sgd:40_00009",
+          "sgd:40_00011",
+          "sgd:40_00013",
+          "sgd:40_00014",
+          "sgd:40_00017",
+          "sgd:40_00018",
+          "sgd:40_00019",
+          "sgd:40_00021",
+          "sgd:40_00022",
+          "sgd:40_00023",
+          "sgd:40_00024",
+          "sgd:40_00026",
+          "sgd:40_00027",
+          "sgd:40_00029",
+          "sgd:40_00031",
+          "sgd:40_00033",
+          "sgd:40_00034",
+          "sgd:40_00040",
+          "sgd:40_00042",
+          "sgd:40_00043",
+          "sgd:40_00044",
+          "sgd:40_00045",
+          "sgd:40_00047",
+          "sgd:40_00056",
+          "sgd:40_00058",
+          "sgd:40_00060",
+          "sgd:40_00063",
+          "sgd:40_00064",
+          "sgd:40_00065",
+          "sgd:40_00066",
+          "sgd:40_00072",
+          "sgd:40_00073",
+          "sgd:40_00074",
+          "sgd:40_00076",
+          "sgd:40_00078",
+          "sgd:40_00079",
+          "sgd:40_00080",
+          "sgd:40_00081",
+          "sgd:40_00088",
+          "sgd:40_00089",
+          "sgd:40_00091",
+          "sgd:40_00092",
+          "sgd:40_00095"
+        ]
+      ],
+      "requires_nontraining_connectors_to_unify_training_units": false,
+      "source_counts": {
+        "SGD": 48
+      },
+      "native_sgd_services": {
+        "Banks_1": 48
+      },
+      "unique_runtime_description_hashes": 2,
+      "unique_orderless_runtime_menus": 1,
+      "runtime_menu_occurrences": {
+        "f7ca6a56354f714f32e32780ef2d167ce4541d78b935b330b7554360d024c2e0": 48
+      },
+      "shared_training_aliases": [
+        {
+          "alias": "api:banks1checkbalance",
+          "kind": "api",
+          "training_units": 48,
+          "all_native_units": 99,
+          "api_original_spellings": [
+            "Banks_1_CheckBalance"
+          ]
+        },
+        {
+          "alias": "api:banks1transfermoney",
+          "kind": "api",
+          "training_units": 48,
+          "all_native_units": 99,
+          "api_original_spellings": [
+            "Banks_1_TransferMoney"
+          ]
+        },
+        {
+          "alias": "description:sha256:100334de5d4723696d9c2f7597605e3f19d2700eb55a795c40b499657a5869b7",
+          "kind": "description",
+          "training_units": 48,
+          "all_native_units": 99,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:422ef0f5fa85de3c74b6fcdd677ba82c406d52c0715e12b1f6fd90caa0a33c60",
+          "kind": "description",
+          "training_units": 48,
+          "all_native_units": 99,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "sgd-domain:banks",
+          "kind": "sgd-domain",
+          "training_units": 48,
+          "all_native_units": 99,
+          "api_original_spellings": []
+        }
+      ]
+    },
+    {
+      "group": "train:4e4f20694ebb86a4237c",
+      "training_cases": 12,
+      "unique_training_source_units": 12,
+      "native_component_roots": [
+        "api:add"
+      ],
+      "native_components": 1,
+      "is_bundle": false,
+      "direct_training_only_components": [
+        [
+          "when2call:live_multiple_124-47-0",
+          "when2call:live_multiple_125-47-1",
+          "when2call:live_multiple_27-7-0",
+          "when2call:live_multiple_29-9-0",
+          "when2call:live_multiple_30-10-0",
+          "when2call:live_multiple_31-10-1",
+          "when2call:live_multiple_32-10-2",
+          "when2call:live_simple_47-20-0"
+        ],
+        [
+          "when2call:live_multiple_193-87-0",
+          "when2call:live_multiple_194-87-1",
+          "when2call:live_multiple_195-87-2",
+          "when2call:live_simple_68-32-0"
+        ]
+      ],
+      "requires_nontraining_connectors_to_unify_training_units": true,
+      "source_counts": {
+        "When2Call": 12
+      },
+      "native_sgd_services": {},
+      "unique_runtime_description_hashes": 23,
+      "unique_orderless_runtime_menus": 10,
+      "runtime_menu_occurrences": {
+        "8b47f7f2429034f91d148619c1b2af24f22e1db84e45e59534058633b40409d8": 1,
+        "64124ec8e7459a9cbd6a4ee7e6b9a615eb186a26fd7e8158929161f07dee18f2": 2,
+        "68a837fd73e7e280e8f3e3e27e1c832911cb1c47fc5d905aff141d9b76954369": 1,
+        "7d9bd319c7a5602920c30d95f52ca6b560e1b11cb9621100dcd55883beccf4b0": 2,
+        "a717f5ffa292e17a775fe11b23acc09c3f166556619808c3129366a50c6a7343": 1,
+        "fd7883ad0b6d752949c5be52d736accca7c2e9bc31d89c520b64fc4f6a417c34": 1,
+        "01f4369874536e542eba2cd1b2547658ff4aa5d7162672ee69206088255a1566": 1,
+        "7f9c5c0252892d58ae084c5d19f1813507f809b5f8081d354d9472b6a79b7aaf": 1,
+        "4b2a3b9fb0ad7121d42ec5b23d1091e9648be69af4b681ab5f6b8b2c64ce990d": 1,
+        "d3df8bb2e8300720a617d091fba74d6f979d775800b358e055fdc4d6d5e43c55": 1
+      },
+      "shared_training_aliases": [
+        {
+          "alias": "api:multiply",
+          "kind": "api",
+          "training_units": 8,
+          "all_native_units": 10,
+          "api_original_spellings": [
+            "multiply"
+          ]
+        },
+        {
+          "alias": "api:add",
+          "kind": "api",
+          "training_units": 7,
+          "all_native_units": 9,
+          "api_original_spellings": [
+            "add"
+          ]
+        },
+        {
+          "alias": "api:celsiustofahrenheit",
+          "kind": "api",
+          "training_units": 6,
+          "all_native_units": 7,
+          "api_original_spellings": [
+            "celsius_to_fahrenheit"
+          ]
+        },
+        {
+          "alias": "api:fahrenheittocelsius",
+          "kind": "api",
+          "training_units": 6,
+          "all_native_units": 7,
+          "api_original_spellings": [
+            "fahrenheit_to_celsius"
+          ]
+        },
+        {
+          "alias": "api:sub",
+          "kind": "api",
+          "training_units": 6,
+          "all_native_units": 7,
+          "api_original_spellings": [
+            "sub"
+          ]
+        },
+        {
+          "alias": "description:sha256:f4de777189972d3fd993626284bf5cf3bf998f2fd5a3c8f84673d14fe10fa820",
+          "kind": "description",
+          "training_units": 5,
+          "all_native_units": 6,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "api:sum",
+          "kind": "api",
+          "training_units": 4,
+          "all_native_units": 4,
+          "api_original_spellings": [
+            "sum"
+          ]
+        },
+        {
+          "alias": "api:calcproduct",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 3,
+          "api_original_spellings": [
+            "CalcProduct"
+          ]
+        },
+        {
+          "alias": "api:duckduckgosearch",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 4,
+          "api_original_spellings": [
+            "duck_duck_go.search"
+          ]
+        },
+        {
+          "alias": "api:getcurrenttime",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 3,
+          "api_original_spellings": [
+            "getCurrentTime"
+          ]
+        },
+        {
+          "alias": "description:sha256:17d00b0909b22c05a551159539e05d6fb824382513ce96707dfd95272091fa25",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 4,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:27220a6b6f10738cc78d5f68bd98a16304df1aea6cd3daac343ccc04f0ea578d",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 4,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:4763de0eb5dc18cb076db5305eeb990d0d0a09b77e0e9db422613cbd6bd3fe49",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 3,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:5c70f12a57f34f253932ba336a0bd3feb1cb9cf3158d88093c97f2bb16821731",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 4,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:7405dfeb5f5354b51b2bf1c29ae450f5e1c1d4c35e84e1f5bdb957da55b985f7",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 4,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:8fb146e0b72edf50312fb305ffa6b6c1db87e7aef16c893faad87dea9ed292b3",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 4,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:cfbd160834788846d02b1645fa4c9c325d97bd9238531006ea14e48e07afd478",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 4,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:f20dfc0929a34ffb5267aedd00e491072ac67eff248d10da217b6d7c3c117924",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 3,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "api:duckduckgo",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": [
+            "duck_duck_go"
+          ]
+        },
+        {
+          "alias": "description:sha256:26b727a17a9591bc47437fc56e2ddfbd4c4bd6d5c28ba6cf001126c27a2e40b3",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:4077360d3e7b053e6069f40d18d3d6948aeddb60feca165d94b5e8a0c4000b6a",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:799cf3aa57a60fc624463e5fb072aa77a5222f897ed54822d94bc2ba6635a160",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:b6e27cffce26326c05bd4eef6cf77a168190facb480925077f4506c52329a181",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:c848bee9bd00b4bf3aad3d122bc8a710aab2539dbbd126fefbb2c78592aed3d3",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "request:sha256:115e3e8101802051f1621604253dca53ccdfdf5a99dff95f097a1e5fd8b73e33",
+          "kind": "request",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        }
+      ]
+    },
+    {
+      "group": "bundle:46d1b4b7b7848facb009",
+      "training_cases": 8,
+      "unique_training_source_units": 8,
+      "native_component_roots": [
+        "api:getagentsupportinformation",
+        "api:holdingsget13fhr",
+        "api:toppopularposts",
+        "api:youtubecheckvideos"
+      ],
+      "native_components": 4,
+      "is_bundle": true,
+      "direct_training_only_components": [
+        [
+          "when2call-sft:1218",
+          "when2call-sft:3635",
+          "when2call-sft:9507"
+        ],
+        [
+          "when2call:live_multiple_1005-234-0",
+          "when2call:live_multiple_1028-256-0"
+        ],
+        [
+          "when2call:live_multiple_187-82-0",
+          "when2call:live_multiple_188-82-1"
+        ],
+        [
+          "when2call:live_multiple_909-188-0"
+        ]
+      ],
+      "requires_nontraining_connectors_to_unify_training_units": false,
+      "source_counts": {
+        "When2Call": 8
+      },
+      "native_sgd_services": {},
+      "unique_runtime_description_hashes": 9,
+      "unique_orderless_runtime_menus": 7,
+      "runtime_menu_occurrences": {
+        "e893f4c12d09c804f4c462406ff9ed9b0c833a2101854dee67242f21e75694b1": 1,
+        "a5a97325e3d01cb173e061c24f34b6c7db123d3e2bc7cfb2205b6c7a46c6d127": 1,
+        "f703aa7a39e71646add4ddd76a43cae7ad3d4aa32eae0da4ebda75a240d8c80b": 2,
+        "7c54657193d99e3be548c265888c709469c3d03e079a0055069740f33fdd40ce": 1,
+        "96d50037b78e8d57b227890c4e1c105a4bbbae16114aadaf75ccfb34f89884b1": 1,
+        "16d12f3cca069728de1c3f97909c20f03669e272e3d3d8f70b8074cdaf9f70f9": 1,
+        "11bd8c7543bf2e7ed82238bc5aa246b6d6bb5c27550af181d04108a52bc9cf92": 1
+      },
+      "shared_training_aliases": [
+        {
+          "alias": "api:toppopularposts",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 3,
+          "api_original_spellings": [
+            "top_popular_posts"
+          ]
+        },
+        {
+          "alias": "description:sha256:7a371482b10b62453048171cae9652750a711965d6b87d3c2793dbda9f5fa96b",
+          "kind": "description",
+          "training_units": 3,
+          "all_native_units": 3,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "api:holdingsget13fhr",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": [
+            "holdings.get_13F_HR"
+          ]
+        },
+        {
+          "alias": "api:hostagentapihostagentapisearchhostagents",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": [
+            "host_agent_api.HostAgentApi.search_host_agents"
+          ]
+        },
+        {
+          "alias": "api:quarterlyearnings",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": [
+            "quarterly_earnings"
+          ]
+        },
+        {
+          "alias": "description:sha256:3781b297033f928f79f2a802f4d4f948dcb2c478b7ebf23614d5fc2c70a7c4bc",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        },
+        {
+          "alias": "description:sha256:a8ba109327fea6c88d08ba64e90358a187f8d63ebfaa95bf903c7845a4587619",
+          "kind": "description",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": []
+        }
+      ]
+    },
+    {
+      "group": "train:58a67aaad77111176767",
+      "training_cases": 3,
+      "unique_training_source_units": 3,
+      "native_component_roots": [
+        "api:todoadd"
+      ],
+      "native_components": 1,
+      "is_bundle": false,
+      "direct_training_only_components": [
+        [
+          "when2call:live_multiple_36-12-0",
+          "when2call:live_multiple_37-13-0",
+          "when2call:live_simple_53-24-0"
+        ]
+      ],
+      "requires_nontraining_connectors_to_unify_training_units": false,
+      "source_counts": {
+        "When2Call": 3
+      },
+      "native_sgd_services": {},
+      "unique_runtime_description_hashes": 5,
+      "unique_orderless_runtime_menus": 3,
+      "runtime_menu_occurrences": {
+        "601218be05841a14b73243cf72edd4eb828d1c3a28b92d12e9808ab0c936f81e": 1,
+        "a87011cf95b060a9a5f6214c615742cc6fc2cc01e477be3e9add5864f514047f": 1,
+        "6486c6adeb060e06d36824f76079cb47009bbbe0a60f0c0ba0c0512642f96625": 1
+      },
+      "shared_training_aliases": [
+        {
+          "alias": "api:todoadd",
+          "kind": "api",
+          "training_units": 3,
+          "all_native_units": 3,
+          "api_original_spellings": [
+            "todo.add",
+            "todo_add"
+          ]
+        },
+        {
+          "alias": "api:tododelete",
+          "kind": "api",
+          "training_units": 2,
+          "all_native_units": 2,
+          "api_original_spellings": [
+            "todo_delete"
+          ]
+        }
+      ]
+    },
+    {
+      "group": "train:1713fc890944ee6e178b",
+      "training_cases": 1,
+      "unique_training_source_units": 1,
+      "native_component_roots": [
+        "api:controlapplianceexecute"
+      ],
+      "native_components": 1,
+      "is_bundle": false,
+      "direct_training_only_components": [
+        [
+          "when2call:live_multiple_10-4-2"
+        ]
+      ],
+      "requires_nontraining_connectors_to_unify_training_units": false,
+      "source_counts": {
+        "When2Call": 1
+      },
+      "native_sgd_services": {},
+      "unique_runtime_description_hashes": 4,
+      "unique_orderless_runtime_menus": 1,
+      "runtime_menu_occurrences": {
+        "7ba074c8b9920fecece5d4d00b219da9b3e92e520caae93eb3c8db6b4497df15": 1
+      },
+      "shared_training_aliases": []
+    },
+    {
+      "group": "train:d2b7494f841fd2d20a12",
+      "training_cases": 1,
+      "unique_training_source_units": 1,
+      "native_component_roots": [
+        "api:alltransactions"
+      ],
+      "native_components": 1,
+      "is_bundle": false,
+      "direct_training_only_components": [
+        [
+          "when2call:live_multiple_44-17-0"
+        ]
+      ],
+      "requires_nontraining_connectors_to_unify_training_units": false,
+      "source_counts": {
+        "When2Call": 1
+      },
+      "native_sgd_services": {},
+      "unique_runtime_description_hashes": 8,
+      "unique_orderless_runtime_menus": 1,
+      "runtime_menu_occurrences": {
+        "ba00855a91609727c07a2f3e2fcbabfdf88c329031865816e6bc6f7bc955b1b2": 1
+      },
+      "shared_training_aliases": []
+    }
+  ],
+  "mechanics": [
+    "When2Call test links orig_tools, including removed/unoffered native tools, before row filters.",
+    "When2Call SFT links all tools before single-user eligibility.",
+    "SGD links every first-user frame service and every schema intent before single-frame/INFORM_INTENT request-link eligibility.",
+    "Exact normalized eligible native requests and owner-seed requests add shared alias links.",
+    "Historical SGD exposure adds source-unit/service-domain links.",
+    "All these precede token/shape filtering and split allocation; nonretained native units can remain connectors.",
+    "Bundles can join up to four otherwise distinct preexisting components for menu construction; bundle is allocation, not a new native alias edge."
+  ],
+  "interpretation": "68and48are connected-component/allocation bookkeeping sizes, not counts of capabilities, independent sources, semantic scenarios or human authors. Shared generic API identifiers, exact descriptions, domain aliases and transitive/native paths must be inspected separately. Provenance concentration is real but does not alone establish semantic coverage or causally explain model failure.",
+  "unknowns": [
+    "Native public-data authorship and independence beyond pinned source metadata are not certified.",
+    "A request differing from native text has UNKNOWN transformation semantics here, not an inferred paraphrase/repair label.",
+    "Native API aliases may be generic; identity normalization does not prove equivalent executable capabilities.",
+    "No label-validity, policy-ambiguity or coverage verdict is made by this structural audit."
+  ],
+  "bindings": {
+    "plan_sha256": "0fcf82032cb98f8742b7fe03bbc13f06a0d41bb22ec434d0de7aa2bdee096255",
+    "code_sha256": "00e82894e9dea71e2ee1e2e108475920da9911672c543f40333b91bba21fe6a5",
+    "corpus_v2_code_sha256": "bdb2b1a83751d5bb000cb100c00e763a13b8e9f9b24143bc1079dc0a67190791",
+    "source_manifests": [
+      {
+        "path": "research/applicability-v1/source/sgd-LICENSE.txt",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/LICENSE.txt",
+        "sha256": "71a43a169b52bb1b39510b65ec5b43b4bbb59196d449a835fe58b50af6a72742",
+        "bytes": 20139
+      },
+      {
+        "path": "research/applicability-v1/source/sgd-schema.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/schema.json",
+        "sha256": "97b6c21673aa7e5c2d1ceef52aa35170c565223cdcbf33bb24c69739bda04a82",
+        "bytes": 75764
+      },
+      {
+        "path": "research/applicability-v1/source/sgd-dialogues_001.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_001.json",
+        "sha256": "5ce28a6e656bc88c1da29c983d243d5a81eb37de92698da3864d1cf02894ca24",
+        "bytes": 3128575
+      },
+      {
+        "path": "research/applicability-v1/source/when2call-README.md",
+        "url": "https://huggingface.co/datasets/nvidia/When2Call/resolve/0582f7749df63a96fdc3070932e83e72396ace53/README.md",
+        "sha256": "14217217ba73b9421b5c8ac9b35b0c210836212ea007b65ec866513fdb67aa75",
+        "bytes": 5038
+      },
+      {
+        "path": "research/applicability-v1/source/when2call-test.jsonl",
+        "url": "https://huggingface.co/datasets/nvidia/When2Call/resolve/0582f7749df63a96fdc3070932e83e72396ace53/test/when2call_test_mcq.jsonl",
+        "sha256": "8c3694e583eeeb8dbc297e6cd90da70efc68efa4b6adb7227523e828c6b7b14c",
+        "bytes": 20424385
+      },
+      {
+        "path": "research/applicability-v1/source/sgd-dialogues_020.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_020.json",
+        "sha256": "b2a3cd6d8e677c6a9d342f5703a947525b17b906348cd944a4da1c449ff4f3a4",
+        "bytes": 1683144
+      },
+      {
+        "path": "research/applicability-v1/source/sgd-dialogues_040.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_040.json",
+        "sha256": "c807c28a3d1dbbe8ecaddd96ed97ac7b67918b12181e07eb89fb046ef6084891",
+        "bytes": 1801095
+      },
+      {
+        "path": "research/applicability-v1/source/sgd-dialogues_060.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_060.json",
+        "sha256": "12d510c5644954820f48eb80601d599722672f6759aefdd7774d55d6b509f333",
+        "bytes": 4571269
+      },
+      {
+        "path": "research/applicability-v1/source/sgd-dialogues_080.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_080.json",
+        "sha256": "4b166ba32851d5164271d83ed671135682c344aca1ffa4095c1b38cd63a89600",
+        "bytes": 5429441
+      },
+      {
+        "path": "research/applicability-v2/source/sgd-dialogues_010.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_010.json",
+        "sha256": "d8658cd35bd4b6d274720d14308ec721f238d70cc37ea947c38f9d83a0267c1b",
+        "bytes": 3679169
+      },
+      {
+        "path": "research/applicability-v2/source/sgd-dialogues_030.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_030.json",
+        "sha256": "82b282eb98a4a26832b5e87d85fdfa8e19b1073a5a903123f7a28d056c4ec2b7",
+        "bytes": 2986214
+      },
+      {
+        "path": "research/applicability-v2/source/sgd-dialogues_050.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_050.json",
+        "sha256": "40543b657e832ab34b4bb4733ecbf1e7d1f15566674e49191c70261d29490aba",
+        "bytes": 3233186
+      },
+      {
+        "path": "research/applicability-v2/source/sgd-dialogues_070.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_070.json",
+        "sha256": "ca37b41fefd5af07b4d9fba75c3268d6831f2ce49f5bf4e6d5412e39c764f0a8",
+        "bytes": 5178701
+      },
+      {
+        "path": "research/applicability-v2/source/sgd-dialogues_090.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_090.json",
+        "sha256": "78310f5e8e4c5a48cb600d36ba762448d13ab15e820aa5f56cc6f25994b6902a",
+        "bytes": 3272770
+      },
+      {
+        "path": "research/applicability-v2/source/sgd-dialogues_110.json",
+        "url": "https://raw.githubusercontent.com/google-research-datasets/dstc8-schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/train/dialogues_110.json",
+        "sha256": "48f2d6256d96385350e1b58e7cc3b499f1be78584790250e89d9d0d11cc03dd0",
+        "bytes": 3584141
+      },
+      {
+        "path": "research/applicability-v2/source/when2call-train-sft.jsonl",
+        "url": "https://huggingface.co/datasets/nvidia/When2Call/resolve/0582f7749df63a96fdc3070932e83e72396ace53/train/when2call_train_sft.jsonl",
+        "sha256": "3eb20258557513579995ff55c09fcc33fabf2cd2004dea49dc3a0ba9880e631c",
+        "bytes": 23867125
+      }
+    ],
+    "historical_attempt_files": {
+      "benchmarks/challenges/applicability-v1-feasibility-source.json": "d010d3d4f29c3644eecdace7000ad66d7cb3defdf3d15d2e057077f3b9c50795",
+      "research/applicability-v1/selector-v2-archive/applicability-v1-feasibility-source.json": "3a8c370623c2b257466faf2f12f1ca7dbdd25c37ed160243e49cf0d1f3d45588"
+    },
+    "edge_manifest_sha256": "90fed636d8ca8396ec5be153212452d8dcd4838cc735dfbe46f4515a1941d781",
+    "paths_sha256": "2ad95c0a3e40312c5a32b756a7a07abd309fa642aa08c57764b77b01c8c48181",
+    "training_trace_sha256": "4867ba7009ce697ba526b314edffc2c65494ecacfeaef2440861aa0f5a56b023"
+  }
+}

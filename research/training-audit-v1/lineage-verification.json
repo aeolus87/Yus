@@ -1,0 +1,83 @@
+{
+  "status": "verified_with_path_necessity_caveat",
+  "checks": {
+    "read_only_source_replay_matches_exported_edges": true,
+    "all141_native_component_assignments_match": true,
+    "independent_training_only_connected_components_match": true,
+    "all141_exported_paths_are_valid_graph_witnesses": true,
+    "training_menu_description_service_counts_recomputed": true,
+    "native_trace_and_all_source_bytebindings_match": true
+  },
+  "groups": [
+    {
+      "cases": 68,
+      "training_only_components": 41,
+      "menus": 55,
+      "descriptions": 160,
+      "sgd_services": 8,
+      "witness_paths_using_off_packet_connectors": 64
+    },
+    {
+      "cases": 48,
+      "training_only_components": 1,
+      "menus": 1,
+      "descriptions": 2,
+      "sgd_services": 1,
+      "witness_paths_using_off_packet_connectors": 0
+    },
+    {
+      "cases": 12,
+      "training_only_components": 2,
+      "menus": 10,
+      "descriptions": 23,
+      "sgd_services": 0,
+      "witness_paths_using_off_packet_connectors": 4
+    },
+    {
+      "cases": 8,
+      "training_only_components": 4,
+      "menus": 7,
+      "descriptions": 9,
+      "sgd_services": 0,
+      "witness_paths_using_off_packet_connectors": 0
+    },
+    {
+      "cases": 3,
+      "training_only_components": 1,
+      "menus": 3,
+      "descriptions": 5,
+      "sgd_services": 0,
+      "witness_paths_using_off_packet_connectors": 0
+    },
+    {
+      "cases": 1,
+      "training_only_components": 1,
+      "menus": 1,
+      "descriptions": 4,
+      "sgd_services": 0,
+      "witness_paths_using_off_packet_connectors": 0
+    },
+    {
+      "cases": 1,
+      "training_only_components": 1,
+      "menus": 1,
+      "descriptions": 8,
+      "sgd_services": 0,
+      "witness_paths_using_off_packet_connectors": 0
+    }
+  ],
+  "bound_files_sha256": {
+    "research/training-audit-v1/lineage-audit.json": "d991c0f661cd8d9145b3da6f7c53c54c7d8575215546de06f4a19eeeedc1965b",
+    "research/training-audit-v1/lineage-paths.json": "2ad95c0a3e40312c5a32b756a7a07abd309fa642aa08c57764b77b01c8c48181",
+    "research/training-audit-v1/lineage-edges.jsonl": "90fed636d8ca8396ec5be153212452d8dcd4838cc735dfbe46f4515a1941d781",
+    "research/training-audit-v1/training-source-trace.json": "4867ba7009ce697ba526b314edffc2c65494ecacfeaef2440861aa0f5a56b023",
+    "src/yus/training_lineage_audit.py": "00e82894e9dea71e2ee1e2e108475920da9911672c543f40333b91bba21fe6a5"
+  },
+  "limits": [
+    "64of68 chosen BFS witness paths USE off-packet connectors. This audit does not claim all64 require off-packet nodes under every alternative path.41training-only components prove nontraining connectors needed to unify68, not specifically off-packet necessity.",
+    "Global native metadata replay includes identifiers and request hashes with eligibility reconstruction; no heldout semantic labels or performance evaluated.",
+    "Reusing replay parser verifies exported proof against pinned inputs; independent graph/component/path/count logic verifies conclusions, not upstream dataset authorship or API semantic equivalence.",
+    "Lineage components are split-control bookkeeping, not capability or independent-author counts.68group spans55menus160descriptions8SGDservices;48group is concentrated.",
+    "No source/corpus changes, model/tokenizer calls, or protected confirmation access."
+  ]
+}
