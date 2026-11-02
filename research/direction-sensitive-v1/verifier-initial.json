@@ -1,0 +1,100 @@
+{
+  "status": "independent_initial_review_no_model_or_tokenizer_calls_no_heldout_opened",
+  "reviewer": "direction_verifier",
+  "evidence_reviewed": [
+    "research/fresh256-long-only-v1/saved-output-analysis.json",
+    "research/fresh256-long-only-v1/next-step-decision.json",
+    "research/fresh256-long-only-v1/protocol.json",
+    "src/yus/fresh256_runtime.py",
+    "src/yus/runtime.py",
+    "research/representation-comparison-v1/next-step-decision.json",
+    "research/compact-contract-v1/next-step-decision.json",
+    "research/training-audit-v1/next-step-decision.json"
+  ],
+  "proved_by_saved_evidence": [
+    "Three supported development requests already have an incorrect top choice without abstention: index versus value, scalar versus array, fixed-size sample versus full shuffle. Changing refusal cannot repair these ranks.",
+    "Highest known-none calibration top cosine 0.7589457317982204 exceeds every supported calibration top (maximum 0.6648010073928304). A global high-score acceptance threshold cannot simultaneously reject that none case and accept these supported calibration cases.",
+    "The high none case asks to decode while offered operations encode. This is operation reversal, not necessarily explicit grammatical negation. Treating all failures as negation would obscure distinct errors.",
+    "The scorer independently computes normalized whole-text embeddings and dot products. It has no explicit all-requirements, output-shape, cardinality or directed input-to-output compatibility check.",
+    "Source fit improved but did not qualify useful routing: development forced 5/8, accepted correct 0/8; first model-ready request 107\u2013139ms. Small two-menu/one-family development sample cannot quantify a population failure rate."
+  ],
+  "plausible_not_proved": [
+    "Shared vocabulary and operation-family relatedness may dominate decisive semantic distinctions. Saved scores support a mismatch between relatedness and capability satisfaction but do not identify the causal neural component.",
+    "Mean pooling could dilute distinctions; attribution specifically to averaging, length, training objective or a particular token requires controlled tests. A contextual mean embedding is not a bag of raw word vectors.",
+    "A pair-conditioned scorer can represent asymmetric satisfaction but architecture alone does not guarantee negation, cardinality, entailment or all-conjunct behavior.",
+    "Longer text may add irrelevant matching evidence; no paired long-vs-short same-contract quality ablation was performed, so length is not established as the cause."
+  ],
+  "research_sources": [
+    {
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "claim": "Primary model card describes 384-dimensional mean pooling and contrastive pair training for similarity/search; this is not a tool-executability objective.",
+      "limit": "Current primary card supports architectural background; repo pinned revision remains authoritative for the executed run."
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.04314",
+      "claim": "Intent-encoder authors report weak negation and implicature understanding, supporting targeted contrast evaluation rather than relying on aggregate intent accuracy.",
+      "limit": "External intent findings are motivation, not causal proof or expected accuracy for Yus."
+    },
+    {
+      "url": "https://www.sbert.net/docs/cross_encoder/usage/usage.html",
+      "claim": "Joint-pair cross-encoders score both texts together; this permits pair-dependent comparison that separately cached vectors do not perform.",
+      "limit": "General retrieval advantage is not evidence of tool requirement satisfaction."
+    },
+    {
+      "url": "https://huggingface.co/cross-encoder/ms-marco-TinyBERT-L2-v2/blob/main/config.json",
+      "claim": "A two-layer hidden128 cross-encoder exists, so joint comparison need not imply a larger encoder. Candidate feasibility, not selection or measured performance.",
+      "limit": "Must pin exact revision, count actual tensors and dependencies, and evaluate relevance-vs-satisfaction mismatch before selecting."
+    }
+  ],
+  "preferred_method_class_for_next_design": {
+    "candidate": "One small joint request/tool compatibility classifier, evaluated as a replacement rather than a second resident encoder. It must output satisfaction/contradiction/unknown or equivalent explicitly supervised applicability scores, not declare raw retrieval relevance to be probability.",
+    "reason": "Directly conditions the decisive comparison on both texts without assuming a perfect free query extractor or exposing hand-adjudicated requirements at inference.",
+    "selection_not_final": "Researcher proposal and adversarial review still required. Off-the-shelf MS MARCO scorer can be a zero-shot diagnostic, not presumed final solution. No specific checkpoint or training approval granted here.",
+    "constraints": [
+      "Keep full faithful source input, account request-plus-tool special tokens under pair limit; reject overflow without truncation.",
+      "Exactly one deployed neural checkpoint unless combined actual size independently meets100MB. Small depth alone does not establish speed.",
+      "No top-k pruning in two-option pilot; future larger menus must account for relevant-option retrieval loss.",
+      "Pair computation scales with every candidate; cache tokenized tool inputs only, never claim query-independent pair vector reuse.",
+      "No mandatory unknown requirement guessed from silence. Unknown is distinct from documented contradiction and from execution-argument readiness."
+    ]
+  },
+  "alternatives_to_guard_against": [
+    "Hard-coded encode/decode and index/element word filters could fix visible examples but are leakage-prone diagnostic baselines, not a general natural-language solution; scoped parser with unknown fallback must report coverage and extraction mistakes end-to-end.",
+    "Source-authored typed facts can preserve direction/output/count explicitly, but unknown slots, conditional return shapes and query extraction are additional accountable interfaces. Gold requirements supplied by reviewers constitute an oracle upper bound, not runtime accuracy.",
+    "More or chunked embedding vectors may improve fact localization but maximum cosine can select a matching clause while ignoring a contradictory requirement. Conjunction aggregation and role direction remain unresolved.",
+    "Contrastive hard-negative training may address distinctions with unchanged runtime, but old audited training gaps and fresh source/component reservations must be resolved first. No train/test near-paraphrase sharing."
+  ],
+  "minimal_falsifiable_future_protocol": [
+    "Design-only now: no forward, tokenizer, weight loading or held-out target reads. Preserve baseline run and cutoff bytes.",
+    "Freeze one candidate and inference contract before fresh source/request authoring. Existing observed cal/dev failures become disclosed diagnostic examples only and cannot be used as fresh success evidence.",
+    "Keep existing24 held-out untouched until a compatible approved gating plan. If interfaces require new authored facts or a newly trained method, prefer new source-family/component reservations for a confirmatory comparison; disclose related task templates across partitions.",
+    "Independent source-first authoring and two complete-valid-set reviews. Include both reversal directions with supported and unsupported menus, scalar/collection/index, fixed/all cardinality, conditional output modes, negation scopes, multiple valid options and unknown evidence. Do not use only the exact four visible error patterns.",
+    "Freeze count gates, one calibration rule, model revision, resources, ties and score semantics before scoring. If scores change scale, do not reuse cosine cutoff; one prospective calibration is different from lowering old cutoff. Report ranking separately from usefulness/refusal and unknown/error counts.",
+    "Report complete valid-set quality and false acceptance by distinction/category and family. Include ordinary unrelated supported controls to detect specialized regression; do not pool away failures.",
+    "Mechanism ablations must separate candidate architecture from source formatting/extractor/training differences. A handcrafted structured-input oracle is a ceiling diagnostic, not a deployable arm.",
+    "For speed compare identical2/4/8-option fixtures, whole handler including extraction/tokenization/serialization, three fresh processes with load/first-forward/launch-first, warm uncached/cached/changed/evicted menus and all raw trials. Preserve100MBweights,1GBRSS,20mscached and100msfirst-request targets unless an explicit prospective amendment states otherwise.",
+    "Stop on gate failure; no cutoff rescue, selective exception rule, post-score label or source editing, quantization after a failed quality run, or opening held-out to choose methods."
+  ],
+  "execution_clearance": "NOT CLEARED. Initial design review only. No claim of accuracy or latency improvement.",
+  "independently_read_pinned_metadata": {
+    "url": "https://huggingface.co/api/models/cross-encoder/ms-marco-TinyBERT-L2-v2/revision/81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc?blobs=true",
+    "revision": "81d1926f67cb8eee2c2be17ca9f793c7c3bd20cc",
+    "float32_tensor_elements": 4386049,
+    "int64_buffer_elements": 512,
+    "float32_tensor_payload_bytes": 17544196,
+    "checkpoint_bytes": 17552980,
+    "selected_config_tokenizer_checkpoint_bundle_bytes": 18498133,
+    "bundle_files": [
+      "model.safetensors",
+      "config.json",
+      "special_tokens_map.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.txt"
+    ],
+    "license": "apache-2.0",
+    "limits": "Metadata only. No weights downloaded or executed; bundle excludes Python/runtime dependencies, caches, allocator/device footprint and unused alternate formats. No speed estimate follows."
+  },
+  "converged_next_prerequisite": "One exact pinned tiny joint-pair signal AND full-cost qualification protocol, before choosing standalone deployment or offline-teacher/student adaptation. Three-state source labels remain authority; existing single relevance logit is not a trained three-class applicability output. Exact output mapping, calibration, no-adaptation scope and stop gates must be frozen before forward.",
+  "prior_teacher_context": "The prior post-pair research endorsed an offline teacher for same-root mined pairs; current tool-compatibility targets differ. Do not transfer success assumptions or targets without new qualification."
+}

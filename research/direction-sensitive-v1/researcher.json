@@ -1,0 +1,118 @@
+{
+  "status": "research_only_no_model_calls_no_training_no_heldout_access",
+  "date": "2026-11-02",
+  "evidence_inputs": [
+    "research/fresh256-long-only-v1/saved-output-analysis.json",
+    "src/yus/fresh256_runtime.py",
+    "src/yus/runtime.py",
+    "research/representation-comparison-v1/next-step-decision.json",
+    "research/requirement-pilot-v1/final-assessment.json",
+    "research/YUS_POST_PAIR_RESEARCH.md",
+    "research/post-pair-independent-reviews.json"
+  ],
+  "observations": [
+    "Encode/decode calibration mismatch is operation inversion: the input and requested output change direction despite sharing the same domain vocabulary. It need not contain a grammatical negator.",
+    "Array element versus integer index is a return-role distinction, not simply scalar-versus-container: an array element itself may be an integer or array. Use semantic role, not Python class names alone.",
+    "Single item versus a one-element array distinguishes return container shape; fixed-size sample versus full shuffle distinguishes cardinality and whether all elements remain.",
+    "All three supported development ranking misses precede refusal. The fixed cutoff then exceeded every supported calibration top score because an unsupported inverse-operation request scored 0.7589457317982204. A lower cutoff changes the acceptance tradeoff but cannot reverse the three wrong rankings.",
+    "The current interface faithfully fits longer tool prose but still reduces independently encoded texts to one cosine. This is evidence of insufficient task discrimination in this setup, not proof that all direction information is absent from token or pooled states."
+  ],
+  "causal_limits": [
+    "Do not assert mean pooling alone causes the errors: objective, training pairs, document length, relevance-versus-support task mismatch and refusal policy co-vary; no pooling ablation was done.",
+    "Do not equate textual entailment with tool applicability. A tool description need not guarantee the request succeeds for every value; missing call arguments may be askable. Unknown capability is not known impossibility.",
+    "Two Ruby development menus and eight supported requests do not establish population error rates; four noticed distinctions are diagnostic, not fresh validation."
+  ],
+  "primary_evidence": [
+    {
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+      "finding": "Author model card describes 384-dimensional semantic-search embeddings, mean pooling and sentence-pair contrastive training.",
+      "supports": "General similarity is the trained interface; explicit input/output capability checking is not a model-card guarantee."
+    },
+    {
+      "url": "https://aclanthology.org/2023.inlg-main.12/",
+      "finding": "CANNOT/NegBLEURT work reports negation insensitivity and targeted adaptation.",
+      "limit": "Different models and evaluation tasks; neither a local Yus result nor direct proof about encode/decode inversion."
+    },
+    {
+      "url": "https://aclanthology.org/2023.acl-long.882/",
+      "finding": "Composition-contrastive learning improves sentence-similarity representations without extra deployed network parameters.",
+      "limit": "STS improvements do not certify capability or unknown rejection."
+    },
+    {
+      "url": "https://aclanthology.org/2020.emnlp-main.411/",
+      "finding": "DNNC uses joint pair encoding with NLI transfer for intent and out-of-scope detection.",
+      "limit": "Intent-equivalence and adapted BERT are different from Yus tool support; qualified signal must be demonstrated locally."
+    },
+    {
+      "url": "https://aclanthology.org/2021.naacl-main.28/",
+      "finding": "AugSBERT transfers cross-encoder scores through selected pairs into a bi-encoder; pair selection is crucial.",
+      "supports": "A training-only teacher permits unchanged deployed architecture.",
+      "limit": "Teacher pseudo-labels can be wrong. Independent capability targets must remain the evaluation authority."
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.12832",
+      "finding": "ColBERT preserves token-level late interaction with cached document encodings.",
+      "limit": "Pretrained sentence MiniLM is not a trained ColBERT. MaxSim topic matching alone does not explicitly veto inverse operations or output contradictions; cache storage grows."
+    },
+    {
+      "url": "https://sbert.net/examples/cross_encoder/applications/README.html",
+      "finding": "Official documentation contrasts independent cached embeddings with joint pair attention and per-pair inference cost.",
+      "limit": "Generic accuracy/speed comparisons are not M4 latency predictions."
+    },
+    {
+      "url": "https://aclanthology.org/2024.eacl-long.139/",
+      "finding": "NevIR reports strongest negation retrieval performance for cross-encoders, followed by late interaction and then bi/sparse encoders.",
+      "limit": "Architecture-level benchmark evidence supports investigation, not a guarantee for the2-layer TinyBERT candidate or output-cardinality support."
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.16351",
+      "finding": "2026preprint abstract reports structure-negative adaptation reduced NanoBEIR generalization across four dual encoders; MaxSim did not reject structural near-misses, while a trained similarity-map Transformer did.",
+      "limit": "Preprint, different tasks and end-to-end training. Supports broad regression checks and avoiding automatic targeted distillation, not proof that a frozen-token tiny head will work."
+    }
+  ],
+  "ranked_paths": [
+    {
+      "rank": 1,
+      "method": "Qualify one small joint-pair model for requirement-sensitive utility and full serving cost; choose serving or teacher-only role only after evidence",
+      "reason": "Joint input permits query/tool token interaction. One small model replacing the existing encoder is a simpler first signal test than a two-model cascade or immediate training.",
+      "immediate_step": "Seal one no-training joint-pair capability-plus-cost qualification; no student training or default change.",
+      "risk": "Teacher may not know capability support, student may fail to retain distinctions, and adaptation can harm other categories or refusals."
+    },
+    {
+      "rank": 2,
+      "method": "Frozen token states plus a tiny trained directional pair interaction",
+      "reason": "Retains token comparisons missing from pooled linear head and might share the existing encoder.",
+      "risk": "Requires trustworthy training and unseen-family tests; changes online per-option compute, cache bytes and likely first-use latency. No evidence a tiny untrained head helps. Do not market frozen MiniLM MaxSim as ColBERT."
+    },
+    {
+      "rank": 3,
+      "method": "Explicit source-grounded input/output/cardinality contracts with compatibility checks",
+      "reason": "Makes constraints inspectable and symbolic checking cheap.",
+      "risk": "Natural language requirement extraction remains unsolved. Oracle hand-labeled requests measure only the downstream checker ceiling and are not end-to-end results. Requires new public input contract and unknown handling; not a free fix."
+    }
+  ],
+  "one_next_candidate": {
+    "name": "one-small-joint-pair-model-signal-and-cost-qualification",
+    "before_any_forward": [
+      "Pin exactly one teacher checkpoint, tokenizer, revision, license, pair template, support/unknown policy and whole-input overflow behavior; independently approve code and resource budget.",
+      "Create source-disjoint fitting, calibration and diagnostic-reservation material; prior failed requests are labeled development witnesses only. Keep the existing 24 held-out requests sealed.",
+      "Independently adjudicate complete valid-option sets with source anchors, including explicit unknowns. Include inversion, return role, return container, cardinality, negation scope, optional arguments and multi-capability controls across distinct API families.",
+      "Include both random negatives and domain-similar counterfactual negatives under a query-independent construction rule. Avoid negatives chosen solely by the baseline's maximum cosine, a bias observed in the earlier failed pair head.",
+      "Freeze quality gates on forced ranking, accepted-supported correctness, supported refusals and unsupported acceptance, with per-category and family denominators. Separately freeze first-use and steady-state measurements; do not tune on diagnostic-reservation failures.",
+      "Compare as a sole runtime replacement, no incumbent encoder resident. Measure full menu scoring at2,4,8tools, tokenizer and pair construction, long-input overflow, cold load, first-forward, changed menus, RSS and bytes; do not compare its per-pair time with incumbent whole-menu latency.",
+      "The source-label rubric may distinguish support/contradiction/undetermined, but this checkpoint emits one relevance logit; freeze mapping to ranking/refusal independently and do not call it an entailment probability or a3class classifier. Unknown labels require explicit reporting policy."
+    ],
+    "after_teacher_if_approved_and_useful": "Do not automatically distill. If capability and serving cost qualify, propose one sole-model runtime comparison. If capability qualifies but serving cost fails, only then assess teacher-only same-size adaptation under a separate reviewed training protocol and broad regression controls. If capability fails, stop rather than generate pseudo-labels.",
+    "serving_cost": "Metadata-only float parameter count4,386,049 and FP32 tensor payload17,544,196bytes (candidate-metadata.json), versus incumbent22,713,216 encoder parameters; neither is checkpoint or installed footprint. Pairwise work scales with menu size and joint input length; no local speed improvement is established. Current incumbent first-forward107\u2013139ms and process-launch2.10\u20132.36s remain failed. Joint-model training for relevance and smaller size do not guarantee either support accuracy or first-use speed.",
+    "stop": "If the teacher fails capability distinctions or refusal separation on the qualified diagnostic, do not distill it or silently switch models. Report the failure and revise the plan outside the sealed reservation.",
+    "candidate": "cross-encoder/ms-marco-TinyBERT-L2-v2 at independently pinned candidate-metadata.json revision; MS MARCO relevance training is not capability entailment and may fail this diagnostic."
+  },
+  "not_a_solution": "Hard-coded encode/decode keyword vetoes, or regexes for these four saved distinctions, could illustrate the information needed but would overfit the observed errors. They are diagnostic examples only, not a general method or benchmark win.",
+  "not_claimed": [
+    "No guarantee of no tradeoffs",
+    "No local accuracy, refusal or speed improvement",
+    "No newly trained model",
+    "No cutoff lowering",
+    "No protected-reservation scoring"
+  ]
+}
