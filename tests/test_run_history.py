@@ -48,6 +48,21 @@ def test_data_qualification_history_never_claims_model_evaluation(tmp_path):
     assert detail['evaluation_scored'] is False and detail['protected_confirmation_opened'] is False
     assert detail['metrics']==[{'label':'Training requests','value':64,'unit':'count'},{'label':'Uncertainty probes','value':4,'unit':'count'}]
 
+def test_satisfaction_training_projection_separates_fit_from_new_operations(tmp_path):
+    counts=dict(supported=8,forced_correct=6,correct_accepted=3,supported_refused=5,known_none_refused=8,known_none_accepted=0)
+    arm={key:{'counts':counts}for key in ['fitting','calibration','development']}
+    arm.update(checkpoint_bytes=90000000,peak_process_rss_bytes=600000000,quality_gates={'useful':False},cost_gates={'fresh_first100ms':False},
+               cost={'2':{'fresh_first_ms':{'p95':130},'warm':{'summary_ms':{'repeated':{'p95':8}}}}})
+    training=dict(steps=128,training_seconds=17,parameters=22713216,initial_tensor_sha256='old',final_tensor_sha256='new',sample_max_abs_change=.001,reload_max_abs_score_difference=0)
+    d=tmp_path/'benchmarks/runs/satisfaction-training-v1/train-01'
+    save(d/'report.json',dict(status='candidate_rejected',results={'baseline':arm,'candidate':arm},training=training,
+                             relative_gates={'strict_useful_gain':False},stages=['train','candidate-development'],elapsed_seconds=90,plan_sha256='a'*64,
+                             private_request='DO NOT PUBLISH THIS TRAINING REQUEST'))
+    history=History(tmp_path/'history.sqlite3',repo=tmp_path);history.sync(force=True);detail=history.detail(history.list()['runs'][0]['id'])
+    assert '3/8 useful accepted' in detail['outcome'] and detail['checks']['weights_changed'] is True
+    assert detail['checks']['development_quality_passed'] is False and 'DO NOT PUBLISH'not in json.dumps(detail)
+    assert {'Original, Fitting: correct accepted','Trained Yus, New operations: correct accepted'}<={m['label']for m in detail['metrics']}
+
 def save(path,data):path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(data))
 
 def fixture(tmp_path,status='blocked'):

@@ -1,0 +1,202 @@
+{
+  "status": "saved_output_quality_analysis_no_rerun",
+  "score_files_sha256": {
+    "benchmarks/runs/satisfaction-training-v1/train-01/baseline-calibration.json": "4ec1264970ecc3b8110b858c70057fb83eb0cf0cd6a8421a19f86aeadea88d74",
+    "benchmarks/runs/satisfaction-training-v1/train-01/baseline-train.json": "566ac8726d9da3e57690ea7ac394e34120872ad142d414edef883762edcd67cc",
+    "benchmarks/runs/satisfaction-training-v1/train-01/candidate-train.json": "9e52bac297723a5c41cc97e3c6d47ac514d04676dab01df9adbeef86bb6eecfa",
+    "benchmarks/runs/satisfaction-training-v1/train-01/baseline-development.json": "227bbe327288362a23285a04ede975bed5d2d9882dba089fe2b51509a5d34f9f",
+    "benchmarks/runs/satisfaction-training-v1/train-01/candidate-development.json": "0d98d4886fd7e83aa922fcf57e280d948b44f8c364aea4dabfd2986f171c51cc",
+    "benchmarks/runs/satisfaction-training-v1/train-01/candidate-calibration.json": "cc1759bc755d9483a81ee7b7f0754333e31bc43d2d1fd7e4aff7f24b72d93d1c"
+  },
+  "arms": {
+    "baseline": {
+      "threshold": 0.7386078712429088,
+      "highest_calibration_none": {
+        "id": "sd-10-05",
+        "request": "Return a boolean saying whether this nonempty substring occurs, rather than a count or changed text.",
+        "scores": {
+          "sd-action-10-1": 0.7386078712429087,
+          "sd-action-10-2": 0.5770949152331359
+        }
+      },
+      "score_ranges": {
+        "train": {
+          "supported": {
+            "min": 0.4554479685930672,
+            "max": 0.8487047674063828
+          },
+          "known_none": {
+            "min": 0.024406206851378932,
+            "max": 0.8573739376666301
+          }
+        },
+        "calibration": {
+          "supported": {
+            "min": 0.6437920375988333,
+            "max": 0.8150958040600073
+          },
+          "known_none": {
+            "min": 0.29316572500374877,
+            "max": 0.7386078712429087
+          }
+        },
+        "development": {
+          "supported": {
+            "min": 0.3841889877804301,
+            "max": 0.8591498175351752
+          },
+          "known_none": {
+            "min": 0.3384833160001356,
+            "max": 0.7780469735299274
+          }
+        }
+      }
+    },
+    "candidate": {
+      "threshold": 0.666145004019743,
+      "highest_calibration_none": {
+        "id": "sd-09-07",
+        "request": "For input hello WORLD, uppercase only the first letter and leave every other character unchanged.",
+        "scores": {
+          "sd-action-09-1": 0.6661450040197429,
+          "sd-action-09-2": 0.6655946709255164
+        }
+      },
+      "score_ranges": {
+        "train": {
+          "supported": {
+            "min": 0.7283584347166504,
+            "max": 0.9858447382746321
+          },
+          "known_none": {
+            "min": -0.06872855376863873,
+            "max": 0.21521153103193916
+          }
+        },
+        "calibration": {
+          "supported": {
+            "min": 0.3537220638480083,
+            "max": 0.8156642793621416
+          },
+          "known_none": {
+            "min": 0.091068204774991,
+            "max": 0.6661450040197429
+          }
+        },
+        "development": {
+          "supported": {
+            "min": 0.34348863771441457,
+            "max": 0.7949592335275882
+          },
+          "known_none": {
+            "min": 0.02676336663858921,
+            "max": 0.4630698461079305
+          }
+        }
+      }
+    }
+  },
+  "development_changes": [
+    {
+      "id": "sd-11-04",
+      "request": "Return the size in UTF-8 bytes, not the number of Unicode scalar values.",
+      "valid_option_ids": [
+        "sd-action-11-2"
+      ],
+      "baseline": {
+        "top": "sd-action-11-2",
+        "forced_correct": true,
+        "accepted": "sd-action-11-2",
+        "scores": {
+          "sd-action-11-1": 0.7217151720916994,
+          "sd-action-11-2": 0.8278824753793129
+        }
+      },
+      "candidate": {
+        "top": "sd-action-11-2",
+        "forced_correct": true,
+        "accepted": null,
+        "scores": {
+          "sd-action-11-1": 0.13130322811055148,
+          "sd-action-11-2": 0.34348863771441457
+        }
+      }
+    },
+    {
+      "id": "sd-11-06",
+      "request": "Return an array of decoded Unicode characters rather than unsigned byte values.",
+      "valid_option_ids": [],
+      "baseline": {
+        "top": "sd-action-11-1",
+        "forced_correct": false,
+        "accepted": "sd-action-11-1",
+        "scores": {
+          "sd-action-11-1": 0.7468520211215333,
+          "sd-action-11-2": 0.578946779924226
+        }
+      },
+      "candidate": {
+        "top": "sd-action-11-1",
+        "forced_correct": false,
+        "accepted": null,
+        "scores": {
+          "sd-action-11-1": 0.02676336663858921,
+          "sd-action-11-2": -0.0852744064208509
+        }
+      }
+    },
+    {
+      "id": "sd-11-07",
+      "request": "Return the UTF-8 byte count as a decimal text string rather than an integer.",
+      "valid_option_ids": [],
+      "baseline": {
+        "top": "sd-action-11-1",
+        "forced_correct": false,
+        "accepted": "sd-action-11-1",
+        "scores": {
+          "sd-action-11-1": 0.7780469735299274,
+          "sd-action-11-2": 0.7747374492026732
+        }
+      },
+      "candidate": {
+        "top": "sd-action-11-2",
+        "forced_correct": false,
+        "accepted": null,
+        "scores": {
+          "sd-action-11-1": -0.01946375985915413,
+          "sd-action-11-2": 0.10213324071384329
+        }
+      }
+    },
+    {
+      "id": "sd-12-03",
+      "request": "Return the optional before/after pair for the first occurrence of this one-character separator.",
+      "valid_option_ids": [
+        "sd-action-12-1"
+      ],
+      "baseline": {
+        "top": "sd-action-12-1",
+        "forced_correct": true,
+        "accepted": null,
+        "scores": {
+          "sd-action-12-1": 0.6119412591434285,
+          "sd-action-12-2": 0.6071712155471626
+        }
+      },
+      "candidate": {
+        "top": "sd-action-12-2",
+        "forced_correct": false,
+        "accepted": null,
+        "scores": {
+          "sd-action-12-1": 0.5480124938309523,
+          "sd-action-12-2": 0.555785442122335
+        }
+      }
+    }
+  ],
+  "interpretation": [
+    "Fit ranking and useful acceptance improve, but development supported ranking and useful accepted count fall. This is poor transfer under the fixed recipe, not evidence to extend training or retune cutoff.",
+    "Known-none acceptance improves2/8to0/8. Overallcorrectaction/refusal rises10/16to11/16, but usefulanswersfall4/8to3/8; no upgrade claim.",
+    "Training/development gap is compatible with memorization/source-domain shift on64controlledexamples; neither cause is isolated by this experiment."
+  ]
+}

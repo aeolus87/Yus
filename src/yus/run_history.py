@@ -55,8 +55,43 @@ def joint_pair_run(directory,repo,report):
             'scope':('Yus encoder-only transfer, banking head/instruction excluded; prior two arms reused, timings sequential. ' if focus=='yus' else '')+'Small exploratory screen. Codec direction calibration only; inverse-only refusal untested. Cache pressure uses research capacity8. No held-out or training.',
             'origin':'Reusable pipeline','source_label':str(directory.relative_to(repo))}
 
+def satisfaction_training_run(directory,repo,report):
+    """Public aggregate projection; no request, target or tensor records."""
+    results=report['results'];metrics=[]
+    for arm,label in [('baseline','Original'),('candidate','Trained Yus')]:
+        r=results[arm]
+        for partition,title in [('fitting','Fitting'),('calibration','Calibration'),('development','New operations')]:
+            for key in ['supported','forced_correct','correct_accepted','supported_refused','known_none_refused','known_none_accepted']:
+                metrics.append({'label':f'{label}, {title}: '+key.replace('_',' '),'value':r[partition]['counts'][key],'unit':'count'})
+        metrics.append({'label':label+': checkpoint','value':r['checkpoint_bytes']/1e6,'unit':'MB'})
+        metrics.append({'label':label+': peak serving process RAM','value':r['peak_process_rss_bytes']/1e6,'unit':'MB'})
+        for n,c in r['cost'].items():
+            metrics.extend([{'label':f'{label}, {n} tools: fresh first p95','value':c['fresh_first_ms']['p95'],'unit':'ms'},
+                            {'label':f'{label}, {n} tools: repeated p95','value':c['warm']['summary_ms']['repeated']['p95'],'unit':'ms'}])
+    training=report['training'];candidate=results['candidate'];c=candidate['development']['counts'];b=results['baseline']['development']['counts']
+    metrics.extend([{'label':'Optimizer steps','value':training['steps'],'unit':'count'},
+                    {'label':'Training duration','value':training['training_seconds'],'unit':'seconds'},
+                    {'label':'Encoder parameters','value':training['parameters'],'unit':'count'}])
+    checks={'optimizer128':training['steps']==128,'weights_changed':training['initial_tensor_sha256']!=training['final_tensor_sha256']and training['sample_max_abs_change']>0,
+            'reload_equivalent':training['reload_max_abs_score_difference']<=1e-5,'development_quality_passed':all(candidate['quality_gates'].values()),
+            'strict_useful_gain':report['relative_gates']['strict_useful_gain'],'fresh_first_use_passed':candidate['cost_gates']['fresh_first100ms']}
+    return {'key':str(directory.relative_to(repo/'benchmarks/runs')),'name':'satisfaction-'+directory.name,'kind':'experiment',
+            'status':'candidate_rejected'if report['status']=='candidate_rejected'else 'research_gates_passed',
+            'started_at':None,'time_basis':'Wall duration recorded; UTC start not stored','duration_seconds':number(report['elapsed_seconds']),
+            'reason':'One fixed satisfaction fine-tune; scoped source-controlled pilot, no automatic promotion.',
+            'outcome':f"New operations: {c['correct_accepted']}/{c['supported']} useful accepted versus {b['correct_accepted']}/{b['supported']} original; {c['forced_correct']}/{c['supported']} correct forced choices; {c['known_none_accepted']} unsupported accepted.",
+            'data_label':'64 fitting, 16 calibration, 16 development; provisional AI-reviewed source contracts','data_version':None,
+            'config_version':short_hash(report['plan_sha256']),'code_version':None,'code_version_kind':'Exact frozen execution plan',
+            'model':'Yus satisfaction fine-tune versus matched MiniLM','revision':None,'synthetic':False,'evaluation_scored':True,'protected_confirmation_opened':False,
+            'stages':[{'name':s,'status':'passed','seconds':None,'started_at':None,'reason':''}for s in report['stages']],
+            'checks':checks,'issues':[],'metrics':metrics,'practice_summary':{},'trace_rows':[],
+            'scope':'Small owned-contract seed; no natural-user/general reliability claim. No probes or original held-out scored. Cache8 resource diagnostic; sequential timings; launch includes guards/imports.',
+            'origin':'Reusable pipeline','source_label':str(directory.relative_to(repo))}
+
 def standard_run(directory,repo):
     report=load(directory/'report.json')
+    if directory.parent.name=='satisfaction-training-v1'and isinstance(report,dict)and set(report.get('results',{}))=={'baseline','candidate'}:
+        return satisfaction_training_run(directory,repo,report)
     if directory.parent.name=='joint-pair-trained-v1' and isinstance(report,dict) and 'prior_two_arms' in report:
         prior=load(repo/'research/joint-pair-v1/execution/report.json')
         return joint_pair_run(directory,repo,{**report,'results':{**prior['results'],'yus':report}})

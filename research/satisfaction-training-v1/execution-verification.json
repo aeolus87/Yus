@@ -1,0 +1,124 @@
+{
+  "status": "verified_candidate_rejected_saved_output_replay_no_rerun",
+  "reviewer": "training_run_verifier",
+  "plan_sha256": "64ca676adbd6f784b9c039b38fd921965c3b1c6e9e9b33ab88b93d1fceca4d45",
+  "recipe_sha256": "fdec7201aeb5e916a5505a1a91d0447805b581ed3fb042e1241dc08169ef36ac",
+  "approval_sha256": "42823bda2a5fdae32e57869f897f35482252e651e62d9dd766c096e058ad64ad",
+  "report_sha256": "ad852d1b92450af4a4de59b620894fd279de6bdefef77bb6a6575ddd1398db40",
+  "training_sha256": "650da9153579d948ed05ec0fbc3421ab8b394e2a0853d7516677945ad6bcc5e1",
+  "checkpoint_sha256": "01a454e5fda75b5802bbc930c3819be231c0ede27de7da8145d0283d4fbd692b",
+  "saved_analysis_sha256": "f0856778fb70ff26c6cf9d4675db354602d3ac903c56dc86f64c2e006d6d2eb6",
+  "actual_scope": {
+    "worker_jobs": 31,
+    "optimizer_steps": 128,
+    "epochs": 16,
+    "training_seconds": 17.096672916028183,
+    "phase_seconds": 182.43128683400573,
+    "fitting_requests": 64,
+    "calibration_requests": 16,
+    "development_requests": 16,
+    "fitting_request_slots": 1024,
+    "positive_pair_slots": 544,
+    "negative_pair_slots": 1504,
+    "raw_training_sequence_positions": 3072
+  },
+  "independent_verifications": [
+    "All31exclusiveworker jobs/startmarkers/logs andgeneratedtraining-result binding inspected; intended31jobnames/stageorder preserved",
+    "All17frozeninput/6code/10pretrainedasset hashes and6packageversions unchanged afterexecution",
+    "IndependentCALcutoffs from8none maxima reproduceprofiles andallqualityworker thresholds, ownscaleperarm once",
+    "IndependentallFIT/CAL/DEV rawscore complete-set metrics and family/category strata exactlymatch report andqualityworker records",
+    "Independent global34positive94negative FIT hinge loss exactly .336199233948986 baseline and .06975283824660927 candidate",
+    "Independent sampler reconstructs64IDs16exposureseach,544positive1504negative pairs;128finite losses andgradient norms, singlefinalcheckpoint noselection",
+    "Original/candidate safetensors directrawtensor byte comparison proves sampledwordembedding maxabsdelta .0016545355319976807 matchesloggedchange; no modelconstruction orforward. Candidate22,713,216FP32tensorparameters andeveryfloatingtensorfinite; allcheckpointasset hashes exactmanifest",
+    "Recordedinitial/finaltensor digests differ; save/reloadTRAIN-onlyfixedprobe difference0 andsourcecheckedreload fulltensor digest equality; no rerun",
+    "All18coldworkeroutputs+6warmoutputs matchreport copies; independently recomputed n/p50/p95/max for each3cold and30-trialwarmcondition, memory/size/costgates",
+    "Relativequalitygates andstrictusefulgain recomputed; candidate failsforced/useful/strictgain andfresh-first100ms; finalcandidate_rejected correct"
+  ],
+  "quality": {
+    "baseline": {
+      "development": {
+        "total": 16,
+        "supported": 8,
+        "known_none": 8,
+        "forced_correct": 7,
+        "correct_accepted": 4,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 4,
+        "known_none_refused": 6,
+        "known_none_accepted": 2,
+        "ties": 0,
+        "errors": 0
+      },
+      "fitting": {
+        "total": 64,
+        "supported": 32,
+        "known_none": 32,
+        "forced_correct": 27,
+        "correct_accepted": 11,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 21,
+        "known_none_refused": 31,
+        "known_none_accepted": 1,
+        "ties": 0,
+        "errors": 0
+      },
+      "fitting_pair_loss": 0.336199233948986,
+      "calibration_cutoff": 0.7386078712429088
+    },
+    "candidate": {
+      "development": {
+        "total": 16,
+        "supported": 8,
+        "known_none": 8,
+        "forced_correct": 6,
+        "correct_accepted": 3,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 5,
+        "known_none_refused": 8,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "fitting": {
+        "total": 64,
+        "supported": 32,
+        "known_none": 32,
+        "forced_correct": 31,
+        "correct_accepted": 31,
+        "wrong_supported_accepted": 1,
+        "supported_refused": 0,
+        "known_none_refused": 32,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "fitting_pair_loss": 0.06975283824660927,
+      "calibration_cutoff": 0.666145004019743
+    }
+  },
+  "candidate_cost": {
+    "checkpoint_bytes": 90864192,
+    "artifact_bytes": 91588718,
+    "peak_serving_process_rss_bytes": 710262784,
+    "peak_training_process_rss_bytes": 842022912,
+    "fresh_first_p95_ms": {
+      "2": 200.843042,
+      "4": 191.00575,
+      "8": 176.118584
+    },
+    "repeated_p95_ms": {
+      "2": 16.209041,
+      "4": 12.120459,
+      "8": 10.375875
+    }
+  },
+  "interpretation": "Learning on fitting examples is demonstrated, but useful supported acceptance falls4/8to3/8 andforcedranking7/8to6/8 on development. Unsupported acceptance improves2/8to0/8. This tradeoff fails the prespecified upgrade rule; overallaction/refusal10/16to11/16 mustnotobscureuseful/ranking regression.",
+  "causal_limits": [
+    "Observedfit/DEV gap is compatible with memorization orsource/domainshift; experimentdoesnotisolateonecause",
+    "LowmeanFITlossdoesnotestablishworst-casecorrectness: oneFITkey-versus-value error remains withwrongcosine .980847",
+    "AI-reviewedwrapperseed,8supported/8none DEV andsharedsemantictemplates do notestablishbroadreliability",
+    "No oldbanking/other-taskregressionqualification orfreshconfirmation; no defaultpromotion",
+    "No models/tokenizers/optimizer/forwardrerun byverifier; onlysavedoutput/filebytes inspected. No protectedheldoutrequests accessed",
+    "Threecoldtrialp95=max3, OS/filesystemcachemaybewarm; launchincludesresearchguard/imports, timingsequentialnotcausalpairedspeedclaim"
+  ]
+}

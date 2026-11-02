@@ -1,0 +1,230 @@
+{
+  "status": "candidate_rejected",
+  "report_sha256": "ad852d1b92450af4a4de59b620894fd279de6bdefef77bb6a6575ddd1398db40",
+  "one_attempt": true,
+  "workers": 31,
+  "elapsed_seconds": 182.43128683400573,
+  "parameters": 22713216,
+  "optimizer_steps": 128,
+  "training_seconds": 17.096672916028183,
+  "training_peak_rss_bytes": 842022912,
+  "weight_change": 0.0016545355319976807,
+  "reload_difference": 0.0,
+  "results": {
+    "baseline": {
+      "threshold": 0.7386078712429088,
+      "fitting_pair_loss": 0.336199233948986,
+      "quality_gates": {
+        "counts8and8": true,
+        "forced7of8": true,
+        "useful7of8": false,
+        "wrong_supported0": true,
+        "none_accepted0": false,
+        "ties0": true,
+        "errors0": true
+      },
+      "cost_gates": {
+        "weights100MB": true,
+        "rss1GB": true,
+        "fresh_first100ms": false,
+        "repeated20ms": true,
+        "warm_empty_menu100ms": true,
+        "one_changed100ms": true,
+        "all_changed100ms": true,
+        "pressure_revisit100ms": true
+      },
+      "checkpoint_bytes": 90868376,
+      "artifact_bytes": 91567913,
+      "peak_process_rss_bytes": 713441280,
+      "fitting": {
+        "total": 64,
+        "supported": 32,
+        "known_none": 32,
+        "forced_correct": 27,
+        "correct_accepted": 11,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 21,
+        "known_none_refused": 31,
+        "known_none_accepted": 1,
+        "ties": 0,
+        "errors": 0
+      },
+      "calibration": {
+        "total": 16,
+        "supported": 8,
+        "known_none": 8,
+        "forced_correct": 4,
+        "correct_accepted": 1,
+        "wrong_supported_accepted": 2,
+        "supported_refused": 5,
+        "known_none_refused": 8,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "development": {
+        "total": 16,
+        "supported": 8,
+        "known_none": 8,
+        "forced_correct": 7,
+        "correct_accepted": 4,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 4,
+        "known_none_refused": 6,
+        "known_none_accepted": 2,
+        "ties": 0,
+        "errors": 0
+      },
+      "timings": {
+        "2": {
+          "first_p95_ms": 158.056292,
+          "launch_first_p95_ms": 2697.406125,
+          "warm_p95_ms": {
+            "warm_empty_menu": 20.981375,
+            "repeated": 10.152958,
+            "one_changed": 50.21575,
+            "all_changed": 32.237958,
+            "pressure_revisit": 20.331292
+          }
+        },
+        "4": {
+          "first_p95_ms": 139.391292,
+          "launch_first_p95_ms": 3292.20125,
+          "warm_p95_ms": {
+            "warm_empty_menu": 27.103833,
+            "repeated": 11.518667,
+            "one_changed": 22.604,
+            "all_changed": 28.002542,
+            "pressure_revisit": 32.838208
+          }
+        },
+        "8": {
+          "first_p95_ms": 140.599292,
+          "launch_first_p95_ms": 2868.601667,
+          "warm_p95_ms": {
+            "warm_empty_menu": 36.295334,
+            "repeated": 14.23875,
+            "one_changed": 20.799417,
+            "all_changed": 30.94675,
+            "pressure_revisit": 31.599417
+          }
+        }
+      }
+    },
+    "candidate": {
+      "threshold": 0.666145004019743,
+      "fitting_pair_loss": 0.06975283824660927,
+      "quality_gates": {
+        "counts8and8": true,
+        "forced7of8": false,
+        "useful7of8": false,
+        "wrong_supported0": true,
+        "none_accepted0": true,
+        "ties0": true,
+        "errors0": true
+      },
+      "cost_gates": {
+        "weights100MB": true,
+        "rss1GB": true,
+        "fresh_first100ms": false,
+        "repeated20ms": true,
+        "warm_empty_menu100ms": true,
+        "one_changed100ms": true,
+        "all_changed100ms": true,
+        "pressure_revisit100ms": true
+      },
+      "checkpoint_bytes": 90864192,
+      "artifact_bytes": 91588718,
+      "peak_process_rss_bytes": 710262784,
+      "fitting": {
+        "total": 64,
+        "supported": 32,
+        "known_none": 32,
+        "forced_correct": 31,
+        "correct_accepted": 31,
+        "wrong_supported_accepted": 1,
+        "supported_refused": 0,
+        "known_none_refused": 32,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "calibration": {
+        "total": 16,
+        "supported": 8,
+        "known_none": 8,
+        "forced_correct": 4,
+        "correct_accepted": 3,
+        "wrong_supported_accepted": 2,
+        "supported_refused": 3,
+        "known_none_refused": 8,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "development": {
+        "total": 16,
+        "supported": 8,
+        "known_none": 8,
+        "forced_correct": 6,
+        "correct_accepted": 3,
+        "wrong_supported_accepted": 0,
+        "supported_refused": 5,
+        "known_none_refused": 8,
+        "known_none_accepted": 0,
+        "ties": 0,
+        "errors": 0
+      },
+      "timings": {
+        "2": {
+          "first_p95_ms": 200.843042,
+          "launch_first_p95_ms": 3290.685,
+          "warm_p95_ms": {
+            "warm_empty_menu": 27.638,
+            "repeated": 16.209041,
+            "one_changed": 29.430917,
+            "all_changed": 31.717167,
+            "pressure_revisit": 28.680917
+          }
+        },
+        "4": {
+          "first_p95_ms": 191.00575,
+          "launch_first_p95_ms": 3278.033584,
+          "warm_p95_ms": {
+            "warm_empty_menu": 26.667125,
+            "repeated": 12.120459,
+            "one_changed": 24.829291,
+            "all_changed": 29.479833,
+            "pressure_revisit": 29.957875
+          }
+        },
+        "8": {
+          "first_p95_ms": 176.118584,
+          "launch_first_p95_ms": 3129.017166,
+          "warm_p95_ms": {
+            "warm_empty_menu": 32.015708,
+            "repeated": 10.375875,
+            "one_changed": 17.902834,
+            "all_changed": 30.083667,
+            "pressure_revisit": 30.573208
+          }
+        }
+      }
+    }
+  },
+  "relative_gates": {
+    "forced_correct": false,
+    "correct_accepted": false,
+    "wrong_supported_accepted": true,
+    "known_none_accepted": true,
+    "strict_useful_gain": false
+  },
+  "limits": [
+    "Small64fitting/16CAL/16DEV source-controlled AI-reviewed seed",
+    "No fresh confirmation/general reliability claim",
+    "No oldheldout or uncertaintyprobes scored",
+    "Sequential timing;launch includes researchguards/imports",
+    "Resource8toolmenus notsemanticquality evidence",
+    "No default/runtime promotion"
+  ]
+}
