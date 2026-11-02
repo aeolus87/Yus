@@ -1,0 +1,49 @@
+{
+  "name": "Compact contract input qualification and conditional frozen-encoder diagnostic",
+  "date": "2026-11-02",
+  "scope": "All matched selected-TRAIN native contracts; preserve corpus/owner labels/splits/default. No cal/dev/evaluation or protected confirmation.",
+  "denominators": {
+    "unique_scoped_contracts": 58,
+    "matched_occurrences": 81,
+    "all_runtime_options": 110,
+    "pilot_cases": 36
+  },
+  "deduplication": "Exact normalized selected-intent/parameter contract content; equality is not proof of a globally identical API or source independence.",
+  "phase_A": "Fresh source-only curator receives only source-packet+rule. No requests/provenance case maps/oldlabels/model scores. Apply to ALL contracts once; deterministic renderer and independent semantic review, with one logged correction at most.",
+  "gate_A": {
+    "required": [
+      "Every contract and field accounted for; all native sidecars and unknowns retained.",
+      "Every qualified rendering independently passes unsupported-claim/lost-restriction review.",
+      "Qualified text<=48 action tokens, no truncation, no query dependence.",
+      "Qualify a full menu only when every original action has exactly one approved native rendering; unknown/overflow actions cannot disappear."
+    ],
+    "coverage": "Publish all contract, occurrence and full-menu denominators, including every failure. No outcome-selected minimum success fraction or broad applicability claim. A mechanically safe qualified subset is not evidence of generalization."
+  },
+  "phase_B_if_ready": "After candidate text and exclusions are frozen, fresh blinded reviewers qualify COMPLETE valid-option sets under enriched visible inputs, separately from legacy labels. Unknown/unclear/disputed labels prevent scoring that menu.",
+  "gate_B": {
+    "required": [
+      "All options retained, same requests/menus/qualified new targets for both old and enriched arms.",
+      "Two independent semantic reviews and adjudication retained; no native ground-truth inheritance or score-selected labels.",
+      "Labels, comparator, code/weights, examples and allowed exclusions sealed before inference.",
+      "Any original encoder scoring restricted to this retrospectively inspected TRAIN diagnostic; no threshold tuning, deployment or fresh-source claims."
+    ],
+    "if_no_eligible_cases": "Stop without scoring; preserve all coverage and reason."
+  },
+  "conditional_scoring": "One fixed old-versus-enriched comparison with original raw22,713,216-parameter MiniLM, no training. Measure forced valid-action choice on supported qualified targets only; report no-match score distribution separately without asserting a refusal improvement from uncalibrated scores. Fresh-process handler first/cached/changed-menu costs must be measured before resource claims.",
+  "phase_B_preflight": "Independent verifier must approve exact scoring plan and sealed candidate/labels before any encoder forward. This document is not itself permission to bypass gates.",
+  "not_authorized_by_qualification": [
+    "No policy/runtime activation",
+    "No rewrite of legacy labels/results/splits",
+    "No automatic model promotion",
+    "No claim of fresh-source reliability from selected TRAIN cases"
+  ],
+  "bindings": {
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/source-packet.json": "493c90b3ee45fc8ada4007749c8cbe31ed7e878891a98bb1063e6f17c5222dc2",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/occurrences.json": "0dc3774a2a6d29ce059a15da9c1c11661d23cc49c8e3768b373cd95e55c15850",
+    "/Users/aeodev/Documents/Codex/2026-10-30/r-u/Yus/research/compact-contract-v1/rule.json": "f26241a15ccecf9574748ddfbfbd88e483bff14977f155d69204e1320c4c546f",
+    "src/yus/compact_contract.py": "3338e94497983146593834cb13919ffb532ebdfb437320a4b146b7e81063a222",
+    "research/requirement-pilot-v1/native-evidence.json": "3841ff45b342ccbdf8c7c03a70eb1d3502c1a83397cde9e1f2c70fcf3af29a28",
+    "benchmarks/challenges/applicability-v2-reviewed-corpus.json": "487ddc9f3c7c7da1693852241d702e98e199a125222fbc9d6439d8050525c164"
+  },
+  "preparation_note": "Before any curation/review, exact duplicate native matches were normalized by full scoped contract content rather than mistaken for ambiguity. Original working draft retained in preparation-draft-01. Every native match remains in sidecar; distinct variants still unknown."
+}

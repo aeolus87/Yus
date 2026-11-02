@@ -1,0 +1,3142 @@
+[
+  {
+    "id": "contract-001",
+    "fingerprint": "04f01c246c433e111431eea551537ab327c10fc28831c5211bc79f99bf990964",
+    "contract": {
+      "tool_name": "tournament_results_by_id_and_year_wta",
+      "description": "Retrieves all the matches played in a selected WTA tournament for a given year.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:tournament_id",
+          "name": "tournament_id",
+          "schema": {
+            "description": "The ID of the tournament. You can retrieve this list from the WTA endpoint.",
+            "type": "str",
+            "default": "709"
+          }
+        },
+        {
+          "field_id": "parameter:year",
+          "name": "year",
+          "schema": {
+            "description": "The year of the tournament. Please note that not all tournaments are held every year.",
+            "type": "int",
+            "default": "2022"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Retrieves all the matches played in a selected WTA tournament for a given year.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:tournament_id": "{\"field_id\":\"parameter:tournament_id\",\"name\":\"tournament_id\",\"schema\":{\"default\":\"709\",\"description\":\"The ID of the tournament. You can retrieve this list from the WTA endpoint.\",\"type\":\"str\"}}",
+      "parameter:year": "{\"field_id\":\"parameter:year\",\"name\":\"year\",\"schema\":{\"default\":\"2022\",\"description\":\"The year of the tournament. Please note that not all tournaments are held every year.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-002",
+    "fingerprint": "093ec0fb3d2a27b9ead4ca65fcf2af270e1e199448e54743c58c95b1fe486242",
+    "contract": {
+      "tool_name": "v1_latest_headlines",
+      "description": "Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:country",
+          "name": "country",
+          "schema": {
+            "description": "The country to which you want to narrow your search, specified using ISO 3166-1 alpha-2 codes. This parameter is experimental and is best used in conjunction with the 'lang' parameter.",
+            "type": "str",
+            "default": ""
+          }
+        },
+        {
+          "field_id": "parameter:lang",
+          "name": "lang",
+          "schema": {
+            "description": "Specifies the language of the search. Allowed values include 'af', 'ar', 'bg', 'bn', 'ca', 'cn', 'cs', 'cy', 'da', 'de', 'el', 'en', 'es', 'et', 'fa', 'fi', 'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'kn', 'ko', 'lt', 'lv', 'mk', 'ml', 'mr', 'ne', 'nl', 'no', 'pa', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'so', 'sq', 'sv', 'sw', 'ta', 'te', 'th', 'tl', 'tr', 'tw', 'uk', 'ur', 'vi'. Defaults to 'en'.",
+            "type": "str",
+            "default": "en"
+          }
+        },
+        {
+          "field_id": "parameter:media",
+          "name": "media",
+          "schema": {
+            "description": "If set to 'True', adds additional media information to the output, including the main image and a comma-separated string of all images used in an article. Defaults to 'True'.",
+            "type": "str",
+            "default": "True"
+          }
+        },
+        {
+          "field_id": "parameter:topic",
+          "name": "topic",
+          "schema": {
+            "description": "The topic to which you want to restrict the articles. Accepted values are 'news', 'sport', 'tech', 'world', 'finance', 'politics', 'business', 'economics', 'entertainment', 'beauty', 'travel', 'music', 'food', 'science'. This parameter is experimental and not all articles may have a topic assigned.",
+            "type": "str",
+            "default": ""
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches the latest 100 headlines based on specified language, topic, and/or country, and optionally includes media information.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:country": "{\"field_id\":\"parameter:country\",\"name\":\"country\",\"schema\":{\"default\":\"\",\"description\":\"The country to which you want to narrow your search, specified using ISO 3166-1 alpha-2 codes. This parameter is experimental and is best used in conjunction with the 'lang' parameter.\",\"type\":\"str\"}}",
+      "parameter:lang": "{\"field_id\":\"parameter:lang\",\"name\":\"lang\",\"schema\":{\"default\":\"en\",\"description\":\"Specifies the language of the search. Allowed values include 'af', 'ar', 'bg', 'bn', 'ca', 'cn', 'cs', 'cy', 'da', 'de', 'el', 'en', 'es', 'et', 'fa', 'fi', 'fr', 'gu', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'kn', 'ko', 'lt', 'lv', 'mk', 'ml', 'mr', 'ne', 'nl', 'no', 'pa', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'so', 'sq', 'sv', 'sw', 'ta', 'te', 'th', 'tl', 'tr', 'tw', 'uk', 'ur', 'vi'. Defaults to 'en'.\",\"type\":\"str\"}}",
+      "parameter:media": "{\"field_id\":\"parameter:media\",\"name\":\"media\",\"schema\":{\"default\":\"True\",\"description\":\"If set to 'True', adds additional media information to the output, including the main image and a comma-separated string of all images used in an article. Defaults to 'True'.\",\"type\":\"str\"}}",
+      "parameter:topic": "{\"field_id\":\"parameter:topic\",\"name\":\"topic\",\"schema\":{\"default\":\"\",\"description\":\"The topic to which you want to restrict the articles. Accepted values are 'news', 'sport', 'tech', 'world', 'finance', 'politics', 'business', 'economics', 'entertainment', 'beauty', 'travel', 'music', 'food', 'science'. This parameter is experimental and not all articles may have a topic assigned.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-003",
+    "fingerprint": "17f9d099a277898a229583c6dcca67cedd051a0ca35e54f7691b34dd53405639",
+    "contract": {
+      "tool_name": "getpastevents",
+      "description": "Fetches past Azure events from the specified page using the given RapidAPI key.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:page",
+          "name": "page",
+          "schema": {
+            "description": "The page number to fetch the past events from.",
+            "type": "int",
+            "default": "1"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches past Azure events from the specified page using the given RapidAPI key.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:page": "{\"field_id\":\"parameter:page\",\"name\":\"page\",\"schema\":{\"default\":\"1\",\"description\":\"The page number to fetch the past events from.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-004",
+    "fingerprint": "1ec058865355b7a2c6d6a2c21daf0db499586830d32affcc1757f79c360a80ca",
+    "contract": {
+      "tool_name": "search_social_links",
+      "description": "Search for social profile links based on a given query or keywords.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:query",
+          "name": "query",
+          "schema": {
+            "description": "The search query or keywords to find social profile links.",
+            "type": "str",
+            "default": "John Smith"
+          }
+        },
+        {
+          "field_id": "parameter:social_networks",
+          "name": "social_networks",
+          "schema": {
+            "description": "A comma-delimited list of social networks to search for.",
+            "type": "str, optional",
+            "default": "facebook,tiktok,instagram,snapchat,twitter,youtube,linkedin,github,pinterest"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Search for social profile links based on a given query or keywords.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:query": "{\"field_id\":\"parameter:query\",\"name\":\"query\",\"schema\":{\"default\":\"John Smith\",\"description\":\"The search query or keywords to find social profile links.\",\"type\":\"str\"}}",
+      "parameter:social_networks": "{\"field_id\":\"parameter:social_networks\",\"name\":\"social_networks\",\"schema\":{\"default\":\"facebook,tiktok,instagram,snapchat,twitter,youtube,linkedin,github,pinterest\",\"description\":\"A comma-delimited list of social networks to search for.\",\"type\":\"str, optional\"}}"
+    }
+  },
+  {
+    "id": "contract-005",
+    "fingerprint": "307b42f48174218726da8a259b49c4301ea4827b151d2bbe5348a34b2b16c6f1",
+    "contract": {
+      "tool_name": "Flights_1_SearchOnewayFlight",
+      "description": "Search for one-way flights to a destination",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "SearchOnewayFlight",
+          "description": "Search for one-way flights to a destination",
+          "is_transactional": false,
+          "required_slots": [
+            "origin_city",
+            "destination_city",
+            "departure_date"
+          ],
+          "optional_slots": {
+            "airlines": "dontcare",
+            "refundable": "dontcare",
+            "passengers": "1",
+            "seating_class": "Economy"
+          },
+          "result_slots": [
+            "passengers",
+            "seating_class",
+            "origin_city",
+            "destination_city",
+            "origin_airport",
+            "destination_airport",
+            "departure_date",
+            "number_stops",
+            "outbound_departure_time",
+            "outbound_arrival_time",
+            "price",
+            "refundable",
+            "airlines"
+          ]
+        },
+        "service": "Flights_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:airlines",
+          "name": "airlines",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "airlines",
+            "description": "Name of airline",
+            "is_categorical": true,
+            "possible_values": [
+              "United Airlines",
+              "American Airlines",
+              "Delta Airlines",
+              "Southwest Airlines",
+              "Alaska Airlines",
+              "British Airways",
+              "Air Canada",
+              "Air France"
+            ]
+          },
+          "optional_default": "dontcare"
+        },
+        {
+          "field_id": "slot:departure_date",
+          "name": "departure_date",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "departure_date",
+            "description": "Start date for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:destination_airport",
+          "name": "destination_airport",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "destination_airport",
+            "description": "Airport at the ending city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:destination_city",
+          "name": "destination_city",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "destination_city",
+            "description": "Ending city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:number_stops",
+          "name": "number_stops",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "number_stops",
+            "description": "Number of layovers in the flight",
+            "is_categorical": true,
+            "possible_values": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:origin_airport",
+          "name": "origin_airport",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "origin_airport",
+            "description": "Airport at the starting city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:origin_city",
+          "name": "origin_city",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "origin_city",
+            "description": "Starting city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:outbound_arrival_time",
+          "name": "outbound_arrival_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "outbound_arrival_time",
+            "description": "Arrival time for the outbound leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:outbound_departure_time",
+          "name": "outbound_departure_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "outbound_departure_time",
+            "description": "Departure time for the outbound leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:passengers",
+          "name": "passengers",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "passengers",
+            "description": "Number of passengers in the booking",
+            "is_categorical": true,
+            "possible_values": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          },
+          "optional_default": "1"
+        },
+        {
+          "field_id": "slot:price",
+          "name": "price",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "price",
+            "description": "Price of the booking per passenger",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:refundable",
+          "name": "refundable",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "refundable",
+            "description": "Whether the booking is refundable or not",
+            "is_categorical": true,
+            "possible_values": [
+              "True",
+              "False"
+            ]
+          },
+          "optional_default": "dontcare"
+        },
+        {
+          "field_id": "slot:seating_class",
+          "name": "seating_class",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "seating_class",
+            "description": "Seating class for the booking",
+            "is_categorical": true,
+            "possible_values": [
+              "Economy",
+              "Premium Economy",
+              "Business",
+              "First Class"
+            ]
+          },
+          "optional_default": "Economy"
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Search for one-way flights to a destination",
+      "scope": "{\"intent\":{\"description\":\"Search for one-way flights to a destination\",\"is_transactional\":false,\"name\":\"SearchOnewayFlight\",\"optional_slots\":{\"airlines\":\"dontcare\",\"passengers\":\"1\",\"refundable\":\"dontcare\",\"seating_class\":\"Economy\"},\"required_slots\":[\"origin_city\",\"destination_city\",\"departure_date\"],\"result_slots\":[\"passengers\",\"seating_class\",\"origin_city\",\"destination_city\",\"origin_airport\",\"destination_airport\",\"departure_date\",\"number_stops\",\"outbound_departure_time\",\"outbound_arrival_time\",\"price\",\"refundable\",\"airlines\"]},\"service\":\"Flights_1\"}",
+      "slot:airlines": "{\"field_id\":\"slot:airlines\",\"name\":\"airlines\",\"optional_default\":\"dontcare\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Name of airline\",\"is_categorical\":true,\"name\":\"airlines\",\"possible_values\":[\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]}}",
+      "slot:departure_date": "{\"field_id\":\"slot:departure_date\",\"name\":\"departure_date\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Start date for the trip\",\"is_categorical\":false,\"name\":\"departure_date\",\"possible_values\":[]}}",
+      "slot:destination_airport": "{\"field_id\":\"slot:destination_airport\",\"name\":\"destination_airport\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Airport at the ending city for the trip\",\"is_categorical\":false,\"name\":\"destination_airport\",\"possible_values\":[]}}",
+      "slot:destination_city": "{\"field_id\":\"slot:destination_city\",\"name\":\"destination_city\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Ending city for the trip\",\"is_categorical\":false,\"name\":\"destination_city\",\"possible_values\":[]}}",
+      "slot:number_stops": "{\"field_id\":\"slot:number_stops\",\"name\":\"number_stops\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Number of layovers in the flight\",\"is_categorical\":true,\"name\":\"number_stops\",\"possible_values\":[\"0\",\"1\"]}}",
+      "slot:origin_airport": "{\"field_id\":\"slot:origin_airport\",\"name\":\"origin_airport\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Airport at the starting city for the trip\",\"is_categorical\":false,\"name\":\"origin_airport\",\"possible_values\":[]}}",
+      "slot:origin_city": "{\"field_id\":\"slot:origin_city\",\"name\":\"origin_city\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Starting city for the trip\",\"is_categorical\":false,\"name\":\"origin_city\",\"possible_values\":[]}}",
+      "slot:outbound_arrival_time": "{\"field_id\":\"slot:outbound_arrival_time\",\"name\":\"outbound_arrival_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Arrival time for the outbound leg flight\",\"is_categorical\":false,\"name\":\"outbound_arrival_time\",\"possible_values\":[]}}",
+      "slot:outbound_departure_time": "{\"field_id\":\"slot:outbound_departure_time\",\"name\":\"outbound_departure_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Departure time for the outbound leg flight\",\"is_categorical\":false,\"name\":\"outbound_departure_time\",\"possible_values\":[]}}",
+      "slot:passengers": "{\"field_id\":\"slot:passengers\",\"name\":\"passengers\",\"optional_default\":\"1\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Number of passengers in the booking\",\"is_categorical\":true,\"name\":\"passengers\",\"possible_values\":[\"1\",\"2\",\"3\",\"4\"]}}",
+      "slot:price": "{\"field_id\":\"slot:price\",\"name\":\"price\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Price of the booking per passenger\",\"is_categorical\":false,\"name\":\"price\",\"possible_values\":[]}}",
+      "slot:refundable": "{\"field_id\":\"slot:refundable\",\"name\":\"refundable\",\"optional_default\":\"dontcare\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Whether the booking is refundable or not\",\"is_categorical\":true,\"name\":\"refundable\",\"possible_values\":[\"True\",\"False\"]}}",
+      "slot:seating_class": "{\"field_id\":\"slot:seating_class\",\"name\":\"seating_class\",\"optional_default\":\"Economy\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Seating class for the booking\",\"is_categorical\":true,\"name\":\"seating_class\",\"possible_values\":[\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]}}"
+    }
+  },
+  {
+    "id": "contract-006",
+    "fingerprint": "3154616574987a8c6e0223811219fb64c909a79fb63b768b595b4e4400e19d0d",
+    "contract": {
+      "tool_name": "calculate_calorie_intake",
+      "description": "Calculates the recommended daily calorie intake and macronutrient distribution based on personal characteristics and goals.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:activity_level",
+          "name": "activity_level",
+          "schema": {
+            "description": "Activity level on a scale of 1 to 5 (1 = sedentary, 5 = extremely active).",
+            "type": "int"
+          }
+        },
+        {
+          "field_id": "parameter:age",
+          "name": "age",
+          "schema": {
+            "description": "Age in years.",
+            "type": "int"
+          }
+        },
+        {
+          "field_id": "parameter:goal",
+          "name": "goal",
+          "schema": {
+            "description": "Fitness goal, either 'lose', 'maintain', or 'gain'.",
+            "type": "str"
+          }
+        },
+        {
+          "field_id": "parameter:height_cm",
+          "name": "height_cm",
+          "schema": {
+            "description": "Height in centimeters.",
+            "type": "float"
+          }
+        },
+        {
+          "field_id": "parameter:sex",
+          "name": "sex",
+          "schema": {
+            "description": "Biological sex, either 'male' or 'female'.",
+            "type": "str"
+          }
+        },
+        {
+          "field_id": "parameter:weight_kg",
+          "name": "weight_kg",
+          "schema": {
+            "description": "Body weight in kilograms.",
+            "type": "float"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Calculates the recommended daily calorie intake and macronutrient distribution based on personal characteristics and goals.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:activity_level": "{\"field_id\":\"parameter:activity_level\",\"name\":\"activity_level\",\"schema\":{\"description\":\"Activity level on a scale of 1 to 5 (1 = sedentary, 5 = extremely active).\",\"type\":\"int\"}}",
+      "parameter:age": "{\"field_id\":\"parameter:age\",\"name\":\"age\",\"schema\":{\"description\":\"Age in years.\",\"type\":\"int\"}}",
+      "parameter:goal": "{\"field_id\":\"parameter:goal\",\"name\":\"goal\",\"schema\":{\"description\":\"Fitness goal, either 'lose', 'maintain', or 'gain'.\",\"type\":\"str\"}}",
+      "parameter:height_cm": "{\"field_id\":\"parameter:height_cm\",\"name\":\"height_cm\",\"schema\":{\"description\":\"Height in centimeters.\",\"type\":\"float\"}}",
+      "parameter:sex": "{\"field_id\":\"parameter:sex\",\"name\":\"sex\",\"schema\":{\"description\":\"Biological sex, either 'male' or 'female'.\",\"type\":\"str\"}}",
+      "parameter:weight_kg": "{\"field_id\":\"parameter:weight_kg\",\"name\":\"weight_kg\",\"schema\":{\"description\":\"Body weight in kilograms.\",\"type\":\"float\"}}"
+    }
+  },
+  {
+    "id": "contract-007",
+    "fingerprint": "327cfc0b095a4986368f0dbf9439e29f4b11b358dbd46fd90a4c50ec2da19960",
+    "contract": {
+      "tool_name": "teammedia",
+      "description": "Fetches media information for a specific baseball team using the given team ID.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:is_id",
+          "name": "is_id",
+          "schema": {
+            "description": "The team ID for which to retrieve the media.",
+            "type": "int",
+            "default": 3633
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches media information for a specific baseball team using the given team ID.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:is_id": "{\"field_id\":\"parameter:is_id\",\"name\":\"is_id\",\"schema\":{\"default\":3633,\"description\":\"The team ID for which to retrieve the media.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-008",
+    "fingerprint": "3f987244d053e5fa0a89be74529a7b2efe661d15249327ac4202ea7f6391271e",
+    "contract": {
+      "tool_name": "eventstatistics",
+      "description": "Fetch statistics for a specific MMA event using the given event ID.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:is_id",
+          "name": "is_id",
+          "schema": {
+            "description": "The ID of the MMA event for which to fetch statistics.",
+            "type": "int",
+            "default": 11243946
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetch statistics for a specific MMA event using the given event ID.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:is_id": "{\"field_id\":\"parameter:is_id\",\"name\":\"is_id\",\"schema\":{\"default\":11243946,\"description\":\"The ID of the MMA event for which to fetch statistics.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-009",
+    "fingerprint": "405fc1da7ee66871e15fb8050ba62ecf2ea462aafbc351cfda8b4a3b52fda6ca",
+    "contract": {
+      "tool_name": "time_zone_api",
+      "description": "Retrieves the current local time and UTC offset hour and minute for a specified location.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:format",
+          "name": "format",
+          "schema": {
+            "description": "Desired response format, default is None.",
+            "type": "str, optional",
+            "default": ""
+          }
+        },
+        {
+          "field_id": "parameter:q",
+          "name": "q",
+          "schema": {
+            "description": "Location query such as city name, coordinates, or IP address.",
+            "type": "str",
+            "default": "53,-0.13"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Retrieves the current local time and UTC offset hour and minute for a specified location.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:format": "{\"field_id\":\"parameter:format\",\"name\":\"format\",\"schema\":{\"default\":\"\",\"description\":\"Desired response format, default is None.\",\"type\":\"str, optional\"}}",
+      "parameter:q": "{\"field_id\":\"parameter:q\",\"name\":\"q\",\"schema\":{\"default\":\"53,-0.13\",\"description\":\"Location query such as city name, coordinates, or IP address.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-010",
+    "fingerprint": "45a03fdae83eb15bc649120fee1f0ce1c3063d5047a3bef5eb2bf8327d96031b",
+    "contract": {
+      "tool_name": "Flights_1_ReserveRoundtripFlights",
+      "description": "Reserve a round-trip flight",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "ReserveRoundtripFlights",
+          "description": "Reserve a round-trip flight",
+          "is_transactional": true,
+          "required_slots": [
+            "origin_city",
+            "destination_city",
+            "airlines",
+            "departure_date",
+            "return_date",
+            "outbound_departure_time",
+            "inbound_departure_time"
+          ],
+          "optional_slots": {
+            "refundable": "dontcare",
+            "passengers": "1",
+            "seating_class": "Economy"
+          },
+          "result_slots": [
+            "passengers",
+            "seating_class",
+            "origin_city",
+            "destination_city",
+            "origin_airport",
+            "destination_airport",
+            "departure_date",
+            "return_date",
+            "number_stops",
+            "outbound_departure_time",
+            "outbound_arrival_time",
+            "inbound_arrival_time",
+            "inbound_departure_time",
+            "price",
+            "refundable",
+            "airlines"
+          ]
+        },
+        "service": "Flights_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:airlines",
+          "name": "airlines",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "airlines",
+            "description": "Name of airline",
+            "is_categorical": true,
+            "possible_values": [
+              "United Airlines",
+              "American Airlines",
+              "Delta Airlines",
+              "Southwest Airlines",
+              "Alaska Airlines",
+              "British Airways",
+              "Air Canada",
+              "Air France"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:departure_date",
+          "name": "departure_date",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "departure_date",
+            "description": "Start date for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:destination_airport",
+          "name": "destination_airport",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "destination_airport",
+            "description": "Airport at the ending city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:destination_city",
+          "name": "destination_city",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "destination_city",
+            "description": "Ending city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:inbound_arrival_time",
+          "name": "inbound_arrival_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "inbound_arrival_time",
+            "description": "Arrival time for the return leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:inbound_departure_time",
+          "name": "inbound_departure_time",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "inbound_departure_time",
+            "description": "Departure time for the return leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:number_stops",
+          "name": "number_stops",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "number_stops",
+            "description": "Number of layovers in the flight",
+            "is_categorical": true,
+            "possible_values": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:origin_airport",
+          "name": "origin_airport",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "origin_airport",
+            "description": "Airport at the starting city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:origin_city",
+          "name": "origin_city",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "origin_city",
+            "description": "Starting city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:outbound_arrival_time",
+          "name": "outbound_arrival_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "outbound_arrival_time",
+            "description": "Arrival time for the outbound leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:outbound_departure_time",
+          "name": "outbound_departure_time",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "outbound_departure_time",
+            "description": "Departure time for the outbound leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:passengers",
+          "name": "passengers",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "passengers",
+            "description": "Number of passengers in the booking",
+            "is_categorical": true,
+            "possible_values": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          },
+          "optional_default": "1"
+        },
+        {
+          "field_id": "slot:price",
+          "name": "price",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "price",
+            "description": "Price of the booking per passenger",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:refundable",
+          "name": "refundable",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "refundable",
+            "description": "Whether the booking is refundable or not",
+            "is_categorical": true,
+            "possible_values": [
+              "True",
+              "False"
+            ]
+          },
+          "optional_default": "dontcare"
+        },
+        {
+          "field_id": "slot:return_date",
+          "name": "return_date",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "return_date",
+            "description": "Date of the return flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:seating_class",
+          "name": "seating_class",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "seating_class",
+            "description": "Seating class for the booking",
+            "is_categorical": true,
+            "possible_values": [
+              "Economy",
+              "Premium Economy",
+              "Business",
+              "First Class"
+            ]
+          },
+          "optional_default": "Economy"
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Reserve a round-trip flight",
+      "scope": "{\"intent\":{\"description\":\"Reserve a round-trip flight\",\"is_transactional\":true,\"name\":\"ReserveRoundtripFlights\",\"optional_slots\":{\"passengers\":\"1\",\"refundable\":\"dontcare\",\"seating_class\":\"Economy\"},\"required_slots\":[\"origin_city\",\"destination_city\",\"airlines\",\"departure_date\",\"return_date\",\"outbound_departure_time\",\"inbound_departure_time\"],\"result_slots\":[\"passengers\",\"seating_class\",\"origin_city\",\"destination_city\",\"origin_airport\",\"destination_airport\",\"departure_date\",\"return_date\",\"number_stops\",\"outbound_departure_time\",\"outbound_arrival_time\",\"inbound_arrival_time\",\"inbound_departure_time\",\"price\",\"refundable\",\"airlines\"]},\"service\":\"Flights_1\"}",
+      "slot:airlines": "{\"field_id\":\"slot:airlines\",\"name\":\"airlines\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Name of airline\",\"is_categorical\":true,\"name\":\"airlines\",\"possible_values\":[\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]}}",
+      "slot:departure_date": "{\"field_id\":\"slot:departure_date\",\"name\":\"departure_date\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Start date for the trip\",\"is_categorical\":false,\"name\":\"departure_date\",\"possible_values\":[]}}",
+      "slot:destination_airport": "{\"field_id\":\"slot:destination_airport\",\"name\":\"destination_airport\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Airport at the ending city for the trip\",\"is_categorical\":false,\"name\":\"destination_airport\",\"possible_values\":[]}}",
+      "slot:destination_city": "{\"field_id\":\"slot:destination_city\",\"name\":\"destination_city\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Ending city for the trip\",\"is_categorical\":false,\"name\":\"destination_city\",\"possible_values\":[]}}",
+      "slot:inbound_arrival_time": "{\"field_id\":\"slot:inbound_arrival_time\",\"name\":\"inbound_arrival_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Arrival time for the return leg flight\",\"is_categorical\":false,\"name\":\"inbound_arrival_time\",\"possible_values\":[]}}",
+      "slot:inbound_departure_time": "{\"field_id\":\"slot:inbound_departure_time\",\"name\":\"inbound_departure_time\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Departure time for the return leg flight\",\"is_categorical\":false,\"name\":\"inbound_departure_time\",\"possible_values\":[]}}",
+      "slot:number_stops": "{\"field_id\":\"slot:number_stops\",\"name\":\"number_stops\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Number of layovers in the flight\",\"is_categorical\":true,\"name\":\"number_stops\",\"possible_values\":[\"0\",\"1\"]}}",
+      "slot:origin_airport": "{\"field_id\":\"slot:origin_airport\",\"name\":\"origin_airport\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Airport at the starting city for the trip\",\"is_categorical\":false,\"name\":\"origin_airport\",\"possible_values\":[]}}",
+      "slot:origin_city": "{\"field_id\":\"slot:origin_city\",\"name\":\"origin_city\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Starting city for the trip\",\"is_categorical\":false,\"name\":\"origin_city\",\"possible_values\":[]}}",
+      "slot:outbound_arrival_time": "{\"field_id\":\"slot:outbound_arrival_time\",\"name\":\"outbound_arrival_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Arrival time for the outbound leg flight\",\"is_categorical\":false,\"name\":\"outbound_arrival_time\",\"possible_values\":[]}}",
+      "slot:outbound_departure_time": "{\"field_id\":\"slot:outbound_departure_time\",\"name\":\"outbound_departure_time\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Departure time for the outbound leg flight\",\"is_categorical\":false,\"name\":\"outbound_departure_time\",\"possible_values\":[]}}",
+      "slot:passengers": "{\"field_id\":\"slot:passengers\",\"name\":\"passengers\",\"optional_default\":\"1\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Number of passengers in the booking\",\"is_categorical\":true,\"name\":\"passengers\",\"possible_values\":[\"1\",\"2\",\"3\",\"4\"]}}",
+      "slot:price": "{\"field_id\":\"slot:price\",\"name\":\"price\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Price of the booking per passenger\",\"is_categorical\":false,\"name\":\"price\",\"possible_values\":[]}}",
+      "slot:refundable": "{\"field_id\":\"slot:refundable\",\"name\":\"refundable\",\"optional_default\":\"dontcare\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Whether the booking is refundable or not\",\"is_categorical\":true,\"name\":\"refundable\",\"possible_values\":[\"True\",\"False\"]}}",
+      "slot:return_date": "{\"field_id\":\"slot:return_date\",\"name\":\"return_date\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Date of the return flight\",\"is_categorical\":false,\"name\":\"return_date\",\"possible_values\":[]}}",
+      "slot:seating_class": "{\"field_id\":\"slot:seating_class\",\"name\":\"seating_class\",\"optional_default\":\"Economy\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Seating class for the booking\",\"is_categorical\":true,\"name\":\"seating_class\",\"possible_values\":[\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]}}"
+    }
+  },
+  {
+    "id": "contract-011",
+    "fingerprint": "4d17d26be5767afaad28162e30443c99944700f39d7586354633d1a4fcf53080",
+    "contract": {
+      "tool_name": "get_product",
+      "description": "Fetches a product's information from the API using the given product ID.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:is_id",
+          "name": "is_id",
+          "schema": {
+            "description": "The ID of the product to retrieve information for.",
+            "type": "int",
+            "default": ""
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches a product's information from the API using the given product ID.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:is_id": "{\"field_id\":\"parameter:is_id\",\"name\":\"is_id\",\"schema\":{\"default\":\"\",\"description\":\"The ID of the product to retrieve information for.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-012",
+    "fingerprint": "500acd3b6275bbbd507dbc9aa7f8988272e337f3d8ed9fc9eb60b40c94808f1b",
+    "contract": {
+      "tool_name": "getweatherforecast",
+      "description": "Fetches the weather forecast for a given location over a specified number of days.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:days",
+          "name": "days",
+          "schema": {
+            "description": "The number of days of forecast data to retrieve. Defaults to 3. The range of days is from 1 to 16.",
+            "type": "int, optional",
+            "default": "3"
+          }
+        },
+        {
+          "field_id": "parameter:location",
+          "name": "location",
+          "schema": {
+            "description": "The name of the city or location for which to retrieve the weather forecast.",
+            "type": "str",
+            "default": "London"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches the weather forecast for a given location over a specified number of days.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:days": "{\"field_id\":\"parameter:days\",\"name\":\"days\",\"schema\":{\"default\":\"3\",\"description\":\"The number of days of forecast data to retrieve. Defaults to 3. The range of days is from 1 to 16.\",\"type\":\"int, optional\"}}",
+      "parameter:location": "{\"field_id\":\"parameter:location\",\"name\":\"location\",\"schema\":{\"default\":\"London\",\"description\":\"The name of the city or location for which to retrieve the weather forecast.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-013",
+    "fingerprint": "5cc8a3bb0acce21d6f9ebfb64cf13c4b46664666f6e475cba888aef56fc5ec5c",
+    "contract": {
+      "tool_name": "current_weather_data_of_a_location",
+      "description": "Fetch the current weather data for a given location based on longitude and latitude.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:lat",
+          "name": "lat",
+          "schema": {
+            "description": "The latitude of the location.",
+            "type": "str",
+            "default": "-78.5"
+          }
+        },
+        {
+          "field_id": "parameter:lon",
+          "name": "lon",
+          "schema": {
+            "description": "The longitude of the location.",
+            "type": "str",
+            "default": "38.5"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetch the current weather data for a given location based on longitude and latitude.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:lat": "{\"field_id\":\"parameter:lat\",\"name\":\"lat\",\"schema\":{\"default\":\"-78.5\",\"description\":\"The latitude of the location.\",\"type\":\"str\"}}",
+      "parameter:lon": "{\"field_id\":\"parameter:lon\",\"name\":\"lon\",\"schema\":{\"default\":\"38.5\",\"description\":\"The longitude of the location.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-014",
+    "fingerprint": "5d1bf4ba81226b47e33657e5e0697f0f45c63a0e2330936ebb565420b5be2f70",
+    "contract": {
+      "tool_name": "managerlastmatches",
+      "description": "Gets the list of the last matches played by a football manager, paginated by the given page number.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:is_id",
+          "name": "is_id",
+          "schema": {
+            "description": "The ID of the manager whose last matches you want to retrieve.",
+            "type": "int",
+            "default": 787526
+          }
+        },
+        {
+          "field_id": "parameter:page",
+          "name": "page",
+          "schema": {
+            "description": "The zero-based page number of the results you want to retrieve.",
+            "type": "int",
+            "default": ""
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Gets the list of the last matches played by a football manager, paginated by the given page number.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:is_id": "{\"field_id\":\"parameter:is_id\",\"name\":\"is_id\",\"schema\":{\"default\":787526,\"description\":\"The ID of the manager whose last matches you want to retrieve.\",\"type\":\"int\"}}",
+      "parameter:page": "{\"field_id\":\"parameter:page\",\"name\":\"page\",\"schema\":{\"default\":\"\",\"description\":\"The zero-based page number of the results you want to retrieve.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-015",
+    "fingerprint": "5e8a346b1a4ff26c3c2b62bda16b010d35b653c032ef7696c50a0f8167bc8598",
+    "contract": {
+      "tool_name": "Banks_1_TransferMoney",
+      "description": "Transfer money from one bank account to another user's account",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "TransferMoney",
+          "description": "Transfer money from one bank account to another user's account",
+          "is_transactional": true,
+          "required_slots": [
+            "account_type",
+            "amount",
+            "recipient_account_name"
+          ],
+          "optional_slots": {
+            "recipient_account_type": "checking"
+          },
+          "result_slots": [
+            "account_type",
+            "recipient_account_type",
+            "amount",
+            "recipient_account_name"
+          ]
+        },
+        "service": "Banks_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:account_type",
+          "name": "account_type",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "account_type",
+            "description": "The account type of the user",
+            "is_categorical": true,
+            "possible_values": [
+              "checking",
+              "savings"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:amount",
+          "name": "amount",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "amount",
+            "description": "The amount of money to transfer",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:recipient_account_name",
+          "name": "recipient_account_name",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "recipient_account_name",
+            "description": "The account name of the recipient who is to receive the transfered money",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:recipient_account_type",
+          "name": "recipient_account_type",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "recipient_account_type",
+            "description": "The account type of the recipient whom the user is transfering money to",
+            "is_categorical": true,
+            "possible_values": [
+              "checking",
+              "savings"
+            ]
+          },
+          "optional_default": "checking"
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Transfer money from one bank account to another user's account",
+      "scope": "{\"intent\":{\"description\":\"Transfer money from one bank account to another user's account\",\"is_transactional\":true,\"name\":\"TransferMoney\",\"optional_slots\":{\"recipient_account_type\":\"checking\"},\"required_slots\":[\"account_type\",\"amount\",\"recipient_account_name\"],\"result_slots\":[\"account_type\",\"recipient_account_type\",\"amount\",\"recipient_account_name\"]},\"service\":\"Banks_1\"}",
+      "slot:account_type": "{\"field_id\":\"slot:account_type\",\"name\":\"account_type\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"The account type of the user\",\"is_categorical\":true,\"name\":\"account_type\",\"possible_values\":[\"checking\",\"savings\"]}}",
+      "slot:amount": "{\"field_id\":\"slot:amount\",\"name\":\"amount\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"The amount of money to transfer\",\"is_categorical\":false,\"name\":\"amount\",\"possible_values\":[]}}",
+      "slot:recipient_account_name": "{\"field_id\":\"slot:recipient_account_name\",\"name\":\"recipient_account_name\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"The account name of the recipient who is to receive the transfered money\",\"is_categorical\":false,\"name\":\"recipient_account_name\",\"possible_values\":[]}}",
+      "slot:recipient_account_type": "{\"field_id\":\"slot:recipient_account_type\",\"name\":\"recipient_account_type\",\"optional_default\":\"checking\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"The account type of the recipient whom the user is transfering money to\",\"is_categorical\":true,\"name\":\"recipient_account_type\",\"possible_values\":[\"checking\",\"savings\"]}}"
+    }
+  },
+  {
+    "id": "contract-016",
+    "fingerprint": "6d974d994aaf417986c4f1d02f098396946dd0f4f01454f735edbb3e91210073",
+    "contract": {
+      "tool_name": "Buses_1_FindBus",
+      "description": "Find a bus journey for a given pair of cities",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "FindBus",
+          "description": "Find a bus journey for a given pair of cities",
+          "is_transactional": false,
+          "required_slots": [
+            "from_location",
+            "to_location",
+            "leaving_date"
+          ],
+          "optional_slots": {
+            "travelers": "1"
+          },
+          "result_slots": [
+            "from_location",
+            "to_location",
+            "from_station",
+            "to_station",
+            "leaving_date",
+            "leaving_time",
+            "fare",
+            "travelers",
+            "transfers"
+          ]
+        },
+        "service": "Buses_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:fare",
+          "name": "fare",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "fare",
+            "description": "Fare per ticket for journey",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:from_location",
+          "name": "from_location",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "from_location",
+            "description": "City where bus is leaving from",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:from_station",
+          "name": "from_station",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "from_station",
+            "description": "Station where bus is leaving from",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:leaving_date",
+          "name": "leaving_date",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "leaving_date",
+            "description": "Date of bus leaving for journey",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:leaving_time",
+          "name": "leaving_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "leaving_time",
+            "description": "Time of bus leaving for journey",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:to_location",
+          "name": "to_location",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "to_location",
+            "description": "City where bus is going to",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:to_station",
+          "name": "to_station",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "to_station",
+            "description": "Station where bus is going to",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:transfers",
+          "name": "transfers",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "transfers",
+            "description": "Number of transfers in journey",
+            "is_categorical": true,
+            "possible_values": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:travelers",
+          "name": "travelers",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "travelers",
+            "description": "Number of travelers for journey",
+            "is_categorical": true,
+            "possible_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          },
+          "optional_default": "1"
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Find a bus journey for a given pair of cities",
+      "scope": "{\"intent\":{\"description\":\"Find a bus journey for a given pair of cities\",\"is_transactional\":false,\"name\":\"FindBus\",\"optional_slots\":{\"travelers\":\"1\"},\"required_slots\":[\"from_location\",\"to_location\",\"leaving_date\"],\"result_slots\":[\"from_location\",\"to_location\",\"from_station\",\"to_station\",\"leaving_date\",\"leaving_time\",\"fare\",\"travelers\",\"transfers\"]},\"service\":\"Buses_1\"}",
+      "slot:fare": "{\"field_id\":\"slot:fare\",\"name\":\"fare\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Fare per ticket for journey\",\"is_categorical\":false,\"name\":\"fare\",\"possible_values\":[]}}",
+      "slot:from_location": "{\"field_id\":\"slot:from_location\",\"name\":\"from_location\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"City where bus is leaving from\",\"is_categorical\":false,\"name\":\"from_location\",\"possible_values\":[]}}",
+      "slot:from_station": "{\"field_id\":\"slot:from_station\",\"name\":\"from_station\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Station where bus is leaving from\",\"is_categorical\":false,\"name\":\"from_station\",\"possible_values\":[]}}",
+      "slot:leaving_date": "{\"field_id\":\"slot:leaving_date\",\"name\":\"leaving_date\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Date of bus leaving for journey\",\"is_categorical\":false,\"name\":\"leaving_date\",\"possible_values\":[]}}",
+      "slot:leaving_time": "{\"field_id\":\"slot:leaving_time\",\"name\":\"leaving_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Time of bus leaving for journey\",\"is_categorical\":false,\"name\":\"leaving_time\",\"possible_values\":[]}}",
+      "slot:to_location": "{\"field_id\":\"slot:to_location\",\"name\":\"to_location\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"City where bus is going to\",\"is_categorical\":false,\"name\":\"to_location\",\"possible_values\":[]}}",
+      "slot:to_station": "{\"field_id\":\"slot:to_station\",\"name\":\"to_station\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Station where bus is going to\",\"is_categorical\":false,\"name\":\"to_station\",\"possible_values\":[]}}",
+      "slot:transfers": "{\"field_id\":\"slot:transfers\",\"name\":\"transfers\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Number of transfers in journey\",\"is_categorical\":true,\"name\":\"transfers\",\"possible_values\":[\"0\",\"1\"]}}",
+      "slot:travelers": "{\"field_id\":\"slot:travelers\",\"name\":\"travelers\",\"optional_default\":\"1\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Number of travelers for journey\",\"is_categorical\":true,\"name\":\"travelers\",\"possible_values\":[\"1\",\"2\",\"3\",\"4\",\"5\"]}}"
+    }
+  },
+  {
+    "id": "contract-017",
+    "fingerprint": "71acf1a25cfd9552cf7974935f608335b5f1a3046e95b6d7194f8f4518a77183",
+    "contract": {
+      "tool_name": "consulta_receita_federal",
+      "description": "Fetch data from the Receita Federal using a given tax ID.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:maxage",
+          "name": "maxage",
+          "schema": {
+            "description": "The maximum age of the data to be fetched. Defaults to 30.",
+            "type": "int, optional",
+            "default": "30"
+          }
+        },
+        {
+          "field_id": "parameter:taxid",
+          "name": "taxid",
+          "schema": {
+            "description": "The tax ID to search for in the Receita Federal database.",
+            "type": "str",
+            "default": "37335118000180"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetch data from the Receita Federal using a given tax ID.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:maxage": "{\"field_id\":\"parameter:maxage\",\"name\":\"maxage\",\"schema\":{\"default\":\"30\",\"description\":\"The maximum age of the data to be fetched. Defaults to 30.\",\"type\":\"int, optional\"}}",
+      "parameter:taxid": "{\"field_id\":\"parameter:taxid\",\"name\":\"taxid\",\"schema\":{\"default\":\"37335118000180\",\"description\":\"The tax ID to search for in the Receita Federal database.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-018",
+    "fingerprint": "7ae82601f447a9091ab31f69da32020e485a63b7bdaa0e57b9ccc5682f5865d4",
+    "contract": {
+      "tool_name": "Flights_1_SearchRoundtripFlights",
+      "description": "Search for round-trip flights to a destination",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "SearchRoundtripFlights",
+          "description": "Search for round-trip flights to a destination",
+          "is_transactional": false,
+          "required_slots": [
+            "origin_city",
+            "destination_city",
+            "departure_date",
+            "return_date"
+          ],
+          "optional_slots": {
+            "airlines": "dontcare",
+            "refundable": "dontcare",
+            "passengers": "1",
+            "seating_class": "Economy"
+          },
+          "result_slots": [
+            "passengers",
+            "seating_class",
+            "origin_city",
+            "destination_city",
+            "origin_airport",
+            "destination_airport",
+            "departure_date",
+            "return_date",
+            "number_stops",
+            "outbound_departure_time",
+            "outbound_arrival_time",
+            "inbound_arrival_time",
+            "inbound_departure_time",
+            "price",
+            "refundable",
+            "airlines"
+          ]
+        },
+        "service": "Flights_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:airlines",
+          "name": "airlines",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "airlines",
+            "description": "Name of airline",
+            "is_categorical": true,
+            "possible_values": [
+              "United Airlines",
+              "American Airlines",
+              "Delta Airlines",
+              "Southwest Airlines",
+              "Alaska Airlines",
+              "British Airways",
+              "Air Canada",
+              "Air France"
+            ]
+          },
+          "optional_default": "dontcare"
+        },
+        {
+          "field_id": "slot:departure_date",
+          "name": "departure_date",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "departure_date",
+            "description": "Start date for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:destination_airport",
+          "name": "destination_airport",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "destination_airport",
+            "description": "Airport at the ending city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:destination_city",
+          "name": "destination_city",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "destination_city",
+            "description": "Ending city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:inbound_arrival_time",
+          "name": "inbound_arrival_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "inbound_arrival_time",
+            "description": "Arrival time for the return leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:inbound_departure_time",
+          "name": "inbound_departure_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "inbound_departure_time",
+            "description": "Departure time for the return leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:number_stops",
+          "name": "number_stops",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "number_stops",
+            "description": "Number of layovers in the flight",
+            "is_categorical": true,
+            "possible_values": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:origin_airport",
+          "name": "origin_airport",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "origin_airport",
+            "description": "Airport at the starting city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:origin_city",
+          "name": "origin_city",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "origin_city",
+            "description": "Starting city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:outbound_arrival_time",
+          "name": "outbound_arrival_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "outbound_arrival_time",
+            "description": "Arrival time for the outbound leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:outbound_departure_time",
+          "name": "outbound_departure_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "outbound_departure_time",
+            "description": "Departure time for the outbound leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:passengers",
+          "name": "passengers",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "passengers",
+            "description": "Number of passengers in the booking",
+            "is_categorical": true,
+            "possible_values": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          },
+          "optional_default": "1"
+        },
+        {
+          "field_id": "slot:price",
+          "name": "price",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "price",
+            "description": "Price of the booking per passenger",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:refundable",
+          "name": "refundable",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "refundable",
+            "description": "Whether the booking is refundable or not",
+            "is_categorical": true,
+            "possible_values": [
+              "True",
+              "False"
+            ]
+          },
+          "optional_default": "dontcare"
+        },
+        {
+          "field_id": "slot:return_date",
+          "name": "return_date",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "return_date",
+            "description": "Date of the return flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:seating_class",
+          "name": "seating_class",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "seating_class",
+            "description": "Seating class for the booking",
+            "is_categorical": true,
+            "possible_values": [
+              "Economy",
+              "Premium Economy",
+              "Business",
+              "First Class"
+            ]
+          },
+          "optional_default": "Economy"
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Search for round-trip flights to a destination",
+      "scope": "{\"intent\":{\"description\":\"Search for round-trip flights to a destination\",\"is_transactional\":false,\"name\":\"SearchRoundtripFlights\",\"optional_slots\":{\"airlines\":\"dontcare\",\"passengers\":\"1\",\"refundable\":\"dontcare\",\"seating_class\":\"Economy\"},\"required_slots\":[\"origin_city\",\"destination_city\",\"departure_date\",\"return_date\"],\"result_slots\":[\"passengers\",\"seating_class\",\"origin_city\",\"destination_city\",\"origin_airport\",\"destination_airport\",\"departure_date\",\"return_date\",\"number_stops\",\"outbound_departure_time\",\"outbound_arrival_time\",\"inbound_arrival_time\",\"inbound_departure_time\",\"price\",\"refundable\",\"airlines\"]},\"service\":\"Flights_1\"}",
+      "slot:airlines": "{\"field_id\":\"slot:airlines\",\"name\":\"airlines\",\"optional_default\":\"dontcare\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Name of airline\",\"is_categorical\":true,\"name\":\"airlines\",\"possible_values\":[\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]}}",
+      "slot:departure_date": "{\"field_id\":\"slot:departure_date\",\"name\":\"departure_date\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Start date for the trip\",\"is_categorical\":false,\"name\":\"departure_date\",\"possible_values\":[]}}",
+      "slot:destination_airport": "{\"field_id\":\"slot:destination_airport\",\"name\":\"destination_airport\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Airport at the ending city for the trip\",\"is_categorical\":false,\"name\":\"destination_airport\",\"possible_values\":[]}}",
+      "slot:destination_city": "{\"field_id\":\"slot:destination_city\",\"name\":\"destination_city\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Ending city for the trip\",\"is_categorical\":false,\"name\":\"destination_city\",\"possible_values\":[]}}",
+      "slot:inbound_arrival_time": "{\"field_id\":\"slot:inbound_arrival_time\",\"name\":\"inbound_arrival_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Arrival time for the return leg flight\",\"is_categorical\":false,\"name\":\"inbound_arrival_time\",\"possible_values\":[]}}",
+      "slot:inbound_departure_time": "{\"field_id\":\"slot:inbound_departure_time\",\"name\":\"inbound_departure_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Departure time for the return leg flight\",\"is_categorical\":false,\"name\":\"inbound_departure_time\",\"possible_values\":[]}}",
+      "slot:number_stops": "{\"field_id\":\"slot:number_stops\",\"name\":\"number_stops\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Number of layovers in the flight\",\"is_categorical\":true,\"name\":\"number_stops\",\"possible_values\":[\"0\",\"1\"]}}",
+      "slot:origin_airport": "{\"field_id\":\"slot:origin_airport\",\"name\":\"origin_airport\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Airport at the starting city for the trip\",\"is_categorical\":false,\"name\":\"origin_airport\",\"possible_values\":[]}}",
+      "slot:origin_city": "{\"field_id\":\"slot:origin_city\",\"name\":\"origin_city\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Starting city for the trip\",\"is_categorical\":false,\"name\":\"origin_city\",\"possible_values\":[]}}",
+      "slot:outbound_arrival_time": "{\"field_id\":\"slot:outbound_arrival_time\",\"name\":\"outbound_arrival_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Arrival time for the outbound leg flight\",\"is_categorical\":false,\"name\":\"outbound_arrival_time\",\"possible_values\":[]}}",
+      "slot:outbound_departure_time": "{\"field_id\":\"slot:outbound_departure_time\",\"name\":\"outbound_departure_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Departure time for the outbound leg flight\",\"is_categorical\":false,\"name\":\"outbound_departure_time\",\"possible_values\":[]}}",
+      "slot:passengers": "{\"field_id\":\"slot:passengers\",\"name\":\"passengers\",\"optional_default\":\"1\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Number of passengers in the booking\",\"is_categorical\":true,\"name\":\"passengers\",\"possible_values\":[\"1\",\"2\",\"3\",\"4\"]}}",
+      "slot:price": "{\"field_id\":\"slot:price\",\"name\":\"price\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Price of the booking per passenger\",\"is_categorical\":false,\"name\":\"price\",\"possible_values\":[]}}",
+      "slot:refundable": "{\"field_id\":\"slot:refundable\",\"name\":\"refundable\",\"optional_default\":\"dontcare\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Whether the booking is refundable or not\",\"is_categorical\":true,\"name\":\"refundable\",\"possible_values\":[\"True\",\"False\"]}}",
+      "slot:return_date": "{\"field_id\":\"slot:return_date\",\"name\":\"return_date\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Date of the return flight\",\"is_categorical\":false,\"name\":\"return_date\",\"possible_values\":[]}}",
+      "slot:seating_class": "{\"field_id\":\"slot:seating_class\",\"name\":\"seating_class\",\"optional_default\":\"Economy\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Seating class for the booking\",\"is_categorical\":true,\"name\":\"seating_class\",\"possible_values\":[\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]}}"
+    }
+  },
+  {
+    "id": "contract-019",
+    "fingerprint": "7b5da6a52380c7abef0dd1ab4394433cb114c92b1fa4225489595f91e949b0e9",
+    "contract": {
+      "tool_name": "fixtures_by_series",
+      "description": "Fetches fixtures and results for a given cricket series using the RapidAPI service.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:series_id",
+          "name": "series_id",
+          "schema": {
+            "description": "The unique identifier for the cricket series.",
+            "type": "int",
+            "default": "606"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches fixtures and results for a given cricket series using the RapidAPI service.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:series_id": "{\"field_id\":\"parameter:series_id\",\"name\":\"series_id\",\"schema\":{\"default\":\"606\",\"description\":\"The unique identifier for the cricket series.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-020",
+    "fingerprint": "809ad38ff9a4eab4825cf38217a16793120219b3901a1190571c058b5b6bffa7",
+    "contract": {
+      "tool_name": "tournament_list",
+      "description": "Retrieves a list of all tennis tournaments to be played in a selected year, based on the specified category. It provides basic information about each tournament such as venue, surface, and winners.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:category",
+          "name": "category",
+          "schema": {
+            "description": "The category of tournaments to retrieve. Options include:",
+            "type": "str",
+            "default": "atpgs"
+          }
+        },
+        {
+          "field_id": "parameter:year",
+          "name": "year",
+          "schema": {
+            "description": "The year for which to retrieve the list of tournaments.",
+            "type": "str",
+            "default": "2022"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Retrieves a list of all tennis tournaments to be played in a selected year, based on the specified category. It provides basic information about each tournament such as venue, surface, and winners.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:category": "{\"field_id\":\"parameter:category\",\"name\":\"category\",\"schema\":{\"default\":\"atpgs\",\"description\":\"The category of tournaments to retrieve. Options include:\",\"type\":\"str\"}}",
+      "parameter:year": "{\"field_id\":\"parameter:year\",\"name\":\"year\",\"schema\":{\"default\":\"2022\",\"description\":\"The year for which to retrieve the list of tournaments.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-021",
+    "fingerprint": "8a3457fc3140b54df9036fa227d55cf9423d97fcee1983e0ddf73ef9952c640f",
+    "contract": {
+      "tool_name": "get_city_from_zipcode",
+      "description": "Retrieves the city name for a given ZIP code using the Ziptastic API.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:zipcode",
+          "name": "zipcode",
+          "schema": {
+            "description": "The ZIP code to look up.",
+            "type": "str"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Retrieves the city name for a given ZIP code using the Ziptastic API.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:zipcode": "{\"field_id\":\"parameter:zipcode\",\"name\":\"zipcode\",\"schema\":{\"description\":\"The ZIP code to look up.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-022",
+    "fingerprint": "8e46ddf7b346093e2b25181e4777a4168c5b90c37c0f061909081cd5f50e38eb",
+    "contract": {
+      "tool_name": "Events_1_FindEvents",
+      "description": "Find events in a given city",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "FindEvents",
+          "description": "Find events in a given city",
+          "is_transactional": false,
+          "required_slots": [
+            "category",
+            "city_of_event"
+          ],
+          "optional_slots": {
+            "date": "dontcare",
+            "subcategory": "dontcare"
+          },
+          "result_slots": [
+            "category",
+            "subcategory",
+            "event_name",
+            "date",
+            "time",
+            "city_of_event",
+            "event_location",
+            "address_of_location"
+          ]
+        },
+        "service": "Events_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:address_of_location",
+          "name": "address_of_location",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "address_of_location",
+            "description": "Street address of event location",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:category",
+          "name": "category",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "category",
+            "description": "Type of event",
+            "is_categorical": true,
+            "possible_values": [
+              "Music",
+              "Sports"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:city_of_event",
+          "name": "city_of_event",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "city_of_event",
+            "description": "City where event is happening",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:date",
+          "name": "date",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "date",
+            "description": "Date of occurrence of event",
+            "is_categorical": false,
+            "possible_values": []
+          },
+          "optional_default": "dontcare"
+        },
+        {
+          "field_id": "slot:event_location",
+          "name": "event_location",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "event_location",
+            "description": "Name of event location",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:event_name",
+          "name": "event_name",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "event_name",
+            "description": "Name of event",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:subcategory",
+          "name": "subcategory",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "subcategory",
+            "description": "Subcategory of event, either a music genre or sport name",
+            "is_categorical": false,
+            "possible_values": []
+          },
+          "optional_default": "dontcare"
+        },
+        {
+          "field_id": "slot:time",
+          "name": "time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "time",
+            "description": "Time when the event is scheduled to start",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Find events in a given city",
+      "scope": "{\"intent\":{\"description\":\"Find events in a given city\",\"is_transactional\":false,\"name\":\"FindEvents\",\"optional_slots\":{\"date\":\"dontcare\",\"subcategory\":\"dontcare\"},\"required_slots\":[\"category\",\"city_of_event\"],\"result_slots\":[\"category\",\"subcategory\",\"event_name\",\"date\",\"time\",\"city_of_event\",\"event_location\",\"address_of_location\"]},\"service\":\"Events_1\"}",
+      "slot:address_of_location": "{\"field_id\":\"slot:address_of_location\",\"name\":\"address_of_location\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Street address of event location\",\"is_categorical\":false,\"name\":\"address_of_location\",\"possible_values\":[]}}",
+      "slot:category": "{\"field_id\":\"slot:category\",\"name\":\"category\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Type of event\",\"is_categorical\":true,\"name\":\"category\",\"possible_values\":[\"Music\",\"Sports\"]}}",
+      "slot:city_of_event": "{\"field_id\":\"slot:city_of_event\",\"name\":\"city_of_event\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"City where event is happening\",\"is_categorical\":false,\"name\":\"city_of_event\",\"possible_values\":[]}}",
+      "slot:date": "{\"field_id\":\"slot:date\",\"name\":\"date\",\"optional_default\":\"dontcare\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Date of occurrence of event\",\"is_categorical\":false,\"name\":\"date\",\"possible_values\":[]}}",
+      "slot:event_location": "{\"field_id\":\"slot:event_location\",\"name\":\"event_location\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Name of event location\",\"is_categorical\":false,\"name\":\"event_location\",\"possible_values\":[]}}",
+      "slot:event_name": "{\"field_id\":\"slot:event_name\",\"name\":\"event_name\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Name of event\",\"is_categorical\":false,\"name\":\"event_name\",\"possible_values\":[]}}",
+      "slot:subcategory": "{\"field_id\":\"slot:subcategory\",\"name\":\"subcategory\",\"optional_default\":\"dontcare\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Subcategory of event, either a music genre or sport name\",\"is_categorical\":false,\"name\":\"subcategory\",\"possible_values\":[]}}",
+      "slot:time": "{\"field_id\":\"slot:time\",\"name\":\"time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Time when the event is scheduled to start\",\"is_categorical\":false,\"name\":\"time\",\"possible_values\":[]}}"
+    }
+  },
+  {
+    "id": "contract-023",
+    "fingerprint": "924aaa25eb9522c7019046a462afaed88d577ade564b0645c13f55fc0a20b439",
+    "contract": {
+      "tool_name": "match_boxscore",
+      "description": "Fetches the live, detailed team and player statistics for a specified basketball match using the RapidAPI service.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:matchid",
+          "name": "matchid",
+          "schema": {
+            "description": "The ID of the basketball match for which the statistics are to be retrieved.",
+            "type": "int",
+            "default": "350275"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches the live, detailed team and player statistics for a specified basketball match using the RapidAPI service.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:matchid": "{\"field_id\":\"parameter:matchid\",\"name\":\"matchid\",\"schema\":{\"default\":\"350275\",\"description\":\"The ID of the basketball match for which the statistics are to be retrieved.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-024",
+    "fingerprint": "9293e8b9d033fafe93b6c3abdfa63fe5ecfbac4f8bdf428a86553e938c0c7ea4",
+    "contract": {
+      "tool_name": "predict_forest_area",
+      "description": "Predicts the change in forest area over a specified number of years.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:include_humans",
+          "name": "include_humans",
+          "schema": {
+            "description": "Whether to include the impact of human activities in the prediction. Defaults to False.",
+            "type": "bool, optional"
+          }
+        },
+        {
+          "field_id": "parameter:location",
+          "name": "location",
+          "schema": {
+            "description": "The geographic location for the prediction.",
+            "type": "str"
+          }
+        },
+        {
+          "field_id": "parameter:num_years",
+          "name": "num_years",
+          "schema": {
+            "description": "The number of years into the future to make the prediction.",
+            "type": "int"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Predicts the change in forest area over a specified number of years.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:include_humans": "{\"field_id\":\"parameter:include_humans\",\"name\":\"include_humans\",\"schema\":{\"description\":\"Whether to include the impact of human activities in the prediction. Defaults to False.\",\"type\":\"bool, optional\"}}",
+      "parameter:location": "{\"field_id\":\"parameter:location\",\"name\":\"location\",\"schema\":{\"description\":\"The geographic location for the prediction.\",\"type\":\"str\"}}",
+      "parameter:num_years": "{\"field_id\":\"parameter:num_years\",\"name\":\"num_years\",\"schema\":{\"description\":\"The number of years into the future to make the prediction.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-025",
+    "fingerprint": "9caf241a2bfd07424c999ece6e0760df4e32ef6b1d3f01504da3e312adffd1ed",
+    "contract": {
+      "tool_name": "local_weather_api",
+      "description": "Fetches local weather data using the World Weather Online API.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:alerts",
+          "name": "alerts",
+          "schema": {
+            "description": "Whether to include weather alerts ('yes' or 'no'). Defaults to 'no'.",
+            "type": "str, optional",
+            "default": "no"
+          }
+        },
+        {
+          "field_id": "parameter:aqi",
+          "name": "aqi",
+          "schema": {
+            "description": "Whether to include Air Quality Index data ('yes' or 'no'). Defaults to 'yes'.",
+            "type": "str, optional",
+            "default": "yes"
+          }
+        },
+        {
+          "field_id": "parameter:format",
+          "name": "format",
+          "schema": {
+            "description": "Response format (e.g., 'json' or 'xml'). Defaults to None.",
+            "type": "str, optional",
+            "default": ""
+          }
+        },
+        {
+          "field_id": "parameter:lang",
+          "name": "lang",
+          "schema": {
+            "description": "Language for the output. Defaults to 'en'.",
+            "type": "str, optional",
+            "default": "en"
+          }
+        },
+        {
+          "field_id": "parameter:num_of_days",
+          "name": "num_of_days",
+          "schema": {
+            "description": "Number of days for the weather forecast. Defaults to 3.",
+            "type": "int, optional",
+            "default": "3"
+          }
+        },
+        {
+          "field_id": "parameter:q",
+          "name": "q",
+          "schema": {
+            "description": "Location query (city name, town name, or geographic coordinates).",
+            "type": "str",
+            "default": "40.73,-73"
+          }
+        },
+        {
+          "field_id": "parameter:tp",
+          "name": "tp",
+          "schema": {
+            "description": "Time interval between weather updates (e.g., '1' for hourly updates). Defaults to None.",
+            "type": "str, optional",
+            "default": ""
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches local weather data using the World Weather Online API.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:alerts": "{\"field_id\":\"parameter:alerts\",\"name\":\"alerts\",\"schema\":{\"default\":\"no\",\"description\":\"Whether to include weather alerts ('yes' or 'no'). Defaults to 'no'.\",\"type\":\"str, optional\"}}",
+      "parameter:aqi": "{\"field_id\":\"parameter:aqi\",\"name\":\"aqi\",\"schema\":{\"default\":\"yes\",\"description\":\"Whether to include Air Quality Index data ('yes' or 'no'). Defaults to 'yes'.\",\"type\":\"str, optional\"}}",
+      "parameter:format": "{\"field_id\":\"parameter:format\",\"name\":\"format\",\"schema\":{\"default\":\"\",\"description\":\"Response format (e.g., 'json' or 'xml'). Defaults to None.\",\"type\":\"str, optional\"}}",
+      "parameter:lang": "{\"field_id\":\"parameter:lang\",\"name\":\"lang\",\"schema\":{\"default\":\"en\",\"description\":\"Language for the output. Defaults to 'en'.\",\"type\":\"str, optional\"}}",
+      "parameter:num_of_days": "{\"field_id\":\"parameter:num_of_days\",\"name\":\"num_of_days\",\"schema\":{\"default\":\"3\",\"description\":\"Number of days for the weather forecast. Defaults to 3.\",\"type\":\"int, optional\"}}",
+      "parameter:q": "{\"field_id\":\"parameter:q\",\"name\":\"q\",\"schema\":{\"default\":\"40.73,-73\",\"description\":\"Location query (city name, town name, or geographic coordinates).\",\"type\":\"str\"}}",
+      "parameter:tp": "{\"field_id\":\"parameter:tp\",\"name\":\"tp\",\"schema\":{\"default\":\"\",\"description\":\"Time interval between weather updates (e.g., '1' for hourly updates). Defaults to None.\",\"type\":\"str, optional\"}}"
+    }
+  },
+  {
+    "id": "contract-026",
+    "fingerprint": "9e40343650f0f53fe5d3597f6fa38d56cc21d4c3d5820a5c71ca46bcae6f9290",
+    "contract": {
+      "tool_name": "v1_qrcode",
+      "description": "Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:bg_color",
+          "name": "bg_color",
+          "schema": {
+            "description": "Background color of the QR code. Must be a 6-digit hex color (e.g., 00ff00 for green). Defaults to None (white).",
+            "type": "str, optional",
+            "default": ""
+          }
+        },
+        {
+          "field_id": "parameter:data",
+          "name": "data",
+          "schema": {
+            "description": "Data to encode in the QR code.",
+            "type": "str",
+            "default": "https://api-ninjas.com"
+          }
+        },
+        {
+          "field_id": "parameter:fg_color",
+          "name": "fg_color",
+          "schema": {
+            "description": "Foreground color of the QR code. Must be a 6-digit hex color (e.g., 00ff00 for green). Defaults to None (black).",
+            "type": "str, optional",
+            "default": ""
+          }
+        },
+        {
+          "field_id": "parameter:format",
+          "name": "format",
+          "schema": {
+            "description": "Image format to return. Must be one of the following: png, jpg, jpeg, eps, svg.",
+            "type": "str",
+            "default": "png"
+          }
+        },
+        {
+          "field_id": "parameter:size",
+          "name": "size",
+          "schema": {
+            "description": "Size of the QR code image to generate. The output will be a square image with (size x size) dimensions. Defaults to None.",
+            "type": "int, optional",
+            "default": ""
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Generates a QR code image using the API Ninjas QR Code API, based on the specified input parameters.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:bg_color": "{\"field_id\":\"parameter:bg_color\",\"name\":\"bg_color\",\"schema\":{\"default\":\"\",\"description\":\"Background color of the QR code. Must be a 6-digit hex color (e.g., 00ff00 for green). Defaults to None (white).\",\"type\":\"str, optional\"}}",
+      "parameter:data": "{\"field_id\":\"parameter:data\",\"name\":\"data\",\"schema\":{\"default\":\"https://api-ninjas.com\",\"description\":\"Data to encode in the QR code.\",\"type\":\"str\"}}",
+      "parameter:fg_color": "{\"field_id\":\"parameter:fg_color\",\"name\":\"fg_color\",\"schema\":{\"default\":\"\",\"description\":\"Foreground color of the QR code. Must be a 6-digit hex color (e.g., 00ff00 for green). Defaults to None (black).\",\"type\":\"str, optional\"}}",
+      "parameter:format": "{\"field_id\":\"parameter:format\",\"name\":\"format\",\"schema\":{\"default\":\"png\",\"description\":\"Image format to return. Must be one of the following: png, jpg, jpeg, eps, svg.\",\"type\":\"str\"}}",
+      "parameter:size": "{\"field_id\":\"parameter:size\",\"name\":\"size\",\"schema\":{\"default\":\"\",\"description\":\"Size of the QR code image to generate. The output will be a square image with (size x size) dimensions. Defaults to None.\",\"type\":\"int, optional\"}}"
+    }
+  },
+  {
+    "id": "contract-027",
+    "fingerprint": "a03c3a5a616fce9b3d43f43cb25dd12b34a2cd4b81e528bf6d651018a9b81948",
+    "contract": {
+      "tool_name": "Buses_1_BuyBusTicket",
+      "description": "Buy tickets for a bus journey",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "BuyBusTicket",
+          "description": "Buy tickets for a bus journey",
+          "is_transactional": true,
+          "required_slots": [
+            "from_location",
+            "to_location",
+            "leaving_date",
+            "leaving_time",
+            "travelers"
+          ],
+          "optional_slots": {},
+          "result_slots": [
+            "from_location",
+            "to_location",
+            "from_station",
+            "to_station",
+            "leaving_date",
+            "leaving_time",
+            "fare",
+            "travelers",
+            "transfers"
+          ]
+        },
+        "service": "Buses_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:fare",
+          "name": "fare",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "fare",
+            "description": "Fare per ticket for journey",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:from_location",
+          "name": "from_location",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "from_location",
+            "description": "City where bus is leaving from",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:from_station",
+          "name": "from_station",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "from_station",
+            "description": "Station where bus is leaving from",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:leaving_date",
+          "name": "leaving_date",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "leaving_date",
+            "description": "Date of bus leaving for journey",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:leaving_time",
+          "name": "leaving_time",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "leaving_time",
+            "description": "Time of bus leaving for journey",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:to_location",
+          "name": "to_location",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "to_location",
+            "description": "City where bus is going to",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:to_station",
+          "name": "to_station",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "to_station",
+            "description": "Station where bus is going to",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:transfers",
+          "name": "transfers",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "transfers",
+            "description": "Number of transfers in journey",
+            "is_categorical": true,
+            "possible_values": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:travelers",
+          "name": "travelers",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "travelers",
+            "description": "Number of travelers for journey",
+            "is_categorical": true,
+            "possible_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5"
+            ]
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Buy tickets for a bus journey",
+      "scope": "{\"intent\":{\"description\":\"Buy tickets for a bus journey\",\"is_transactional\":true,\"name\":\"BuyBusTicket\",\"optional_slots\":{},\"required_slots\":[\"from_location\",\"to_location\",\"leaving_date\",\"leaving_time\",\"travelers\"],\"result_slots\":[\"from_location\",\"to_location\",\"from_station\",\"to_station\",\"leaving_date\",\"leaving_time\",\"fare\",\"travelers\",\"transfers\"]},\"service\":\"Buses_1\"}",
+      "slot:fare": "{\"field_id\":\"slot:fare\",\"name\":\"fare\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Fare per ticket for journey\",\"is_categorical\":false,\"name\":\"fare\",\"possible_values\":[]}}",
+      "slot:from_location": "{\"field_id\":\"slot:from_location\",\"name\":\"from_location\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"City where bus is leaving from\",\"is_categorical\":false,\"name\":\"from_location\",\"possible_values\":[]}}",
+      "slot:from_station": "{\"field_id\":\"slot:from_station\",\"name\":\"from_station\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Station where bus is leaving from\",\"is_categorical\":false,\"name\":\"from_station\",\"possible_values\":[]}}",
+      "slot:leaving_date": "{\"field_id\":\"slot:leaving_date\",\"name\":\"leaving_date\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Date of bus leaving for journey\",\"is_categorical\":false,\"name\":\"leaving_date\",\"possible_values\":[]}}",
+      "slot:leaving_time": "{\"field_id\":\"slot:leaving_time\",\"name\":\"leaving_time\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Time of bus leaving for journey\",\"is_categorical\":false,\"name\":\"leaving_time\",\"possible_values\":[]}}",
+      "slot:to_location": "{\"field_id\":\"slot:to_location\",\"name\":\"to_location\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"City where bus is going to\",\"is_categorical\":false,\"name\":\"to_location\",\"possible_values\":[]}}",
+      "slot:to_station": "{\"field_id\":\"slot:to_station\",\"name\":\"to_station\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Station where bus is going to\",\"is_categorical\":false,\"name\":\"to_station\",\"possible_values\":[]}}",
+      "slot:transfers": "{\"field_id\":\"slot:transfers\",\"name\":\"transfers\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Number of transfers in journey\",\"is_categorical\":true,\"name\":\"transfers\",\"possible_values\":[\"0\",\"1\"]}}",
+      "slot:travelers": "{\"field_id\":\"slot:travelers\",\"name\":\"travelers\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Number of travelers for journey\",\"is_categorical\":true,\"name\":\"travelers\",\"possible_values\":[\"1\",\"2\",\"3\",\"4\",\"5\"]}}"
+    }
+  },
+  {
+    "id": "contract-028",
+    "fingerprint": "a66480fff8ff460df21b2d0a712ea550f870d1deff387d8911a05d56d0d3aa42",
+    "contract": {
+      "tool_name": "get_ip_zipcode",
+      "description": "Retrieves the ZIP code of a given IP address using the ip-api.com API.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:ip",
+          "name": "ip",
+          "schema": {
+            "description": "The IP address to locate.",
+            "type": "str"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Retrieves the ZIP code of a given IP address using the ip-api.com API.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:ip": "{\"field_id\":\"parameter:ip\",\"name\":\"ip\",\"schema\":{\"description\":\"The IP address to locate.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-029",
+    "fingerprint": "a9f3feda67b5876bf14737b7493433559fc0f339bddb81a348bc2e357123a1e9",
+    "contract": {
+      "tool_name": "getspecialcompetitionview",
+      "description": "Fetches the special competition view data from the RapidAPI service.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:host",
+          "name": "host",
+          "schema": {
+            "description": "The host to include in the request headers. Default is 'www.mozzartbet.com.co'.",
+            "type": "str",
+            "default": "www.mozzartbet.com.co"
+          }
+        },
+        {
+          "field_id": "parameter:referer",
+          "name": "referer",
+          "schema": {
+            "description": "The referer URL to include in the request headers. Default is 'https://www.mozzartbet.com.co/es'.",
+            "type": "str",
+            "default": "https://www.mozzartbet.com.co/es"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches the special competition view data from the RapidAPI service.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:host": "{\"field_id\":\"parameter:host\",\"name\":\"host\",\"schema\":{\"default\":\"www.mozzartbet.com.co\",\"description\":\"The host to include in the request headers. Default is 'www.mozzartbet.com.co'.\",\"type\":\"str\"}}",
+      "parameter:referer": "{\"field_id\":\"parameter:referer\",\"name\":\"referer\",\"schema\":{\"default\":\"https://www.mozzartbet.com.co/es\",\"description\":\"The referer URL to include in the request headers. Default is 'https://www.mozzartbet.com.co/es'.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-030",
+    "fingerprint": "b2f837640830cff61385d469391c22d49b5e8a630ac747a483679012aa7f26a9",
+    "contract": {
+      "tool_name": "Banks_1_CheckBalance",
+      "description": "Check the amount of money in a user's bank account",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "CheckBalance",
+          "description": "Check the amount of money in a user's bank account",
+          "is_transactional": false,
+          "required_slots": [
+            "account_type"
+          ],
+          "optional_slots": {},
+          "result_slots": [
+            "account_type",
+            "balance"
+          ]
+        },
+        "service": "Banks_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:account_type",
+          "name": "account_type",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "account_type",
+            "description": "The account type of the user",
+            "is_categorical": true,
+            "possible_values": [
+              "checking",
+              "savings"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:balance",
+          "name": "balance",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "balance",
+            "description": "The amount of money held in a bank account at a given time",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Check the amount of money in a user's bank account",
+      "scope": "{\"intent\":{\"description\":\"Check the amount of money in a user's bank account\",\"is_transactional\":false,\"name\":\"CheckBalance\",\"optional_slots\":{},\"required_slots\":[\"account_type\"],\"result_slots\":[\"account_type\",\"balance\"]},\"service\":\"Banks_1\"}",
+      "slot:account_type": "{\"field_id\":\"slot:account_type\",\"name\":\"account_type\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"The account type of the user\",\"is_categorical\":true,\"name\":\"account_type\",\"possible_values\":[\"checking\",\"savings\"]}}",
+      "slot:balance": "{\"field_id\":\"slot:balance\",\"name\":\"balance\",\"roles\":[\"result\"],\"schema\":{\"description\":\"The amount of money held in a bank account at a given time\",\"is_categorical\":false,\"name\":\"balance\",\"possible_values\":[]}}"
+    }
+  },
+  {
+    "id": "contract-031",
+    "fingerprint": "ba2e0fde3bdb571d5fe736069634b00b8f41ae7a869fbdf1087496c3976b7f77",
+    "contract": {
+      "tool_name": "stickers_trending",
+      "description": "Fetches trending stickers or creators from the Mojitok sticker store API.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:include",
+          "name": "include",
+          "schema": {
+            "description": "Specifies whether to include 'STICKER_PACK' or 'CREATOR' information in the response. Defaults to 'STICKER_PACK'.",
+            "type": "str",
+            "default": "STICKER_PACK"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches trending stickers or creators from the Mojitok sticker store API.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:include": "{\"field_id\":\"parameter:include\",\"name\":\"include\",\"schema\":{\"default\":\"STICKER_PACK\",\"description\":\"Specifies whether to include 'STICKER_PACK' or 'CREATOR' information in the response. Defaults to 'STICKER_PACK'.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-032",
+    "fingerprint": "c7ee736a7453b5e80846323cf48e61d996b31172c60aa2521196f8f7dcdcba5b",
+    "contract": {
+      "tool_name": "Events_1_BuyEventTickets",
+      "description": "Buy tickets for an event",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "BuyEventTickets",
+          "description": "Buy tickets for an event",
+          "is_transactional": true,
+          "required_slots": [
+            "event_name",
+            "number_of_seats",
+            "date",
+            "city_of_event"
+          ],
+          "optional_slots": {},
+          "result_slots": [
+            "event_name",
+            "date",
+            "time",
+            "number_of_seats",
+            "city_of_event",
+            "event_location",
+            "address_of_location"
+          ]
+        },
+        "service": "Events_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:address_of_location",
+          "name": "address_of_location",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "address_of_location",
+            "description": "Street address of event location",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:city_of_event",
+          "name": "city_of_event",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "city_of_event",
+            "description": "City where event is happening",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:date",
+          "name": "date",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "date",
+            "description": "Date of occurrence of event",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:event_location",
+          "name": "event_location",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "event_location",
+            "description": "Name of event location",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:event_name",
+          "name": "event_name",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "event_name",
+            "description": "Name of event",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:number_of_seats",
+          "name": "number_of_seats",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "number_of_seats",
+            "description": "Number of seats to find event tickets for",
+            "is_categorical": true,
+            "possible_values": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8",
+              "9"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:time",
+          "name": "time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "time",
+            "description": "Time when the event is scheduled to start",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Buy tickets for an event",
+      "scope": "{\"intent\":{\"description\":\"Buy tickets for an event\",\"is_transactional\":true,\"name\":\"BuyEventTickets\",\"optional_slots\":{},\"required_slots\":[\"event_name\",\"number_of_seats\",\"date\",\"city_of_event\"],\"result_slots\":[\"event_name\",\"date\",\"time\",\"number_of_seats\",\"city_of_event\",\"event_location\",\"address_of_location\"]},\"service\":\"Events_1\"}",
+      "slot:address_of_location": "{\"field_id\":\"slot:address_of_location\",\"name\":\"address_of_location\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Street address of event location\",\"is_categorical\":false,\"name\":\"address_of_location\",\"possible_values\":[]}}",
+      "slot:city_of_event": "{\"field_id\":\"slot:city_of_event\",\"name\":\"city_of_event\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"City where event is happening\",\"is_categorical\":false,\"name\":\"city_of_event\",\"possible_values\":[]}}",
+      "slot:date": "{\"field_id\":\"slot:date\",\"name\":\"date\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Date of occurrence of event\",\"is_categorical\":false,\"name\":\"date\",\"possible_values\":[]}}",
+      "slot:event_location": "{\"field_id\":\"slot:event_location\",\"name\":\"event_location\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Name of event location\",\"is_categorical\":false,\"name\":\"event_location\",\"possible_values\":[]}}",
+      "slot:event_name": "{\"field_id\":\"slot:event_name\",\"name\":\"event_name\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Name of event\",\"is_categorical\":false,\"name\":\"event_name\",\"possible_values\":[]}}",
+      "slot:number_of_seats": "{\"field_id\":\"slot:number_of_seats\",\"name\":\"number_of_seats\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Number of seats to find event tickets for\",\"is_categorical\":true,\"name\":\"number_of_seats\",\"possible_values\":[\"1\",\"2\",\"3\",\"4\",\"5\",\"6\",\"7\",\"8\",\"9\"]}}",
+      "slot:time": "{\"field_id\":\"slot:time\",\"name\":\"time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Time when the event is scheduled to start\",\"is_categorical\":false,\"name\":\"time\",\"possible_values\":[]}}"
+    }
+  },
+  {
+    "id": "contract-033",
+    "fingerprint": "d01e1a8c5c48cc18f10462300f7eab99c82c76b51854c73f7c5205476b14c4ac",
+    "contract": {
+      "tool_name": "Flights_1_ReserveOnewayFlight",
+      "description": "Reserve a one-way flight",
+      "schema_kind": "sgd_intent",
+      "scope_metadata": {
+        "intent": {
+          "name": "ReserveOnewayFlight",
+          "description": "Reserve a one-way flight",
+          "is_transactional": true,
+          "required_slots": [
+            "origin_city",
+            "destination_city",
+            "airlines",
+            "departure_date"
+          ],
+          "optional_slots": {
+            "refundable": "dontcare",
+            "passengers": "1",
+            "seating_class": "Economy"
+          },
+          "result_slots": [
+            "passengers",
+            "seating_class",
+            "origin_city",
+            "destination_city",
+            "origin_airport",
+            "destination_airport",
+            "departure_date",
+            "number_stops",
+            "outbound_departure_time",
+            "outbound_arrival_time",
+            "price",
+            "refundable",
+            "airlines"
+          ]
+        },
+        "service": "Flights_1"
+      },
+      "fields": [
+        {
+          "field_id": "slot:airlines",
+          "name": "airlines",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "airlines",
+            "description": "Name of airline",
+            "is_categorical": true,
+            "possible_values": [
+              "United Airlines",
+              "American Airlines",
+              "Delta Airlines",
+              "Southwest Airlines",
+              "Alaska Airlines",
+              "British Airways",
+              "Air Canada",
+              "Air France"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:departure_date",
+          "name": "departure_date",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "departure_date",
+            "description": "Start date for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:destination_airport",
+          "name": "destination_airport",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "destination_airport",
+            "description": "Airport at the ending city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:destination_city",
+          "name": "destination_city",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "destination_city",
+            "description": "Ending city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:number_stops",
+          "name": "number_stops",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "number_stops",
+            "description": "Number of layovers in the flight",
+            "is_categorical": true,
+            "possible_values": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        {
+          "field_id": "slot:origin_airport",
+          "name": "origin_airport",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "origin_airport",
+            "description": "Airport at the starting city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:origin_city",
+          "name": "origin_city",
+          "roles": [
+            "required_input",
+            "result"
+          ],
+          "schema": {
+            "name": "origin_city",
+            "description": "Starting city for the trip",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:outbound_arrival_time",
+          "name": "outbound_arrival_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "outbound_arrival_time",
+            "description": "Arrival time for the outbound leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:outbound_departure_time",
+          "name": "outbound_departure_time",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "outbound_departure_time",
+            "description": "Departure time for the outbound leg flight",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:passengers",
+          "name": "passengers",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "passengers",
+            "description": "Number of passengers in the booking",
+            "is_categorical": true,
+            "possible_values": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ]
+          },
+          "optional_default": "1"
+        },
+        {
+          "field_id": "slot:price",
+          "name": "price",
+          "roles": [
+            "result"
+          ],
+          "schema": {
+            "name": "price",
+            "description": "Price of the booking per passenger",
+            "is_categorical": false,
+            "possible_values": []
+          }
+        },
+        {
+          "field_id": "slot:refundable",
+          "name": "refundable",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "refundable",
+            "description": "Whether the booking is refundable or not",
+            "is_categorical": true,
+            "possible_values": [
+              "True",
+              "False"
+            ]
+          },
+          "optional_default": "dontcare"
+        },
+        {
+          "field_id": "slot:seating_class",
+          "name": "seating_class",
+          "roles": [
+            "optional_input",
+            "result"
+          ],
+          "schema": {
+            "name": "seating_class",
+            "description": "Seating class for the booking",
+            "is_categorical": true,
+            "possible_values": [
+              "Economy",
+              "Premium Economy",
+              "Business",
+              "First Class"
+            ]
+          },
+          "optional_default": "Economy"
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Reserve a one-way flight",
+      "scope": "{\"intent\":{\"description\":\"Reserve a one-way flight\",\"is_transactional\":true,\"name\":\"ReserveOnewayFlight\",\"optional_slots\":{\"passengers\":\"1\",\"refundable\":\"dontcare\",\"seating_class\":\"Economy\"},\"required_slots\":[\"origin_city\",\"destination_city\",\"airlines\",\"departure_date\"],\"result_slots\":[\"passengers\",\"seating_class\",\"origin_city\",\"destination_city\",\"origin_airport\",\"destination_airport\",\"departure_date\",\"number_stops\",\"outbound_departure_time\",\"outbound_arrival_time\",\"price\",\"refundable\",\"airlines\"]},\"service\":\"Flights_1\"}",
+      "slot:airlines": "{\"field_id\":\"slot:airlines\",\"name\":\"airlines\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Name of airline\",\"is_categorical\":true,\"name\":\"airlines\",\"possible_values\":[\"United Airlines\",\"American Airlines\",\"Delta Airlines\",\"Southwest Airlines\",\"Alaska Airlines\",\"British Airways\",\"Air Canada\",\"Air France\"]}}",
+      "slot:departure_date": "{\"field_id\":\"slot:departure_date\",\"name\":\"departure_date\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Start date for the trip\",\"is_categorical\":false,\"name\":\"departure_date\",\"possible_values\":[]}}",
+      "slot:destination_airport": "{\"field_id\":\"slot:destination_airport\",\"name\":\"destination_airport\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Airport at the ending city for the trip\",\"is_categorical\":false,\"name\":\"destination_airport\",\"possible_values\":[]}}",
+      "slot:destination_city": "{\"field_id\":\"slot:destination_city\",\"name\":\"destination_city\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Ending city for the trip\",\"is_categorical\":false,\"name\":\"destination_city\",\"possible_values\":[]}}",
+      "slot:number_stops": "{\"field_id\":\"slot:number_stops\",\"name\":\"number_stops\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Number of layovers in the flight\",\"is_categorical\":true,\"name\":\"number_stops\",\"possible_values\":[\"0\",\"1\"]}}",
+      "slot:origin_airport": "{\"field_id\":\"slot:origin_airport\",\"name\":\"origin_airport\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Airport at the starting city for the trip\",\"is_categorical\":false,\"name\":\"origin_airport\",\"possible_values\":[]}}",
+      "slot:origin_city": "{\"field_id\":\"slot:origin_city\",\"name\":\"origin_city\",\"roles\":[\"required_input\",\"result\"],\"schema\":{\"description\":\"Starting city for the trip\",\"is_categorical\":false,\"name\":\"origin_city\",\"possible_values\":[]}}",
+      "slot:outbound_arrival_time": "{\"field_id\":\"slot:outbound_arrival_time\",\"name\":\"outbound_arrival_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Arrival time for the outbound leg flight\",\"is_categorical\":false,\"name\":\"outbound_arrival_time\",\"possible_values\":[]}}",
+      "slot:outbound_departure_time": "{\"field_id\":\"slot:outbound_departure_time\",\"name\":\"outbound_departure_time\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Departure time for the outbound leg flight\",\"is_categorical\":false,\"name\":\"outbound_departure_time\",\"possible_values\":[]}}",
+      "slot:passengers": "{\"field_id\":\"slot:passengers\",\"name\":\"passengers\",\"optional_default\":\"1\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Number of passengers in the booking\",\"is_categorical\":true,\"name\":\"passengers\",\"possible_values\":[\"1\",\"2\",\"3\",\"4\"]}}",
+      "slot:price": "{\"field_id\":\"slot:price\",\"name\":\"price\",\"roles\":[\"result\"],\"schema\":{\"description\":\"Price of the booking per passenger\",\"is_categorical\":false,\"name\":\"price\",\"possible_values\":[]}}",
+      "slot:refundable": "{\"field_id\":\"slot:refundable\",\"name\":\"refundable\",\"optional_default\":\"dontcare\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Whether the booking is refundable or not\",\"is_categorical\":true,\"name\":\"refundable\",\"possible_values\":[\"True\",\"False\"]}}",
+      "slot:seating_class": "{\"field_id\":\"slot:seating_class\",\"name\":\"seating_class\",\"optional_default\":\"Economy\",\"roles\":[\"optional_input\",\"result\"],\"schema\":{\"description\":\"Seating class for the booking\",\"is_categorical\":true,\"name\":\"seating_class\",\"possible_values\":[\"Economy\",\"Premium Economy\",\"Business\",\"First Class\"]}}"
+    }
+  },
+  {
+    "id": "contract-034",
+    "fingerprint": "d858a0430d5d19bfbb371c819f96241b69b9efbd1dcfeb88605940a76a8d97e9",
+    "contract": {
+      "tool_name": "get_ip_information",
+      "description": "Fetches information about a given IP address using the Toolbench API.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:lang",
+          "name": "lang",
+          "schema": {
+            "description": "The language of the response. Default is 'en'.",
+            "type": "str, optional",
+            "default": "en"
+          }
+        },
+        {
+          "field_id": "parameter:query",
+          "name": "query",
+          "schema": {
+            "description": "The IP address to query information about.",
+            "type": "str",
+            "default": "188.68.223.26"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches information about a given IP address using the Toolbench API.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:lang": "{\"field_id\":\"parameter:lang\",\"name\":\"lang\",\"schema\":{\"default\":\"en\",\"description\":\"The language of the response. Default is 'en'.\",\"type\":\"str, optional\"}}",
+      "parameter:query": "{\"field_id\":\"parameter:query\",\"name\":\"query\",\"schema\":{\"default\":\"188.68.223.26\",\"description\":\"The IP address to query information about.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-035",
+    "fingerprint": "e6b677660eec4430684a8e7a4e29b2f81cecd0c532323d3383d8c2cfd20bb17f",
+    "contract": {
+      "tool_name": "teams_list",
+      "description": "Fetches a list of cricket teams based on the specified type from the Cricbuzz API.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:type",
+          "name": "type",
+          "schema": {
+            "description": "The type of teams to list. Valid options are `international`, `league`, `domestic`, or `women`.",
+            "type": "str",
+            "default": "international"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches a list of cricket teams based on the specified type from the Cricbuzz API.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:type": "{\"field_id\":\"parameter:type\",\"name\":\"type\",\"schema\":{\"default\":\"international\",\"description\":\"The type of teams to list. Valid options are `international`, `league`, `domestic`, or `women`.\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-036",
+    "fingerprint": "ecacdbae267dd5062cdeb10f90f0448559a7aef448c8bae728ffc293fc8b4fd5",
+    "contract": {
+      "tool_name": "get_host_list_version_hosts_get",
+      "description": "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:date_from",
+          "name": "date_from",
+          "schema": {
+            "description": "Start date for filtering elements (format: YYYY-MM-DD). Defaults to None.",
+            "type": "str, optional",
+            "default": ""
+          }
+        },
+        {
+          "field_id": "parameter:date_to",
+          "name": "date_to",
+          "schema": {
+            "description": "End date for filtering elements (format: YYYY-MM-DD). Defaults to None.",
+            "type": "str, optional",
+            "default": ""
+          }
+        },
+        {
+          "field_id": "parameter:page",
+          "name": "page",
+          "schema": {
+            "description": "Page number to retrieve. Defaults to 1.",
+            "type": "int, optional",
+            "default": 1
+          }
+        },
+        {
+          "field_id": "parameter:q",
+          "name": "q",
+          "schema": {
+            "description": "Filter for partial host name. Defaults to None.",
+            "type": "str, optional",
+            "default": ""
+          }
+        },
+        {
+          "field_id": "parameter:size",
+          "name": "size",
+          "schema": {
+            "description": "Number of elements per page. Defaults to 50.",
+            "type": "int, optional",
+            "default": 50
+          }
+        },
+        {
+          "field_id": "parameter:version",
+          "name": "version",
+          "schema": {
+            "description": "Engine version used to run the analysis (v0 or v1).",
+            "type": "str",
+            "default": "v1"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetch a list of hosts that ran an EcoIndex analysis, ordered by the number of requests made.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:date_from": "{\"field_id\":\"parameter:date_from\",\"name\":\"date_from\",\"schema\":{\"default\":\"\",\"description\":\"Start date for filtering elements (format: YYYY-MM-DD). Defaults to None.\",\"type\":\"str, optional\"}}",
+      "parameter:date_to": "{\"field_id\":\"parameter:date_to\",\"name\":\"date_to\",\"schema\":{\"default\":\"\",\"description\":\"End date for filtering elements (format: YYYY-MM-DD). Defaults to None.\",\"type\":\"str, optional\"}}",
+      "parameter:page": "{\"field_id\":\"parameter:page\",\"name\":\"page\",\"schema\":{\"default\":1,\"description\":\"Page number to retrieve. Defaults to 1.\",\"type\":\"int, optional\"}}",
+      "parameter:q": "{\"field_id\":\"parameter:q\",\"name\":\"q\",\"schema\":{\"default\":\"\",\"description\":\"Filter for partial host name. Defaults to None.\",\"type\":\"str, optional\"}}",
+      "parameter:size": "{\"field_id\":\"parameter:size\",\"name\":\"size\",\"schema\":{\"default\":50,\"description\":\"Number of elements per page. Defaults to 50.\",\"type\":\"int, optional\"}}",
+      "parameter:version": "{\"field_id\":\"parameter:version\",\"name\":\"version\",\"schema\":{\"default\":\"v1\",\"description\":\"Engine version used to run the analysis (v0 or v1).\",\"type\":\"str\"}}"
+    }
+  },
+  {
+    "id": "contract-037",
+    "fingerprint": "ee183decaa14dc838473eb53c746e9f7e2be6df5acd3da63e38fe6002b08f1a2",
+    "contract": {
+      "tool_name": "actors_list_born_today",
+      "description": "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:day",
+          "name": "day",
+          "schema": {
+            "description": "The day of birth of the actors.",
+            "type": "int",
+            "default": "27"
+          }
+        },
+        {
+          "field_id": "parameter:month",
+          "name": "month",
+          "schema": {
+            "description": "The month of birth of the actors.",
+            "type": "int",
+            "default": "7"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Fetches a list of actors and actresses born on a specific day and month from the Online Movie Database via the RapidAPI platform.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:day": "{\"field_id\":\"parameter:day\",\"name\":\"day\",\"schema\":{\"default\":\"27\",\"description\":\"The day of birth of the actors.\",\"type\":\"int\"}}",
+      "parameter:month": "{\"field_id\":\"parameter:month\",\"name\":\"month\",\"schema\":{\"default\":\"7\",\"description\":\"The month of birth of the actors.\",\"type\":\"int\"}}"
+    }
+  },
+  {
+    "id": "contract-038",
+    "fingerprint": "f6cf5db290359e68dc1733c8983678a8d12ccc2a8948ddc2a830e11f7a7a01c1",
+    "contract": {
+      "tool_name": "get_ip_location",
+      "description": "Retrieves the latitude and longitude coordinates of a given IP address using the ip-api.com API.",
+      "schema_kind": "function_parameters",
+      "scope_metadata": {
+        "type": "dict"
+      },
+      "fields": [
+        {
+          "field_id": "parameter:ip",
+          "name": "ip",
+          "schema": {
+            "description": "The IP address to locate.",
+            "type": "str"
+          }
+        }
+      ]
+    },
+    "evidence": {
+      "operation": "Retrieves the latitude and longitude coordinates of a given IP address using the ip-api.com API.",
+      "scope": "{\"type\":\"dict\"}",
+      "parameter:ip": "{\"field_id\":\"parameter:ip\",\"name\":\"ip\",\"schema\":{\"description\":\"The IP address to locate.\",\"type\":\"str\"}}"
+    }
+  }
+]

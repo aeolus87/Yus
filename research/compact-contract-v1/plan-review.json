@@ -1,0 +1,25 @@
+{
+  "status": "approved_for_source_only_contract_qualification",
+  "plan_sha256": "3316c985189160365f999fcd2816ee69cc3f92758b4ab2d7f6ae9f2526d8cc20",
+  "code_sha256": "3338e94497983146593834cb13919ffb532ebdfb437320a4b146b7e81063a222",
+  "checks": {
+    "all_exact_plan_bindings_match": true,
+    "58unique81matched110total_reconstructed": true,
+    "all_duplicate_native_matches_preserved_and_exact_normalization_checked": true,
+    "sgd_intent_scope_only_required_optional_result_fields": true,
+    "source_packet_has_no_requests_labels_case_maps_or_scores": true,
+    "all_field_dispositions_and_source_anchors_required": true,
+    "deterministic_static_render_and_explicit48token_overflow": true,
+    "independent_review_and_one_logged_correction_no_coverage_salvage": true,
+    "phaseB_requires_separate_plan_label_freeze_approval": true,
+    "seven_independent_focused_tests_pass": true
+  },
+  "caveats": [
+    "Approval covers source-only curation/review, no encoder scoring or new labels. All renderings stay review_pending until independent semantic review; quote anchors alone cannot qualify them.",
+    "Field accounting does not mechanically certify preservation of types/ranges/requiredness or scope-metadata restrictions. Reviewer must inspect all original scoped fields and operation/scope, including readiness_only omissions.",
+    "Exact normalization retains tool name and schema content; identity equivalence and source independence are not inferred. Every differing native variant remains unknown.",
+    "Token-count callback must use the bound pinned tokenizer with special tokens and no truncation; tests do not certify future callback implementation.",
+    "Unresolved/overflow contracts remain explicit. Fullmenu eligibility requires every original option exactlyone approved rendering; no fallback or action deletion.",
+    "Report all58/81/110denominators and no outcome-selected coveragefloor. Pilot-informed selectedTRAIN scope not freshsource/generalization."
+  ]
+}

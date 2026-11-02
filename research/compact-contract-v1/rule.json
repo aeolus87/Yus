@@ -1,0 +1,69 @@
+{
+  "name": "Source-only capability projection v1",
+  "status": "experimental_offline_not_active_runtime",
+  "scope": "Description-supported action availability after clarifying missing argument values; not immediate call execution. One static representation per exact source contract, without queries, labels or model outcomes.",
+  "retain_in_short_text": [
+    "Operation, object/output and every restriction stated in the operation description or applicable schema scope.",
+    "Every parameter/slot that adds a capability: filtering, sorting, time granularity, forecasting factors, formats/languages, available outputs and optional modes.",
+    "Restrictive input domains, numeric integer/real distinctions, enums, allowed values, minimum/maximum/ranges and explicit conditional restrictions, including categorical SGD values. Do not infer allowed values from a default.",
+    "Output/result fields that add information beyond the operation description. SGD slots belong only if this intent declares them as required/optional/result; sibling intent fields do not add this action capability."
+  ],
+  "readiness_sidecar_only": [
+    "Exact argument names/wire encodings, required value binding and defaults MAY stay in full native sidecar only when doing so does not remove a routing-relevant capability or restriction. Explain every field-level choice.",
+    "A default-off feature that can be enabled is still a capability and must appear in routing text; default alone does not mean a fixed restriction.",
+    "Unspecified requiredness or type must remain unknown, never fabricated from examples."
+  ],
+  "source_preservation": "The complete original native contract stays in occurrences.json unchanged, including types/defaults/requiredness and original provenance. A compact view is explicitly not a lossless API execution contract.",
+  "one_pass_curation": "Curate all scoped contracts once under these rules. No question/label/score access. Use concise ordinary English source-backed facts, not vague parameter names alone. Do not drop material facts to meet token count.",
+  "output_schema": {
+    "packet_sha256": "493c90b3ee45fc8ada4007749c8cbe31ed7e878891a98bb1063e6f17c5222dc2",
+    "contracts": [
+      {
+        "id": "contract-NNN",
+        "source_fingerprint": "copy source fingerprint",
+        "scope_status": "clear | unresolved",
+        "scope_reason": "why interpretation is clear or unresolved",
+        "operation": {
+          "text": "source-backed operation/object/restrictions",
+          "evidence_refs": [
+            "operation or scope IDs"
+          ],
+          "quotes": [
+            "literal quote in referenced evidence"
+          ]
+        },
+        "routing_atoms": [
+          {
+            "atom_id": "r001",
+            "text": "compact capability/restriction clause",
+            "evidence_refs": [
+              "parameter:name or slot:name and/or scope"
+            ],
+            "quotes": [
+              "literal source quote"
+            ]
+          }
+        ],
+        "field_dispositions": [
+          {
+            "field_id": "every scoped field ID exactly once",
+            "treatment": "routing | readiness_only | unresolved",
+            "routing_atom_ids": [
+              "atom ID(s), required for routing"
+            ],
+            "reason": "why meaning is retained in routing text or purely call readiness"
+          }
+        ]
+      }
+    ]
+  },
+  "deterministic_rendering": "Operation followed by routing atoms sorted by atom_id, separated by semicolon and space; final period. No runtime query input. Every rendering tokenized without truncation under pinned tokenizer.",
+  "overflow_and_unknown": "Rendered text >48 tokens is overflow and cannot qualify. Unresolved schema/field semantics are unresolved. Missing/ambiguous native matches remain unknown. No silent fallback to old text, field dropping, option removal or model-guided repair.",
+  "peer_review": "Independent source-only review of every operation, atom, omitted/readiness-only field and domain restriction. Quote anchors alone are insufficient. Record unsupported claims or lost restrictions.",
+  "one_correction_round": "After sealing first manifest and review, allow ONE source-only correction of factual omissions, added claims or accounting defects, with old/new records retained. No request/label/score access and no shortening solely to salvage overflow or coverage. Remaining disputed/overflow/unknown contracts stay unqualified.",
+  "limits": [
+    "Source annotation is provisional, not live API execution.",
+    "Contract fingerprint equality does not establish true API identity or source independence.",
+    "Full parameter-dimension coverage does not alone prove semantic preservation."
+  ]
+}
