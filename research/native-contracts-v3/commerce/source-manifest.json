@@ -1,0 +1,80 @@
+{
+  "family": "woocommerce-store-rest-v3",
+  "partition": "calibration_only",
+  "grouping": "Both native adapters address the same WooCommerce REST v3 store objects and overlapping operations. Keep both adapters, versions, aliases and copied contracts together.",
+  "sources": {
+    "amit/LICENSE": {
+      "url": "https://github.com/AmitGurbani/mcp-server-woocommerce/blob/e68999350e9bb916a64af9ccae06168e62418820/LICENSE",
+      "sha256": "0c20c282e1b22a0058ceadbc9fa8a124df179f17af8f6d056db90e61cfb98988",
+      "bytes": 1074,
+      "git_blob": "58fcc91c7b91a73cf7026feb5b1c1c13d549d940"
+    },
+    "amit/src/tools/products.ts": {
+      "url": "https://github.com/AmitGurbani/mcp-server-woocommerce/blob/e68999350e9bb916a64af9ccae06168e62418820/src/tools/products.ts",
+      "sha256": "4d729c36ade624a2e268c0bd5a9c900e097164fcfa363238f4426493d19d4d15",
+      "bytes": 10427,
+      "git_blob": "931354424a674923496cfe7ce90b1f4d74e86a3e"
+    },
+    "amit/src/tools/orders.ts": {
+      "url": "https://github.com/AmitGurbani/mcp-server-woocommerce/blob/e68999350e9bb916a64af9ccae06168e62418820/src/tools/orders.ts",
+      "sha256": "24068160e47441ef8ecc63ab7369ebca92811a8d908ce9928ddfe5f4e5107f68",
+      "bytes": 7923,
+      "git_blob": "74f0ce7407a321fd1b5f05e30303ab403b2286c2"
+    },
+    "amit/src/tools/order-notes.ts": {
+      "url": "https://github.com/AmitGurbani/mcp-server-woocommerce/blob/e68999350e9bb916a64af9ccae06168e62418820/src/tools/order-notes.ts",
+      "sha256": "bcdaf97f13c41d73cf6be3c9611e404c455a528c1cd71ea4b7de5f81d07ad9eb",
+      "bytes": 2931,
+      "git_blob": "e2145b2cfdca2cd55a37a9a7dd2fbbe4f8eec5dd"
+    },
+    "amit/src/tools/refunds.ts": {
+      "url": "https://github.com/AmitGurbani/mcp-server-woocommerce/blob/e68999350e9bb916a64af9ccae06168e62418820/src/tools/refunds.ts",
+      "sha256": "1e77da0661c7e88e2bc62e62468ba74c157df67a143b29a52cc91916db7d7bc4",
+      "bytes": 3894,
+      "git_blob": "351550b8dc2200d4d26bc479735b22f7f36aef84"
+    },
+    "amit/src/services/base.ts": {
+      "url": "https://github.com/AmitGurbani/mcp-server-woocommerce/blob/e68999350e9bb916a64af9ccae06168e62418820/src/services/base.ts",
+      "sha256": "ba018c55fae62e8245f22d8a8c85414a2d25d825e24a5eeae49f42b446ee97cd",
+      "bytes": 3768,
+      "git_blob": "137c48497795bbef91dddd2a575771b15bb87f82"
+    },
+    "amit/src/services/woo-client.ts": {
+      "url": "https://github.com/AmitGurbani/mcp-server-woocommerce/blob/e68999350e9bb916a64af9ccae06168e62418820/src/services/woo-client.ts",
+      "sha256": "cf96405e6141b861a6a5e1d91310c1c02b18a30c25945f875d9e014bd850a71a",
+      "bytes": 821,
+      "git_blob": "b8cf3da173bb0f534e82c2b48190df8ab20deae9"
+    },
+    "amit/src/server.ts": {
+      "url": "https://github.com/AmitGurbani/mcp-server-woocommerce/blob/e68999350e9bb916a64af9ccae06168e62418820/src/server.ts",
+      "sha256": "2a544f1ca1c476324a35e4091098378452c25b2e8100135ab637a153430bbac6",
+      "bytes": 3122,
+      "git_blob": "aeb86f43c0f403ad1b92e05c37d0401287ee9a6d"
+    },
+    "wppoland/LICENSE": {
+      "url": "https://github.com/wppoland/woocommerce-mcp/blob/0943ad23d2015801fafa4dc1cc38b4b157150fd0/LICENSE",
+      "sha256": "683381627681e02a995255e34d08d747664c80cee5cb0817cd00194707932d7d",
+      "bytes": 1080,
+      "git_blob": "b8186f3c8b83c8ac564f17e6216349d0ccb1724f"
+    },
+    "wppoland/src/index.ts": {
+      "url": "https://github.com/wppoland/woocommerce-mcp/blob/0943ad23d2015801fafa4dc1cc38b4b157150fd0/src/index.ts",
+      "sha256": "2d4dd8c0804d0b0fbee6c8878817fbaf30c86910816e27abc2e0a2669f7da3da",
+      "bytes": 8509,
+      "git_blob": "4fe513bdd136e94da9b635672c938d5d0dc6b836"
+    }
+  },
+  "repositories": {
+    "amit": {
+      "repository": "AmitGurbani/mcp-server-woocommerce",
+      "revision": "e68999350e9bb916a64af9ccae06168e62418820",
+      "license": "MIT"
+    },
+    "wppoland": {
+      "repository": "wppoland/woocommerce-mcp",
+      "revision": "0943ad23d2015801fafa4dc1cc38b4b157150fd0",
+      "license": "MIT"
+    }
+  },
+  "exclusions": "Amit list_orders and list_products advertise include only as orderby sort value, with no include-ID filter. Do not label them as exact ID lookup."
+}

@@ -1,0 +1,594 @@
+[
+  {
+    "id": "woo_cal_01",
+    "input": {
+      "request": "What’s the current catalog price for the Camp Mug? It’s WooCommerce product 352, SKU CAMP-MUG.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_02",
+    "input": {
+      "request": "Is the Navy Cap in stock? Its product ID is 482 and its SKU is CAP-NAVY.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_03",
+    "input": {
+      "request": "Show my 15 most recent completed orders.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_04",
+    "input": {
+      "request": "Pull gross sales and order count for last month.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_05",
+    "input": {
+      "request": "Show all private and customer-visible notes on order 71.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_06",
+    "input": {
+      "request": "Show the amounts and reasons of refunds on order 75.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_07",
+    "input": {
+      "request": "Get the shipping address and payment method for order 53.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_08",
+    "input": {
+      "request": "Move order 89 to the trash so it can be recovered later.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o4",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o5",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o6",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o7",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_09",
+    "input": {
+      "request": "Get the long description and variation IDs for WooCommerce product 402.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o4",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o5",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o6",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o7",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_10",
+    "input": {
+      "request": "List up to 20 published products that match the search term camp mug.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o4",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o5",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o6",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o7",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_11",
+    "input": {
+      "request": "Search for camp mugs with the page size set to exactly 120.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_12",
+    "input": {
+      "request": "List only the latest shipped orders using the exact status filter shipped.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_13",
+    "input": {
+      "request": "Show only private notes on order 71, filtering out customer-visible notes before returning the list.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_14",
+    "input": {
+      "request": "Show daily gross sales for November 1 through November 3 as a custom reporting period.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_15",
+    "input": {
+      "request": "Edit the text of the existing order note 17 on order 89.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o3",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_16",
+    "input": {
+      "request": "Reverse the money transfer for refund 14 on order 75 so the funds return to the merchant.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o3",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_17",
+    "input": {
+      "request": "Permanently delete WooCommerce product 402 from the catalog.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o1",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_18",
+    "input": {
+      "request": "Give me the result page numbered zero from order 75’s refund list.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_19",
+    "input": {
+      "request": "Restore trashed order 89 to its prior status.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o4",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o5",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o6",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o7",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_20",
+    "input": {
+      "request": "Change the stock quantity of product 482 to 25.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o4",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o5",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o6",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o7",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_21",
+    "input": {
+      "request": "For order 53, show the tracking number from its shipping record.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_22",
+    "input": {
+      "request": "For refund 14 on order 75, show the currency of the refund amount.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_23",
+    "input": {
+      "request": "For product 482, show the per-warehouse breakdown of its stock quantity.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_24",
+    "input": {
+      "request": "Show net sales after discounts and taxes for last month.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_25",
+    "input": {
+      "request": "Show the actor ID that created each note on order 71.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_26",
+    "input": {
+      "request": "For order 53, show the promised delivery date stored on the order.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  }
+]

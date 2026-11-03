@@ -1,0 +1,90 @@
+[
+  {
+    "id": "read_text_file",
+    "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted.",
+    "native_description": "Read the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.",
+    "input_schema_source": "{\n      path: z.string(),\n      tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"),\n      head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\")\n    }",
+    "output_schema_source": "{ content: z.string() }",
+    "source": "src/filesystem/index.ts",
+    "source_line": 206,
+    "revision": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+    "helper_evidence": "src/filesystem/lib.ts"
+  },
+  {
+    "id": "read_multiple_files",
+    "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order.",
+    "native_description": "Read the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.",
+    "input_schema_source": "{\n      paths: z.array(z.string())\n        .min(1)\n        .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\")\n    }",
+    "output_schema_source": "{ content: z.string() }",
+    "source": "src/filesystem/index.ts",
+    "source_line": 281,
+    "revision": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+    "helper_evidence": "src/filesystem/lib.ts"
+  },
+  {
+    "id": "list_directory",
+    "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order.",
+    "native_description": "Get a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.",
+    "input_schema_source": "{\n      path: z.string()\n    }",
+    "output_schema_source": "{ content: z.string() }",
+    "source": "src/filesystem/index.ts",
+    "source_line": 401,
+    "revision": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+    "helper_evidence": "src/filesystem/lib.ts"
+  },
+  {
+    "id": "list_directory_with_sizes",
+    "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories.",
+    "native_description": "Get a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.",
+    "input_schema_source": "{\n      path: z.string(),\n      sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\")\n    }",
+    "output_schema_source": "{ content: z.string() }",
+    "source": "src/filesystem/index.ts",
+    "source_line": 429,
+    "revision": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+    "helper_evidence": "src/filesystem/lib.ts"
+  },
+  {
+    "id": "get_file_info",
+    "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat.",
+    "native_description": "Retrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.",
+    "input_schema_source": "{\n      path: z.string()\n    }",
+    "output_schema_source": "{ content: z.string() }",
+    "source": "src/filesystem/index.ts",
+    "source_line": 636,
+    "revision": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+    "helper_evidence": "src/filesystem/lib.ts"
+  },
+  {
+    "id": "write_file",
+    "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message.",
+    "native_description": "Create a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.",
+    "input_schema_source": "{\n      path: z.string(),\n      content: z.string()\n    }",
+    "output_schema_source": "{ content: z.string() }",
+    "source": "src/filesystem/index.ts",
+    "source_line": 320,
+    "revision": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+    "helper_evidence": "src/filesystem/lib.ts"
+  },
+  {
+    "id": "edit_file",
+    "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing.",
+    "native_description": "Make line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.",
+    "input_schema_source": "{\n      path: z.string(),\n      edits: z.array(z.object({\n        oldText: z.string().describe(\"Text to search for - must match exactly\"),\n        newText: z.string().describe(\"Text to replace with\")\n      })),\n      dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\")\n    }",
+    "output_schema_source": "{ content: z.string() }",
+    "source": "src/filesystem/index.ts",
+    "source_line": 346,
+    "revision": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+    "helper_evidence": "src/filesystem/lib.ts"
+  },
+  {
+    "id": "create_directory",
+    "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message.",
+    "native_description": "Create a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.",
+    "input_schema_source": "{\n      path: z.string()\n    }",
+    "output_schema_source": "{ content: z.string() }",
+    "source": "src/filesystem/index.ts",
+    "source_line": 375,
+    "revision": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+    "helper_evidence": "src/filesystem/lib.ts"
+  }
+]

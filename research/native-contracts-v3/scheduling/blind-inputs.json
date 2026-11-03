@@ -1,0 +1,762 @@
+[
+  {
+    "id": "scheduling_cal_attempt_01",
+    "input": {
+      "request": "Open the Todoist task with ID 847552 and show me its title and description.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o1",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_02",
+    "input": {
+      "request": "Show me the name and description of Todoist project 6cfCcrrCFg2xP94Q.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o1",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o2",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o3",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_03",
+    "input": {
+      "request": "Find the Todoist sections in project 638511 whose names start with Launch.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o1",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o2",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o3",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_04",
+    "input": {
+      "request": "Look for tasks or projects matching the phrase summer launch. I need the titles and links.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o1",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o2",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o3",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o4",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o5",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o6",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o7",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_05",
+    "input": {
+      "request": "Mark Todoist tasks 1828 and 1829 complete.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o1",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o2",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o3",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o4",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o5",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o6",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o7",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_06",
+    "input": {
+      "request": "Reopen the completed Todoist task 1941.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o1",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o2",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o3",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o4",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o5",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o6",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o7",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_07",
+    "input": {
+      "request": "Show me my saved Todoist filters that have Invoice in their names.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o1",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o2",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o3",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o4",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o5",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o6",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o7",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_08",
+    "input": {
+      "request": "List my Todoist workspaces and show their plan types.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o1",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o2",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o3",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o4",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o5",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o6",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o7",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_09",
+    "input": {
+      "request": "Show me the contents of Todoist comment 91813.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o1",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o2",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o3",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o4",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o5",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o6",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o7",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_10",
+    "input": {
+      "request": "Fetch Todoist task 20197 together with its direct active subtasks.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o1",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o2",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o3",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o4",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o5",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o6",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o7",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_11",
+    "input": {
+      "request": "Mark task 20197 complete.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o1",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_12",
+    "input": {
+      "request": "Reopen completed task 20197.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o1",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_13",
+    "input": {
+      "request": "Find a saved Todoist filter called Overdue Billing and show its query.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o1",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o2",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o3",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_14",
+    "input": {
+      "request": "Rename Todoist section 781 to Upcoming.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o1",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o2",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o3",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o4",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o5",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o6",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o7",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_15",
+    "input": {
+      "request": "Move Todoist task 328 into project 129.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o1",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o2",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o3",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o4",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o5",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o6",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o7",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_16",
+    "input": {
+      "request": "Change task 793's deadline to Friday.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o1",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o2",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o3",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o4",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o5",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o6",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o7",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_17",
+    "input": {
+      "request": "Search across all Todoist comments for a reference to Redwood, without being given comment IDs.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o1",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o2",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o3",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o4",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o5",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o6",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o7",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_18",
+    "input": {
+      "request": "Reopen all tasks in project 129 atomically, with no changes if any reopen fails.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o1",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o2",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o3",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o4",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o5",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o6",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o7",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_19",
+    "input": {
+      "request": "Remove the saved filter named Old Weekly View.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o1",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o2",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o3",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o4",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o5",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o6",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o7",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_20",
+    "input": {
+      "request": "Create a Todoist workspace called North Team.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o1",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o2",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o3",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o4",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o5",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        },
+        {
+          "id": "o6",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o7",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_21",
+    "input": {
+      "request": "Find Todoist tasks or projects whose titles exactly match the case-sensitive phrase Weekly Review.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o1",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_22",
+    "input": {
+      "request": "Show which Todoist workspaces are currently suspended.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o1",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_23",
+    "input": {
+      "request": "Find sections matching café, treating accented and unaccented letters as equivalent.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o1",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_24",
+    "input": {
+      "request": "Reopen task 8871 and ensure its existing reminders are restored with it.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o1",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_25",
+    "input": {
+      "request": "Show the original filename of the file attached to Todoist comment 98321.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o1",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        }
+      ]
+    }
+  }
+]

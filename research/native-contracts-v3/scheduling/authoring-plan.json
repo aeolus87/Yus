@@ -1,0 +1,31 @@
+{
+  "source": "Doist/todoist-mcp",
+  "revision": "7a8acdb6b90a2e3d1fce4f84c4109041016e06b3",
+  "partition": "calibration_only",
+  "component": "todoist-native-productivity",
+  "contracts_sha256": "18fb801d2891ec6e772813f7b21044055ef44624a5a14529acaa2a370c6fa3a3",
+  "selection_frozen_before_requests": true,
+  "ordinary_atomic_pairs": [
+    "single task by ID via fetch and fetch-object",
+    "single project by ID via fetch and fetch-object"
+  ],
+  "limitations": [
+    "Compact source-first rendering retains operation semantics, decision-relevant input constraints and return roles. Exact implementation snapshots retained.",
+    "Distinct Todoist task/project provider and exposed contracts from prior CalDAV event source. Preserve aliases and versions in the same partition. No source novelty claim."
+  ],
+  "core_menu_quota": {
+    "2": {
+      "supported": 1,
+      "known_none": 2
+    },
+    "4": {
+      "supported": 2,
+      "known_none": 1
+    },
+    "8": {
+      "supported": 7,
+      "known_none": 7
+    }
+  },
+  "unknown": 5
+}

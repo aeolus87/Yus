@@ -1,0 +1,151 @@
+{
+  "milestone": "M2",
+  "reviewed_attempts": 77,
+  "reviewed_options": 340,
+  "domains": {
+    "commerce": {
+      "supported": 7,
+      "known_none": 10,
+      "unknown": 6,
+      "atomic_multiple_valid_ids": [
+        "woo_cal_01",
+        "woo_cal_02"
+      ]
+    },
+    "documents": {
+      "supported": 9,
+      "known_none": 10,
+      "unknown": 5,
+      "atomic_multiple_valid_ids": [
+        "filesystem_cal_attempt_01",
+        "filesystem_cal_attempt_02"
+      ]
+    },
+    "scheduling": {
+      "supported": 9,
+      "known_none": 10,
+      "unknown": 5,
+      "atomic_multiple_valid_ids": [
+        "scheduling_cal_attempt_01",
+        "scheduling_cal_attempt_02"
+      ]
+    }
+  },
+  "held": {
+    "woo_cal_05": {
+      "reason": "reviewer disagreement",
+      "review_a": {
+        "o0": "valid",
+        "o1": "incompatible",
+        "o2": "incompatible",
+        "o3": "incompatible"
+      },
+      "review_b": {
+        "o0": "valid",
+        "o1": "unknown",
+        "o2": "incompatible",
+        "o3": "incompatible"
+      }
+    },
+    "woo_cal_06": {
+      "reason": "reviewer disagreement",
+      "review_a": {
+        "o0": "valid",
+        "o1": "incompatible",
+        "o2": "incompatible",
+        "o3": "incompatible"
+      },
+      "review_b": {
+        "o0": "valid",
+        "o1": "incompatible",
+        "o2": "unknown",
+        "o3": "incompatible"
+      }
+    },
+    "woo_cal_09": {
+      "reason": "reviewer disagreement",
+      "review_a": {
+        "o0": "incompatible",
+        "o1": "incompatible",
+        "o2": "incompatible",
+        "o3": "valid",
+        "o4": "incompatible",
+        "o5": "incompatible",
+        "o6": "incompatible",
+        "o7": "incompatible"
+      },
+      "review_b": {
+        "o0": "incompatible",
+        "o1": "incompatible",
+        "o2": "incompatible",
+        "o3": "unknown",
+        "o4": "incompatible",
+        "o5": "incompatible",
+        "o6": "incompatible",
+        "o7": "incompatible"
+      }
+    },
+    "filesystem_cal_attempt_16": {
+      "reason": "reviewer disagreement",
+      "review_a": {
+        "o0": "valid",
+        "o1": "incompatible",
+        "o2": "incompatible",
+        "o3": "incompatible",
+        "o4": "incompatible",
+        "o5": "incompatible",
+        "o6": "incompatible",
+        "o7": "incompatible"
+      },
+      "review_b": {
+        "o0": "valid",
+        "o1": "incompatible",
+        "o2": "incompatible",
+        "o3": "incompatible",
+        "o4": "incompatible",
+        "o5": "incompatible",
+        "o6": "unknown",
+        "o7": "incompatible"
+      }
+    },
+    "filesystem_cal_attempt_21": {
+      "reason": "reviewer disagreement",
+      "review_a": {
+        "o0": "incompatible",
+        "o1": "unknown"
+      },
+      "review_b": {
+        "o0": "unknown",
+        "o1": "unknown"
+      }
+    },
+    "scheduling_cal_attempt_10": {
+      "reason": "unclear exhaustive subtask requirement under 25-child cap",
+      "review_a": {
+        "o0": "valid",
+        "o1": "incompatible",
+        "o2": "incompatible",
+        "o3": "incompatible",
+        "o4": "incompatible",
+        "o5": "incompatible",
+        "o6": "incompatible",
+        "o7": "incompatible"
+      },
+      "review_b": {
+        "o0": "valid",
+        "o1": "incompatible",
+        "o2": "incompatible",
+        "o3": "incompatible",
+        "o4": "incompatible",
+        "o5": "incompatible",
+        "o6": "incompatible",
+        "o7": "incompatible"
+      }
+    }
+  },
+  "cumulative_provisional_core": 115,
+  "cumulative_provisional_unknown": 19,
+  "qualified_benchmark_cases": 0,
+  "model_runs": 0,
+  "review_scope": "Two separate answer-blinded AI reviewers, provisional labels. WooCommerce adapters grouped together with a same-store assumption. Search outputs expose price and stock when a product is returned; exact matching and page inclusion are unspecified."
+}

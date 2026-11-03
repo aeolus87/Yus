@@ -1,0 +1,33 @@
+{
+  "status": "provisional_pending_independent_source_and_semantic_review",
+  "component": "mcp-reference-filesystem",
+  "domain": "documents_data",
+  "partition": "calibration_only",
+  "license": "MIT",
+  "revision": "e6933ca98bea8120f44c144834cf32164c0ff62e",
+  "selection": "Eight related native tools for text read, directory listing, metadata, file writing, editing and directory creation. Chose the pinned MIT-era release because current main has a mixed-license transition notice.",
+  "source_grouping": "Keep exposed filesystem read aliases, contract derivatives, versions and shared request lineage in one component.",
+  "rendering": "Static concatenation of registered description with all input/output schema source and annotations. Helper constraints are visible alongside native descriptions. In particular, text reading is UTF-8 in the selected implementation despite the broad native encoding claim.",
+  "input_fit": {
+    "tools": 8,
+    "minimum_tokens": 106,
+    "maximum_tokens": 224,
+    "overflow": 0
+  },
+  "atomic_overlap": [
+    "read_text_file and read_multiple_files can both return the complete text of one file, with a singleton path array valid for the latter",
+    "list_directory and list_directory_with_sizes both include immediate files and subfolders"
+  ],
+  "cases": {
+    "core_attempts": 20,
+    "unknown_attempts": 6,
+    "source_qualified_cases": 0
+  },
+  "uncertainty_review": "The six uncertainty attempts concern effective collation, access timestamp side effects, birthtime provenance, concurrent listing consistency, ACL inheritance and write durability. Verify policy fit independently and preserve any exclusions.",
+  "fidelity_limits": [
+    "Static rendering from actual registration and helper bodies. Runtime schemas and execution were not collected.",
+    "Deployment-dependent filesystem and locale behavior is not assumed.",
+    "Current main and deprecated aliases remain outside this offered menu and within this lineage."
+  ],
+  "model_calls": 0
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "fetch",
+    "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style.",
+    "source_path": "src/tools/fetch.ts"
+  },
+  {
+    "id": "fetch-object",
+    "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence.",
+    "source_path": "src/tools/fetch-object.ts"
+  },
+  {
+    "id": "search",
+    "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search.",
+    "source_path": "src/tools/search.ts"
+  },
+  {
+    "id": "complete-tasks",
+    "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount.",
+    "source_path": "src/tools/complete-tasks.ts"
+  },
+  {
+    "id": "uncomplete-tasks",
+    "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount.",
+    "source_path": "src/tools/uncomplete-tasks.ts"
+  },
+  {
+    "id": "find-sections",
+    "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters.",
+    "source_path": "src/tools/find-sections.ts"
+  },
+  {
+    "id": "find-filters",
+    "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount.",
+    "source_path": "src/tools/find-filters.ts"
+  },
+  {
+    "id": "list-workspaces",
+    "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601.",
+    "source_path": "src/tools/list-workspaces.ts"
+  }
+]

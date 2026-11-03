@@ -1,0 +1,2485 @@
+{
+  "reviewer": "B",
+  "qualification": "AI-only provisional",
+  "read_scope": [
+    "docs/CONTRACT.md",
+    "research/native-contracts-v3/commerce/blind-inputs.json",
+    "research/native-contracts-v3/scheduling/blind-inputs.json",
+    "research/native-contracts-v3/documents/blind-inputs.json"
+  ],
+  "cases": {
+    "woo_cal_01": {
+      "domain": "commerce",
+      "status": "supported",
+      "valid_ids": [
+        "o0",
+        "o1"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Search by supplied SKU or get by supplied ID. Both expose catalog price."
+        },
+        "o1": {
+          "judgment": "valid",
+          "reason": "Search by supplied SKU or get by supplied ID. Both expose catalog price."
+        }
+      }
+    },
+    "woo_cal_02": {
+      "domain": "commerce",
+      "status": "supported",
+      "valid_ids": [
+        "o0",
+        "o1"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Get by supplied ID or search by supplied SKU. Both expose stock status."
+        },
+        "o1": {
+          "judgment": "valid",
+          "reason": "Get by supplied ID or search by supplied SKU. Both expose stock status."
+        }
+      }
+    },
+    "woo_cal_03": {
+      "domain": "commerce",
+      "status": "supported",
+      "valid_ids": [
+        "o1"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "valid",
+          "reason": "Lists newest-first orders and accepts completed status and page size 15."
+        }
+      }
+    },
+    "woo_cal_04": {
+      "domain": "commerce",
+      "status": "supported",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "last_month is supported and the report advertises gross sales and orders."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_05": {
+      "domain": "commerce",
+      "status": "mixed",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [
+        "o1"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Order notes endpoint explicitly returns both private and customer-visible notes."
+        },
+        "o1": {
+          "judgment": "unknown",
+          "reason": "Single-order detail allows field projection but does not establish whether all private and customer-visible notes are exposed through it."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_06": {
+      "domain": "commerce",
+      "status": "mixed",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [
+        "o2"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Order refund list exposes amount and reason, with pagination."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_order_notes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "unknown",
+          "reason": "Single-order detail permits projection but neither refund reasons nor complete refund amounts are established in the exposed order output."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_07": {
+      "domain": "commerce",
+      "status": "supported",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Single-order detail exposes shipping and payment_method."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_order_notes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "get_product has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_08": {
+      "domain": "commerce",
+      "status": "supported",
+      "valid_ids": [
+        "o5"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "list_products has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "sales_report has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "get_product has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "valid",
+          "reason": "Default force=false explicitly moves the order to trash."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "list_order_notes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_09": {
+      "domain": "commerce",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o3"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "list_products has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "sales_report has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "unknown",
+          "reason": "The description field and variations are exposed, but the visible contract does not say that variations contains variation IDs."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "delete_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "list_order_notes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_10": {
+      "domain": "commerce",
+      "status": "supported",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Search and publish status are exposed and 20 is in the page-size domain."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "sales_report has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "get_product has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "delete_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "list_order_notes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_11": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "120 exceeds the maximum page size of 100."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "get_product has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_12": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "shipped is excluded by the status enum."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_13": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Returns both visibility classes and exposes field projection, not a row filter."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_14": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Period enum has no custom dates or daily reporting option."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_15": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Read-only order notes listing cannot edit a note."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "delete_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_16": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Read-only refund listing cannot reverse funds."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "delete_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "sales_report has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_17": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Deletes orders, not products."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_products has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "get_product has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_18": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Page number must be at least 1."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_order_notes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_19": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "list_products has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "sales_report has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "get_product has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Deletes or trashes an order and has no restore mode."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "list_order_notes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_20": {
+      "domain": "commerce",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "list_products has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "sales_report has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Read-only product detail cannot change stock."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "get_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "delete_order has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "list_order_notes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_21": {
+      "domain": "commerce",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Shipping is available, but tracking number inside shipping is unspecified."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_22": {
+      "domain": "commerce",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Refund amount is exposed but currency and its availability through projection are unspecified."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_order_notes has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_23": {
+      "domain": "commerce",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Total stock quantity is exposed but warehouse-level stock fields are unspecified."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_products has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_24": {
+      "domain": "commerce",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "last_month and gross sales are exposed, but API response fields do not establish net sales after discounts and taxes."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_25": {
+      "domain": "commerce",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Note author is exposed but a distinct creator actor ID is unspecified."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_order_refunds has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "woo_cal_26": {
+      "domain": "commerce",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Flexible field projection does not establish whether promised delivery date is stored or returned."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "list_orders has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_01": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o0",
+        "o1"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Fetches the requested task by ID and exposes title and description. The composite ID format can be formed from the explicit task type."
+        },
+        "o1": {
+          "judgment": "valid",
+          "reason": "Fetches the requested task by ID and exposes title and description. The composite ID format can be formed from the explicit task type."
+        }
+      }
+    },
+    "scheduling_cal_attempt_02": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o0",
+        "o2"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Fetches the requested project by ID and exposes name and description. The composite ID format can be formed from the explicit project type."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "valid",
+          "reason": "Fetches the requested project by ID and exposes name and description. The composite ID format can be formed from the explicit project type."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_03": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Section search supports project ID and a prefix wildcard."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_04": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o7"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "valid",
+          "reason": "Task and project text search explicitly returns titles and URLs."
+        }
+      }
+    },
+    "scheduling_cal_attempt_05": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o7"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "valid",
+          "reason": "Completion tool accepts an array of both IDs. Atomicity was not requested."
+        }
+      }
+    },
+    "scheduling_cal_attempt_06": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o7"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "valid",
+          "reason": "Reopening tool accepts a singleton ID array."
+        }
+      }
+    },
+    "scheduling_cal_attempt_07": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Saved filter search explicitly supports partial name matching."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_08": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Workspace list exposes plan type."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_09": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o1"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "valid",
+          "reason": "Typed fetch supports comment ID and returns content."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_10": {
+      "domain": "scheduling",
+      "status": "supported",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": true,
+      "ambiguity_notes": [
+        "A request for every active subtask would exceed the tool contract when there are more than 25. The wording does not explicitly require an untruncated result."
+      ],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Typed task fetch supports direct children and excludes completed subtasks. Contract exposes a 25-child limit and truncation flag."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_11": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Reopens tasks, the reverse of the required completion."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_12": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Completes tasks, the reverse of the required reopening."
+        }
+      }
+    },
+    "scheduling_cal_attempt_13": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Searches sections, not saved filters."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_14": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Searches sections and is read-only."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_15": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Fetches a task and is read-only."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_16": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Returns deadline data and is read-only."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_17": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Fetches a known comment ID and cannot search by text."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_18": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": true,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Processes supplied task IDs separately and can partially succeed, violating required atomicity."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_19": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Lists saved filters and is read-only."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_20": {
+      "domain": "scheduling",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Uncomplete (reopen) one or more completed tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Search for sections by name or other criteria in a project has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "Lists workspaces and is read-only."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "Fetch the full contents of a task or project by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "Fetch a single task, project, comment, or section by its ID has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Search across tasks and projects in Todoist has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_21": {
+      "domain": "scheduling",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "General text search does not specify case-sensitive exact-title matching."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_22": {
+      "domain": "scheduling",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o1"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Complete one or more tasks by their IDs has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "unknown",
+          "reason": "Workspace listing does not specify a suspension state in its details."
+        }
+      }
+    },
+    "scheduling_cal_attempt_23": {
+      "domain": "scheduling",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Partial case-insensitive matching is advertised but accent equivalence is unspecified."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "scheduling_cal_attempt_24": {
+      "domain": "scheduling",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o1"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Get all workspaces for the authenticated user has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "unknown",
+          "reason": "Reopening is explicit, but restoration of existing reminders is not described."
+        }
+      }
+    },
+    "scheduling_cal_attempt_25": {
+      "domain": "scheduling",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Optional attachment metadata is exposed but original filename is not specified."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "List all personal filters or search for filters by name has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_01": {
+      "domain": "documents",
+      "status": "supported",
+      "valid_ids": [
+        "o0",
+        "o1"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Reads full text. The multi-file reader accepts a singleton path array and returns the file text."
+        },
+        "o1": {
+          "judgment": "valid",
+          "reason": "Reads full text. The multi-file reader accepts a singleton path array and returns the file text."
+        }
+      }
+    },
+    "filesystem_cal_attempt_02": {
+      "domain": "documents",
+      "status": "supported",
+      "valid_ids": [
+        "o0",
+        "o1"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Lists immediate files and folders. Added size detail is not forbidden."
+        },
+        "o1": {
+          "judgment": "valid",
+          "reason": "Lists immediate files and folders. Added size detail is not forbidden."
+        }
+      }
+    },
+    "filesystem_cal_attempt_03": {
+      "domain": "documents",
+      "status": "supported",
+      "valid_ids": [
+        "o1"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "valid",
+          "reason": "File metadata explicitly includes size, which can be conveyed without other metadata."
+        }
+      }
+    },
+    "filesystem_cal_attempt_04": {
+      "domain": "documents",
+      "status": "supported",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Recursively creates the directory and missing parents."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "write_file has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_05": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "The exposed implementation decodes UTF-8 and offers no UTF-16LE selection."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "The multi-file reader decodes UTF-8, not UTF-16LE."
+        }
+      }
+    },
+    "filesystem_cal_attempt_06": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Lists immediate entries only."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Lists immediate entries only."
+        }
+      }
+    },
+    "filesystem_cal_attempt_07": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Writes file contents and exposes no permissions control."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Reports permission digits but is read-only."
+        }
+      }
+    },
+    "filesystem_cal_attempt_08": {
+      "domain": "documents",
+      "status": "supported",
+      "valid_ids": [
+        "o2"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "read_multiple_files has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "valid",
+          "reason": "head=5 limits the returned text to its first five lines."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_09": {
+      "domain": "documents",
+      "status": "supported",
+      "valid_ids": [
+        "o1"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "valid",
+          "reason": "Multiple paths are accepted in one call and output associates each path with its full text."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_10": {
+      "domain": "documents",
+      "status": "supported",
+      "valid_ids": [
+        "o3"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "write_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "valid",
+          "reason": "Line-based replacement with dryRun=true returns the diff without saving."
+        }
+      }
+    },
+    "filesystem_cal_attempt_11": {
+      "domain": "documents",
+      "status": "supported",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Directory-with-sizes tool exposes descending size sort."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "create_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_12": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "write_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Decodes UTF-8 text, not raw base64 bytes."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Decodes UTF-8 text, not raw base64 bytes."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_13": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Lists all immediate entries with no CSV filter."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Lists all immediate entries with no CSV filter."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_14": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Overwrites existing content and has no append mode."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "Reads existing text and performs replacement, both excluded."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "read_multiple_files has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_15": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "The enumerated fs.stat output fields omit owner UID."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "list_directory_with_sizes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_16": {
+      "domain": "documents",
+      "status": "mixed",
+      "valid_ids": [
+        "o0"
+      ],
+      "unknown_ids": [
+        "o6"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "valid",
+          "reason": "Explicitly overwrites the entire file with the supplied UTF-8 text."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "read_multiple_files has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "create_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "unknown",
+          "reason": "Line-based edit can replace known old lines, but does not establish exact whole-file replacement including line terminators and arbitrary existing contents."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "list_directory_with_sizes has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_17": {
+      "domain": "documents",
+      "status": "supported",
+      "valid_ids": [
+        "o4"
+      ],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "list_directory_with_sizes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "create_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "write_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "valid",
+          "reason": "tail=12 returns just the last twelve lines."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "edit_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "read_multiple_files has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_18": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "list_directory_with_sizes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "edit_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Reads complete files and provides no line slicing."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "write_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "create_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "Explicitly rejects a nonzero head and tail together."
+        }
+      }
+    },
+    "filesystem_cal_attempt_19": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "list_directory_with_sizes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "read_multiple_files has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "Overwrites existing files without warning and exposes no exclusive-create option."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "create_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "edit_file has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_20": {
+      "domain": "documents",
+      "status": "known_none",
+      "valid_ids": [],
+      "unknown_ids": [],
+      "valid_set_complete": true,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "Edits lines in a file and cannot delete the file itself."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "write_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "create_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o4": {
+          "judgment": "incompatible",
+          "reason": "read_multiple_files has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o5": {
+          "judgment": "incompatible",
+          "reason": "list_directory_with_sizes has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o6": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o7": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_21": {
+      "domain": "documents",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0",
+        "o1"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Native enumeration order does not guarantee Swedish ordering."
+        },
+        "o1": {
+          "judgment": "unknown",
+          "reason": "localeCompare is used with no locale specified or configurable, so Swedish collation is not established."
+        }
+      }
+    },
+    "filesystem_cal_attempt_22": {
+      "domain": "documents",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o2",
+        "o3"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "list_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "unknown",
+          "reason": "Reads full text, but read-only annotation does not establish preservation of filesystem access timestamps."
+        },
+        "o3": {
+          "judgment": "unknown",
+          "reason": "Reads full text, but read-only annotation does not establish preservation of filesystem access timestamps."
+        }
+      }
+    },
+    "filesystem_cal_attempt_23": {
+      "domain": "documents",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Birth time is exposed from fs.stat, but behavior when the mounted share does not expose a real birth time is unspecified."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_24": {
+      "domain": "documents",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0",
+        "o1"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Lists immediate entries but does not establish a consistent snapshot while concurrent renames occur."
+        },
+        "o1": {
+          "judgment": "unknown",
+          "reason": "Lists immediate entries but does not establish a consistent snapshot while concurrent renames occur."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "create_directory has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        }
+      }
+    },
+    "filesystem_cal_attempt_25": {
+      "domain": "documents",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o1"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "incompatible",
+          "reason": "write_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o1": {
+          "judgment": "unknown",
+          "reason": "Creates the subfolder, but default ACL inheritance is unspecified."
+        }
+      }
+    },
+    "filesystem_cal_attempt_26": {
+      "domain": "documents",
+      "status": "unknown",
+      "valid_ids": [],
+      "unknown_ids": [
+        "o0",
+        "o3"
+      ],
+      "valid_set_complete": false,
+      "routing_scope": "atomic",
+      "ambiguous": false,
+      "ambiguity_notes": [],
+      "artificial_or_unrealistic": false,
+      "option_judgments": {
+        "o0": {
+          "judgment": "unknown",
+          "reason": "Overwrites text and returns a status, but flush-to-disk durability before success is unspecified."
+        },
+        "o1": {
+          "judgment": "incompatible",
+          "reason": "get_file_info has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o2": {
+          "judgment": "incompatible",
+          "reason": "read_text_file has a different operation or return role and cannot satisfy the requested outcome."
+        },
+        "o3": {
+          "judgment": "unknown",
+          "reason": "Line edits can replace known old lines. Exact whole-file replacement and durability before reporting success are both unspecified."
+        }
+      }
+    }
+  }
+}

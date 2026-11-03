@@ -1,0 +1,626 @@
+[
+  {
+    "id": "filesystem_cal_attempt_01",
+    "input": {
+      "request": "Read the full contents of notes.txt so I can check the meeting notes.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o1",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_02",
+    "input": {
+      "request": "Show the immediate files and subfolders in my receipts folder.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        },
+        {
+          "id": "o1",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_03",
+    "input": {
+      "request": "How large is the existing file budget.xlsx? I only need its size.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o1",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_04",
+    "input": {
+      "request": "Make the folder reports/2026/November, creating its missing parent folders as well.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        },
+        {
+          "id": "o1",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_05",
+    "input": {
+      "request": "Decode this UTF-16LE text file as UTF-16LE and return the decoded text.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o1",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_06",
+    "input": {
+      "request": "Give me a recursive tree for receipts, including all levels of subfolders.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o1",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_07",
+    "input": {
+      "request": "Change draft.txt's permissions to 0600.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o1",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_08",
+    "input": {
+      "request": "Show just the first five lines of changelog.md.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o1",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o2",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o3",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_09",
+    "input": {
+      "request": "Read the complete contents of notes.txt and decisions.txt in one call, with each path alongside its text.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o1",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o2",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o3",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_10",
+    "input": {
+      "request": "Show a diff for replacing the line 'Status: draft' in memo.txt with 'Status: ready' without saving the edit.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o1",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o2",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o3",
+          "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_11",
+    "input": {
+      "request": "List the files and subfolders in uploads with file sizes, largest first.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        },
+        {
+          "id": "o1",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        },
+        {
+          "id": "o2",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o3",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_12",
+    "input": {
+      "request": "Return the raw bytes of cover.png as base64, rather than decoding it as text.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o1",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o2",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o3",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_13",
+    "input": {
+      "request": "List only the CSV filenames directly under exports, and exclude all other entries from the result.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o1",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        },
+        {
+          "id": "o2",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o3",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_14",
+    "input": {
+      "request": "Append the line 'Approved' to the end of audit.txt without reading or replacing its existing content.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o1",
+          "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing."
+        },
+        {
+          "id": "o2",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o3",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_15",
+    "input": {
+      "request": "Tell me the numeric owner user ID of summary.txt.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o1",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o2",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        },
+        {
+          "id": "o3",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_16",
+    "input": {
+      "request": "Replace the entire contents of status.txt with 'Ready for review'.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o1",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o2",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o3",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o4",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        },
+        {
+          "id": "o5",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o6",
+          "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing."
+        },
+        {
+          "id": "o7",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_17",
+    "input": {
+      "request": "Show just the last twelve lines from the long run.log file.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        },
+        {
+          "id": "o1",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o2",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        },
+        {
+          "id": "o3",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o4",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o5",
+          "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing."
+        },
+        {
+          "id": "o6",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o7",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_18",
+    "input": {
+      "request": "In one tool call, return only the first three and last three lines from this 200-line run.log, leaving out the middle.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        },
+        {
+          "id": "o1",
+          "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing."
+        },
+        {
+          "id": "o2",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o3",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o4",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o5",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        },
+        {
+          "id": "o6",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o7",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_19",
+    "input": {
+      "request": "Create an empty notes.txt, but fail if the file already exists. Do not overwrite it.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        },
+        {
+          "id": "o1",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o2",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o3",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        },
+        {
+          "id": "o4",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o5",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o6",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o7",
+          "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_20",
+    "input": {
+      "request": "Delete the file old-draft.txt from the allowed folder.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing."
+        },
+        {
+          "id": "o1",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o2",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o3",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        },
+        {
+          "id": "o4",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o5",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        },
+        {
+          "id": "o6",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o7",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_21",
+    "input": {
+      "request": "List the entries of the invoices folder in Swedish alphabetical order, with \u00c5, \u00c4 and \u00d6 after Z.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o1",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_22",
+    "input": {
+      "request": "Read all of compliance.txt while preserving its existing last-access timestamp.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o1",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o2",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o3",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_23",
+    "input": {
+      "request": "Get the real creation time of the file on this mounted share, with no substituted timestamp if the share does not expose birth time.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o1",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_24",
+    "input": {
+      "request": "List the immediate entries of the import folder as a single consistent snapshot even while the import process renames entries there.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o1",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        },
+        {
+          "id": "o2",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        },
+        {
+          "id": "o3",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_25",
+    "input": {
+      "request": "Create a subfolder named finance-review and ensure it inherits the existing parent folder's default ACL.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o1",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_26",
+    "input": {
+      "request": "Replace notes.txt with the supplied text, and confirm the data is durably on disk before returning success.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o1",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o2",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o3",
+          "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing."
+        }
+      ]
+    }
+  }
+]

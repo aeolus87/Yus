@@ -1,0 +1,114 @@
+[
+  {
+    "id": "list_products",
+    "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required.",
+    "native_description": "List or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.",
+    "native_input_schema": "inputSchema: {\n        search: z.string().optional().describe(\"Search term to filter products by name/sku\"),\n        per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"),\n        status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"),\n      },",
+    "output_source_note": "Read-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required.",
+    "source_path": "sources/wppoland/src/index.ts",
+    "source_line": 93,
+    "provenance": {
+      "repository": "wppoland/woocommerce-mcp",
+      "revision": "0943ad23d2015801fafa4dc1cc38b4b157150fd0",
+      "license": "MIT"
+    }
+  },
+  {
+    "id": "list_orders",
+    "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required.",
+    "native_description": "List recent WooCommerce orders, newest first. Optionally filter by status.",
+    "native_input_schema": "inputSchema: {\n        per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"),\n        status: z\n          .enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"])\n          .optional()\n          .describe(\"Order status filter\"),\n      },",
+    "output_source_note": "Read-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required.",
+    "source_path": "sources/wppoland/src/index.ts",
+    "source_line": 136,
+    "provenance": {
+      "repository": "wppoland/woocommerce-mcp",
+      "revision": "0943ad23d2015801fafa4dc1cc38b4b157150fd0",
+      "license": "MIT"
+    }
+  },
+  {
+    "id": "sales_report",
+    "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required.",
+    "native_description": "WooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.",
+    "native_input_schema": "inputSchema: {\n        period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"),\n      },",
+    "output_source_note": "Read-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required.",
+    "source_path": "sources/wppoland/src/index.ts",
+    "source_line": 165,
+    "provenance": {
+      "repository": "wppoland/woocommerce-mcp",
+      "revision": "0943ad23d2015801fafa4dc1cc38b4b157150fd0",
+      "license": "MIT"
+    }
+  },
+  {
+    "id": "get_product",
+    "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required.",
+    "native_description": "Get full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.",
+    "native_input_schema": "inputSchema: {\n        id: z.number().describe('Product ID'),\n        fields: z\n          .string()\n          .optional()\n          .describe(\n            'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)'\n          ),\n      },",
+    "output_source_note": "Read-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required.",
+    "source_path": "sources/amit/src/tools/products.ts",
+    "source_line": 107,
+    "provenance": {
+      "repository": "AmitGurbani/mcp-server-woocommerce",
+      "revision": "e68999350e9bb916a64af9ccae06168e62418820",
+      "license": "MIT"
+    }
+  },
+  {
+    "id": "get_order",
+    "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required.",
+    "native_description": "Get full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.",
+    "native_input_schema": "inputSchema: {\n        id: z.number().describe('Order ID'),\n        fields: z\n          .string()\n          .optional()\n          .describe(\n            'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)'\n          ),\n      },",
+    "output_source_note": "Read-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required.",
+    "source_path": "sources/amit/src/tools/orders.ts",
+    "source_line": 85,
+    "provenance": {
+      "repository": "AmitGurbani/mcp-server-woocommerce",
+      "revision": "e68999350e9bb916a64af9ccae06168e62418820",
+      "license": "MIT"
+    }
+  },
+  {
+    "id": "delete_order",
+    "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials.",
+    "native_description": "Delete an order. Moves to trash by default; set force=true to permanently delete.",
+    "native_input_schema": "inputSchema: {\n        id: z.number().describe('Order ID'),\n        force: z.boolean().optional().default(false).describe('True to permanently delete'),\n        fields: z.string().optional().describe('Comma-separated fields to return in response'),\n      },",
+    "output_source_note": "JSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials.",
+    "source_path": "sources/amit/src/tools/orders.ts",
+    "source_line": 208,
+    "provenance": {
+      "repository": "AmitGurbani/mcp-server-woocommerce",
+      "revision": "e68999350e9bb916a64af9ccae06168e62418820",
+      "license": "MIT"
+    }
+  },
+  {
+    "id": "list_order_notes",
+    "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required.",
+    "native_description": "List all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.",
+    "native_input_schema": "inputSchema: {\n        order_id: z.number().describe('Order ID'),\n        fields: z\n          .string()\n          .optional()\n          .describe(\n            'Comma-separated fields to return (default: id,author,date_created,note,customer_note)'\n          ),\n      },",
+    "output_source_note": "JSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required.",
+    "source_path": "sources/amit/src/tools/order-notes.ts",
+    "source_line": 10,
+    "provenance": {
+      "repository": "AmitGurbani/mcp-server-woocommerce",
+      "revision": "e68999350e9bb916a64af9ccae06168e62418820",
+      "license": "MIT"
+    }
+  },
+  {
+    "id": "list_order_refunds",
+    "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required.",
+    "native_description": "List all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.",
+    "native_input_schema": "inputSchema: {\n        order_id: z.number().describe('Order ID'),\n        per_page: z\n          .number()\n          .min(1)\n          .max(100)\n          .optional()\n          .default(20)\n          .describe('Items per page (max 100)'),\n        page: z.number().min(1).optional().default(1).describe('Page number'),\n        fields: z\n          .string()\n          .optional()\n          .describe(\n            'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)'\n          ),\n      },",
+    "output_source_note": "JSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required.",
+    "source_path": "sources/amit/src/tools/refunds.ts",
+    "source_line": 10,
+    "provenance": {
+      "repository": "AmitGurbani/mcp-server-woocommerce",
+      "revision": "e68999350e9bb916a64af9ccae06168e62418820",
+      "license": "MIT"
+    }
+  }
+]

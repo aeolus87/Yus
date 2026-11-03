@@ -1,0 +1,22 @@
+{
+  "status": "source_and_cases_constructed_pending_independent_review",
+  "source_family": "woocommerce-store-rest-v3",
+  "grouping_rationale": "Two native MIT adapters expose the same WooCommerce REST v3 catalog and order operations against the configured store. Group their overlapping operations, versions and copies as one calibration component. Assume both adapters point to the same store for the offered menu.",
+  "selection_rationale": "WPPoland list_products independently returns matching names, IDs, SKUs, prices and stock status. Amit get_product looks up full product details by ID and can project price or stock_status. The two candidate atomic requests supply product ID and SKU and require a product fact without imposing a response container.",
+  "limitations": [
+    "Neither Amit list tool exposes an include-ID filter. The orderby include sort value does not support exact ID retrieval.",
+    "WPPoland search is documented as name/SKU filtering. Exact uniqueness and live catalog state remain outside routing labels.",
+    "Six uncertainty attempts ask for plausible response details without decisive native evidence. Independent reviewers must distinguish unsupported operations from missing response field guarantees.",
+    "No provider API calls were made. Source snapshot integrity and tokenizer checks are local."
+  ],
+  "eligible_tools": 8,
+  "tokens_with_specials_range": [
+    117,
+    240
+  ],
+  "authored_core": 20,
+  "authored_unknown": 6,
+  "author_atomic_multiple_valid_candidates": 2,
+  "qualified_cases": 0,
+  "model_calls": 0
+}

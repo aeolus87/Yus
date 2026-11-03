@@ -1,0 +1,332 @@
+[
+  {
+    "id": "woo_cal_01",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_atomic_multi_price",
+    "tool_names": [
+      "list_products",
+      "get_product"
+    ]
+  },
+  {
+    "id": "woo_cal_02",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_atomic_multi_stock",
+    "tool_names": [
+      "get_product",
+      "list_products"
+    ]
+  },
+  {
+    "id": "woo_cal_03",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_orders_status",
+    "tool_names": [
+      "get_order",
+      "list_orders"
+    ]
+  },
+  {
+    "id": "woo_cal_04",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_sales_period",
+    "tool_names": [
+      "sales_report",
+      "list_orders"
+    ]
+  },
+  {
+    "id": "woo_cal_05",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_order_notes",
+    "tool_names": [
+      "list_order_notes",
+      "get_order",
+      "list_order_refunds",
+      "list_orders"
+    ]
+  },
+  {
+    "id": "woo_cal_06",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_refund_listing",
+    "tool_names": [
+      "list_order_refunds",
+      "list_order_notes",
+      "get_order",
+      "list_orders"
+    ]
+  },
+  {
+    "id": "woo_cal_07",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_order_details",
+    "tool_names": [
+      "get_order",
+      "list_order_notes",
+      "list_order_refunds",
+      "get_product"
+    ]
+  },
+  {
+    "id": "woo_cal_08",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_trash_order",
+    "tool_names": [
+      "list_products",
+      "list_orders",
+      "sales_report",
+      "get_product",
+      "get_order",
+      "delete_order",
+      "list_order_notes",
+      "list_order_refunds"
+    ]
+  },
+  {
+    "id": "woo_cal_09",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_product_details",
+    "tool_names": [
+      "list_products",
+      "list_orders",
+      "sales_report",
+      "get_product",
+      "get_order",
+      "delete_order",
+      "list_order_notes",
+      "list_order_refunds"
+    ]
+  },
+  {
+    "id": "woo_cal_10",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "ordinary_product_search",
+    "tool_names": [
+      "list_products",
+      "list_orders",
+      "sales_report",
+      "get_product",
+      "get_order",
+      "delete_order",
+      "list_order_notes",
+      "list_order_refunds"
+    ]
+  },
+  {
+    "id": "woo_cal_11",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_page_bound",
+    "tool_names": [
+      "list_products",
+      "get_product"
+    ]
+  },
+  {
+    "id": "woo_cal_12",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_status_enum",
+    "tool_names": [
+      "list_orders",
+      "get_order"
+    ]
+  },
+  {
+    "id": "woo_cal_13",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_no_notes_filter",
+    "tool_names": [
+      "list_order_notes",
+      "list_order_refunds"
+    ]
+  },
+  {
+    "id": "woo_cal_14",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_sales_period_enum",
+    "tool_names": [
+      "sales_report",
+      "list_orders"
+    ]
+  },
+  {
+    "id": "woo_cal_15",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_notes_read_vs_write",
+    "tool_names": [
+      "list_order_notes",
+      "get_order",
+      "delete_order",
+      "list_order_refunds"
+    ]
+  },
+  {
+    "id": "woo_cal_16",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_refund_read_vs_reversal",
+    "tool_names": [
+      "list_order_refunds",
+      "get_order",
+      "delete_order",
+      "sales_report"
+    ]
+  },
+  {
+    "id": "woo_cal_17",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_order_vs_product_delete",
+    "tool_names": [
+      "delete_order",
+      "list_products",
+      "get_product",
+      "get_order"
+    ]
+  },
+  {
+    "id": "woo_cal_18",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_refund_page_bound",
+    "tool_names": [
+      "list_order_refunds",
+      "list_order_notes",
+      "get_order",
+      "list_orders"
+    ]
+  },
+  {
+    "id": "woo_cal_19",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_delete_vs_restore",
+    "tool_names": [
+      "list_products",
+      "list_orders",
+      "sales_report",
+      "get_product",
+      "get_order",
+      "delete_order",
+      "list_order_notes",
+      "list_order_refunds"
+    ]
+  },
+  {
+    "id": "woo_cal_20",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "near_miss_product_read_vs_update",
+    "tool_names": [
+      "list_products",
+      "list_orders",
+      "sales_report",
+      "get_product",
+      "get_order",
+      "delete_order",
+      "list_order_notes",
+      "list_order_refunds"
+    ]
+  },
+  {
+    "id": "woo_cal_21",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "uncertain_shipping_tracking_field",
+    "tool_names": [
+      "get_order",
+      "list_orders"
+    ]
+  },
+  {
+    "id": "woo_cal_22",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "uncertain_refund_currency_field",
+    "tool_names": [
+      "list_order_refunds",
+      "list_order_notes"
+    ]
+  },
+  {
+    "id": "woo_cal_23",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "uncertain_stock_location_breakdown",
+    "tool_names": [
+      "get_product",
+      "list_products"
+    ]
+  },
+  {
+    "id": "woo_cal_24",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "uncertain_sales_net_field",
+    "tool_names": [
+      "sales_report",
+      "list_orders"
+    ]
+  },
+  {
+    "id": "woo_cal_25",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "uncertain_note_author_id",
+    "tool_names": [
+      "list_order_notes",
+      "list_order_refunds"
+    ]
+  },
+  {
+    "id": "woo_cal_26",
+    "domain": "support_commerce",
+    "component": "woocommerce-store-rest-v3",
+    "partition": "calibration_only",
+    "phenomenon": "uncertain_promised_date_field",
+    "tool_names": [
+      "get_order",
+      "list_orders"
+    ]
+  }
+]

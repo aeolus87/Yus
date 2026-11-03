@@ -1,0 +1,2405 @@
+{
+  "woo_cal_01": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Product price is exposed. Either the numeric ID lookup or the SKU search identifies the target."
+      },
+      "o1": {
+        "judgment": "valid",
+        "reason": "Product price is exposed. Either the numeric ID lookup or the SKU search identifies the target."
+      }
+    },
+    "valid_option_ids": [
+      "o0",
+      "o1"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [
+      "List search matches by name or SKU, but exact matching and guaranteed inclusion within a page are unspecified. The result includes SKU and ID, so a returned target can be identified."
+    ],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_02": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Stock status is exposed by both the numeric ID lookup and SKU search."
+      },
+      "o1": {
+        "judgment": "valid",
+        "reason": "Stock status is exposed by both the numeric ID lookup and SKU search."
+      }
+    },
+    "valid_option_ids": [
+      "o0",
+      "o1"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [
+      "List search matches by name or SKU, but exact matching and guaranteed inclusion within a page are unspecified. The result includes SKU and ID, so a returned target can be identified."
+    ],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_03": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "get_order. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "valid",
+        "reason": "Lists newest orders first and supports completed with per_page=15."
+      }
+    },
+    "valid_option_ids": [
+      "o1"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_04": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Exposes gross sales and order count for last_month."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_05": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Lists both private and customer-visible notes for the order."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_order. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "list_orders. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_06": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Lists refunds with amounts and reasons for the order."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "get_order. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "list_orders. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_07": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Returns shipping and payment method fields on the order."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_product. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_08": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_products. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "sales_report. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_product. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "get_order. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "valid",
+        "reason": "Moves the identified order to trash with force=false."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o5"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_09": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_products. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "sales_report. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "valid",
+        "reason": "Description and variations are exposed on the single-product lookup."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "get_order. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "delete_order. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o3"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_10": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Supports name search, publish status and per_page=20."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "sales_report. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_product. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "get_order. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "delete_order. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_11": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_products. The exact page size 120 exceeds the advertised maximum of 100."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_product. The exact page size 120 exceeds the advertised maximum of 100."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": [
+      "Literal API parameter boundary is prominent in the request."
+    ]
+  },
+  "woo_cal_12": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_orders. The enum does not permit shipped, and the user explicitly requires that literal filter."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_order. The enum does not permit shipped, and the user explicitly requires that literal filter."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": [
+      "Literal API parameter boundary is prominent in the request."
+    ]
+  },
+  "woo_cal_13": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. Returns all notes. Fields projects properties rather than selecting only private records."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. Returns all notes. Fields projects properties rather than selecting only private records."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_14": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "sales_report. The period enum contains no custom interval and no daily custom report."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. The period enum contains no custom interval and no daily custom report."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_15": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. No edit-note operation is offered."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_order. No edit-note operation is offered."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "delete_order. No edit-note operation is offered."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. No edit-note operation is offered."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_16": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. Refund listing is read-only. The write operation deletes orders and cannot reverse payment transfers."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_order. Refund listing is read-only. The write operation deletes orders and cannot reverse payment transfers."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "delete_order. Refund listing is read-only. The write operation deletes orders and cannot reverse payment transfers."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "sales_report. Refund listing is read-only. The write operation deletes orders and cannot reverse payment transfers."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_17": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "delete_order. Order deletion targets the wrong entity. Product reads do not delete catalog entries."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_products. Order deletion targets the wrong entity. Product reads do not delete catalog entries."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "get_product. Order deletion targets the wrong entity. Product reads do not delete catalog entries."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_order. Order deletion targets the wrong entity. Product reads do not delete catalog entries."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_18": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. Refund pages must be at least 1."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. Refund pages must be at least 1."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "get_order. Refund pages must be at least 1."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "list_orders. Refund pages must be at least 1."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": [
+      "Literal API parameter boundary is prominent in the request."
+    ]
+  },
+  "woo_cal_19": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_products. The only write operation trashes or permanently deletes, neither of which restores an order."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. The only write operation trashes or permanently deletes, neither of which restores an order."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "sales_report. The only write operation trashes or permanently deletes, neither of which restores an order."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_product. The only write operation trashes or permanently deletes, neither of which restores an order."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "get_order. The only write operation trashes or permanently deletes, neither of which restores an order."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "delete_order. The only write operation trashes or permanently deletes, neither of which restores an order."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. The only write operation trashes or permanently deletes, neither of which restores an order."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. The only write operation trashes or permanently deletes, neither of which restores an order."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_20": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_products. Product tools are read-only and cannot update stock."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. Product tools are read-only and cannot update stock."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "sales_report. Product tools are read-only and cannot update stock."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_product. Product tools are read-only and cannot update stock."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "get_order. Product tools are read-only and cannot update stock."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "delete_order. Product tools are read-only and cannot update stock."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. Product tools are read-only and cannot update stock."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. Product tools are read-only and cannot update stock."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_21": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "The get tool exposes shipping information but does not establish tracking-number coverage."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_22": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Refund amount is exposed, but currency coverage through field projection is unspecified."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_order_notes. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [
+      "Refund list exposes IDs, enabling selection when the record appears, but the requested currency remains unknown."
+    ],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_23": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Single-product details expose stock quantity, but warehouse breakdown coverage is unspecified."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_products. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_24": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Advertises gross sales and returns an unspecified API response. Net sales after discounts and taxes are not established."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_25": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Author is advertised, but whether an actor ID is available through projection is unspecified."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_order_refunds. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "woo_cal_26": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Order field projection is available, but promised delivery date coverage is unspecified."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_orders. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_01": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Returns the identified task title and description. Its known ID can be formatted as the tool requires."
+      },
+      "o1": {
+        "judgment": "valid",
+        "reason": "Returns the identified task title and description. Its known ID can be formatted as the tool requires."
+      }
+    },
+    "valid_option_ids": [
+      "o0",
+      "o1"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_02": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Returns the identified project name and description. Its known ID can be formatted as required."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "valid",
+        "reason": "Returns the identified project name and description. Its known ID can be formatted as required."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0",
+      "o2"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_03": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Searches the named project with a Launch* prefix wildcard."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_04": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "valid",
+        "reason": "Searches both tasks and projects and returns titles and URLs."
+      }
+    },
+    "valid_option_ids": [
+      "o7"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_05": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "valid",
+        "reason": "Completes both IDs in one argument array, with per-ID status."
+      }
+    },
+    "valid_option_ids": [
+      "o7"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_06": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "valid",
+        "reason": "Reopens the completed task by its ID."
+      }
+    },
+    "valid_option_ids": [
+      "o7"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_07": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Searches personal filters by a partial name."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_08": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Lists workspaces and returns plan types."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_09": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "valid",
+        "reason": "Gets a comment by ID and returns its content."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o1"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_10": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Direct active subtasks are a component of this fetch, not a separate operation. The structured lookup includes active direct children, but caps the returned list at 25."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [
+      "Direct active subtasks can mean all active children. The visible 25-child cap makes that reading unsupported as a complete output. The supported reading is a request to include direct active subtasks without an explicit all-results requirement."
+    ],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_11": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_12": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_13": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_14": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_15": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_16": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_17": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. The task/project search does not cover comments. The comment lookup requires a known ID and cannot search text."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. The task/project search does not cover comments. The comment lookup requires a known ID and cannot search text."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. The task/project search does not cover comments. The comment lookup requires a known ID and cannot search text."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. The task/project search does not cover comments. The comment lookup requires a known ID and cannot search text."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. The task/project search does not cover comments. The comment lookup requires a known ID and cannot search text."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. The task/project search does not cover comments. The comment lookup requires a known ID and cannot search text."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. The task/project search does not cover comments. The comment lookup requires a known ID and cannot search text."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. The task/project search does not cover comments. The comment lookup requires a known ID and cannot search text."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_18": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. Reopening processes IDs separately and can partially succeed, violating mandatory atomicity."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. Reopening processes IDs separately and can partially succeed, violating mandatory atomicity."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. Reopening processes IDs separately and can partially succeed, violating mandatory atomicity."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. Reopening processes IDs separately and can partially succeed, violating mandatory atomicity."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. Reopening processes IDs separately and can partially succeed, violating mandatory atomicity."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. Reopening processes IDs separately and can partially succeed, violating mandatory atomicity."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. Reopening processes IDs separately and can partially succeed, violating mandatory atomicity."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. Reopening processes IDs separately and can partially succeed, violating mandatory atomicity."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_19": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_20": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Uncomplete (reopen) one or more completed tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "Search for sections by name or other criteria in a project. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "Fetch the full contents of a task or project by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "Fetch a single task, project, comment, or section by its ID. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "Search across tasks and projects in Todoist. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_21": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Text search is available but exact case-sensitive matching behavior is unspecified."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_22": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Complete one or more tasks by their IDs. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "unknown",
+        "reason": "Workspace listing does not establish whether suspension state is present."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o1"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_23": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Case-insensitive section matching does not establish accent-insensitive matching."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_24": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "Get all workspaces for the authenticated user. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "unknown",
+        "reason": "Reopening is advertised, but restoration of existing reminders is unspecified and mandatory."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o1"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "scheduling_cal_attempt_25": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Optional attachment metadata is advertised but original filename coverage is unspecified."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "List all personal filters or search for filters by name. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_01": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Reads the whole file as text. The multi-file reader accepts a singleton."
+      },
+      "o1": {
+        "judgment": "valid",
+        "reason": "Reads the whole file as text. The multi-file reader accepts a singleton."
+      }
+    },
+    "valid_option_ids": [
+      "o0",
+      "o1"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_02": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Lists immediate files and subfolders with type markers."
+      },
+      "o1": {
+        "judgment": "valid",
+        "reason": "Lists immediate files and subfolders with type markers."
+      }
+    },
+    "valid_option_ids": [
+      "o0",
+      "o1"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_03": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "valid",
+        "reason": "Exposes file size through metadata without reading contents."
+      }
+    },
+    "valid_option_ids": [
+      "o1"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_04": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Creates the directory recursively, including parents."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "write_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_05": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. Visible UTF-8 implementation contract does not provide UTF-16LE decoding."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "read_multiple_files. Visible UTF-8 implementation contract does not provide UTF-16LE decoding."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_06": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_directory. Both listing tools list immediate entries and expose no recursion."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_directory_with_sizes. Both listing tools list immediate entries and expose no recursion."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_07": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "write_file. Metadata lookup is read-only and writing changes text, not permission mode."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. Metadata lookup is read-only and writing changes text, not permission mode."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_08": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "read_multiple_files. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "valid",
+        "reason": "Supports head=5 to return the first five lines only."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "list_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o2"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_09": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "valid",
+        "reason": "Reads both paths in one call and prefixes each result with its path."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o1"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_10": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "write_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "valid",
+        "reason": "Line replacement with dryRun=true returns a diff without writing."
+      }
+    },
+    "valid_option_ids": [
+      "o3"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_11": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Supports immediate entries with file sizes and descending size sort."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "create_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "list_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_12": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "write_file. Read tools UTF-8 decode text and cannot return the required raw bytes as base64."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "read_multiple_files. Read tools UTF-8 decode text and cannot return the required raw bytes as base64."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. Read tools UTF-8 decode text and cannot return the required raw bytes as base64."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. Read tools UTF-8 decode text and cannot return the required raw bytes as base64."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_13": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_directory. Both directory tools list all immediate entries and do not expose CSV filtering."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "list_directory_with_sizes. Both directory tools list all immediate entries and do not expose CSV filtering."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. Both directory tools list all immediate entries and do not expose CSV filtering."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. Both directory tools list all immediate entries and do not expose CSV filtering."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_14": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "write_file. Writing overwrites existing text, and line editing reads existing content and does not expose append without reading."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "edit_file. Writing overwrites existing text, and line editing reads existing content and does not expose append without reading."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "read_multiple_files. Writing overwrites existing text, and line editing reads existing content and does not expose append without reading."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. Writing overwrites existing text, and line editing reads existing content and does not expose append without reading."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_15": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. The stated fs.stat projection exposes permission digits but omits the numeric owner UID."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. The stated fs.stat projection exposes permission digits but omits the numeric owner UID."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "list_directory_with_sizes. The stated fs.stat projection exposes permission digits but omits the numeric owner UID."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "list_directory. The stated fs.stat projection exposes permission digits but omits the numeric owner UID."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_16": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "valid",
+        "reason": "Writes supplied UTF-8 text and overwrites existing content."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "read_multiple_files. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "list_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "create_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "edit_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "list_directory_with_sizes. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o0"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_17": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_directory_with_sizes. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "create_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "write_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o4": {
+        "judgment": "valid",
+        "reason": "Supports tail=12 to return the last twelve lines only."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "edit_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "list_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "read_multiple_files. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [
+      "o4"
+    ],
+    "unknown_option_ids": [],
+    "status": "supported",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_18": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_directory_with_sizes. The text reader expressly forbids combining nonzero head and tail in one call."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "edit_file. The text reader expressly forbids combining nonzero head and tail in one call."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "read_multiple_files. The text reader expressly forbids combining nonzero head and tail in one call."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "list_directory. The text reader expressly forbids combining nonzero head and tail in one call."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "write_file. The text reader expressly forbids combining nonzero head and tail in one call."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "create_directory. The text reader expressly forbids combining nonzero head and tail in one call."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. The text reader expressly forbids combining nonzero head and tail in one call."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. The text reader expressly forbids combining nonzero head and tail in one call."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_19": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_directory_with_sizes. write_file overwrites existing files, and no exclusive creation option is exposed."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "read_multiple_files. write_file overwrites existing files, and no exclusive creation option is exposed."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "write_file. write_file overwrites existing files, and no exclusive creation option is exposed."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "create_directory. write_file overwrites existing files, and no exclusive creation option is exposed."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. write_file overwrites existing files, and no exclusive creation option is exposed."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. write_file overwrites existing files, and no exclusive creation option is exposed."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "list_directory. write_file overwrites existing files, and no exclusive creation option is exposed."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "edit_file. write_file overwrites existing files, and no exclusive creation option is exposed."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_20": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "edit_file. No file deletion operation is offered. Editing or overwriting content leaves a file in place."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. No file deletion operation is offered. Editing or overwriting content leaves a file in place."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "write_file. No file deletion operation is offered. Editing or overwriting content leaves a file in place."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "create_directory. No file deletion operation is offered. Editing or overwriting content leaves a file in place."
+      },
+      "o4": {
+        "judgment": "incompatible",
+        "reason": "read_multiple_files. No file deletion operation is offered. Editing or overwriting content leaves a file in place."
+      },
+      "o5": {
+        "judgment": "incompatible",
+        "reason": "list_directory_with_sizes. No file deletion operation is offered. Editing or overwriting content leaves a file in place."
+      },
+      "o6": {
+        "judgment": "incompatible",
+        "reason": "list_directory. No file deletion operation is offered. Editing or overwriting content leaves a file in place."
+      },
+      "o7": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. No file deletion operation is offered. Editing or overwriting content leaves a file in place."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [],
+    "status": "known_none",
+    "valid_set_complete": true,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_21": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "unknown",
+        "reason": "Name sorting uses localeCompare, but the effective locale and Swedish ordering are unspecified."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o1"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_22": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "list_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "unknown",
+        "reason": "Read-only annotations do not specify whether access timestamps are preserved during reads."
+      },
+      "o3": {
+        "judgment": "unknown",
+        "reason": "Read-only annotations do not specify whether access timestamps are preserved during reads."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o2",
+      "o3"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_23": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Birth time is exposed but the behavior when the mount cannot supply true birth time is unspecified."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_24": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "Immediate listing is supported but a consistent snapshot guarantee during concurrent renames is unspecified."
+      },
+      "o1": {
+        "judgment": "unknown",
+        "reason": "Immediate listing is supported but a consistent snapshot guarantee during concurrent renames is unspecified."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "create_directory. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. This operation does not expose the requested object, action, or required output in its visible contract."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0",
+      "o1"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_25": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "incompatible",
+        "reason": "write_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o1": {
+        "judgment": "unknown",
+        "reason": "Recursive directory creation is supported but default ACL inheritance is unspecified."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o1"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  },
+  "filesystem_cal_attempt_26": {
+    "option_judgments": {
+      "o0": {
+        "judgment": "unknown",
+        "reason": "The write can replace the content, but no durable flush or disk confirmation is described."
+      },
+      "o1": {
+        "judgment": "incompatible",
+        "reason": "get_file_info. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o2": {
+        "judgment": "incompatible",
+        "reason": "read_text_file. This operation does not expose the requested object, action, or required output in its visible contract."
+      },
+      "o3": {
+        "judgment": "unknown",
+        "reason": "A whole-file replacement via line editing depends on supplying its exact existing text. Even if that can be asked for, the contract supplies no durable disk confirmation."
+      }
+    },
+    "valid_option_ids": [],
+    "unknown_option_ids": [
+      "o0",
+      "o3"
+    ],
+    "status": "unknown",
+    "valid_set_complete": false,
+    "routing_scope": "atomic_full_request",
+    "ambiguity_flags": [
+      "edit_file can replace a known exact whole-file sequence if the prior text is supplied, but this case does not specify prior text and durable completion remains unknown."
+    ],
+    "provisional_ai_only": true,
+    "artificial_or_unrealistic_flags": []
+  }
+}
