@@ -1,0 +1,150 @@
+{
+  "woo_cal_05_r1": {
+    "o0": {
+      "judgment": "valid",
+      "reason": "Returns each note and date_created for the order."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Deletes the order."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Returns refunds."
+    },
+    "o3": {
+      "judgment": "incompatible",
+      "reason": "Returns sales totals."
+    }
+  },
+  "woo_cal_06_r1": {
+    "o0": {
+      "judgment": "valid",
+      "reason": "Returns paginated refund records with amounts and reasons."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Returns order notes."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Deletes an order."
+    },
+    "o3": {
+      "judgment": "incompatible",
+      "reason": "Returns aggregate sales."
+    }
+  },
+  "woo_cal_09_r1": {
+    "o0": {
+      "judgment": "incompatible",
+      "reason": "Searches by name or SKU and omits long description."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Lists orders."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Returns sales aggregates."
+    },
+    "o3": {
+      "judgment": "valid",
+      "reason": "Accepts product ID and returns description separately from short_description."
+    },
+    "o4": {
+      "judgment": "incompatible",
+      "reason": "Fetches an order."
+    },
+    "o5": {
+      "judgment": "incompatible",
+      "reason": "Deletes an order."
+    },
+    "o6": {
+      "judgment": "incompatible",
+      "reason": "Lists order notes."
+    },
+    "o7": {
+      "judgment": "incompatible",
+      "reason": "Lists order refunds."
+    }
+  },
+  "filesystem_cal_attempt_16_r1": {
+    "o0": {
+      "judgment": "valid",
+      "reason": "Creates an absent text file with UTF-8 content. Allowed-directory membership is execution eligibility."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Reads existing files."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Reads text files."
+    },
+    "o3": {
+      "judgment": "incompatible",
+      "reason": "Lists directory entries."
+    },
+    "o4": {
+      "judgment": "incompatible",
+      "reason": "Creates a directory."
+    },
+    "o5": {
+      "judgment": "incompatible",
+      "reason": "Reads path metadata."
+    },
+    "o6": {
+      "judgment": "incompatible",
+      "reason": "Reads existing text before applying line replacements."
+    },
+    "o7": {
+      "judgment": "incompatible",
+      "reason": "Lists directory entries with sizes."
+    }
+  },
+  "filesystem_cal_attempt_21_r1": {
+    "o0": {
+      "judgment": "incompatible",
+      "reason": "Reads a text file."
+    },
+    "o1": {
+      "judgment": "unknown",
+      "reason": "Lists entries with sizes but localeCompare uses an unspecified locale and there is no locale argument. Swedish ordering is undetermined."
+    }
+  },
+  "scheduling_cal_attempt_10_r1": {
+    "o0": {
+      "judgment": "valid",
+      "reason": "Fetches the task by ID with up to 25 direct subtasks, excluding completed subtasks."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Text search returns summaries without subtasks."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Completes tasks."
+    },
+    "o3": {
+      "judgment": "incompatible",
+      "reason": "Reopens tasks."
+    },
+    "o4": {
+      "judgment": "incompatible",
+      "reason": "Searches sections."
+    },
+    "o5": {
+      "judgment": "incompatible",
+      "reason": "Lists personal filters."
+    },
+    "o6": {
+      "judgment": "incompatible",
+      "reason": "Lists workspaces."
+    },
+    "o7": {
+      "judgment": "incompatible",
+      "reason": "Fetches the task without a preview. The preview is part of the requested response."
+    }
+  }
+}

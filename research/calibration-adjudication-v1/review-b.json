@@ -1,0 +1,150 @@
+{
+  "woo_cal_05_r1": {
+    "o0": {
+      "judgment": "valid",
+      "reason": "Lists order notes by order ID and exposes note text and date_created."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Deletes the order and returns an order response rather than its notes."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Returns refund records with refund dates, not order notes."
+    },
+    "o3": {
+      "judgment": "incompatible",
+      "reason": "Returns period sales totals, not notes for an order."
+    }
+  },
+  "woo_cal_06_r1": {
+    "o0": {
+      "judgment": "valid",
+      "reason": "Lists refunds by order ID with amount and reason fields and pagination."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Returns notes rather than refund records."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Deletes the order and returns an order response rather than refund records."
+    },
+    "o3": {
+      "judgment": "incompatible",
+      "reason": "Returns aggregate sales by period rather than per-order refunds."
+    }
+  },
+  "woo_cal_09_r1": {
+    "o0": {
+      "judgment": "incompatible",
+      "reason": "Search filters on name or SKU and the result omits the description."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Lists recent orders with order summary fields."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Returns period-level sales totals."
+    },
+    "o3": {
+      "judgment": "valid",
+      "reason": "Fetches a product by numeric ID and exposes description separately from short_description."
+    },
+    "o4": {
+      "judgment": "incompatible",
+      "reason": "Fetches an order by order ID rather than a product."
+    },
+    "o5": {
+      "judgment": "incompatible",
+      "reason": "Deletes an order and returns order fields."
+    },
+    "o6": {
+      "judgment": "incompatible",
+      "reason": "Returns notes for an order."
+    },
+    "o7": {
+      "judgment": "incompatible",
+      "reason": "Returns refunds for an order."
+    }
+  },
+  "filesystem_cal_attempt_16_r1": {
+    "o0": {
+      "judgment": "valid",
+      "reason": "Creates an absent file at the supplied path with the supplied UTF-8 content. The described allowed-directory scope is deployment configuration."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Reads existing file contents."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Reads an existing text file."
+    },
+    "o3": {
+      "judgment": "incompatible",
+      "reason": "Lists directory entries."
+    },
+    "o4": {
+      "judgment": "incompatible",
+      "reason": "Creates a directory rather than a text file."
+    },
+    "o5": {
+      "judgment": "incompatible",
+      "reason": "Retrieves metadata from an existing file or directory without creating a file or writing its contents."
+    },
+    "o6": {
+      "judgment": "incompatible",
+      "reason": "Reads a file and replaces matching text, so requires an existing file."
+    },
+    "o7": {
+      "judgment": "incompatible",
+      "reason": "Lists directory entries and sizes."
+    }
+  },
+  "filesystem_cal_attempt_21_r1": {
+    "o0": {
+      "judgment": "incompatible",
+      "reason": "Reads text from a file rather than listing directory entries."
+    },
+    "o1": {
+      "judgment": "unknown",
+      "reason": "Lists immediate entries with sizes and uses localeCompare for name order, but the effective locale is unspecified."
+    }
+  },
+  "scheduling_cal_attempt_10_r1": {
+    "o0": {
+      "judgment": "valid",
+      "reason": "Fetches the specified task by ID with optional direct children that exclude completed subtasks and are capped at 25."
+    },
+    "o1": {
+      "judgment": "incompatible",
+      "reason": "Text search returns summary hits without a direct subtask preview."
+    },
+    "o2": {
+      "judgment": "incompatible",
+      "reason": "Completes tasks and returns mutation results."
+    },
+    "o3": {
+      "judgment": "incompatible",
+      "reason": "Reopens tasks and returns mutation results."
+    },
+    "o4": {
+      "judgment": "incompatible",
+      "reason": "Searches project sections and returns section fields."
+    },
+    "o5": {
+      "judgment": "incompatible",
+      "reason": "Returns saved personal filters."
+    },
+    "o6": {
+      "judgment": "incompatible",
+      "reason": "Returns account workspace records."
+    },
+    "o7": {
+      "judgment": "incompatible",
+      "reason": "Fetches task details by composite ID but its declared output has no direct subtask preview. The preview qualifies the fetch as a single output."
+    }
+  }
+}

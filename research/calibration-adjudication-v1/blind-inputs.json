@@ -1,0 +1,186 @@
+[
+  {
+    "id": "woo_cal_05_r1",
+    "input": {
+      "request": "Show the text and creation date of each note returned for order 71.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o2",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_06_r1",
+    "input": {
+      "request": "List refund records for order 75 with their amounts and reasons.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o3",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "woo_cal_09_r1",
+    "input": {
+      "request": "Get the long description of WooCommerce product 402 by its product ID.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "list_products\nList or search WooCommerce products. Returns id, name, sku, price, stock status and permalink.\ninputSchema: { search: z.string().optional().describe(\"Search term to filter products by name/sku\"), per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"draft\", \"pending\", \"private\", \"publish\"]).optional().describe(\"Product status filter\"), },\nRead-only. JSON text array of id, name, sku, price, stock_status, permalink. Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o1",
+          "text": "list_orders\nList recent WooCommerce orders, newest first. Optionally filter by status.\ninputSchema: { per_page: z.number().int().min(1).max(100).optional().describe(\"Results per page (default 10)\"), status: z.enum([\"any\", \"pending\", \"processing\", \"on-hold\", \"completed\", \"cancelled\", \"refunded\", \"failed\"]).optional().describe(\"Order status filter\"), },\nRead-only. JSON text array of id, number, status, total, currency, date_created, customer (billing email). Default per_page=10. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o2",
+          "text": "sales_report\nWooCommerce sales totals for a period (week, month, last_month, year). Gross sales, orders, items.\ninputSchema: { period: z.enum([\"week\", \"month\", \"last_month\", \"year\"]).optional().describe(\"Reporting period (default week)\"), },\nRead-only. JSON text of WooCommerce API response. Default period=week. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o3",
+          "text": "get_product\nGet full details of a single product by ID. Returns more fields than list_products including description, tags, brands, and variations. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Product ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,name,type,status,sku,price,regular_price,sale_price,stock_status,stock_quantity,categories,images,attributes,slug,description,short_description,manage_stock,weight,tags,default_attributes,variations)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one product projected to requested fields or defaults, with brands also in handler defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o4",
+          "text": "get_order\nGet full details of a single order including billing, shipping, line items, and payment info. Use fields param to request only needed fields.\ninputSchema: { id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nRead-only. JSON text of one order projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o5",
+          "text": "delete_order\nDelete an order. Moves to trash by default; set force=true to permanently delete.\ninputSchema: { id: z.number().describe('Order ID'), force: z.boolean().optional().default(false).describe('True to permanently delete'), fields: z.string().optional().describe('Comma-separated fields to return in response'), },\nAnnotations: { destructiveHint: true, openWorldHint: false }\nJSON text of API response projected to fields or defaults: id,number,status,date_created,total,customer_id,billing,line_items,subtotal,total_tax,shipping_total,discount_total,shipping,payment_method,payment_method_title,customer_note. Requires write-enabled server and store credentials."
+        },
+        {
+          "id": "o6",
+          "text": "list_order_notes\nList all notes for an order. Includes both private admin notes and customer-visible notes. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,author,date_created,note,customer_note)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text of API notes array projected to requested fields or defaults. Configured WooCommerce REST v3 store and credentials required."
+        },
+        {
+          "id": "o7",
+          "text": "list_order_refunds\nList all refunds for an order. Shows refund amounts, reasons, and who processed them. Use fields param to request only needed fields.\ninputSchema: { order_id: z.number().describe('Order ID'), per_page: z.number().min(1).max(100).optional().default(20).describe('Items per page (max 100)'), page: z.number().min(1).optional().default(1).describe('Page number'), fields: z.string().optional().describe( 'Comma-separated fields to return (default: id,date_created,amount,reason,refunded_by)' ), },\nAnnotations: { readOnlyHint: true, openWorldHint: false }\nJSON text with data (projected refunds) and pagination (total, totalPages, currentPage, perPage). Configured WooCommerce REST v3 store and credentials required."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_16_r1",
+    "input": {
+      "request": "Create a new text file at /workspace/status.txt with the contents 'Ready for review'. The file does not exist yet.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "write_file\nCreate a new file or completely overwrite an existing file with new content. Use with caution as it will overwrite existing files without warning. Handles text content with proper encoding. Only works within allowed directories.\nInputs: { path: z.string(), content: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: true }\nWrites UTF-8 and returns a status message."
+        },
+        {
+          "id": "o1",
+          "text": "read_multiple_files\nRead the contents of multiple files simultaneously. This is more efficient than reading files one by one when you need to analyze or compare multiple files. Each file's content is returned with its path as a reference. Failed reads for individual files won't stop the entire operation. Only works within allowed directories.\nInputs: { paths: z.array(z.string()) .min(1) .describe(\"Array of file paths to read. Each path must be a string pointing to a valid file within allowed directories.\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. A singleton array is accepted. Results join path-prefixed text or per-path errors in input order."
+        },
+        {
+          "id": "o2",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o3",
+          "text": "list_directory\nGet a detailed listing of all files and directories in a specified path. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is essential for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries in native directory iteration order."
+        },
+        {
+          "id": "o4",
+          "text": "create_directory\nCreate a new directory or ensure a directory exists. Can create multiple nested directories in one operation. If the directory already exists, this operation will succeed silently. Perfect for setting up directory structures for projects or ensuring required paths exist. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: true, destructiveHint: false }\nCreates directories recursively and returns a status message."
+        },
+        {
+          "id": "o5",
+          "text": "get_file_info\nRetrieve detailed metadata about a file or directory. Returns comprehensive information including size, creation time, last modified time, permissions, and type. This tool is perfect for understanding file characteristics without reading the actual content. Only works within allowed directories.\nInputs: { path: z.string() }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nReturns size, birth time, modification time, access time, file/directory flags and three octal permission digits from fs.stat."
+        },
+        {
+          "id": "o6",
+          "text": "edit_file\nMake line-based edits to a text file. Each edit replaces exact line sequences with new content. Returns a git-style diff showing the changes made. Only works within allowed directories.\nInputs: { path: z.string(), edits: z.array(z.object({ oldText: z.string().describe(\"Text to search for - must match exactly\"), newText: z.string().describe(\"Text to replace with\") })), dryRun: z.boolean().default(false).describe(\"Preview changes using git-style diff format\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: false, idempotentHint: false, destructiveHint: true }\nReads UTF-8 and normalizes line endings. Edits apply sequentially to the first match, with a whitespace-tolerant fallback. Dry run returns the diff without writing."
+        },
+        {
+          "id": "o7",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        }
+      ]
+    }
+  },
+  {
+    "id": "filesystem_cal_attempt_21_r1",
+    "input": {
+      "request": "List the immediate entries of /workspace/invoices with sizes, sorted in Swedish alphabetical order with \u00c5, \u00c4 and \u00d6 after Z.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "read_text_file\nRead the complete contents of a file from the file system as text. Handles various text encodings and provides detailed error messages if the file cannot be read. Use this tool when you need to examine the contents of a single file. Use the 'head' parameter to read only the first N lines of a file, or the 'tail' parameter to read only the last N lines of a file. Operates on the file as text regardless of extension. Only works within allowed directories.\nInputs: { path: z.string(), tail: z.number().optional().describe(\"If provided, returns only the last N lines of the file\"), head: z.number().optional().describe(\"If provided, returns only the first N lines of the file\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nUTF-8 decoding. Nonzero head and tail cannot be combined. Zero is treated as omitted."
+        },
+        {
+          "id": "o1",
+          "text": "list_directory_with_sizes\nGet a detailed listing of all files and directories in a specified path, including sizes. Results clearly distinguish between files and directories with [FILE] and [DIR] prefixes. This tool is useful for understanding directory structure and finding specific files within a directory. Only works within allowed directories.\nInputs: { path: z.string(), sortBy: z.enum([\"name\", \"size\"]).optional().default(\"name\").describe(\"Sort entries by name or size\") }\nOutput: { content: z.string() }\nAnnotations: { readOnlyHint: true }\nLists immediate entries. Name order uses localeCompare. Size order is descending. File sizes are formatted and combined size excludes directories."
+        }
+      ]
+    }
+  },
+  {
+    "id": "scheduling_cal_attempt_10_r1",
+    "input": {
+      "request": "Fetch Todoist task 20197 with a preview of up to 25 direct active subtasks.",
+      "options": [
+        {
+          "id": "o0",
+          "text": "Fetch a single task, project, comment, or section by its ID. Use this when you have a specific object ID and want to retrieve its full details. Set includeChildren to also get its direct subtasks or sub-projects. Required type: task/project/comment/section. Required id: nonempty string. Optional includeChildren boolean, ignored for comments/sections. Read-only. Returns type, ID and structured object. Task has title/content, description, due/deadline, recurrence, priority, project/section/parent, labels, duration, assignment, completion and deletion fields. Project includes name, description, color, sharing/favorite/inbox/archive flags, view style, parent/workspace/folder and order. Section includes name, order and optional Markdown description. Comment includes content, posting details, linked IDs, notification users and optional attachment metadata. Children exclude completed subtasks and archived subprojects, limited to 25. Child count describes listed children; hasMoreChildren indicates truncation. Missing children after a lookup error do not establish absence."
+        },
+        {
+          "id": "o1",
+          "text": "Search across tasks and projects in Todoist. Returns a list of relevant results with IDs, titles, and URLs. Required query: nonempty string. Read-only. Returns composite task/project IDs, titles and URLs, with totalCount in structured output. No pagination. Task query uses Todoist text search with a maximum of 100 tasks. Project results use server-side search."
+        },
+        {
+          "id": "o2",
+          "text": "Complete one or more tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns completed IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o3",
+          "text": "Uncomplete (reopen) one or more completed tasks by their IDs. Required ids: array with at least one nonempty string. Mutates completion state. Processes each ID separately and can partially succeed. Returns reopened IDs, failures with item and error and optional code, totalRequested, successCount and failureCount."
+        },
+        {
+          "id": "o4",
+          "text": "Search for sections by name or other criteria in a project. When searching, uses server-side search to avoid fetching all sections. Required projectId: nonempty ID string or \"inbox\". Optional searchText string matches names partially and case-insensitively. Supports wildcards such as \"work*\" for a prefix and an escaped asterisk for a literal. Without searchText, the handler fetches one page. With searchText, it fetches all matching sections. Read-only. Returns section IDs, names, order and optional Markdown descriptions, totalCount and appliedFilters."
+        },
+        {
+          "id": "o5",
+          "text": "List all personal filters or search for filters by name. Filters are saved custom views that use query syntax to organize tasks (e.g. \"today & p1\", \"#Work & overdue\"). Optional search string matches filter names partially and case-insensitively. When omitted, returns all personal filters. Read-only. Excludes deleted filters and sorts by item order. Returns filter ID, name, query string, optional Markdown description, color, favorite flag and display order, plus totalCount."
+        },
+        {
+          "id": "o6",
+          "text": "Get all workspaces for the authenticated user. Returns workspace details including ID, name, plan type (STARTER/BUSINESS), user role (ADMIN/MEMBER/GUEST), link sharing settings, guest permissions, creation date, and creator ID. No arguments. Read-only. Structured result has type \"workspaces\", a workspace array and count. Role and creation date are optional; creation date uses ISO 8601."
+        },
+        {
+          "id": "o7",
+          "text": "Fetch the full contents of a task or project by its ID. The ID should be in the format \"task:{id}\" or \"project:{id}\". (Comments may exist; use find-comments to retrieve them.) Required id: nonempty string. Read-only. Returns composite ID, title, text, URL and optional metadata. Task text includes title and available description, due date and labels. Task metadata includes priority, project/section/parent IDs, recurrence, duration, assignment IDs and completion status/time. Deleted tasks are rejected. Project text includes name, available description, shared and favorite indicators. Project metadata includes color, favorite/shared flags, parent ID, inbox flag and view style."
+        }
+      ]
+    }
+  }
+]

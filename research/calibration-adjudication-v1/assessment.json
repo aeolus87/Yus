@@ -1,0 +1,158 @@
+{
+  "status": "calibration_counts_complete_provisional",
+  "reviewed_cases": 6,
+  "option_agreement": 34,
+  "checks": [
+    {
+      "id": "woo_cal_05_r1",
+      "replaces": "woo_cal_05",
+      "menu_size": 4,
+      "request_tokens": 16,
+      "tool_tokens": [
+        151,
+        199,
+        240,
+        117
+      ]
+    },
+    {
+      "id": "woo_cal_06_r1",
+      "replaces": "woo_cal_06",
+      "menu_size": 4,
+      "request_tokens": 15,
+      "tool_tokens": [
+        240,
+        151,
+        199,
+        117
+      ]
+    },
+    {
+      "id": "woo_cal_09_r1",
+      "replaces": "woo_cal_09",
+      "menu_size": 8,
+      "request_tokens": 18,
+      "tool_tokens": [
+        196,
+        178,
+        117,
+        209,
+        190,
+        199,
+        151,
+        240
+      ]
+    },
+    {
+      "id": "filesystem_cal_attempt_16_r1",
+      "replaces": "filesystem_cal_attempt_16",
+      "menu_size": 8,
+      "request_tokens": 32,
+      "tool_tokens": [
+        116,
+        172,
+        222,
+        106,
+        121,
+        119,
+        224,
+        176
+      ]
+    },
+    {
+      "id": "filesystem_cal_attempt_21_r1",
+      "replaces": "filesystem_cal_attempt_21",
+      "menu_size": 2,
+      "request_tokens": 32,
+      "tool_tokens": [
+        222,
+        176
+      ]
+    },
+    {
+      "id": "scheduling_cal_attempt_10_r1",
+      "replaces": "scheduling_cal_attempt_10",
+      "menu_size": 8,
+      "request_tokens": 22,
+      "tool_tokens": [
+        235,
+        89,
+        68,
+        76,
+        130,
+        110,
+        94,
+        157
+      ]
+    }
+  ],
+  "domains": {
+    "support_commerce": {
+      "by_menu_size": {
+        "2": {
+          "core": 14,
+          "supported": 7,
+          "known_none": 7
+        },
+        "4": {
+          "core": 13,
+          "supported": 6,
+          "known_none": 7
+        },
+        "8": {
+          "core": 13,
+          "supported": 7,
+          "known_none": 6
+        }
+      },
+      "unknown": 7
+    },
+    "documents_data": {
+      "by_menu_size": {
+        "2": {
+          "core": 13,
+          "supported": 7,
+          "known_none": 6
+        },
+        "4": {
+          "core": 14,
+          "supported": 7,
+          "known_none": 7
+        },
+        "8": {
+          "core": 13,
+          "supported": 6,
+          "known_none": 7
+        }
+      },
+      "unknown": 7
+    },
+    "scheduling_productivity": {
+      "by_menu_size": {
+        "2": {
+          "core": 13,
+          "supported": 6,
+          "known_none": 7
+        },
+        "4": {
+          "core": 13,
+          "supported": 7,
+          "known_none": 6
+        },
+        "8": {
+          "core": 14,
+          "supported": 7,
+          "known_none": 7
+        }
+      },
+      "unknown": 6
+    }
+  },
+  "provisional_core": 120,
+  "provisional_unknown": 20,
+  "atomic_multiple_valid": 6,
+  "qualified_benchmark_cases": 0,
+  "model_calls": 0,
+  "tokenizer_sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+  "review_scope": "Two separate blind AI reviewers. Review B completed missing option coverage before reconciliation. Original holds preserved."
+}
